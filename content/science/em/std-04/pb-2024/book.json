@@ -1,0 +1,4343 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "science-std-04-em-pb-2024",
+ "status": "verified",
+ "version": "1.0.1",
+ "processed": "2026-12-25",
+ "identity": {
+  "title": "Science Pupil’s Book Standard Four",
+  "subject": "science",
+  "subject_name": "Science",
+  "medium": "em",
+  "language": "en",
+  "level": "std-04",
+  "level_name": "Standard Four",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2024,
+  "publication": "Published 2024",
+  "edition": null,
+  "isbn": "978-9912-753-80-8",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1621",
+   "date": "11th September 2024",
+   "designation": "Textbook for Standard Four in Primary Schools in Tanzania as per 2023 Syllabus"
+  }
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2024",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2024). Science Pupil’s Book Standard Four. ISBN 978-9912-753-80-8. Athanas Inspires AI Textbook Library, science-std-04-em-pb-2024, version 1.0.1.",
+ "source": {
+  "files": [
+   {
+    "name": "Science STD 4 - Wazaelimu.com_Processed.pdf",
+    "sha256": "44ff80a905b415a7b72cefd9f1b13efde6ac2963f4b35a45d06e3f8c2dc59714",
+    "bytes": 18476567,
+    "pages": 162
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 162,
+ "complete": true,
+ "figures_pack": {
+  "name": "science-std-04-em-pb-2024-figures.zip",
+  "files": 118,
+  "cover": {
+   "file": "science-std-04-em-pb-2024-cover.jpg",
+   "bytes": 38864,
+   "sha256": "f1f2b5ec35d23bd95da3055e7916eb6c71189835f5e373237778fcc134464fba",
+   "width": 520,
+   "height": 727
+  },
+  "bytes": 4579623,
+  "sha256": "84e47effad02a2a8391bf873643aef6eda1601a65e2e922ebc04ab47d4c0b5f9"
+ },
+ "parts": [
+  {
+   "id": "science-std-04-em-pb-2024-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 162
+    }
+   ],
+   "words": 639,
+   "citation": "Tanzania Institute of Education (2024). Science Pupil’s Book Standard Four. ISBN 978-9912-753-80-8. Athanas Inspires AI Textbook Library, science-std-04-em-pb-2024, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-em-pb-2024-front.md",
+     "bytes": 6155,
+     "sha256": "cb37417bf53f7dc4fcea30c6ae210e03b39b480862f25b3db7e6a9a0fb47ccfc"
+    },
+    "pdf": {
+     "name": "science-std-04-em-pb-2024-front.pdf",
+     "bytes": 551085,
+     "sha256": "5b57bb032d5cf14d2b077e51a3bca76c8a2285059c569d662568247fb9a5d3c7"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Certificate of Approval",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgements",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Other Books by Tanzania Institute of Education",
+     "page": "back cover"
+    }
+   ],
+   "figures": [],
+   "notes": []
+  },
+  {
+   "id": "science-std-04-em-pb-2024-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Chapter One",
+   "title": "Health principles",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "25"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 16,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 17,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 18,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 19,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 20,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 21,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 22,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 23,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 24,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 25,
+     "source": 32
+    }
+   ],
+   "words": 3106,
+   "citation": "Tanzania Institute of Education (2024). Science Pupil’s Book Standard Four. ISBN 978-9912-753-80-8. Chapter 1: Health principles, pp. 1–25. Athanas Inspires AI Textbook Library, science-std-04-em-pb-2024, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-em-pb-2024-ch-01.md",
+     "bytes": 30772,
+     "sha256": "2fc1ab7fd63c769528a9b7971b2f4d3300963ec11b72ff5cc42f3783c06862a7"
+    },
+    "pdf": {
+     "name": "science-std-04-em-pb-2024-ch-01.pdf",
+     "bytes": 2298103,
+     "sha256": "126df2a691c1e3d28ace75f939ad4379c552881003add5ec18a07bfdca70c837"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Concept of health principles",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Balanced diet",
+     "page": "2"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Energy-giving foods",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Body-building foods",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Protective foods",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Water",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Balanced diet for different groups of people",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Children",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Adolescents",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Elderly",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Manual workers",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sick people",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Physical exercises",
+     "page": "10"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Benefits of exercising",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Effects of not doing exercises",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Personal and environmental hygiene",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Personal hygiene",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Oral hygiene",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Bathing",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hair hygiene",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Nail hygiene",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Clothing hygiene",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Environmental hygiene",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Safety signs and important information in the environment",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Types of safety signs",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Warning signs",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 10",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Prohibition signs",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Emergency signs",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 11",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mandatory signs",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 12",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Important information for protecting our health",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Expiration date",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Instruction on how to use the product",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Ingredients of the product",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Storage methods",
+     "page": "21"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 13",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "25"
+    },
+    {
+     "kind": "term",
+     "title": "Adolescent",
+     "page": "25"
+    },
+    {
+     "kind": "term",
+     "title": "Cell",
+     "page": "25"
+    },
+    {
+     "kind": "term",
+     "title": "Expiration",
+     "page": "25"
+    },
+    {
+     "kind": "term",
+     "title": "Nutrients",
+     "page": "25"
+    },
+    {
+     "kind": "term",
+     "title": "Obesity",
+     "page": "25"
+    },
+    {
+     "kind": "term",
+     "title": "Pathogens",
+     "page": "25"
+    },
+    {
+     "kind": "term",
+     "title": "Pesticides",
+     "page": "25"
+    },
+    {
+     "kind": "term",
+     "title": "Rheum",
+     "page": "25"
+    },
+    {
+     "kind": "term",
+     "title": "Scalp",
+     "page": "25"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Following health principles",
+     "page": "2",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-01.jpg",
+     "bytes": 63214,
+     "sha256": "1e9a04994db830e705c93eaa623a296b74b1db88295b3978b88d935632610adc",
+     "width": 825,
+     "height": 378,
+     "printed_words": [
+      "(a) Doing physical exercises",
+      "(b) Eating a balanced diet"
+     ],
+     "description": "(a) Pupils in sports clothes exercise on a school field. (b) Two people sit at a table and eat a meal."
+    },
+    {
+     "number": "2",
+     "caption": "Example of main food groups in a balanced diet",
+     "page": "3",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-02.jpg",
+     "bytes": 54010,
+     "sha256": "7bfdc641b5943308379327e4b60c3130f8caa57b6e58be1874ecaeb713d7974e",
+     "width": 797,
+     "height": 473,
+     "printed_words": [
+      "Energy giving foods",
+      "Protective foods",
+      "Body building foods"
+     ],
+     "description": "A circle divided into three food groups. Protective foods (left) show papaya, pineapple, orange, carrots, peppers and green vegetables. Energy giving foods (upper right) show plates of starchy foods such as ugali, sweet potatoes and cassava. Body building foods (lower right) show meat, eggs and beans."
+    },
+    {
+     "number": "3",
+     "caption": "Foods rich in carbohydrates and fats",
+     "page": "4",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-03.jpg",
+     "bytes": 41663,
+     "sha256": "3010fdb0e5da0bf251cdf10a05397203de5cacf5503d7d92690c6cb0e9f483aa",
+     "width": 789,
+     "height": 283,
+     "printed_words": [
+      "(a) Foods rich carbohydrate",
+      "(b) Foods rich in fats"
+     ],
+     "description": "(a) Maize, bread, chapati, rice, cassava and bananas. (b) Peanuts, an avocado and a coconut."
+    },
+    {
+     "number": "4",
+     "caption": "Body building foods",
+     "page": "4",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-04.jpg",
+     "bytes": 45219,
+     "sha256": "a913eb0c36313566a2b162b78a7b4ffb7c5d64f37cf5141be84befee1d6e2347",
+     "width": 806,
+     "height": 430,
+     "printed_words": [
+      "MILK"
+     ],
+     "description": "Body building foods: a bowl of peas or beans, a roast chicken, a packet of milk, a fish, a piece of raw meat and eggs."
+    },
+    {
+     "number": "5",
+     "caption": "Foods rich in vitamins and minerals",
+     "page": "5",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-05.jpg",
+     "bytes": 63430,
+     "sha256": "dc4311304c8df4b1e23f373689591a00e28f5d3d1d8c5aae232a5159ccc44a2e",
+     "width": 779,
+     "height": 439,
+     "printed_words": [],
+     "description": "A large plate of vegetables and fruits: leafy greens, mango, cabbage, papaya, avocado, cucumber, green pepper, orange, a yellow fruit and dark grapes."
+    },
+    {
+     "number": "6",
+     "caption": "Balanced diet for a child",
+     "page": "6",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-06.jpg",
+     "bytes": 60913,
+     "sha256": "692c351c13227348ffe8a1e8fe69cf0c49cafee996565e5a50592e27965825ab",
+     "width": 821,
+     "height": 520,
+     "printed_words": [
+      "Protective foods",
+      "Body-building foods",
+      "Energy-giving foods"
+     ],
+     "description": "A circle showing a meal plan for a child. Half of the circle shows body-building foods (meat, fish, milk, beans, eggs). One quarter shows protective foods (fruits and green vegetables) and one quarter shows energy-giving foods."
+    },
+    {
+     "number": "7",
+     "caption": "Balanced diet for an adolescent",
+     "page": "7",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-07.jpg",
+     "bytes": 55850,
+     "sha256": "ae80da1fa10f3a6ca4abb14e6083e66cebea4d958642eb3811142886dd321f1d",
+     "width": 812,
+     "height": 514,
+     "printed_words": [
+      "Body-building foods",
+      "Energy-giving foods",
+      "Protective foods"
+     ],
+     "description": "A circle divided into three parts of similar size for an adolescent: body-building foods (meat, eggs, milk), energy-giving foods (sweet potatoes, potatoes, peas, rice) and protective foods (green vegetables, carrots, mango, orange)."
+    },
+    {
+     "number": "8",
+     "caption": "Balanced diet for eldely",
+     "page": "8",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-08.jpg",
+     "bytes": 52730,
+     "sha256": "df1332c11bfe25d77443826a49b58d284523cf54a88a0a16b59c36bd611c3a5d",
+     "width": 789,
+     "height": 457,
+     "printed_words": [
+      "Body-building foods",
+      "Protective foods",
+      "Energy-giving foods"
+     ],
+     "description": "A circle showing a meal plan for an elderly person. Half of the circle shows protective foods (pineapple, papaya, pepper, cucumber, green vegetables). One quarter shows body-building foods and one quarter shows energy-giving foods."
+    },
+    {
+     "number": "9",
+     "caption": "Balanced diet for a manual worker",
+     "page": "8",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-09.jpg",
+     "bytes": 40387,
+     "sha256": "dd8123b4a23dc8f3a5cf21272afeb28d32df904713caf42d6d6376db403d57c0",
+     "width": 810,
+     "height": 426,
+     "printed_words": [
+      "Body-building foods",
+      "Energy-giving foods",
+      "Protective foods"
+     ],
+     "description": "A circle showing a meal plan for a manual worker. Half of the circle shows energy-giving foods. One quarter shows body-building foods (milk, beans, fish) and one quarter shows protective foods (cabbage, bananas, watermelon)."
+    },
+    {
+     "number": "10",
+     "caption": "Balanced diet for a sick person",
+     "page": "9",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-10.jpg",
+     "bytes": 51802,
+     "sha256": "cdaf59b7003c876e52f45c2989f27ddb90ee4859fb31dc584ad5a0f58d85ae7a",
+     "width": 799,
+     "height": 454,
+     "printed_words": [
+      "Energy-giving foods",
+      "Protective foods",
+      "Body-building foods"
+     ],
+     "description": "A circle showing a meal plan for a sick person. Half of the circle shows protective foods. In the printed figure, the label Energy-giving foods points to fish, meat, milk and chicken, and the label Body-building foods points to potatoes, bananas and other starchy foods."
+    },
+    {
+     "number": "11",
+     "caption": "Pupils doing physical exercises",
+     "page": "10",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-11.jpg",
+     "bytes": 61014,
+     "sha256": "9950d02ce642676a4c45bf68898d1003e1d73e93b7fb2ed2b8513eb39779cf2d",
+     "width": 824,
+     "height": 388,
+     "printed_words": [],
+     "description": "Pupils play football on a school field near a goal while a line of pupils in uniform cheers."
+    },
+    {
+     "number": "12",
+     "caption": "Pupils cleaning the environment",
+     "page": "14",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-12.jpg",
+     "bytes": 98084,
+     "sha256": "01b4fbc8ec947bacb5c78a86b89ddec369c342c0c832a4722ec0d77d19e83f02",
+     "width": 832,
+     "height": 508,
+     "printed_words": [],
+     "description": "Pupils in uniform clean the school compound: sweeping, collecting rubbish into a bin and digging or watering beside the classrooms."
+    },
+    {
+     "number": "13",
+     "caption": "Examples of warning signs",
+     "page": "15",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-13.jpg",
+     "bytes": 34059,
+     "sha256": "025df39c1e9bab6aaa49fb4ce15b65190dcbfb0ea6f052404380f6addbaf9687",
+     "width": 685,
+     "height": 437,
+     "printed_words": [
+      "Slippery floor",
+      "Toxic",
+      "Lift correctly",
+      "Danger"
+     ],
+     "description": "Four yellow triangular signs with black borders: a person slipping (slippery floor), a skull and crossed bones (toxic), a person lifting a box with bent knees (lift correctly) and an exclamation mark (danger)."
+    },
+    {
+     "number": "14",
+     "caption": "Examples of prohibition signs",
+     "page": "16",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-14.jpg",
+     "bytes": 58272,
+     "sha256": "92fbba8b377948688c71590cd2cd8783f6c1ff2af97859f0a0d455bab44bc649",
+     "width": 781,
+     "height": 588,
+     "printed_words": [
+      "No entry",
+      "No eating or drinking",
+      "Unsafe water",
+      "No littering"
+     ],
+     "description": "Four round white signs with a red border and a red diagonal line: a standing person (no entry), a cup with a fork and knife (no eating or drinking), a tap filling a glass (unsafe water) and a person dropping litter (no littering)."
+    },
+    {
+     "number": "15",
+     "caption": "Examples of emergency signs",
+     "page": "17",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-15.jpg",
+     "bytes": 47299,
+     "sha256": "d55cad734165f5c1ab2fb2b79ef2ff7c9c904d4c278e385c90d3cc828dacb583",
+     "width": 719,
+     "height": 570,
+     "printed_words": [
+      "Emergency exit",
+      "Emergency assembly point",
+      "Emergency telephone",
+      "Eye washing station"
+     ],
+     "description": "Four green signs with white pictures: a person running through a door, a group of people with four arrows pointing to them, a telephone receiver, and an eye above a water spray with a cross."
+    },
+    {
+     "number": "16",
+     "caption": "Examples of mandatory signs",
+     "page": "18",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-16.jpg",
+     "bytes": 49793,
+     "sha256": "34bc4ce77367d490c938c890cba3c3070e914bc700c1d34c4a58b9c1f17ecfef",
+     "width": 710,
+     "height": 634,
+     "printed_words": [
+      "Wear face mask",
+      "Wear high visibility clothing",
+      "Wash your hands",
+      "Wear face and eyeshield"
+     ],
+     "description": "Four round blue signs with white pictures: a face with a mask, a reflective vest, hands under a tap, and a head with a face shield."
+    },
+    {
+     "number": "17",
+     "caption": "Example of product expiration information",
+     "page": "20",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-17.jpg",
+     "bytes": 19683,
+     "sha256": "10d75ef2e8c46bf3dcb3f8bcb29144f13e97a3d57bb0ee6b4a6b3a46940ff954",
+     "width": 454,
+     "height": 326,
+     "printed_words": [
+      "EXP: 9/2027",
+      "Expiration date",
+      "MILK"
+     ],
+     "description": "A milk packet. A red circle and a label line mark the expiration date printed at the top of the packet."
+    },
+    {
+     "number": "18",
+     "caption": "Example of instructions of using a product",
+     "page": "21",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-18.jpg",
+     "bytes": 29679,
+     "sha256": "5fe8f88c1e6d4de50928cbfe13366d0f6e0dc801b0463955b80a965fbeebe37d",
+     "width": 618,
+     "height": 413,
+     "printed_words": [
+      "Drink one table spoon, twice a day. Preferably morning and everning",
+      "Instruction of using a product",
+      "COUGH THERAPY"
+     ],
+     "description": "A box of cough medicine. A red circle and a label line mark the printed instruction on how to take the medicine."
+    },
+    {
+     "number": "19",
+     "caption": "Ingredients in a product",
+     "page": "21",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-19.jpg",
+     "bytes": 31142,
+     "sha256": "3cc294ac5a2074cf9b141ae936caf252c0d95db150b5bec5876ba8e02bd0ab1a",
+     "width": 735,
+     "height": 334,
+     "printed_words": [
+      "Ingredients",
+      "SOAP"
+     ],
+     "description": "A box of soap. A red circle and a label line mark the list of ingredients printed on the side."
+    },
+    {
+     "number": "20",
+     "caption": "Storage instructions",
+     "page": "22",
+     "file": "science-std-04-em-pb-2024-ch-01-fig-20.jpg",
+     "bytes": 21049,
+     "sha256": "bf2c26025672c034dd311f779611cf8a150c2414ebd5e6003062633b1d26f638",
+     "width": 597,
+     "height": 336,
+     "printed_words": [
+      "Storage instructions",
+      "WHEAT Flour"
+     ],
+     "description": "A paper bag of wheat flour. A blue circle and a label line mark the storage instructions near the bottom of the bag."
+    }
+   ],
+   "notes": [
+    {
+     "page": "8",
+     "note": "“eldely”: Printed spelling; “elderly” is the usual spelling."
+    },
+    {
+     "page": "9",
+     "note": "Figure 10: In the printed figure the labels “Energy-giving foods” and “Body-building foods” point to the wrong food groups. The Kiswahili edition (Kielelezo namba 10, page 10) shows them the right way round. The figure is kept as printed."
+    },
+    {
+     "page": "20",
+     "note": "“helps yo use it”: Printed wording; “helps you use it” is probably meant."
+    },
+    {
+     "page": "21",
+     "note": "In Figure 18 the box says “everning”; “evening” is the usual spelling."
+    }
+   ]
+  },
+  {
+   "id": "science-std-04-em-pb-2024-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Chapter Two",
+   "title": "Diseases",
+   "status": "verified",
+   "printed_pages": [
+    "26",
+    "44"
+   ],
+   "pages": [
+    {
+     "printed": "26",
+     "pdf": 1,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 2,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 3,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 4,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 5,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 6,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 7,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 8,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 9,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 10,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 11,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 12,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 13,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 14,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 15,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 16,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 17,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 18,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 19,
+     "source": 51
+    }
+   ],
+   "words": 2837,
+   "citation": "Tanzania Institute of Education (2024). Science Pupil’s Book Standard Four. ISBN 978-9912-753-80-8. Chapter 2: Diseases, pp. 26–44. Athanas Inspires AI Textbook Library, science-std-04-em-pb-2024, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-em-pb-2024-ch-02.md",
+     "bytes": 22636,
+     "sha256": "c17ebacd514ca9817f49bc27279e0ff8bbf296c3ee8c38e96dedd8fbb2a3c7cd"
+    },
+    "pdf": {
+     "name": "science-std-04-em-pb-2024-ch-02.pdf",
+     "bytes": 1793908,
+     "sha256": "7164a3dc6a3a4a49d24bdbf165e59f7e1fc9a7fc0fbb5f1df72d4e864a4e4ed2"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "26"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Concept of diseases",
+     "page": "26"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Types of diseases",
+     "page": "27"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Communicable diseases",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Malaria",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Control and prevention of malaria",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Cholera",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "31"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Chickenpox",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Tuberculosis",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "HIV and AIDS",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Non-communicable diseases",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Cancer",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Diabetes",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 7",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Asthma",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 8",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Life cycle of insects which spread diseases",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Life cycle of housefly",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Investigating the development stages of a housefly",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4: Investigating the stages of mosquito development",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Life cycle of a cockroach",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Antiseptic",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Allergy",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Blisters",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Germs",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Genes",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Opportunistic diseases",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Pathogen",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Replicate",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Transfusion",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Tumour",
+     "page": "44"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Malaria transmission",
+     "page": "28",
+     "file": "science-std-04-em-pb-2024-ch-02-fig-01.jpg",
+     "bytes": 61561,
+     "sha256": "c04090d81068a1f11f80465131c5eea223372a3940743860aa3e41fd82bffea6",
+     "width": 824,
+     "height": 552,
+     "printed_words": [
+      "A child being infected with malaria",
+      "Adult person being infected with malaria",
+      "A person infected with malaria"
+     ],
+     "description": "A cycle joined by red arrows. A mosquito bites a person infected with malaria, then bites a child. A mosquito also carries the infection from the child to an adult person."
+    },
+    {
+     "number": "2",
+     "caption": "Transmission of cholera",
+     "page": "30",
+     "file": "science-std-04-em-pb-2024-ch-02-fig-02.jpg",
+     "bytes": 45405,
+     "sha256": "2ecd92eb0aacbc3e4f41e8ba3058e3970f2a3646fe09aebbb68022d254457e5a",
+     "width": 843,
+     "height": 469,
+     "printed_words": [
+      "Housefly carrying cholera pathogen toward food or water",
+      "Faeces containing cholera pathogens",
+      "A person infected with cholera"
+     ],
+     "description": "A cycle joined by red arrows. A person infected with cholera vomits and passes faeces. A housefly carries cholera pathogens from the faeces to food or water, and a person who eats the food becomes infected."
+    },
+    {
+     "number": "3",
+     "caption": "Chickenpox patient",
+     "page": "31",
+     "file": "science-std-04-em-pb-2024-ch-02-fig-03.jpg",
+     "bytes": 29111,
+     "sha256": "bfd21b1f7a71ca1ed1323532409f3ef8f72ec3848845f609ac0387ac55bfcde0",
+     "width": 580,
+     "height": 494,
+     "printed_words": [],
+     "description": "A child whose face, chest and arms are covered with the small spots of a chickenpox rash."
+    },
+    {
+     "number": "4",
+     "caption": "Objects that can spread HIV",
+     "page": "34",
+     "file": "science-std-04-em-pb-2024-ch-02-fig-04.jpg",
+     "bytes": 33465,
+     "sha256": "6916a6db31d24cbd673958f20d68737130d4b43bc8618b674b1525b605c48743",
+     "width": 783,
+     "height": 361,
+     "printed_words": [],
+     "description": "Objects that can cut or pierce, and a toothbrush: scissors, a safety pin, a razor blade, a needle with thread, a syringe, a pair of earrings and a toothbrush."
+    },
+    {
+     "number": "5",
+     "caption": "A patient receiving blood in a health facility",
+     "page": "34",
+     "file": "science-std-04-em-pb-2024-ch-02-fig-05.jpg",
+     "bytes": 63785,
+     "sha256": "0ea915b6ffbff186cb8fd59703bd3966036a0e2b0c009c3d2ba602feba0fbd65",
+     "width": 825,
+     "height": 490,
+     "printed_words": [],
+     "description": "A patient lies in a hospital bed and receives blood through a tube from a blood bag hanging on a stand."
+    },
+    {
+     "number": "6",
+     "caption": "Stages of housefly development",
+     "page": "39",
+     "file": "science-std-04-em-pb-2024-ch-02-fig-06.jpg",
+     "bytes": 35056,
+     "sha256": "341b17cdb306c0b053e56443d716ae56fd011f5a8c775596e879883677aba676",
+     "width": 675,
+     "height": 548,
+     "printed_words": [
+      "Larvae",
+      "Pupa",
+      "Adult",
+      "Eggs"
+     ],
+     "description": "A cycle joined by black arrows showing the four stages of the housefly: eggs, larvae, pupa, adult, and back to eggs."
+    },
+    {
+     "number": "7",
+     "caption": "Stages of cockroach development",
+     "page": "42",
+     "file": "science-std-04-em-pb-2024-ch-02-fig-07.jpg",
+     "bytes": 29148,
+     "sha256": "2b6b83e3e8187358aaa11c7ea24cd46b5eb9a812a34b875686b6689f3ecee128",
+     "width": 633,
+     "height": 479,
+     "printed_words": [
+      "Egg",
+      "Nymph",
+      "Adult"
+     ],
+     "description": "A cycle joined by brown arrows showing the three stages of the cockroach: egg (in a hard case), nymph, adult, and back to egg."
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "science-std-04-em-pb-2024-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Chapter Three",
+   "title": "Matter",
+   "status": "verified",
+   "printed_pages": [
+    "45",
+    "58"
+   ],
+   "pages": [
+    {
+     "printed": "45",
+     "pdf": 1,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 2,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 3,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 4,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 5,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 6,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 7,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 8,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 9,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 10,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 11,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 12,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 13,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 14,
+     "source": 65
+    }
+   ],
+   "words": 2205,
+   "citation": "Tanzania Institute of Education (2024). Science Pupil’s Book Standard Four. ISBN 978-9912-753-80-8. Chapter 3: Matter, pp. 45–58. Athanas Inspires AI Textbook Library, science-std-04-em-pb-2024, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-em-pb-2024-ch-03.md",
+     "bytes": 16521,
+     "sha256": "f30e6af78b55a4d51076cbc261d6a78b666368b676bf5e36dc5cf654c766bc01"
+    },
+    "pdf": {
+     "name": "science-std-04-em-pb-2024-ch-03.pdf",
+     "bytes": 1234138,
+     "sha256": "25703f645d7e7892a0c0ed4e9a28c7b2d2289d870e93409818635d1ab0a970c2"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Concept of matter",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "States of matter",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solid",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Liquid",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Gas",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Investigating the properties of matter",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 1: Investigating the properties of water in the solid state",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 2: Investigating the properties of water in the liquid state",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 3: Investigating the properties of water in its gaseous state",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 4: Changing gas to a liquid state",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Freezing point of water",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 5: Investigating the freezing point of water",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Boiling point of water",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 6: Investigating the boiling point of water",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "58"
+    },
+    {
+     "kind": "term",
+     "title": "Celsius (°C)",
+     "page": "58"
+    },
+    {
+     "kind": "term",
+     "title": "Degree",
+     "page": "58"
+    },
+    {
+     "kind": "term",
+     "title": "Fahrenheit (°F)",
+     "page": "58"
+    },
+    {
+     "kind": "term",
+     "title": "Temperature",
+     "page": "58"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Examples of solid matter",
+     "page": "46",
+     "file": "science-std-04-em-pb-2024-ch-03-fig-01.jpg",
+     "bytes": 50169,
+     "sha256": "ee562653ed6176c7a1a2d2f902af301e6ad8f53dc261814daf3360f4c39290ce",
+     "width": 821,
+     "height": 336,
+     "printed_words": [
+      "Stones",
+      "Cooking pots",
+      "Firewood"
+     ],
+     "description": "Three photographs of solids: large stones, metal cooking pots and a pile of firewood."
+    },
+    {
+     "number": "2",
+     "caption": "Liquid being poured into a glass",
+     "page": "46",
+     "file": "science-std-04-em-pb-2024-ch-03-fig-02.jpg",
+     "bytes": 9166,
+     "sha256": "cd305badbd75606094a99a539dd40cf1664387f087940b0beaab3db511a7a483",
+     "width": 238,
+     "height": 270,
+     "printed_words": [],
+     "description": "Water is poured from a bottle into a glass. The water takes the shape of the glass."
+    },
+    {
+     "number": "3",
+     "caption": "Balloons filled with air",
+     "page": "47",
+     "file": "science-std-04-em-pb-2024-ch-03-fig-03.jpg",
+     "bytes": 33917,
+     "sha256": "42bdd9b3f74006f3d02abe5f201fb4123987593e4a0dcc5aa5d4180da7aaa5ef",
+     "width": 814,
+     "height": 466,
+     "printed_words": [],
+     "description": "A pump fills a large green balloon with air. Beside it, a hand holds two balloons, one orange and one green, on strings."
+    },
+    {
+     "number": "4",
+     "caption": "Changing gas to liquid state",
+     "page": "52",
+     "file": "science-std-04-em-pb-2024-ch-03-fig-04.jpg",
+     "bytes": 43069,
+     "sha256": "993f007ce5fd3a3b1972136d3422bbcd92ff8bfe9536c369bee15e1ad19299da",
+     "width": 836,
+     "height": 523,
+     "printed_words": [],
+     "description": "A kettle boils on a charcoal stove. A hand holds a lid or mirror above the steam from the spout, and drops of water fall from it into a glass."
+    },
+    {
+     "number": "5",
+     "caption": "Measuring water temperature",
+     "page": "54",
+     "file": "science-std-04-em-pb-2024-ch-03-fig-05.jpg",
+     "bytes": 24647,
+     "sha256": "d8fab17f5e38455782a60332e31f8c6172b76f3daedb41537af7962cd73750c9",
+     "width": 482,
+     "height": 427,
+     "printed_words": [],
+     "description": "A hand holds a thermometer upright in a green cup of water on a table."
+    }
+   ],
+   "notes": [
+    {
+     "page": "51",
+     "note": "“kettle spout has shown”: Printed wording; “as shown” is probably meant."
+    }
+   ]
+  },
+  {
+   "id": "science-std-04-em-pb-2024-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Chapter Four",
+   "title": "Combustion",
+   "status": "verified",
+   "printed_pages": [
+    "59",
+    "70"
+   ],
+   "pages": [
+    {
+     "printed": "59",
+     "pdf": 1,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 2,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 3,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 4,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 5,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 6,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 7,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 8,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 9,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 10,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 11,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 12,
+     "source": 77
+    }
+   ],
+   "words": 1701,
+   "citation": "Tanzania Institute of Education (2024). Science Pupil’s Book Standard Four. ISBN 978-9912-753-80-8. Chapter 4: Combustion, pp. 59–70. Athanas Inspires AI Textbook Library, science-std-04-em-pb-2024, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-em-pb-2024-ch-04.md",
+     "bytes": 14412,
+     "sha256": "6e910684bbd801a690ad9065c91958d4cb32259c373a0f21050961e46accaacb"
+    },
+    "pdf": {
+     "name": "science-std-04-em-pb-2024-ch-04.pdf",
+     "bytes": 1120927,
+     "sha256": "fc87c68acc34d9e5339c2df870ae00910b706dbbc010b8f85c8a604f42415bc6"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Concept of combustion",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Necessary conditions for combustion",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Heat",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Oxygen",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Fuel",
+     "page": "60"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 1: Investigating the importance of oxygen gas in combustion.",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Types of combustion",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Complete combustion",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 2: Investigating complete combustion",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Incomplete combustion",
+     "page": "63"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 3: Investigating incomplete combustion",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Effects of combustion",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Advantages of combustion",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Disadvantages of combustion",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Protection against burning",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Keeping flammable materials properly",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Using proper tools",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Wearing protective gear",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Supervising open flames",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Monitoring the burning",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Factories",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Fuel",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Transparent",
+     "page": "70"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Fire triangle",
+     "page": "60",
+     "file": "science-std-04-em-pb-2024-ch-04-fig-01.jpg",
+     "bytes": 16437,
+     "sha256": "6ac54ce7785266b80771645e693fac78b8c9f63162f9b7af72de5ea6319b1e02",
+     "width": 345,
+     "height": 298,
+     "printed_words": [
+      "OXYGEN",
+      "HEAT",
+      "FUEL"
+     ],
+     "description": "A triangle with a flame in the centre. Its three sides are labelled oxygen, heat and fuel."
+    },
+    {
+     "number": "2",
+     "caption": "Cooking",
+     "page": "65",
+     "file": "science-std-04-em-pb-2024-ch-04-fig-02.jpg",
+     "bytes": 79425,
+     "sha256": "92c9d02e3b97146bfe306f8c237e56cee0d66a7a09f492a5e8cedee93d0899fa",
+     "width": 730,
+     "height": 599,
+     "printed_words": [],
+     "description": "A boy wearing an apron stirs food in a pot on a gas cooker in a kitchen."
+    },
+    {
+     "number": "3",
+     "caption": "Warming the body",
+     "page": "66",
+     "file": "science-std-04-em-pb-2024-ch-04-fig-03.jpg",
+     "bytes": 40820,
+     "sha256": "c916cff0e0ecce205a1f4fd4876a0e0ec9df23600ff3630b8a8072472445bdbc",
+     "width": 618,
+     "height": 446,
+     "printed_words": [],
+     "description": "A woman sits on a stool and warms her hands at an open wood fire."
+    },
+    {
+     "number": "4",
+     "caption": "Burning of property",
+     "page": "66",
+     "file": "science-std-04-em-pb-2024-ch-04-fig-04.jpg",
+     "bytes": 64255,
+     "sha256": "b8eff8c77fab654fb569e628961278214cc81a2e3130b36b7058fb5268df0e02",
+     "width": 842,
+     "height": 314,
+     "printed_words": [],
+     "description": "Two pictures of fire damage: a house with flames and black smoke coming from its windows, and a bus with its rear part on fire."
+    }
+   ],
+   "notes": [
+    {
+     "page": "60",
+     "note": "Activity 1 refers to “(a)” but the item it means is printed with the number 1."
+    },
+    {
+     "page": "62",
+     "note": "“buns clearly”: Printed spelling; “burns” is probably meant."
+    },
+    {
+     "page": "63",
+     "note": "“is also produces”: Printed wording; “also produces” is probably meant."
+    }
+   ]
+  },
+  {
+   "id": "science-std-04-em-pb-2024-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Chapter Five",
+   "title": "Energy",
+   "status": "verified",
+   "printed_pages": [
+    "71",
+    "104"
+   ],
+   "pages": [
+    {
+     "printed": "71",
+     "pdf": 1,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 2,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 3,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 4,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 5,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 6,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 7,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 8,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 9,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 10,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 11,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 12,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 13,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 14,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 15,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 16,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 17,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 18,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 19,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 20,
+     "source": 97
+    },
+    {
+     "printed": "91",
+     "pdf": 21,
+     "source": 98
+    },
+    {
+     "printed": "92",
+     "pdf": 22,
+     "source": 99
+    },
+    {
+     "printed": "93",
+     "pdf": 23,
+     "source": 100
+    },
+    {
+     "printed": "94",
+     "pdf": 24,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 25,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 26,
+     "source": 103
+    },
+    {
+     "printed": "97",
+     "pdf": 27,
+     "source": 104
+    },
+    {
+     "printed": "98",
+     "pdf": 28,
+     "source": 105
+    },
+    {
+     "printed": "99",
+     "pdf": 29,
+     "source": 106
+    },
+    {
+     "printed": "100",
+     "pdf": 30,
+     "source": 107
+    },
+    {
+     "printed": "101",
+     "pdf": 31,
+     "source": 108
+    },
+    {
+     "printed": "102",
+     "pdf": 32,
+     "source": 109
+    },
+    {
+     "printed": "103",
+     "pdf": 33,
+     "source": 110
+    },
+    {
+     "printed": "104",
+     "pdf": 34,
+     "source": 111
+    }
+   ],
+   "words": 4600,
+   "citation": "Tanzania Institute of Education (2024). Science Pupil’s Book Standard Four. ISBN 978-9912-753-80-8. Chapter 5: Energy, pp. 71–104. Athanas Inspires AI Textbook Library, science-std-04-em-pb-2024, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-em-pb-2024-ch-05.md",
+     "bytes": 37021,
+     "sha256": "9a0fc620eec12a2f6c33af76f1364965c8e33b4fa0832b5af5636cdb7c2752ad"
+    },
+    "pdf": {
+     "name": "science-std-04-em-pb-2024-ch-05.pdf",
+     "bytes": 2926351,
+     "sha256": "432d77e5aa1832e5c457542665248e340e30e2915675ef21a2ca2d8a5917cf3b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of energy",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Forms of energy",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Heat energy",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Heat transfer",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 1: Investigating transfer of heat through solid objects",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 2: Investigating good and bad conductors of heat",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 3: Investigating transfer of heat in liquids",
+     "page": "76"
+    },
+    {
+     "kind": "table",
+     "title": "Table 1: Heat in liquids",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 4: Investigating transfer of heat in empty space",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uses of heat energy",
+     "page": "80"
+    },
+    {
+     "kind": "table",
+     "title": "Table 2: Uses of heat energy",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Light energy",
+     "page": "81"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Objects that allow or block light from passing through",
+     "page": "82"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "82"
+    },
+    {
+     "kind": "table",
+     "title": "Table 3: Indicating objects that allow or block light from passing through",
+     "page": "83"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 5: Investigating interaction of light rays with surfaces of various objects",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 6: Investigating transfer of light in straight line",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Properties of light",
+     "page": "87"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "87"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 7: Investigating formation of shadow",
+     "page": "88"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Reflection of light rays",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "90"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Refraction of light rays",
+     "page": "91"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 8: Investigating refraction of light",
+     "page": "91"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uses of light energy",
+     "page": "92"
+    },
+    {
+     "kind": "table",
+     "title": "Table 4: Uses of light energy",
+     "page": "92"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sound energy",
+     "page": "93"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "95"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Reflection of sound",
+     "page": "95"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "96"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Movement of sound in matter",
+     "page": "97"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "97"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9",
+     "page": "98"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 10",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uses of sound energy",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "The relationship between forms of energy",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 11",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "104"
+    },
+    {
+     "kind": "term",
+     "title": "Bright",
+     "page": "104"
+    },
+    {
+     "kind": "term",
+     "title": "Candle lamp",
+     "page": "104"
+    },
+    {
+     "kind": "term",
+     "title": "Radiate",
+     "page": "104"
+    },
+    {
+     "kind": "term",
+     "title": "Reflect",
+     "page": "104"
+    },
+    {
+     "kind": "term",
+     "title": "Refract",
+     "page": "104"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Sources of heat energy",
+     "page": "72",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-01.jpg",
+     "bytes": 62725,
+     "sha256": "6bb5855bc047b1fc179a1b344d48b06b528a5a7179b240da23b8ef2c74d543d1",
+     "width": 781,
+     "height": 490,
+     "printed_words": [
+      "(a) Sun",
+      "(b) Firewood stove",
+      "(c) Charcoal",
+      "(d) Electric cooker",
+      "(e) Gas cooker",
+      "Kg 50.0"
+     ],
+     "description": "Five sources of heat: (a) the sun, (b) a pot on a three-stone firewood stove, (c) a pot on a charcoal stove, (d) an electric cooker joined to a wall socket, (e) a gas cooker on a table with a gas cylinder."
+    },
+    {
+     "number": "2",
+     "caption": "Heat transfer in solids",
+     "page": "74",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-02.jpg",
+     "bytes": 28505,
+     "sha256": "ca29cf916f9d5c860b9789f08e36a2d75dcb5b67626078c7f01d71478649f7ee",
+     "width": 848,
+     "height": 311,
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)"
+     ],
+     "description": "(a) A metal rod lies across a block of wood. (b) Wax is placed at one end of the rod. (c) The other end of the rod is over a charcoal stove, and a sheet of stiff paper stands between the stove and the wax."
+    },
+    {
+     "number": "3",
+     "caption": "Heat transfer in liquids",
+     "page": "77",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-03.jpg",
+     "bytes": 24964,
+     "sha256": "4552d5a77dd3592021328c4734c72e10f8e39bdd758f1322e6a9724c18e2bd3b",
+     "width": 578,
+     "height": 334,
+     "printed_words": [
+      "(a)",
+      "(b)"
+     ],
+     "description": "(a) A pot of cold water with pieces of paper at the bottom stands above an unlit stove, with a thermometer in the water. (b) The stove is lit; the pieces of paper rise in the heated water and steam appears."
+    },
+    {
+     "number": "4",
+     "caption": "Heat transfer in empty space",
+     "page": "78",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-04.jpg",
+     "bytes": 66099,
+     "sha256": "9479bc375d4d2a35f3ce7c992c9f81000f8be11c7ebfa94d30ed26fcdaadad95",
+     "width": 848,
+     "height": 500,
+     "printed_words": [],
+     "description": "A wet white cloth hangs on a clothesline between two poles under a bright sun."
+    },
+    {
+     "number": "5",
+     "caption": "Three types of heat transfer",
+     "page": "79",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-05.jpg",
+     "bytes": 33706,
+     "sha256": "2261fd2bb6fdf9bf7e6e964c99ccadacf359af5cd4f318f2c402b0f4d7b8489a",
+     "width": 693,
+     "height": 414,
+     "printed_words": [],
+     "description": "A hand holds the handle of a pan of boiling water on a gas cooker. Red arrows show heat moving from the flame to the pan and the handle, rising in the water, and spreading outwards into the air."
+    },
+    {
+     "number": "6",
+     "caption": "Sources of light energy",
+     "page": "82",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-06.jpg",
+     "bytes": 36368,
+     "sha256": "d8d4edf9aad86aa8a92b0dfe8f4dce23bbc88929d620dca4d0510f0befa3a500",
+     "width": 831,
+     "height": 358,
+     "printed_words": [
+      "(a) Kerosene lamp",
+      "(b) The sun",
+      "(c) A bulb",
+      "(d) A torch"
+     ],
+     "description": "Four sources of light: (a) a lit kerosene lamp, (b) the sun over hills, (c) an electric bulb, (d) a torch held in a hand and switched on."
+    },
+    {
+     "number": "7",
+     "caption": "How light travels",
+     "page": "86",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-07.jpg",
+     "bytes": 21543,
+     "sha256": "eb7aac453efc148ba64082533a3fa54d072a113577378a69eb36bb2237859995",
+     "width": 848,
+     "height": 241,
+     "printed_words": [],
+     "description": "A hand holds a torch. The light passes through a hole in a paper, then through a glass of water, and reaches a second paper behind the glass in a straight line."
+    },
+    {
+     "number": "8",
+     "caption": "Light helps us see various objects",
+     "page": "87",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-08.jpg",
+     "bytes": 19715,
+     "sha256": "3511f840697270e2c61accf66c02a8adc93fa91f56a9f58cddbcbee408cc1d90",
+     "width": 719,
+     "height": 426,
+     "printed_words": [],
+     "description": "Light travels from the sun to a cake and is reflected from the cake to a boy’s eyes. Two blue arrows show the straight path of the light."
+    },
+    {
+     "number": "9",
+     "caption": "Flashlight directed at a ball and formation of shadow on the wall",
+     "page": "88",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-09.jpg",
+     "bytes": 26159,
+     "sha256": "fdec7e03103cb9c0489b667444df21be0cdb8ff70dedb2c22b6ddf93755233b6",
+     "width": 848,
+     "height": 367,
+     "printed_words": [],
+     "description": "A hand holds a torch pointing at a ball on a stand. The light makes a round shadow of the ball on the wall behind it."
+    },
+    {
+     "number": "10",
+     "caption": "Formation of shadows",
+     "page": "89",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-10.jpg",
+     "bytes": 55812,
+     "sha256": "e1788de5b906d2568b8c1bbfe87d60e6002dd174e21c75aae5686aaf61a0b1d2",
+     "width": 817,
+     "height": 409,
+     "printed_words": [],
+     "description": "Two pictures under a bright sun. Two pupils stand on grass, and a girl holds a ball on sandy ground. Each person has a dark shadow on the ground on the side away from the sun."
+    },
+    {
+     "number": "11",
+     "caption": "Formation of an image in a plane mirror",
+     "page": "90",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-11.jpg",
+     "bytes": 49560,
+     "sha256": "0ee21f5d759c0144ebb32f0b41908022a4891c7d5638fe93c11fced59f450a72",
+     "width": 824,
+     "height": 490,
+     "printed_words": [],
+     "description": "A boy combs his hair in front of a mirror. His image appears in the mirror."
+    },
+    {
+     "number": "12",
+     "caption": "Effects of refraction of light",
+     "page": "91",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-12.jpg",
+     "bytes": 43023,
+     "sha256": "b6427aa019e0d7647813103d2d546a86ab527d3adc49f8fe76e5294c6acc7274",
+     "width": 616,
+     "height": 489,
+     "printed_words": [],
+     "description": "A hand holds a pencil in a glass bowl of water. The part of the pencil in the water appears bent at the water surface."
+    },
+    {
+     "number": "13",
+     "caption": "Actions of sound production",
+     "page": "94",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-13.jpg",
+     "bytes": 124954,
+     "sha256": "de71e83add761b2c3177241a262c987cf662804f495f238e616d9c2b871d2c8c",
+     "width": 801,
+     "height": 1138,
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)"
+     ],
+     "description": "(a) Pupils dance while one beats a drum. (b) A boy sitting on a stool plays a flute while three people listen. (c) A person sits on the grass and plays a guitar."
+    },
+    {
+     "number": "14",
+     "caption": "Demonstrating an echo formation",
+     "page": "96",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-14.jpg",
+     "bytes": 24944,
+     "sha256": "81dda04c6364133c5800b9e1c4372d79e9a621bf4e8d8c546b9223f0fb88e564",
+     "width": 848,
+     "height": 400,
+     "printed_words": [],
+     "description": "A girl stands facing a brick wall. Curved lines show sound waves travelling from her mouth to the wall and back to her."
+    },
+    {
+     "number": "15",
+     "caption": "Sound travel in water",
+     "page": "97",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-15.jpg",
+     "bytes": 37243,
+     "sha256": "ae21f091b9e961a0dd1a39016e80bac496b411dc4761b8178e4c088394b09fda",
+     "width": 848,
+     "height": 371,
+     "printed_words": [],
+     "description": "A boy kneels beside a tank of water, holds a bell under the water with one hand and places his ear at the water surface."
+    },
+    {
+     "number": "16",
+     "caption": "Sound travel through metal",
+     "page": "98",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-16.jpg",
+     "bytes": 45981,
+     "sha256": "bb312c561aaad00b085b00e26722567a207d5e27071110ad4ac1b3413c32491b",
+     "width": 848,
+     "height": 419,
+     "printed_words": [],
+     "description": "A long metal rod lies on a table. A girl taps one end with a ruler while a boy listens with his ear at the other end."
+    },
+    {
+     "number": "17",
+     "caption": "Devices that uses sound energy",
+     "page": "99",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-17.jpg",
+     "bytes": 61663,
+     "sha256": "f409939599a3f9f7a8f2940c739b8c1569a057a186cabab55ae1a32f1c9a542a",
+     "width": 836,
+     "height": 448,
+     "printed_words": [
+      "(a) Sound energy in medical equipment",
+      "(b) Sound energy in the siren of an ambulance",
+      "AMBULANCE"
+     ],
+     "description": "(a) A health worker examines a patient with a machine that shows a picture on a screen. (b) An ambulance with its siren and lights on."
+    },
+    {
+     "number": "18",
+     "caption": "Uses of light, sound and heat",
+     "page": "100",
+     "file": "science-std-04-em-pb-2024-ch-05-fig-18.jpg",
+     "bytes": 44809,
+     "sha256": "102cd1115d67328b5b070f2e3e647d9d8aea5f5f94e2cb7d65b4e16305380fab",
+     "width": 832,
+     "height": 333,
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)"
+     ],
+     "description": "(a) A pupil uses a torch in a dark place. (b) People sit in a room and watch television. (c) A girl stands at an electric cooker with a pot on it."
+    }
+   ],
+   "notes": [
+    {
+     "page": "103",
+     "note": "Question number 15 is printed twice: once here and once on page 104."
+    }
+   ]
+  },
+  {
+   "id": "science-std-04-em-pb-2024-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Chapter Six",
+   "title": "Computer coding",
+   "status": "verified",
+   "printed_pages": [
+    "105",
+    "154"
+   ],
+   "pages": [
+    {
+     "printed": "105",
+     "pdf": 1,
+     "source": 112
+    },
+    {
+     "printed": "106",
+     "pdf": 2,
+     "source": 113
+    },
+    {
+     "printed": "107",
+     "pdf": 3,
+     "source": 114
+    },
+    {
+     "printed": "108",
+     "pdf": 4,
+     "source": 115
+    },
+    {
+     "printed": "109",
+     "pdf": 5,
+     "source": 116
+    },
+    {
+     "printed": "110",
+     "pdf": 6,
+     "source": 117
+    },
+    {
+     "printed": "111",
+     "pdf": 7,
+     "source": 118
+    },
+    {
+     "printed": "112",
+     "pdf": 8,
+     "source": 119
+    },
+    {
+     "printed": "113",
+     "pdf": 9,
+     "source": 120
+    },
+    {
+     "printed": "114",
+     "pdf": 10,
+     "source": 121
+    },
+    {
+     "printed": "115",
+     "pdf": 11,
+     "source": 122
+    },
+    {
+     "printed": "116",
+     "pdf": 12,
+     "source": 123
+    },
+    {
+     "printed": "117",
+     "pdf": 13,
+     "source": 124
+    },
+    {
+     "printed": "118",
+     "pdf": 14,
+     "source": 125
+    },
+    {
+     "printed": "119",
+     "pdf": 15,
+     "source": 126
+    },
+    {
+     "printed": "120",
+     "pdf": 16,
+     "source": 127
+    },
+    {
+     "printed": "121",
+     "pdf": 17,
+     "source": 128
+    },
+    {
+     "printed": "122",
+     "pdf": 18,
+     "source": 129
+    },
+    {
+     "printed": "123",
+     "pdf": 19,
+     "source": 130
+    },
+    {
+     "printed": "124",
+     "pdf": 20,
+     "source": 131
+    },
+    {
+     "printed": "125",
+     "pdf": 21,
+     "source": 132
+    },
+    {
+     "printed": "126",
+     "pdf": 22,
+     "source": 133
+    },
+    {
+     "printed": "127",
+     "pdf": 23,
+     "source": 134
+    },
+    {
+     "printed": "128",
+     "pdf": 24,
+     "source": 135
+    },
+    {
+     "printed": "129",
+     "pdf": 25,
+     "source": 136
+    },
+    {
+     "printed": "130",
+     "pdf": 26,
+     "source": 137
+    },
+    {
+     "printed": "131",
+     "pdf": 27,
+     "source": 138
+    },
+    {
+     "printed": "132",
+     "pdf": 28,
+     "source": 139
+    },
+    {
+     "printed": "133",
+     "pdf": 29,
+     "source": 140
+    },
+    {
+     "printed": "134",
+     "pdf": 30,
+     "source": 141
+    },
+    {
+     "printed": "135",
+     "pdf": 31,
+     "source": 142
+    },
+    {
+     "printed": "136",
+     "pdf": 32,
+     "source": 143
+    },
+    {
+     "printed": "137",
+     "pdf": 33,
+     "source": 144
+    },
+    {
+     "printed": "138",
+     "pdf": 34,
+     "source": 145
+    },
+    {
+     "printed": "139",
+     "pdf": 35,
+     "source": 146
+    },
+    {
+     "printed": "140",
+     "pdf": 36,
+     "source": 147
+    },
+    {
+     "printed": "141",
+     "pdf": 37,
+     "source": 148
+    },
+    {
+     "printed": "142",
+     "pdf": 38,
+     "source": 149
+    },
+    {
+     "printed": "143",
+     "pdf": 39,
+     "source": 150
+    },
+    {
+     "printed": "144",
+     "pdf": 40,
+     "source": 151
+    },
+    {
+     "printed": "145",
+     "pdf": 41,
+     "source": 152
+    },
+    {
+     "printed": "146",
+     "pdf": 42,
+     "source": 153
+    },
+    {
+     "printed": "147",
+     "pdf": 43,
+     "source": 154
+    },
+    {
+     "printed": "148",
+     "pdf": 44,
+     "source": 155
+    },
+    {
+     "printed": "149",
+     "pdf": 45,
+     "source": 156
+    },
+    {
+     "printed": "150",
+     "pdf": 46,
+     "source": 157
+    },
+    {
+     "printed": "151",
+     "pdf": 47,
+     "source": 158
+    },
+    {
+     "printed": "152",
+     "pdf": 48,
+     "source": 159
+    },
+    {
+     "printed": "153",
+     "pdf": 49,
+     "source": 160
+    },
+    {
+     "printed": "154",
+     "pdf": 50,
+     "source": 161
+    }
+   ],
+   "words": 5220,
+   "citation": "Tanzania Institute of Education (2024). Science Pupil’s Book Standard Four. ISBN 978-9912-753-80-8. Chapter 6: Computer coding, pp. 105–154. Athanas Inspires AI Textbook Library, science-std-04-em-pb-2024, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-em-pb-2024-ch-06.md",
+     "bytes": 57984,
+     "sha256": "421d1d9153172195d4c3e2e7eb891c9ead5f4134f941020bb5de9e0dbb1a91e2"
+    },
+    "pdf": {
+     "name": "science-std-04-em-pb-2024-ch-06.pdf",
+     "bytes": 3765888,
+     "sha256": "b8d186c946ade30d1d5f0fd84fd569233257358f71fa5c09baeb4cb8a95babb2"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "105"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "105"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Concept of patterns",
+     "page": "105"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "106"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "106"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Drawing and arranging shapes logically",
+     "page": "107"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Opening the paint program",
+     "page": "107"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Drawing shapes",
+     "page": "108"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "108"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Saving your work",
+     "page": "110"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "114"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise",
+     "page": "115"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Creating simple computer games",
+     "page": "116"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Coding",
+     "page": "116"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Opening the Scratch program",
+     "page": "117"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "117"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Parts of the Scratch window",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Creating simple game",
+     "page": "119"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "119"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Saving your work",
+     "page": "121"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "122"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "123"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Combining multiple movement",
+     "page": "124"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9",
+     "page": "124"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Game with sound",
+     "page": "127"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 10",
+     "page": "127"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Program control structures",
+     "page": "129"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sequence structure in programming",
+     "page": "129"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Repetition structure in programming",
+     "page": "129"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 11",
+     "page": "130"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 12",
+     "page": "132"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Decision structure in programming",
+     "page": "133"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 13",
+     "page": "133"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 14: Creating a game to make a ‘Sprite’ (Cat) go up and down while producing a sound",
+     "page": "136"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 15",
+     "page": "139"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 16: Creating a game to make the ‘Sprite’ (City Bus) move in different directions.",
+     "page": "143"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "150"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "154"
+    },
+    {
+     "kind": "term",
+     "title": "Drag",
+     "page": "154"
+    },
+    {
+     "kind": "term",
+     "title": "Logic",
+     "page": "154"
+    },
+    {
+     "kind": "term",
+     "title": "Sequence",
+     "page": "154"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Examples of patterns",
+     "page": "106",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-01.jpg",
+     "bytes": 57315,
+     "sha256": "8fbbd13d6abb557fed287d4f556c5a40668497326e267a941cdf36978d09a2d2",
+     "width": 815,
+     "height": 398,
+     "printed_words": [
+      "(a) Natural pattern",
+      "(b) Man-made pattern"
+     ],
+     "description": "(a) A zebra with black and white stripes. (b) A square board made of red and green squares placed one after the other in turn."
+    },
+    {
+     "number": "2",
+     "caption": "Different shapes logically arranged to form a pattern",
+     "page": "106",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-02.jpg",
+     "bytes": 13075,
+     "sha256": "05372947bd1ddddc5c7d761101bb11fcece59f628736d08beeca6be695110f2d",
+     "width": 815,
+     "height": 147,
+     "printed_words": [],
+     "description": "A row of blue shapes in this order: rectangle, square, triangle, rectangle, square, triangle."
+    },
+    {
+     "number": "3",
+     "caption": "Opening Paint program",
+     "page": "107",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-03.jpg",
+     "bytes": 48687,
+     "sha256": "6d7c4ac65550ea90ee1bb67ae65e542aee38f1bd613ab96e2db91e538dc9b080",
+     "width": 730,
+     "height": 627,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "paint",
+      "Paint"
+     ],
+     "description": "The Windows 11 start screen. Red number 1 marks the Windows Start button, number 2 marks the word paint typed in the search bar, and number 3 marks the Paint icon to click."
+    },
+    {
+     "number": "4",
+     "caption": "Parts of the paint program window",
+     "page": "108",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-04.jpg",
+     "bytes": 48364,
+     "sha256": "adfe04507e6fa51c56fa10aee790c1289144aad3fc2be0248616e5837e068306",
+     "width": 796,
+     "height": 444,
+     "printed_words": [
+      "Fill",
+      "Text",
+      "Size",
+      "Colours",
+      "Layers",
+      "Pencil",
+      "Shapes",
+      "Eraser",
+      "Brushes",
+      "Colour picker",
+      "Magnifier",
+      "Drawing area"
+     ],
+     "description": "The Paint window with red label lines to the tools at the top and to the large white drawing area below them."
+    },
+    {
+     "number": "5",
+     "caption": "Selecting right-angled triangle tool",
+     "page": "108",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-05.jpg",
+     "bytes": 27922,
+     "sha256": "5ef27a6d3d1d95b008f98e8df9a91d0353b9ecf3f0cfa12ce7cd0fdd749b5604",
+     "width": 848,
+     "height": 307,
+     "printed_words": [
+      "Right triangle",
+      "Click here",
+      "1"
+     ],
+     "description": "The top of the Paint window. Red number 1 and the words Click here point to the right-angled triangle in the Shapes group."
+    },
+    {
+     "number": "6",
+     "caption": "Drawing a right-angled triangle",
+     "page": "109",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-06.jpg",
+     "bytes": 36329,
+     "sha256": "ef07d5f4cd6b82e9ec4887f77fb6bc3fb47141d5e09519e72320293d778c649e",
+     "width": 848,
+     "height": 453,
+     "printed_words": [
+      "Place the mouse cursor here then, click and hold the left mouse button",
+      "Drag in this direction and then release it",
+      "2",
+      "3"
+     ],
+     "description": "The Paint drawing area. A red arrow goes from number 2 at the upper left to number 3 at the lower right, showing the direction to drag the mouse."
+    },
+    {
+     "number": "7",
+     "caption": "A right-angled triangle forming a slope",
+     "page": "109",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-07.jpg",
+     "bytes": 32524,
+     "sha256": "f60f6bc655bf0a287e7f38f1619287225608f3a08cb157324175d034fde142b3",
+     "width": 848,
+     "height": 474,
+     "printed_words": [
+      "Slope"
+     ],
+     "description": "A black outline of a right-angled triangle in the drawing area. A red arrow labelled Slope runs down along its longest side."
+    },
+    {
+     "number": "8",
+     "caption": "Right-angled triangle and circles",
+     "page": "110",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-08.jpg",
+     "bytes": 38160,
+     "sha256": "c3b82f91e77bb4beed67db4ff103c1586899726f9706770f3e7925595386df7c",
+     "width": 848,
+     "height": 496,
+     "printed_words": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "description": "A right-angled triangle with three circles on its slope. The smallest circle is near the top, a larger one is in the middle and the largest is at the bottom. The oval tool in the Shapes group is marked."
+    },
+    {
+     "number": "9(a)",
+     "caption": "Preliminary steps to save your work",
+     "page": "111",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-09a.jpg",
+     "bytes": 32996,
+     "sha256": "a049fa0024013da59785587ad587edd9424b5ff68a5445edcdd206f8b489ddc4",
+     "width": 642,
+     "height": 397,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "File",
+      "Save as",
+      "PNG picture",
+      "JPEG picture",
+      "BMP picture",
+      "GIF picture",
+      "Other format"
+     ],
+     "description": "The File menu in Paint. Number 1 marks File, number 2 marks Save as and number 3 marks PNG picture."
+    },
+    {
+     "number": "9(b)",
+     "caption": "Final steps to save your work",
+     "page": "111",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-09b.jpg",
+     "bytes": 36781,
+     "sha256": "ce18259cf06dd56f2a720bad9641b6ce2978604cb02b3a7e467da355bdca34b5",
+     "width": 756,
+     "height": 488,
+     "printed_words": [
+      "4",
+      "5",
+      "6",
+      "Documents",
+      "Shape 1",
+      "Save"
+     ],
+     "description": "The Save As window. Number 4 marks the Documents folder, number 5 marks the file name Shape 1 and number 6 marks the Save button."
+    },
+    {
+     "number": "10",
+     "caption": "Steps in colouring a shape",
+     "page": "112",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-10.jpg",
+     "bytes": 29582,
+     "sha256": "5efc8db38feab4ae8aedac342a861529e8658a2efa58c3394ad25131a632c388",
+     "width": 552,
+     "height": 400,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "description": "The triangle and circles before colouring. Red numbers mark the colours to click, the Fill tool, and the inside of the triangle where the colour is applied."
+    },
+    {
+     "number": "11",
+     "caption": "A Red coloured right-angled triangle",
+     "page": "112",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-11.jpg",
+     "bytes": 19922,
+     "sha256": "a0dd83eb350134981cd86fbcebede5098161c65efcfb0b99dc3a6d5ea3c695ed",
+     "width": 665,
+     "height": 339,
+     "printed_words": [],
+     "description": "The right-angled triangle is filled with red. The three circles are still white."
+    },
+    {
+     "number": "12",
+     "caption": "The coloured right-angled triangle and circles",
+     "page": "113",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-12.jpg",
+     "bytes": 32076,
+     "sha256": "a2230705339e6eaee69553b10c291b261c1351a7812c1fb2087392afab5fbfa7",
+     "width": 738,
+     "height": 501,
+     "printed_words": [],
+     "description": "The triangle is red, the smallest circle is yellow, the second circle is purple and the largest circle is pink (rose)."
+    },
+    {
+     "number": "13",
+     "caption": "Selection of the rectangle tool",
+     "page": "114",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-13.jpg",
+     "bytes": 40278,
+     "sha256": "e85448a9fb5d42bfac75b6b8e278b867bd2e913acdd2c697a22ff0b8f96dc6db",
+     "width": 848,
+     "height": 356,
+     "printed_words": [
+      "Rectangle",
+      "Rectangle shape selection"
+     ],
+     "description": "The top of the Paint window. A red line points to the rectangle in the Shapes group."
+    },
+    {
+     "number": "14",
+     "caption": "The first layer of bricks in the wall",
+     "page": "114",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-14.jpg",
+     "bytes": 9876,
+     "sha256": "00d606cf05051abb180e2e63d8f0566e5ee3b709e25c69d59a0368ae6084092b",
+     "width": 848,
+     "height": 106,
+     "printed_words": [],
+     "description": "Six white bricks drawn side by side in one row."
+    },
+    {
+     "number": "15",
+     "caption": "After colouring the first layer of the wall",
+     "page": "114",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-15.jpg",
+     "bytes": 7800,
+     "sha256": "16d0438e3927fc79ce6e5b94acecaad4659551a9e36ba16438e2aa345e8a01c3",
+     "width": 848,
+     "height": 96,
+     "printed_words": [],
+     "description": "One row of six bricks in this order: gray, gray, yellow, gray, gray, yellow."
+    },
+    {
+     "number": "16",
+     "caption": "The first and second layers of the wall",
+     "page": "115",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-16.jpg",
+     "bytes": 10992,
+     "sha256": "8760b73413d1c4fa14f8a1e903b700ce38ea00fce708168475a0f9963dbada5e",
+     "width": 848,
+     "height": 130,
+     "printed_words": [],
+     "description": "Two rows of bricks. The upper row has orange and blue bricks in turn, with a half brick at each end. The lower row has gray and yellow bricks."
+    },
+    {
+     "number": "17",
+     "caption": "The completed brick wall showing colour patterns",
+     "page": "115",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-17.jpg",
+     "bytes": 30125,
+     "sha256": "09254c6788233977f240dbccfe7390a69c3cc002e50e41b4a9ceb105b75ab97f",
+     "width": 848,
+     "height": 312,
+     "printed_words": [],
+     "description": "A wall of six rows of bricks. Rows of orange and blue bricks and rows of gray and yellow bricks follow one another in turn."
+    },
+    {
+     "number": "18",
+     "caption": "Opening a Scratch Program",
+     "page": "117",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-18.jpg",
+     "bytes": 57483,
+     "sha256": "f6e14c33dbbf33917b571e72a59884798ced8b4386426991a597f9b68a2851ef",
+     "width": 848,
+     "height": 453,
+     "printed_words": [
+      "(a) If Scratch is in the list of programs",
+      "(b) If Scratch not in the list of programs",
+      "1",
+      "2"
+     ],
+     "description": "(a) The Windows start menu. Number 1 marks the Windows button and number 2 marks Scratch 3 in the list of programs. (b) The word scratch is typed in the search bar and the Scratch 3 icon appears in the results."
+    },
+    {
+     "number": "19",
+     "caption": "The Scratch program",
+     "page": "118",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-19.jpg",
+     "bytes": 44748,
+     "sha256": "6160e0a02b02fe0f5bc3426cd6dd120697c0067140a49a98639e6877035e8028",
+     "width": 824,
+     "height": 480,
+     "printed_words": [],
+     "description": "The Scratch 3 program after opening: blocks on the left, an empty script area in the middle, and the stage with the Cat sprite on the right."
+    },
+    {
+     "number": "20",
+     "caption": "Parts of the Scratch window",
+     "page": "118",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-20.jpg",
+     "bytes": 50790,
+     "sha256": "c7a62d58b426254aa238ec3f732fb8850a4ea644107571c6522bda5302bc8016",
+     "width": 814,
+     "height": 511,
+     "printed_words": [
+      "Click to play a game",
+      "Click to stop a game",
+      "Blocks",
+      "Scripts area",
+      "Stage",
+      "Sprite list",
+      "Sprite Icon"
+     ],
+     "description": "The Scratch window with red outlines around its parts: the blocks on the left, the scripts area in the middle, the stage at the upper right, and the sprite list and sprite icon at the lower right. The green flag starts a game and the red button stops it."
+    },
+    {
+     "number": "21",
+     "caption": "Dragging the ‘when clicked’ block to the script area",
+     "page": "120",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-21.jpg",
+     "bytes": 47665,
+     "sha256": "294b3eedd54ed09ce50156c229e1dac9de95d02fc8ecdc5eb22454329d6b67b9",
+     "width": 823,
+     "height": 486,
+     "printed_words": [
+      "1",
+      "2",
+      "Events"
+     ],
+     "description": "The Events menu in Scratch. Number 1 marks the Events menu and number 2 shows the block “when green flag clicked” dragged to the script area."
+    },
+    {
+     "number": "22",
+     "caption": "Dragging and attaching blocks",
+     "page": "120",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-22.jpg",
+     "bytes": 49841,
+     "sha256": "dd2c2420a9a78b296c646fcfe296511e69f9d49849a9af1a4a81930bb5f51b71",
+     "width": 848,
+     "height": 513,
+     "printed_words": [
+      "3",
+      "4",
+      "5",
+      "You can change this number"
+     ],
+     "description": "The Motion menu in Scratch. Number 3 marks the Motion menu, number 4 shows the block “move 10 steps” dragged to the script area, and number 5 shows it being attached below “when green flag clicked”."
+    },
+    {
+     "number": "23",
+     "caption": "Playing the game",
+     "page": "121",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-23.jpg",
+     "bytes": 23869,
+     "sha256": "d59f433b50211d90d9dc2aeefe0eb5e9328275871c393f808fc24eb284c0b4e0",
+     "width": 848,
+     "height": 308,
+     "printed_words": [
+      "6",
+      "Click here to play the game"
+     ],
+     "description": "The Scratch window. Number 6 and a red line point to the green flag above the stage. The script has “when green flag clicked” and “move 10 steps”."
+    },
+    {
+     "number": "24",
+     "caption": "Initial steps in saving your work on a computer",
+     "page": "121",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-24.jpg",
+     "bytes": 39079,
+     "sha256": "5baee2b0594378351d3b913cd56828972ca89ea81da8a497a28665884ac05edc",
+     "width": 794,
+     "height": 370,
+     "printed_words": [
+      "1",
+      "2",
+      "File",
+      "New",
+      "Load from your computer",
+      "Save to your computer"
+     ],
+     "description": "The File menu in Scratch. Number 1 marks File and number 2 marks Save to your computer."
+    },
+    {
+     "number": "25",
+     "caption": "Final steps to save your work in the computer",
+     "page": "122",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-25.jpg",
+     "bytes": 45736,
+     "sha256": "5b387f53d6b69f95768e8bf934cee6e933fbbd699d78e1d73e48cd2096600585",
+     "width": 707,
+     "height": 441,
+     "printed_words": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "Select where to save",
+      "Write the name of your game",
+      "Click Save"
+     ],
+     "description": "The Save As window. Number 3 marks the window title, number 4 the file name, number 5 the place to save (Desktop) and number 6 the Save button."
+    },
+    {
+     "number": "26",
+     "caption": "After attaching the ‘turn degrees()’ block to the ‘when clicked’ block",
+     "page": "123",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-26.jpg",
+     "bytes": 22353,
+     "sha256": "d50cfdaf33cf82b5bd5bc1bae806419a9d14ca2d2e94c2358230b8e65cbd340b",
+     "width": 755,
+     "height": 302,
+     "printed_words": [
+      "You can change degrees"
+     ],
+     "description": "A Scratch script: “when green flag clicked”, then “turn ↻ 15 degrees”. A red line points to the number 15."
+    },
+    {
+     "number": "27",
+     "caption": "After attaching the ‘go to’ block to ‘when clicked’ block",
+     "page": "124",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-27.jpg",
+     "bytes": 32378,
+     "sha256": "365622f9ccb289467a539b25f575db255c7e33dab9273fedacac879048190531",
+     "width": 848,
+     "height": 417,
+     "printed_words": [],
+     "description": "A Scratch script: “when green flag clicked”, then “go to random position”. The Cat sprite stands at a corner of the stage."
+    },
+    {
+     "number": "28",
+     "caption": "Combining multiple movements",
+     "page": "126",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-28.jpg",
+     "bytes": 63045,
+     "sha256": "970abfb3f9e678023cf18f477ac3737b9fa65f93feb27d0dc53ed82883708e59",
+     "width": 823,
+     "height": 596,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "description": "The Motion blocks are dragged to the script area and joined. Red numbers follow the steps in the text: “when green flag clicked”, “go to random position”, “turn ↺ 15 degrees” and “if on edge, bounce”."
+    },
+    {
+     "number": "29",
+     "caption": "A completed program",
+     "page": "126",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-29.jpg",
+     "bytes": 28318,
+     "sha256": "ad16bb5fce1db1626ac0ece30bd599d0e721ebfe65be9e8f64cf777ef878e6b8",
+     "width": 848,
+     "height": 506,
+     "printed_words": [],
+     "description": "The completed Scratch script: “when green flag clicked”, “go to random position”, “turn ↺ 30 degrees”, “if on edge, bounce”."
+    },
+    {
+     "number": "30",
+     "caption": "Attaching the ‘play sound’ block to the ‘when’ clicked block",
+     "page": "128",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-30.jpg",
+     "bytes": 55607,
+     "sha256": "559caf5d6429c9744c40f09c5be5732b7e5b324d69d019c4e72991c9675e2f51",
+     "width": 823,
+     "height": 552,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "Sound block menu"
+     ],
+     "description": "The Sound menu in Scratch. The block “play sound Meow until done” is dragged to the script area and attached below “when green flag clicked”."
+    },
+    {
+     "number": "31",
+     "caption": "Attached ‘play sound’ block to the ‘when clicked’ block",
+     "page": "128",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-31.jpg",
+     "bytes": 22781,
+     "sha256": "dbd4341a1880cc9e977998f8d7986510f9a2f608d0014175c92e15ada75a81dd",
+     "width": 848,
+     "height": 301,
+     "printed_words": [],
+     "description": "A Scratch script: “when green flag clicked”, then “play sound Meow until done”."
+    },
+    {
+     "number": "32",
+     "caption": "Sequence structure in programming",
+     "page": "129",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-32.jpg",
+     "bytes": 27847,
+     "sha256": "e29434e5e086d0e0d510740ccefb3a0e415e5f708ff2071fa9e49aabd479b274",
+     "width": 695,
+     "height": 339,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "A Scratch script with a red arrow pointing down and numbers for the order in which blocks run: 1 “when green flag clicked”, 2 “go to random position”, 3 “turn ↺ 15 degrees”, 4 “if on edge, bounce”."
+    },
+    {
+     "number": "33",
+     "caption": "Using the repeat block in a program",
+     "page": "130",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-33.jpg",
+     "bytes": 36064,
+     "sha256": "6f8e3c3b96827d6c41d8763e5e86b45f32ea555010bcdc1b1467dedfe6280ab4",
+     "width": 848,
+     "height": 429,
+     "printed_words": [
+      "4",
+      "Control block menu",
+      "Repeat () block attached to When click block"
+     ],
+     "description": "The Control menu in Scratch. The “repeat 10” block is dragged to the script area and attached below “when green flag clicked”."
+    },
+    {
+     "number": "34",
+     "caption": "Inserting the sound block inside the repeat block",
+     "page": "131",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-34.jpg",
+     "bytes": 37178,
+     "sha256": "290fa6d28b4e1cca8a4bf2909baeb14617d85a4c2b09e41d27491fc821b51e77",
+     "width": 848,
+     "height": 368,
+     "printed_words": [],
+     "description": "The Sound menu in Scratch. The block “play sound Meow until done” is dragged into the “repeat 10” block."
+    },
+    {
+     "number": "35",
+     "caption": "Blocks for playing sound repeatedly",
+     "page": "131",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-35.jpg",
+     "bytes": 33599,
+     "sha256": "4d1e64a66f4bd33f338069ded487702129ff7f0384680fab14e49f076e54d4fe",
+     "width": 848,
+     "height": 403,
+     "printed_words": [
+      "You can change this number"
+     ],
+     "description": "A Scratch script: “when green flag clicked”, then “repeat 10” with “play sound Meow until done” inside it. A red line points to the number 10."
+    },
+    {
+     "number": "36",
+     "caption": "Using the forever block",
+     "page": "132",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-36.jpg",
+     "bytes": 33161,
+     "sha256": "ee391539f15dac6cca0acc135a62f8078d9c6538594322ded54ff4497e920ef2",
+     "width": 848,
+     "height": 357,
+     "printed_words": [
+      "Click here to stop the game"
+     ],
+     "description": "A Scratch script: “when green flag clicked”, then “forever” with “play sound Meow until done” inside it. A red line points to the red stop button."
+    },
+    {
+     "number": "37",
+     "caption": "Using the if then block",
+     "page": "134",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-37.jpg",
+     "bytes": 34032,
+     "sha256": "f60244abadd88c5b2e72b9c2fb32503670f7941dafe09b42c24c442a7da84b99",
+     "width": 823,
+     "height": 452,
+     "printed_words": [],
+     "description": "The Control menu in Scratch. The “if … then” block is dragged to the script area and attached below “when green flag clicked”."
+    },
+    {
+     "number": "38",
+     "caption": "Using the decision structure in a program",
+     "page": "134",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-38.jpg",
+     "bytes": 41064,
+     "sha256": "e6dccc276fbf91c64b71830c5c94112559a8996cdc9b8d0822f0d9e94b9d18b4",
+     "width": 848,
+     "height": 473,
+     "printed_words": [
+      "Operators block menu"
+     ],
+     "description": "The Operators menu in Scratch. The greater than block ( > 50) is dragged into the empty space of the “if … then” block."
+    },
+    {
+     "number": "39",
+     "caption": "Inserting the sound block inside the if then block",
+     "page": "135",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-39.jpg",
+     "bytes": 34026,
+     "sha256": "bf0b851788ffa9ae275f82ea6a7ccd507c3a4aa88dbe40abb9dfe2d7716f1cb0",
+     "width": 848,
+     "height": 315,
+     "printed_words": [
+      "You can change these numbers"
+     ],
+     "description": "The Sound menu in Scratch. The block “play sound Meow until done” is dragged inside the block “if 10 > 6 then”."
+    },
+    {
+     "number": "40",
+     "caption": "A computer program that plays sound when a condition is true",
+     "page": "135",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-40.jpg",
+     "bytes": 17044,
+     "sha256": "6c56b818e390e455cb458f78e85235dea41ae10f0b7b2176fd568ab7e28d8c21",
+     "width": 848,
+     "height": 271,
+     "printed_words": [],
+     "description": "A Scratch script: “when green flag clicked”, then “if 10 > 6 then” with “play sound Meow until done” inside it."
+    },
+    {
+     "number": "41",
+     "caption": "Selecting ‘up arrow’",
+     "page": "136",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-41.jpg",
+     "bytes": 25210,
+     "sha256": "ecc7dc5a41bf9284e5d405e340809898d66cd0a79a06c677491b2eda6f70ff65",
+     "width": 848,
+     "height": 415,
+     "printed_words": [
+      "space",
+      "up arrow",
+      "down arrow",
+      "right arrow",
+      "left arrow"
+     ],
+     "description": "The Scratch block “when up arrow key pressed” with its list open. A tick marks up arrow."
+    },
+    {
+     "number": "42",
+     "caption": "Adding the ‘play sound until done’ block",
+     "page": "137",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-42.jpg",
+     "bytes": 24754,
+     "sha256": "2a0f812ea505491b4f30b392cab2cfa1a5870dbeb4134faf053798d7a09b8bce",
+     "width": 848,
+     "height": 333,
+     "printed_words": [],
+     "description": "A Scratch script: “when up arrow key pressed”, “move 10 steps”, “play sound Meow until done”."
+    },
+    {
+     "number": "43",
+     "caption": "Selecting ‘arrow down’",
+     "page": "137",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-43.jpg",
+     "bytes": 15687,
+     "sha256": "abed4e3a232a5c01030a9591f279f0908cd0e2dccfe56f85439ec35134b3eab0",
+     "width": 280,
+     "height": 387,
+     "printed_words": [
+      "space",
+      "up arrow",
+      "down arrow",
+      "right arrow",
+      "left arrow"
+     ],
+     "description": "The first script is above. Below it is a second block “when down arrow key pressed” with its list open and a tick at down arrow."
+    },
+    {
+     "number": "44",
+     "caption": "A program ‘up arrow’ and ‘down arrow’",
+     "page": "138",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-44.jpg",
+     "bytes": 24961,
+     "sha256": "fb58cb0f4860a4012f261a1f76ad394060d7ec5a678f3f1fdcd4e9447ef042a8",
+     "width": 848,
+     "height": 379,
+     "printed_words": [],
+     "description": "Two Scratch scripts. First: “when up arrow key pressed”, “move 10 steps”, “play sound Meow until done”. Second: “when down arrow key pressed”, “turn ↻ 15 degrees”, “play sound Meow until done”."
+    },
+    {
+     "number": "45",
+     "caption": "The ‘point in direction’ block attached to the ‘when key pressed’ block.",
+     "page": "139",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-45.jpg",
+     "bytes": 25341,
+     "sha256": "28a924dcfde4da6401dd750eeadf99303fabd92d66ca267f2d835dba9487affe",
+     "width": 848,
+     "height": 356,
+     "printed_words": [],
+     "description": "A Scratch script: “when up arrow key pressed”, then “point in direction 90”."
+    },
+    {
+     "number": "46",
+     "caption": "Changing degrees",
+     "page": "140",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-46.jpg",
+     "bytes": 28180,
+     "sha256": "1202c26ea9f99e1fe9d9fcb035d5e2a61214d64b9d7e456d1ec69f45a90acc26",
+     "width": 824,
+     "height": 514,
+     "printed_words": [],
+     "description": "A Scratch script: “when up arrow key pressed”, then “point in direction 0”. A round dial below the number shows an arrow pointing up."
+    },
+    {
+     "number": "47",
+     "caption": "A program to make the ‘Sprite’ move up",
+     "page": "140",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-47.jpg",
+     "bytes": 25689,
+     "sha256": "72e0d3b79dae45d24075c2660592de453034b4453a41e79c65b25f74d2354372",
+     "width": 848,
+     "height": 381,
+     "printed_words": [],
+     "description": "A Scratch script: “when up arrow key pressed”, “point in direction 0”, “move 10 steps”, “play sound Meow until done”."
+    },
+    {
+     "number": "48",
+     "caption": "A program to make the ‘Sprite’ move up",
+     "page": "141",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-48.jpg",
+     "bytes": 26903,
+     "sha256": "b886cc9d6702a08368cdea125c77b1315a2298da1f11ded3723a9aa969e73147",
+     "width": 848,
+     "height": 356,
+     "printed_words": [
+      "Duplicate",
+      "Add Comment",
+      "Delete Block"
+     ],
+     "description": "The menu that opens after a right-click on the script, with the choices Duplicate, Add Comment and Delete Block."
+    },
+    {
+     "number": "49",
+     "caption": "A duplicated program",
+     "page": "141",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-49.jpg",
+     "bytes": 31065,
+     "sha256": "b8c37d6f6ba52f6062cbf981ecb504742163b3ae5d0941cb9ab3f9c0319a01ba",
+     "width": 848,
+     "height": 533,
+     "printed_words": [],
+     "description": "Two Scratch scripts, one above the other. Both start with “when up arrow key pressed”. The first has direction 0. The second is printed with direction 180. Each then has “move 10 steps” and “play sound Meow until done”."
+    },
+    {
+     "number": "50",
+     "caption": "A duplicated program with modified degrees and steps",
+     "page": "142",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-50.jpg",
+     "bytes": 31623,
+     "sha256": "8bb00132e086e514fcdb125c7e4acc342b1dd430b32874a1b1868ad25cddf084",
+     "width": 848,
+     "height": 496,
+     "printed_words": [],
+     "description": "Two Scratch scripts. First: “when up arrow key pressed”, “point in direction 0”, “move 10 steps”, “play sound Meow until done”. Second: “when down arrow key pressed”, “point in direction 180”, “move 10 steps”, “play sound Meow until done”."
+    },
+    {
+     "number": "51",
+     "caption": "Duplicated program",
+     "page": "143",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-51.jpg",
+     "bytes": 32916,
+     "sha256": "bbf69039222301b9c0988da04a0977591ad7749871edc7276c0031146460e7d3",
+     "width": 823,
+     "height": 490,
+     "printed_words": [],
+     "description": "Four Scratch scripts placed like the points of a compass: up arrow with direction 0 at the top, left arrow with direction -90 on the left, right arrow with direction 90 on the right, and down arrow with direction 180 at the bottom. Each has “move 10 steps” and “play sound Meow until done”."
+    },
+    {
+     "number": "52",
+     "caption": "Adding a ‘Sprite’",
+     "page": "144",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-52.jpg",
+     "bytes": 18861,
+     "sha256": "5162583f2dd7aff03ea9cd2ea3be7bca0f6049b1b7e75b62589a32cf760e8b85",
+     "width": 824,
+     "height": 332,
+     "printed_words": [
+      "Click here",
+      "Cat"
+     ],
+     "description": "The sprite list with the Cat sprite. A red arrow points to the round button at the lower right for adding a sprite."
+    },
+    {
+     "number": "53",
+     "caption": "Finding and selecting a ‘Sprite’",
+     "page": "144",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-53.jpg",
+     "bytes": 34109,
+     "sha256": "d786cddd9a38cc8fdfc3e761cc9dcd6fe1622bde0ee890ccc3b7bf16506d0a8d",
+     "width": 848,
+     "height": 251,
+     "printed_words": [
+      "Word ‘Car’",
+      "City Bus",
+      "Convertible",
+      "Convertible 2",
+      "Food Truck",
+      "Scarf"
+     ],
+     "description": "The Scratch sprite library after typing car in the search box. The results show City Bus, Convertible, Convertible 2, Food Truck and Scarf."
+    },
+    {
+     "number": "54",
+     "caption": "After adding a second ‘Sprite’",
+     "page": "144",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-54.jpg",
+     "bytes": 26913,
+     "sha256": "41665ea3213f6724171c82e4f439e713f80001335fdb51affcd12e0082945c4d",
+     "width": 848,
+     "height": 364,
+     "printed_words": [
+      "Scratch Tours",
+      "Cat",
+      "City Bus"
+     ],
+     "description": "The stage shows a pink double-decker bus and the Cat. The sprite list below shows both sprites."
+    },
+    {
+     "number": "55",
+     "caption": "Removing a ‘Sprite’ ‘Cat’",
+     "page": "145",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-55.jpg",
+     "bytes": 44743,
+     "sha256": "8ce437a2635170366d52a37c2239e8cca2d609e4ad261d9a75b28d81ba3cc1f8",
+     "width": 848,
+     "height": 507,
+     "printed_words": [
+      "Click here",
+      "Scratch Tours",
+      "Cat",
+      "City Bus"
+     ],
+     "description": "The stage with the bus and the Cat. In the sprite list, a red line points to the delete button on the Cat sprite."
+    },
+    {
+     "number": "56",
+     "caption": "Remained with one Sprite ‘City Bus’",
+     "page": "145",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-56.jpg",
+     "bytes": 35564,
+     "sha256": "e043f7596915a14c3c930753675bece28efc1440dbf59ffc3c9c2c0b95f84414",
+     "width": 848,
+     "height": 505,
+     "printed_words": [
+      "Scratch Tours",
+      "City Bus"
+     ],
+     "description": "The stage now shows only the bus, and the sprite list has only City Bus."
+    },
+    {
+     "number": "57",
+     "caption": "Set “rotation style” block",
+     "page": "146",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-57.jpg",
+     "bytes": 24104,
+     "sha256": "5646494ebefa37522bca0f34455467b4b907ff03f7e9e9ff71a481e7ebb5f826",
+     "width": 848,
+     "height": 405,
+     "printed_words": [
+      "left-right",
+      "don’t rotate",
+      "all around"
+     ],
+     "description": "A Scratch script: “when green flag clicked”, “set rotation style don’t rotate”, “forever”. The list of rotation styles is open with a tick at don’t rotate."
+    },
+    {
+     "number": "58",
+     "caption": "Select ‘up arrow’",
+     "page": "147",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-58.jpg",
+     "bytes": 34464,
+     "sha256": "0d4297f24a1a88aea51c934124e153d0d3c3775fe7a11cb3d6dd755244f14054",
+     "width": 823,
+     "height": 541,
+     "printed_words": [
+      "space",
+      "up arrow",
+      "down arrow",
+      "right arrow",
+      "left arrow"
+     ],
+     "description": "The script now has “if key up arrow pressed? then” inside “forever”. The list of keys is open with a tick at up arrow."
+    },
+    {
+     "number": "59",
+     "caption": "The ‘point in direction’ and ‘move steps’ blocks when connected",
+     "page": "147",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-59.jpg",
+     "bytes": 17507,
+     "sha256": "c2e15a2787ee964f86c3aa0354c5b6e1ab1b9699708787f5d52ab18e7f674a84",
+     "width": 365,
+     "height": 363,
+     "printed_words": [],
+     "description": "A Scratch script: “when green flag clicked”, “set rotation style don’t rotate”, “forever” containing “if key up arrow pressed? then” with “point in direction 0” and “move 10 steps”."
+    },
+    {
+     "number": "60",
+     "caption": "The ‘if then’ block is connected for the second time",
+     "page": "148",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-60.jpg",
+     "bytes": 39568,
+     "sha256": "175b48c012bb6a3d51bed7c2577f69583fb8ab78cb386dc167828f48e78a1e23",
+     "width": 848,
+     "height": 594,
+     "printed_words": [],
+     "description": "The same script with a second, empty “if … then” block added below the first one inside “forever”."
+    },
+    {
+     "number": "61",
+     "caption": "The ‘if then’ block is connected for the second time",
+     "page": "149",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-61.jpg",
+     "bytes": 37110,
+     "sha256": "6d78e066ce5c13ab368ab98da4f4b76b552906129e36d5f5304a383a119cb9f9",
+     "width": 823,
+     "height": 583,
+     "printed_words": [
+      "space",
+      "up arrow",
+      "down arrow",
+      "right arrow",
+      "left arrow"
+     ],
+     "description": "The same script. The second “if” block has “key right arrow pressed?” with the list of keys open and a tick at right arrow."
+    },
+    {
+     "number": "62",
+     "caption": "The ‘if then’ block is connected for the second time",
+     "page": "150",
+     "file": "science-std-04-em-pb-2024-ch-06-fig-62.jpg",
+     "bytes": 39582,
+     "sha256": "d84488532eabf72b05d5c4a211d19d74149102179245fab98f6a835140f35e38",
+     "width": 824,
+     "height": 603,
+     "printed_words": [],
+     "description": "The completed script: “when green flag clicked”, “set rotation style don’t rotate”, “forever” containing two parts: if the up arrow key is pressed, point in direction 0 and move 10 steps; if the right arrow key is pressed, point in direction 90 and move 10 steps."
+    }
+   ],
+   "notes": [
+    {
+     "page": "125",
+     "note": "Stray or unmatched quotation marks are kept as printed."
+    },
+    {
+     "page": "128",
+     "note": "Stray or unmatched quotation marks on this page are kept as printed."
+    },
+    {
+     "page": "137",
+     "note": "“into the writing into the script area”: Repeated words are kept as printed."
+    },
+    {
+     "page": "139",
+     "note": "“in in”: The word “in” is printed twice before “Figure 45”."
+    },
+    {
+     "page": "149",
+     "note": "“The insert it”: Printed wording; “Then insert it” is probably meant."
+    },
+    {
+     "page": "151",
+     "note": "A closing quotation mark is missing in the printed text."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 162,
+  "corrections_recorded": 184,
+  "figures_checked": 117,
+  "recovered_pages": [],
+  "open_issues": 0,
+  "machine_agreement": {
+   "words": 20034,
+   "read_alike_by_two_programs": 19990,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "date": "2026-12-25",
+   "compared_version": "1.0.0",
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pages": [
+    "21",
+    "24",
+    "29",
+    "38",
+    "53",
+    "55",
+    "64",
+    "69",
+    "79",
+    "99",
+    "136",
+    "150"
+   ],
+   "words": 1844,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 3,
+   "numbers_units_negatives": 115,
+   "numbers_units_negatives_differences": 0,
+   "pass_mark": "99.5% of words and all numbers, units and negatives",
+   "passed": true,
+   "corrected_in": "1.0.1"
+  },
+  "limitations": [
+   "The page images carry the watermark “FOR ONLINE READING ONLY” or “FOR ONLINE USE ONLY” and, in some books, the web address of the site that shared the file. They are part of the supplied file and were not removed.",
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures and computer screenshots are listed only where they matter for understanding the figure.",
+   "The book does not state an edition.",
+   "Printed page vi is blank in the book.",
+   "The table of contents says Chapter Six starts on page 104. In the book it starts on page 105."
+  ]
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.1",
+   "date": "2026-12-25",
+   "summary": "Removed a repeated heading on the certificate page, added the words printed on two products in Figures 17 and 18, and recorded the independent accuracy check."
+  },
+  {
+   "version": "1.0.0",
+   "date": "2026-12-25",
+   "summary": "First public version."
+  }
+ ]
+}

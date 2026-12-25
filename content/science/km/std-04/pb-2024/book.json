@@ -1,0 +1,4464 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "science-std-04-km-pb-2024",
+ "status": "verified",
+ "version": "1.0.1",
+ "processed": "2026-12-25",
+ "identity": {
+  "title": "Sayansi Kitabu cha Mwanafunzi Darasa la Nne",
+  "subject": "science",
+  "subject_name": "Sayansi",
+  "medium": "km",
+  "language": "sw",
+  "level": "std-04",
+  "level_name": "Darasa la Nne",
+  "resource_type": "pb",
+  "resource_type_name": "Kitabu cha Mwanafunzi",
+  "publisher": "Taasisi ya Elimu Tanzania",
+  "year": 2024,
+  "publication": "Toleo la Kwanza 2024",
+  "edition": "Toleo la Kwanza 2024",
+  "isbn": "978-9912-753-79-2",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1602",
+   "date": "11 Septemba 2024",
+   "designation": "Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Nne"
+  }
+ },
+ "rights": {
+  "notice": "© Taasisi ya Elimu Tanzania 2024",
+  "holder": "Taasisi ya Elimu Tanzania",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Taasisi ya Elimu Tanzania (2024). Sayansi Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Kwanza 2024. ISBN 978-9912-753-79-2. Athanas Inspires AI Textbook Library, science-std-04-km-pb-2024, toleo 1.0.1.",
+ "source": {
+  "files": [
+   {
+    "name": "Sayansi DRS 4 - WazaElimu.com.pdf",
+    "sha256": "3656b4785c401540b4fccd99849c7190610d9c1536026aae629e3646447344ce",
+    "bytes": 15510658,
+    "pages": 170
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 170,
+ "complete": true,
+ "figures_pack": {
+  "name": "science-std-04-km-pb-2024-figures.zip",
+  "files": 119,
+  "cover": {
+   "file": "science-std-04-km-pb-2024-cover.jpg",
+   "bytes": 40638,
+   "sha256": "6310cecc5c93ce9d0ac3b5a3583a27de68a49a1ffe3d4b9a27ae207e597c27a5",
+   "width": 520,
+   "height": 727
+  },
+  "bytes": 4519533,
+  "sha256": "3208049ed685c918e49a95cf57a0d07e151b5dd614eefe7b058d990861dfa58d"
+ },
+ "parts": [
+  {
+   "id": "science-std-04-km-pb-2024-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Kurasa za mwanzo",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 170
+    }
+   ],
+   "words": 672,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Sayansi Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Kwanza 2024. ISBN 978-9912-753-79-2. Athanas Inspires AI Textbook Library, science-std-04-km-pb-2024, toleo 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-km-pb-2024-front.md",
+     "bytes": 6418,
+     "sha256": "fecaca22bd6120436272b121ffeb977faf0f09b8b440c8dd07dd9d932ebd4d90"
+    },
+    "pdf": {
+     "name": "science-std-04-km-pb-2024-front.pdf",
+     "bytes": 565420,
+     "sha256": "99152e1f0ac1851f335427d9c8deed2b08bd09b301f9cca8f9df31f7d3d93f59"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Cheti cha Ithibati",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shukurani",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vitabu vingine vya Taasisi ya Elimu Tanzania",
+     "page": "back cover"
+    }
+   ],
+   "figures": [],
+   "notes": []
+  },
+  {
+   "id": "science-std-04-km-pb-2024-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Sura ya Kwanza",
+   "title": "Kanuni za afya",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "28"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 16,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 17,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 18,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 19,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 20,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 21,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 22,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 23,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 24,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 25,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 26,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 27,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 28,
+     "source": 35
+    }
+   ],
+   "words": 3392,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Sayansi Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Kwanza 2024. ISBN 978-9912-753-79-2. Sura ya Kwanza: Kanuni za afya, uk. 1–28. Athanas Inspires AI Textbook Library, science-std-04-km-pb-2024, toleo 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-km-pb-2024-ch-01.md",
+     "bytes": 34500,
+     "sha256": "92a81f992f544e5d0e4d9cae1d49996f8d8f3381666bb2567f18671778faa952"
+    },
+    "pdf": {
+     "name": "science-std-04-km-pb-2024-ch-01.pdf",
+     "bytes": 2651321,
+     "sha256": "5fc6a2480d056f3a676488ec1a49b6de6ac2d52fa33e4692f5cb52447d31c294"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya kanuni za afya",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mlo kamili",
+     "page": "2"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vyakula vya kuupa mwili nguvu",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vyakula vya kujenga mwili",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vyakula vya kulinda mwili",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maji",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mlo kamili kwa makundi mbalimbali ya watu",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Watoto",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vijanabalehe",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Wazee",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Watu wanaofanya kazi zinazotumia nguvu nyingi",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Wagonjwa",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 1",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mazoezi ya mwili",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Faida za kufanya mazoezi ya mwili",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Madhara ya kutofanya mazoezi ya mwili",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Usafi wa mwili na mazingira",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Usafi wa mwili na mavazi",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Usafi wa kinywa",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuoga",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Usafi wa nywele",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Usafi wa kucha",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Usafi wa nguo",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Usafi wa mazingira",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Alama za usalama na taarifa muhimu katika mazingira",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Aina za alama",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Alama za onyo au tahadhari",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 10",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Alama za kuzuia au kukataza",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Alama za dharura",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Alama za lazima au amri",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 12",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 2",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Taarifa muhimu katika kulinda afya zetu",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Muda wa bidhaa kuchotora",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Namna ya matumizi ya vitu",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Viambata vilivyotumika kutengeneza bidhaa",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Namna ya kuhifadhi vitu",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 13",
+     "page": "24"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "28"
+    },
+    {
+     "kind": "term",
+     "title": "Balehe",
+     "page": "28"
+    },
+    {
+     "kind": "term",
+     "title": "Kiribatumbo",
+     "page": "28"
+    },
+    {
+     "kind": "term",
+     "title": "Kuchotora",
+     "page": "28"
+    },
+    {
+     "kind": "term",
+     "title": "Seli",
+     "page": "28"
+    },
+    {
+     "kind": "term",
+     "title": "Vimelea",
+     "page": "28"
+    },
+    {
+     "kind": "term",
+     "title": "Virutubisho",
+     "page": "28"
+    },
+    {
+     "kind": "term",
+     "title": "Viuatilifu",
+     "page": "28"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Kuzingatia kanuni za afya",
+     "page": "2",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-01.jpg",
+     "bytes": 56015,
+     "sha256": "04f3b43f792997cb258e1449ab0072eafb313f49adf6be3749e0f454735f24c9",
+     "width": 825,
+     "height": 368,
+     "printed_words": [
+      "(a) Kufanya mazoezi ya mwili",
+      "(b) Kula mlo kamili"
+     ],
+     "description": "(a) Wanafunzi waliovaa nguo za michezo wanafanya mazoezi kwenye uwanja wa shule. (b) Watu wawili wameketi mezani na wanakula chakula."
+    },
+    {
+     "number": "2",
+     "caption": "Mfano wa makundi makuu ya vyakula katika mlo kamili",
+     "page": "3",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-02.jpg",
+     "bytes": 56571,
+     "sha256": "3d7dc388822abe9e0c253d5b7c8f28a062e28405d5b67faa156ca92f03304425",
+     "width": 762,
+     "height": 469,
+     "printed_words": [
+      "Vyakula vya kulinda mwili",
+      "Vyakula vya kuupa mwili nguvu",
+      "Vyakula vya kujenga mwili"
+     ],
+     "description": "Duara lililogawanywa katika makundi matatu ya vyakula. Vyakula vya kulinda mwili (kushoto) ni kama papai, nanasi, chungwa, karoti, pilipili hoho na mboga za majani. Vyakula vya kuupa mwili nguvu (juu kulia) ni sahani za vyakula vya wanga. Vyakula vya kujenga mwili (chini kulia) ni kama nyama, mayai na maharage."
+    },
+    {
+     "number": "3",
+     "caption": "Vyakula vyenye virutubisho vya kabohaidreti na mafuta",
+     "page": "4",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-03.jpg",
+     "bytes": 42499,
+     "sha256": "6f062bb9ef3730a6f0b46a6fb1d5ae85dc0038818e1a9b1701f7b0bdfb7af3ac",
+     "width": 789,
+     "height": 284,
+     "printed_words": [
+      "(a) Vyakula vyenye kabohaidreti",
+      "(b) Vyakula vyenye mafuta"
+     ],
+     "description": "(a) Mahindi, mkate, chapati, wali, muhogo na ndizi. (b) Karanga, parachichi na nazi."
+    },
+    {
+     "number": "4",
+     "caption": "Vyakula vya kujenga mwili",
+     "page": "4",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-04.jpg",
+     "bytes": 48210,
+     "sha256": "bccc6aff8c5fcc42ff7992e69fe949ffba0eb818b686f8c76b3427e8a9cef39e",
+     "width": 822,
+     "height": 376,
+     "printed_words": [
+      "MAZIWA"
+     ],
+     "description": "Vyakula vya kujenga mwili: bakuli la njegere, kuku aliyepikwa, pakiti ya maziwa, samaki, kipande cha nyama mbichi na mayai."
+    },
+    {
+     "number": "5",
+     "caption": "Vyakula vyenye vitamini na madini",
+     "page": "5",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-05.jpg",
+     "bytes": 40540,
+     "sha256": "e091d2ff95ffbbefc516ec39ed7a39b84331a3df85479016df5d2a34e7a4de4f",
+     "width": 678,
+     "height": 370,
+     "printed_words": [],
+     "description": "Sahani kubwa yenye mboga na matunda: mboga za majani, embe, kabichi, papai, parachichi, tango, pilipili hoho, chungwa, tunda la njano na zabibu."
+    },
+    {
+     "number": "6",
+     "caption": "Mlo kamili wa mtoto",
+     "page": "6",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-06.jpg",
+     "bytes": 55747,
+     "sha256": "545ecf3b21deb70e82b3e307eda554ff7b93eb6665d6d965f8666d11772992e4",
+     "width": 788,
+     "height": 488,
+     "printed_words": [
+      "Vyakula vya kujenga mwili",
+      "Vyakula vya kulinda mwili",
+      "Vyakula vya kuupa mwili nguvu"
+     ],
+     "description": "Duara linaloonesha mlo wa mtoto. Nusu ya duara ni vyakula vya kujenga mwili (nyama, samaki, maziwa, uyoga, mayai). Robo moja ni vyakula vya kulinda mwili (matunda na mboga za majani) na robo nyingine ni vyakula vya kuupa mwili nguvu."
+    },
+    {
+     "number": "7",
+     "caption": "Mlo kamili wa kijanabalehe",
+     "page": "7",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-07.jpg",
+     "bytes": 58377,
+     "sha256": "6e20bb1fc2f1173eb899df41acc28c1e0168f911bf72b2a15a560de1cd13ebc3",
+     "width": 793,
+     "height": 529,
+     "printed_words": [
+      "Vyakula vya kujenga mwili",
+      "Vyakula vya kuupa mwili nguvu",
+      "Vyakula vya kulinda mwili"
+     ],
+     "description": "Duara lililogawanywa katika sehemu tatu zinazokaribiana ukubwa kwa ajili ya kijanabalehe: vyakula vya kujenga mwili (nyama, mayai, maziwa), vyakula vya kuupa mwili nguvu, na vyakula vya kulinda mwili (mboga za majani, karoti, embe, chungwa)."
+    },
+    {
+     "number": "8",
+     "caption": "Mlo kamili wa mzee",
+     "page": "8",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-08.jpg",
+     "bytes": 65729,
+     "sha256": "8786dba2d4146e3efcedb0aa12ff34d78075b88389b7eb94883875d3a665d509",
+     "width": 779,
+     "height": 561,
+     "printed_words": [
+      "Vyakula vya kujenga mwili",
+      "Vyakula vya kulinda mwili",
+      "Vyakula vya kuupa mwili nguvu na joto"
+     ],
+     "description": "Duara linaloonesha mlo wa mzee. Nusu ya duara ni vyakula vya kulinda mwili (nanasi, papai, pilipili hoho, tango, mboga za majani). Robo moja ni vyakula vya kujenga mwili na robo nyingine ni vyakula vya kuupa mwili nguvu na joto."
+    },
+    {
+     "number": "9",
+     "caption": "Mlo kamili wa mtu anayefanya kazi za kutumia nguvu nyingi",
+     "page": "9",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-09.jpg",
+     "bytes": 49843,
+     "sha256": "89e91ff644ed851f6ca9259da11d07fc559e9fbd7cea1a7cecd31dbce1c57436",
+     "width": 757,
+     "height": 519,
+     "printed_words": [
+      "Vyakula vya kuupa mwili nguvu",
+      "Vyakula vya kujenga mwili",
+      "Vyakula vya kulinda mwili"
+     ],
+     "description": "Duara linaloonesha mlo wa mtu anayefanya kazi za kutumia nguvu nyingi. Nusu ya duara ni vyakula vya kuupa mwili nguvu. Robo moja ni vyakula vya kujenga mwili (maziwa, njegere, samaki, maharage) na robo nyingine ni vyakula vya kulinda mwili (kabichi, ndizi, tikitimaji)."
+    },
+    {
+     "number": "10",
+     "caption": "Mlo kamili wa mgonjwa",
+     "page": "10",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-10.jpg",
+     "bytes": 52810,
+     "sha256": "34af8b40b7b65c3f6be869447ebc9931696dc37ddd4090201084266ef0468557",
+     "width": 752,
+     "height": 507,
+     "printed_words": [
+      "Vyakula vya kulinda mwili",
+      "Vyakula vya kuupa mwili nguvu",
+      "Vyakula vya kujenga mwili"
+     ],
+     "description": "Duara linaloonesha mlo wa mgonjwa. Sehemu kubwa ya kushoto ni vyakula vya kulinda mwili (matunda na mboga). Juu kulia ni vyakula vya kuupa mwili nguvu na chini ni vyakula vya kujenga mwili (nyama, maziwa, maharage na mayai)."
+    },
+    {
+     "number": "11",
+     "caption": "Wanafunzi wakicheza mpira",
+     "page": "11",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-11.jpg",
+     "bytes": 68288,
+     "sha256": "3d44468a92375993bfb6d32d9836638d2a3861dc0e5f29d8dcd008215548a3a9",
+     "width": 831,
+     "height": 426,
+     "printed_words": [],
+     "description": "Wanafunzi wanacheza mpira wa miguu karibu na goli huku wanafunzi wengine waliovaa sare wakishangilia."
+    },
+    {
+     "number": "12",
+     "caption": "Wanafunzi wakifanya usafi wa mazingira",
+     "page": "15",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-12.jpg",
+     "bytes": 101690,
+     "sha256": "f010bec55cfb9ec9dd905068cff7cf0262a97b9d4f7f26827f9582f13f9bd777",
+     "width": 838,
+     "height": 531,
+     "printed_words": [],
+     "description": "Wanafunzi waliovaa sare wanafanya usafi wa mazingira ya shule: wanafagia, wanakusanya taka kwenye pipa, na wanatunza bustani karibu na madarasa."
+    },
+    {
+     "number": "13",
+     "caption": "Mifano ya alama za onyo au tahadhari",
+     "page": "17",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-13.jpg",
+     "bytes": 52996,
+     "sha256": "a9307a6867f2af45d59081bb03de97cf1d431b2fff57feee1f911d42b861a3fa",
+     "width": 833,
+     "height": 614,
+     "printed_words": [
+      "Sakafu inateleza",
+      "Sumu",
+      "Nyanyua kwa uangalifu",
+      "Hatari"
+     ],
+     "description": "Alama nne za pembetatu za rangi ya njano zenye kingo nyeusi: mtu anayeteleza, fuvu na mifupa miwili, mtu anayenyanyua sanduku, na alama ya mshangao."
+    },
+    {
+     "number": "14",
+     "caption": "Mifano ya alama za kuzuia au kukataza",
+     "page": "18",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-14.jpg",
+     "bytes": 65635,
+     "sha256": "01bc5b8dc52c55385edb954086249ee5bd7cd21af38ec87b0b992e57ab77897e",
+     "width": 769,
+     "height": 607,
+     "printed_words": [
+      "Hairuhusiwi kuingia",
+      "Hairuhusiwi kula wala kunywa",
+      "Maji yasiyosalama",
+      "Usitupe taka ovyo"
+     ],
+     "description": "Alama nne za duara nyeupe zenye ukingo mwekundu na mstari mwekundu wa kiegama: mtu aliyesimama, kikombe na uma na kisu, bomba linalojaza glasi, na mtu anayetupa taka."
+    },
+    {
+     "number": "15",
+     "caption": "Mifano ya alama za dharura",
+     "page": "19",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-15.jpg",
+     "bytes": 54051,
+     "sha256": "947561d1184accca1784c172446fd37edbbd716184dba50891d35edcdeded791",
+     "width": 744,
+     "height": 657,
+     "printed_words": [
+      "Mlango wa kutokea wa dharura",
+      "Sehemu ya kukusanyika kwa dharura",
+      "Kupiga simu ya dharura",
+      "Sehemu ya kuosha macho"
+     ],
+     "description": "Alama nne za kijani zenye picha nyeupe: mtu anayekimbia kupitia mlangoni, kundi la watu lililozungukwa na mishale minne, mkono wa simu, na jicho juu ya bomba la maji pamoja na msalaba."
+    },
+    {
+     "number": "16",
+     "caption": "Mifano ya alama za lazima au amri",
+     "page": "20",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-16.jpg",
+     "bytes": 57183,
+     "sha256": "ab175dc0a213bb16be5218a68535d4b1d3291b2a4cef9605d257423ae6943189",
+     "width": 782,
+     "height": 669,
+     "printed_words": [
+      "Vaa barakoa",
+      "Vaa nguo zenye rangi ya kuonekana kwa urahisi",
+      "Sehemu ya kuoshea mikono",
+      "Kujikinga macho na uso"
+     ],
+     "description": "Alama nne za duara za bluu zenye picha nyeupe: uso wenye barakoa, fulana ya kuakisi mwanga, mikono chini ya bomba la maji, na kichwa chenye kinga ya uso."
+    },
+    {
+     "number": "17",
+     "caption": "Mfano wa taarifa ya kuchotora kwa bidhaa",
+     "page": "22",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-17.jpg",
+     "bytes": 24848,
+     "sha256": "83e30ee92b415f583890b4bbac8277892c0f31b6da3bc83e088bc17690e0d642",
+     "width": 655,
+     "height": 406,
+     "printed_words": [
+      "EXP: 9/2027",
+      "Tarehe ya kuchotora",
+      "MAZIWA"
+     ],
+     "description": "Pakiti ya maziwa. Duara jekundu na mstari wa lebo vinaonesha tarehe ya kuchotora iliyoandikwa juu ya pakiti."
+    },
+    {
+     "number": "18",
+     "caption": "Maelezo ya kutumia dawa",
+     "page": "23",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-18.jpg",
+     "bytes": 33612,
+     "sha256": "43c572ab9a2367636d43c7992e6df1ddc8b318cca0b0d2c2e73213dd7886998e",
+     "width": 672,
+     "height": 499,
+     "printed_words": [
+      "Kunywa kijiko cha chakula mara mbili kwa siku",
+      "Maelezo ya namna ya kutumia bidhaa",
+      "DAWA YA KIFUA"
+     ],
+     "description": "Boksi la dawa ya kifua. Duara jekundu na mstari wa lebo vinaonesha maelezo ya namna ya kutumia dawa."
+    },
+    {
+     "number": "19",
+     "caption": "Viambata katika sabuni",
+     "page": "23",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-19.jpg",
+     "bytes": 19839,
+     "sha256": "afe685b40f690a79b8f8504ea673dc2b1ae1cff1d915cfee29b64c72653559ae",
+     "width": 635,
+     "height": 228,
+     "printed_words": [
+      "Viambata",
+      "SABUNI"
+     ],
+     "description": "Boksi la sabuni. Duara jekundu na mstari wa lebo vinaonesha orodha ya viambata iliyoandikwa pembeni."
+    },
+    {
+     "number": "20",
+     "caption": "Namna ya kuhifadhi unga",
+     "page": "24",
+     "file": "science-std-04-km-pb-2024-ch-01-fig-20.jpg",
+     "bytes": 22808,
+     "sha256": "51c639e3f2434a3565da2eb581893da5ebd6a4aa7b4e47ec2db5603abb4d3344",
+     "width": 608,
+     "height": 364,
+     "printed_words": [
+      "Namna ya kuhifadhi",
+      "UNGA WA NGANO"
+     ],
+     "description": "Mfuko wa karatasi wa unga wa ngano. Duara la bluu na mstari wa lebo vinaonesha maelezo ya namna ya kuhifadhi yaliyoandikwa chini ya mfuko."
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "science-std-04-km-pb-2024-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Sura ya Pili",
+   "title": "Magonjwa",
+   "status": "verified",
+   "printed_pages": [
+    "29",
+    "49"
+   ],
+   "pages": [
+    {
+     "printed": "29",
+     "pdf": 1,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 2,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 3,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 4,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 5,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 6,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 7,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 8,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 9,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 10,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 11,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 12,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 13,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 14,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 15,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 16,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 17,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 18,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 19,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 20,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 21,
+     "source": 56
+    }
+   ],
+   "words": 3063,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Sayansi Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Kwanza 2024. ISBN 978-9912-753-79-2. Sura ya Pili: Magonjwa, uk. 29–49. Athanas Inspires AI Textbook Library, science-std-04-km-pb-2024, toleo 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-km-pb-2024-ch-02.md",
+     "bytes": 26143,
+     "sha256": "59ecafb785fbd78ea442bdc4c1053458d2b4d7a7065be87b582d9a0beedf5003"
+    },
+    "pdf": {
+     "name": "science-std-04-km-pb-2024-ch-02.pdf",
+     "bytes": 2039495,
+     "sha256": "84337d00505de4e21347a90b08aa28ed4bb0c0a826534ca11d86f99c1827d80b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya magonjwa",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 1",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Aina za magonjwa",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Magonjwa ya kuambukiza",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Malaria",
+     "page": "31"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Dalili za malaria",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 2",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kipindupindu",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Dalili za kipindupindu",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Namna ya kuzuia kipindupindu",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 3",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Tetekuwanga",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 4",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kifua kikuu",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 5",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Virusi vya UKIMWI (VVU) na UKIMWI",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 6",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Magonjwa yasiyoambukiza",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Saratani",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Visababishi vya saratani",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Namna ya kuzuia saratani",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kisukari",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 7",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Pumu",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 8",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ukuaji wa wadudu wanaoeneza magonjwa",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Hatua za ukuaji wa nzi",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "44"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Hatua za ukuaji wa mende",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "47"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "49"
+    },
+    {
+     "kind": "term",
+     "title": "Lava",
+     "page": "49"
+    },
+    {
+     "kind": "term",
+     "title": "Malengelenge",
+     "page": "49"
+    },
+    {
+     "kind": "term",
+     "title": "Magonjwa nyemelezi",
+     "page": "49"
+    },
+    {
+     "kind": "term",
+     "title": "Mzio",
+     "page": "49"
+    },
+    {
+     "kind": "term",
+     "title": "Vimelea",
+     "page": "49"
+    },
+    {
+     "kind": "term",
+     "title": "Virusi",
+     "page": "49"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Uenezwaji wa ugonjwa wa malaria",
+     "page": "31",
+     "file": "science-std-04-km-pb-2024-ch-02-fig-01.jpg",
+     "bytes": 46864,
+     "sha256": "fe2ea1f26525750804c252222ce611437dc75eab042296c33efe4ad43232e7c6",
+     "width": 712,
+     "height": 521,
+     "printed_words": [
+      "Mtoto akiambukizwa malaria",
+      "Mtu mzima akiambukizwa malaria",
+      "Mtu mwenye maambukizi ya malaria"
+     ],
+     "description": "Mzunguko uliounganishwa kwa mishale myekundu. Mbu anamuuma mtu mwenye maambukizi ya malaria, kisha anamuuma mtoto. Mbu pia anapeleka maambukizi kutoka kwa mtoto kwenda kwa mtu mzima."
+    },
+    {
+     "number": "2",
+     "caption": "Uenezwaji wa ugonjwa wa kipindupindu",
+     "page": "33",
+     "file": "science-std-04-km-pb-2024-ch-02-fig-02.jpg",
+     "bytes": 49340,
+     "sha256": "bee9eb467588f6350cf90e16868fa8c8fe5aa0880f901b9bc11a5b508894e42f",
+     "width": 820,
+     "height": 517,
+     "printed_words": [
+      "Nzi aliyebeba vimelea vya ugonjwa akielekea kwenye chakula",
+      "Kinyesi chenye vimelea vya ugonjwa wa kipindupindu",
+      "Mtu aliyeambukizwa ugonjwa wa kipindupindu"
+     ],
+     "description": "Mzunguko uliounganishwa kwa mishale myekundu. Mtu mwenye kipindupindu anatapika na kutoa kinyesi chenye vimelea. Nzi anabeba vimelea kutoka kwenye kinyesi kwenda kwenye chakula, na anayekula chakula hicho anaambukizwa."
+    },
+    {
+     "number": "3",
+     "caption": "Mgonjwa wa tetekuwanga",
+     "page": "34",
+     "file": "science-std-04-km-pb-2024-ch-02-fig-03.jpg",
+     "bytes": 15667,
+     "sha256": "6b530488bd52b785221e68fc3066299b2e0051d57b4ead0df4a0d70d76c007cb",
+     "width": 218,
+     "height": 392,
+     "printed_words": [],
+     "description": "Mtoto ambaye uso, kifua na mikono yake ina vipele vidogo vingi vya tetekuwanga."
+    },
+    {
+     "number": "4",
+     "caption": "Vifaa vinavyoweza kuchangia maambukizi ya VVU",
+     "page": "37",
+     "file": "science-std-04-km-pb-2024-ch-02-fig-04.jpg",
+     "bytes": 34772,
+     "sha256": "b182f2902f67beb22da241b10975439553516a0c1c2c31fdb7aa8730c328ab98",
+     "width": 780,
+     "height": 461,
+     "printed_words": [],
+     "description": "Vifaa vyenye ncha kali na mswaki: mkasi, pini, wembe, sindano yenye uzi, bomba la sindano, hereni na mswaki."
+    },
+    {
+     "number": "5",
+     "caption": "Mgonjwa anayeongezewa damu salama",
+     "page": "38",
+     "file": "science-std-04-km-pb-2024-ch-02-fig-05.jpg",
+     "bytes": 54192,
+     "sha256": "4523a70a0a86cd3adb7cbcc62970648e5a5f7758f783e616806728627ba59ec4",
+     "width": 807,
+     "height": 514,
+     "printed_words": [],
+     "description": "Mgonjwa amelala kitandani hospitalini na anaongezewa damu kupitia mrija kutoka kwenye mfuko wa damu unaoning’inia."
+    },
+    {
+     "number": "6",
+     "caption": "Hatua za ukuaji wa nzi",
+     "page": "44",
+     "file": "science-std-04-km-pb-2024-ch-02-fig-06.jpg",
+     "bytes": 27028,
+     "sha256": "7904e18299c72efa937c5bd686634006b4c274582dee5ec47fd5e58e4707e956",
+     "width": 570,
+     "height": 476,
+     "printed_words": [
+      "Lava",
+      "Buu",
+      "Nzi",
+      "Mayai"
+     ],
+     "description": "Mzunguko uliounganishwa kwa mishale myeusi unaoonesha hatua nne za ukuaji wa nzi: mayai, lava, buu, nzi kamili, na kurudi kwenye mayai."
+    },
+    {
+     "number": "7",
+     "caption": "Hatua za ukuaji wa mende",
+     "page": "47",
+     "file": "science-std-04-km-pb-2024-ch-02-fig-07.jpg",
+     "bytes": 24874,
+     "sha256": "69cb52179f65b35efbced17679ad459bbee5b31d4896b75ddb24bc5103c35a57",
+     "width": 612,
+     "height": 493,
+     "printed_words": [
+      "Yai",
+      "Tunutu",
+      "Mende"
+     ],
+     "description": "Mzunguko uliounganishwa kwa mishale ya kahawia unaoonesha hatua tatu za ukuaji wa mende: yai lililo ndani ya sega gumu, tunutu, mende kamili, na kurudi kwenye yai."
+    }
+   ],
+   "notes": [
+    {
+     "page": "39",
+     "note": "“wanoishi”: Tahajia ya kitabu; “wanaoishi” ndiyo tahajia ya kawaida."
+    },
+    {
+     "page": "45",
+     "note": "“mda”: Tahajia ya kitabu; “muda” ndiyo tahajia ya kawaida."
+    },
+    {
+     "page": "46",
+     "note": "“kwa ajili majadiliano”: Maneno yameachwa kama yalivyochapishwa; “kwa ajili ya majadiliano” huenda ndiyo yaliyokusudiwa."
+    }
+   ]
+  },
+  {
+   "id": "science-std-04-km-pb-2024-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Sura ya Tatu",
+   "title": "Maada",
+   "status": "verified",
+   "printed_pages": [
+    "50",
+    "64"
+   ],
+   "pages": [
+    {
+     "printed": "50",
+     "pdf": 1,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 2,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 3,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 4,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 5,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 6,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 7,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 8,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 9,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 10,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 11,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 12,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 13,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 14,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 15,
+     "source": 71
+    }
+   ],
+   "words": 2054,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Sayansi Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Kwanza 2024. ISBN 978-9912-753-79-2. Sura ya Tatu: Maada, uk. 50–64. Athanas Inspires AI Textbook Library, science-std-04-km-pb-2024, toleo 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-km-pb-2024-ch-03.md",
+     "bytes": 17904,
+     "sha256": "a7d56edfd7e98debb798c29ac105840f6b04697f5e766f606b55371b5b34c098"
+    },
+    "pdf": {
+     "name": "science-std-04-km-pb-2024-ch-03.pdf",
+     "bytes": 1353712,
+     "sha256": "fc8b40ac48123274e57a338aa461912b6d0e5322d9077854c5e5ee172986a212"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya maada",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Hali za maada",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Yabisi",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kimiminika",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Gesi",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuchunguza sifa za maada",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 1: Kuchunguza sifa za maji katika hali yabisi",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 2: Kuchunguza sifa za maji katika hali ya kimiminika",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 3: Kuchunguza sifa za maji katika hali ya gesi",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 4: Kubadilisha gesi kuwa hali ya kimiminika",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 1",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kizingiti cha mgando wa maji",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 5: Kuchunguza kizingiti cha mgando wa maji",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kizingiti cha mchemko wa maji",
+     "page": "60"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 6: Kuchunguza kizingiti cha mchemko wa maji",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "64"
+    },
+    {
+     "kind": "term",
+     "title": "Deli",
+     "page": "64"
+    },
+    {
+     "kind": "term",
+     "title": "Farenhaiti",
+     "page": "64"
+    },
+    {
+     "kind": "term",
+     "title": "Jotoridi",
+     "page": "64"
+    },
+    {
+     "kind": "term",
+     "title": "Kizingiti",
+     "page": "64"
+    },
+    {
+     "kind": "term",
+     "title": "Nyuzijoto",
+     "page": "64"
+    },
+    {
+     "kind": "term",
+     "title": "Sentigredi",
+     "page": "64"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Mifano ya vitu yabisi",
+     "page": "51",
+     "file": "science-std-04-km-pb-2024-ch-03-fig-01.jpg",
+     "bytes": 47765,
+     "sha256": "0080256c435f39edfe5a035b2e927e544adce23125351f8addb559cad0943883",
+     "width": 816,
+     "height": 317,
+     "printed_words": [
+      "Mawe",
+      "Sufuria",
+      "Kuni"
+     ],
+     "description": "Picha tatu za vitu yabisi: mawe makubwa, sufuria za chuma na rundo la kuni."
+    },
+    {
+     "number": "2",
+     "caption": "Kimiminika kikimiminwa kwenye glasi",
+     "page": "51",
+     "file": "science-std-04-km-pb-2024-ch-03-fig-02.jpg",
+     "bytes": 11639,
+     "sha256": "b127851b751ba6e2c7b7adbb0457ea99fdac4405ca543c2f16a9d37243564ea0",
+     "width": 274,
+     "height": 326,
+     "printed_words": [],
+     "description": "Maji yanamiminwa kutoka kwenye chupa kwenda kwenye glasi. Maji yanachukua umbo la glasi."
+    },
+    {
+     "number": "3",
+     "caption": "Maputo yenye hewa",
+     "page": "52",
+     "file": "science-std-04-km-pb-2024-ch-03-fig-03.jpg",
+     "bytes": 31391,
+     "sha256": "d536463a68106e61268db555dcf08a5b7d7fd4d49b50318c4152c55b8e670091",
+     "width": 749,
+     "height": 435,
+     "printed_words": [],
+     "description": "Pampu inajaza hewa kwenye puto kubwa la kijani. Pembeni, mkono umeshika maputo mawili kwa nyuzi, moja la rangi ya chungwa na jingine la kijani."
+    },
+    {
+     "number": "4",
+     "caption": "Kubadilisha gesi kuwa kimiminika",
+     "page": "57",
+     "file": "science-std-04-km-pb-2024-ch-03-fig-04.jpg",
+     "bytes": 25712,
+     "sha256": "a1ab9e485a7d43d5c2769fb3c6a4583dfed23166ee11a63aea9c348911eb1e0f",
+     "width": 848,
+     "height": 377,
+     "printed_words": [],
+     "description": "Birika linachemka juu ya jiko la mkaa. Mkono umeshika kioo juu ya mvuke unaotoka kwenye mdomo wa birika, na matone ya maji yanadondoka ndani ya glasi."
+    },
+    {
+     "number": "5",
+     "caption": "Kupima jotoridi la maji",
+     "page": "59",
+     "file": "science-std-04-km-pb-2024-ch-03-fig-05.jpg",
+     "bytes": 24396,
+     "sha256": "ea44bac7fe126305220be40accb58d316955fdaea801d3c5b74b73bfc75d3a74",
+     "width": 848,
+     "height": 371,
+     "printed_words": [],
+     "description": "Mkono umeshika kipimajoto wima ndani ya kikombe cha kijani chenye maji kilicho juu ya meza."
+    }
+   ],
+   "notes": [
+    {
+     "page": "63",
+     "note": "“hubadirika”: Tahajia ya kitabu; “hubadilika” ndiyo tahajia ya kawaida."
+    }
+   ]
+  },
+  {
+   "id": "science-std-04-km-pb-2024-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Sura ya Nne",
+   "title": "Uunguaji wa vitu",
+   "status": "verified",
+   "printed_pages": [
+    "65",
+    "76"
+   ],
+   "pages": [
+    {
+     "printed": "65",
+     "pdf": 1,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 2,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 3,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 4,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 5,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 6,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 7,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 8,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 9,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 10,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 11,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 12,
+     "source": 83
+    }
+   ],
+   "words": 1665,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Sayansi Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Kwanza 2024. ISBN 978-9912-753-79-2. Sura ya Nne: Uunguaji wa vitu, uk. 65–76. Athanas Inspires AI Textbook Library, science-std-04-km-pb-2024, toleo 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-km-pb-2024-ch-04.md",
+     "bytes": 14810,
+     "sha256": "6871d93da78e78015cc4d83adb4b02b80497ab2756b604244462448ca0ecbbe9"
+    },
+    "pdf": {
+     "name": "science-std-04-km-pb-2024-ch-04.pdf",
+     "bytes": 1141611,
+     "sha256": "d9fc578737c5c367d471e0e91b872503a34d5b6bc2ed50234f98c9af562ab3b5"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "65"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya uunguaji wa vitu",
+     "page": "65"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mahitaji muhimu ili uunguaji uweze kutokea",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Joto",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Oksijeni",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Fueli",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa gesi ya oksijeni katika uunguaji wa vitu",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 1: Kuchunguza umuhimu wa gesi ya oksijeni katika uunguaji.",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Aina za uunguaji",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uunguaji kamili",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 2: Kuchunguza uunguaji kamili",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uunguaji usio kamili",
+     "page": "69"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 3: Kuchunguza uunguaji usio kamili",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Matokeo ya kuungua kwa vitu",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Faida za kuungua kwa vitu",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hasara za kuungua kwa vitu",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kujilinda na kuungua",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hifadhi vizuri vifaa vinavyolipuka",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Tumia zana sahihi",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vaa vifaa vya kujikinga",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Simamia mioto iliyo wazi",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "76"
+    },
+    {
+     "kind": "term",
+     "title": "Angavu",
+     "page": "76"
+    },
+    {
+     "kind": "term",
+     "title": "Fueli",
+     "page": "76"
+    },
+    {
+     "kind": "term",
+     "title": "Viwanda",
+     "page": "76"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Pembetatu ya moto",
+     "page": "67",
+     "file": "science-std-04-km-pb-2024-ch-04-fig-01.jpg",
+     "bytes": 31243,
+     "sha256": "24bd62cd6383024b9d8a8eb7621399287c95d55b33fdb7b1423bb6674315bded",
+     "width": 603,
+     "height": 406,
+     "printed_words": [
+      "Oksijeni",
+      "Joto",
+      "Fueli",
+      "Moto"
+     ],
+     "description": "Pembetatu yenye mwali wa moto katikati. Pande zake tatu zimeandikwa Oksijeni, Joto na Fueli."
+    },
+    {
+     "number": "2",
+     "caption": "Shughuli za mapishi",
+     "page": "72",
+     "file": "science-std-04-km-pb-2024-ch-04-fig-02.jpg",
+     "bytes": 48657,
+     "sha256": "3fc5ebf4b012e5a325ceb4f3294a7aafa4aa15b8a10c0e6985da3af417ce1c1f",
+     "width": 668,
+     "height": 384,
+     "printed_words": [],
+     "description": "Kijana aliyevaa aproni anakoroga chakula kwenye sufuria iliyo juu ya jiko la gesi jikoni."
+    },
+    {
+     "number": "3",
+     "caption": "Mtu akiota moto",
+     "page": "72",
+     "file": "science-std-04-km-pb-2024-ch-04-fig-03.jpg",
+     "bytes": 41815,
+     "sha256": "0d68a2d1b9d36d7ab7abc07c9a3d71f9c1e3308790201cee4e140ab80ed4fe6e",
+     "width": 663,
+     "height": 455,
+     "printed_words": [],
+     "description": "Mwanamke ameketi kwenye kigoda na anaota moto wa kuni."
+    },
+    {
+     "number": "4",
+     "caption": "Uunguaji wa vitu",
+     "page": "73",
+     "file": "science-std-04-km-pb-2024-ch-04-fig-04.jpg",
+     "bytes": 57010,
+     "sha256": "79fb6495e18ef44dff43a2907bb919107566439f619f2d7d9471b5a3ee371dc4",
+     "width": 739,
+     "height": 296,
+     "printed_words": [],
+     "description": "Picha mbili za hasara ya moto: nyumba inayotoa miali ya moto na moshi mweusi madirishani, na basi linaloungua upande wa nyuma."
+    }
+   ],
+   "notes": [
+    {
+     "page": "73",
+     "note": "“Miongoni wa hasara”: Maneno yameachwa kama yalivyochapishwa. Mpangilio wa maneno katika kipengele (b) cha ukurasa huu pia si wa kawaida."
+    }
+   ]
+  },
+  {
+   "id": "science-std-04-km-pb-2024-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Sura ya Tano",
+   "title": "Nishati",
+   "status": "verified",
+   "printed_pages": [
+    "77",
+    "111"
+   ],
+   "pages": [
+    {
+     "printed": "77",
+     "pdf": 1,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 2,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 3,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 4,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 5,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 6,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 7,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 8,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 9,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 10,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 11,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 12,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 13,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 14,
+     "source": 97
+    },
+    {
+     "printed": "91",
+     "pdf": 15,
+     "source": 98
+    },
+    {
+     "printed": "92",
+     "pdf": 16,
+     "source": 99
+    },
+    {
+     "printed": "93",
+     "pdf": 17,
+     "source": 100
+    },
+    {
+     "printed": "94",
+     "pdf": 18,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 19,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 20,
+     "source": 103
+    },
+    {
+     "printed": "97",
+     "pdf": 21,
+     "source": 104
+    },
+    {
+     "printed": "98",
+     "pdf": 22,
+     "source": 105
+    },
+    {
+     "printed": "99",
+     "pdf": 23,
+     "source": 106
+    },
+    {
+     "printed": "100",
+     "pdf": 24,
+     "source": 107
+    },
+    {
+     "printed": "101",
+     "pdf": 25,
+     "source": 108
+    },
+    {
+     "printed": "102",
+     "pdf": 26,
+     "source": 109
+    },
+    {
+     "printed": "103",
+     "pdf": 27,
+     "source": 110
+    },
+    {
+     "printed": "104",
+     "pdf": 28,
+     "source": 111
+    },
+    {
+     "printed": "105",
+     "pdf": 29,
+     "source": 112
+    },
+    {
+     "printed": "106",
+     "pdf": 30,
+     "source": 113
+    },
+    {
+     "printed": "107",
+     "pdf": 31,
+     "source": 114
+    },
+    {
+     "printed": "108",
+     "pdf": 32,
+     "source": 115
+    },
+    {
+     "printed": "109",
+     "pdf": 33,
+     "source": 116
+    },
+    {
+     "printed": "110",
+     "pdf": 34,
+     "source": 117
+    },
+    {
+     "printed": "111",
+     "pdf": 35,
+     "source": 118
+    }
+   ],
+   "words": 4442,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Sayansi Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Kwanza 2024. ISBN 978-9912-753-79-2. Sura ya Tano: Nishati, uk. 77–111. Athanas Inspires AI Textbook Library, science-std-04-km-pb-2024, toleo 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-km-pb-2024-ch-05.md",
+     "bytes": 41232,
+     "sha256": "94c9a12ab6990293d30dccea2bff44ba9dc3601ecaef09060d7c09658299bf14"
+    },
+    "pdf": {
+     "name": "science-std-04-km-pb-2024-ch-05.pdf",
+     "bytes": 3176644,
+     "sha256": "59729a1a3ba3c9d2157994b33163f4c4dfd8e319eb18b8c8b2ad6ff120c6d0ea"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya nishati",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Aina za nishati",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Nishati ya joto",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kusafiri kwa joto",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 1: Kuchunguza joto linavyosafiri katika vitu yabisi",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 2: Kuchunguza vipitisha joto vizuri na vipitisha joto hafifu",
+     "page": "81"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 3: Kuchunguza joto linavyosafiri katika vimiminika",
+     "page": "82"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali namba 1: Jotoridi katika vimiminika",
+     "page": "83"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 4: Kuchunguza joto linavyosafiri katika nafasi tupu",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Matumizi ya nishati ya joto",
+     "page": "86"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali namba 2: Matumizi ya nishati ya joto",
+     "page": "86"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi",
+     "page": "87"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Nishati ya mwanga",
+     "page": "88"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "89"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vitu vinavyoruhusu na visivyoruhusu mwanga kupenya",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "89"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali namba 3: Vitu vinavyoruhusu au visivyoruhusu mwanga",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 5: Kuchunguza kupenya kwa mwanga katika vitu",
+     "page": "91"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 6: Kuchunguza kusafiri kwa mwanga",
+     "page": "92"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sifa za mwanga",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 7: Kuchunguza kivuli kinavyotokea",
+     "page": "95"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuakisiwa kwa miale ya mwanga",
+     "page": "97"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "97"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kupinda kwa miale ya mwanga",
+     "page": "98"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 8: Kuchunguza kupinda kwa miale ya mwanga",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Matumizi ya nishati ya mwanga",
+     "page": "99"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali namba 4: Matumizi ya nishati ya mwanga",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Nishati ya sauti",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuakisiwa kwa sauti",
+     "page": "102"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "102"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kusafiri kwa sauti katika maada",
+     "page": "103"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "103"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "104"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 10",
+     "page": "106"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Matumizi ya nishati ya sauti",
+     "page": "106"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uhusiano kati ya nishati mbalimbali",
+     "page": "107"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11",
+     "page": "107"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "108"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "111"
+    },
+    {
+     "kind": "term",
+     "title": "Akisi",
+     "page": "111"
+    },
+    {
+     "kind": "term",
+     "title": "Ambulensi",
+     "page": "111"
+    },
+    {
+     "kind": "term",
+     "title": "Atamia",
+     "page": "111"
+    },
+    {
+     "kind": "term",
+     "title": "Egemeo",
+     "page": "111"
+    },
+    {
+     "kind": "term",
+     "title": "Fikicha",
+     "page": "111"
+    },
+    {
+     "kind": "term",
+     "title": "Kandili",
+     "page": "111"
+    },
+    {
+     "kind": "term",
+     "title": "Kioevu",
+     "page": "111"
+    },
+    {
+     "kind": "term",
+     "title": "Midia",
+     "page": "111"
+    },
+    {
+     "kind": "term",
+     "title": "Ombwe",
+     "page": "111"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Vyanzo vya nishati ya joto",
+     "page": "78",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-01.jpg",
+     "bytes": 64882,
+     "sha256": "c91f354f3e1614566ef75f82f3fa064a6911517617b47f652510b55747a634a2",
+     "width": 802,
+     "height": 490,
+     "printed_words": [
+      "(a) Jua",
+      "(b) Jiko la kuni",
+      "(c) Jiko la mkaa",
+      "(d) Jiko la umeme",
+      "(e) Jiko la gesi",
+      "Kg 50.0"
+     ],
+     "description": "Vyanzo vitano vya joto: (a) jua, (b) sufuria juu ya jiko la kuni la mafiga, (c) sufuria juu ya jiko la mkaa, (d) jiko la umeme lililounganishwa kwenye soketi ya ukutani, (e) jiko la gesi juu ya meza pamoja na mtungi wa gesi."
+    },
+    {
+     "number": "2",
+     "caption": "Kusafiri kwa joto kwenye vitu yabisi",
+     "page": "80",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-02.jpg",
+     "bytes": 17379,
+     "sha256": "541c8c37b71bd4809c5f9ea8a883a54895e1ab36b4c552cf641067696b359419",
+     "width": 848,
+     "height": 227,
+     "printed_words": [],
+     "description": "(a) Fimbo ya metali imelazwa juu ya kipande cha ubao. (b) Nta imewekwa kwenye ncha moja ya fimbo hiyo. (c) Ncha nyingine ya fimbo ipo juu ya jiko la mkaa, na karatasi ngumu imesimamishwa kati ya jiko na nta."
+    },
+    {
+     "number": "3",
+     "caption": "Kusafiri kwa joto katika vimiminika",
+     "page": "83",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-03.jpg",
+     "bytes": 29073,
+     "sha256": "339e25ae9eb3f852ad6ba78e6d7d1f287cbd3b8e790f87e3af021049f93aa472",
+     "width": 631,
+     "height": 322,
+     "printed_words": [
+      "(a)",
+      "(b)"
+     ],
+     "description": "(a) Sufuria yenye maji baridi na vipande vya karatasi chini yake ipo juu ya jiko ambalo halijawashwa, na kipimajoto kipo ndani ya maji. (b) Jiko limewashwa; vipande vya karatasi vinapanda juu pamoja na maji ya moto na mvuke unaonekana."
+    },
+    {
+     "number": "4",
+     "caption": "Kusafiri kwa joto katika nafasi tupu",
+     "page": "85",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-04.jpg",
+     "bytes": 53276,
+     "sha256": "e800e31f8270eefba08d367a1a71e3c106019c255d3a7b18932167468b9438e5",
+     "width": 824,
+     "height": 459,
+     "printed_words": [],
+     "description": "Kitambaa cheupe kilicholowa kimeanikwa kwenye kamba kati ya nguzo mbili chini ya jua kali."
+    },
+    {
+     "number": "5",
+     "caption": "Aina tatu za usafirishaji wa nishati ya joto",
+     "page": "86",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-05.jpg",
+     "bytes": 31648,
+     "sha256": "5f140c24582fa85b94e1d4140aabd7d447b7cecbf9a457ef7ad938db57fce7cb",
+     "width": 593,
+     "height": 409,
+     "printed_words": [],
+     "description": "Mkono umeshika mpini wa sufuria yenye maji yanayochemka juu ya jiko la gesi. Mishale myekundu inaonesha joto likitoka kwenye moto kwenda kwenye sufuria na mpini, likipanda ndani ya maji, na kusambaa hewani."
+    },
+    {
+     "number": "6",
+     "caption": "Vyanzo vya nishati ya mwanga",
+     "page": "88",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-06.jpg",
+     "bytes": 34856,
+     "sha256": "6e7519a57f6f98cf1b595310cc3e837e4454b8efcecc0a5d516cebb230154c97",
+     "width": 842,
+     "height": 303,
+     "printed_words": [
+      "(a) Taa ya chemli",
+      "(b) Jua",
+      "(c) Balbu",
+      "(c) Tochi"
+     ],
+     "description": "Vyanzo vinne vya mwanga: taa ya chemli iliyowashwa, jua juu ya vilima, balbu ya umeme, na tochi iliyowashwa ikiwa imeshikwa kwa mkono."
+    },
+    {
+     "number": "7",
+     "caption": "Mwanga unavyosafiri",
+     "page": "93",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-07.jpg",
+     "bytes": 41224,
+     "sha256": "4b7dbe0d2d406ee98ce80e4c8a2029c15c6bcc3e559ccdabf0abb6786b2f1935",
+     "width": 848,
+     "height": 397,
+     "printed_words": [],
+     "description": "Mkono umeshika tochi. Mwanga unapita kwenye tobo la karatasi, kisha kwenye glasi ya maji, na kufika kwenye karatasi ya pili nyuma ya glasi kwa mstari mnyoofu."
+    },
+    {
+     "number": "8",
+     "caption": "Mwanga unatusaidia kuona vitu mbalimbali",
+     "page": "94",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-08.jpg",
+     "bytes": 25798,
+     "sha256": "c17ee1127b36cf8cb43812e5c05da2fb8ea0d39c74f2d8190897bbc582162a47",
+     "width": 848,
+     "height": 499,
+     "printed_words": [],
+     "description": "Mwanga unasafiri kutoka kwenye jua hadi kwenye keki, kisha unaakisiwa kutoka kwenye keki hadi kwenye macho ya mvulana. Mishale miwili ya bluu inaonesha njia iliyonyooka ya mwanga."
+    },
+    {
+     "number": "9",
+     "caption": "Tochi iliyowaka kuelekea kwenye mpira na kivuli kutokea ukutani",
+     "page": "95",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-09.jpg",
+     "bytes": 24027,
+     "sha256": "7565f2e651b47e1e3045d441dde030681b21293ec0792189fd7023ac04a8a73e",
+     "width": 848,
+     "height": 375,
+     "printed_words": [],
+     "description": "Mkono umeshika tochi inayomulika mpira ulio juu ya egemeo. Kivuli cha duara cha mpira kinaonekana ukutani nyuma ya mpira."
+    },
+    {
+     "number": "10",
+     "caption": "Kutokea kwa vivuli",
+     "page": "96",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-10.jpg",
+     "bytes": 48538,
+     "sha256": "25f4eba8bddbfc79046d24d28d4df3cd9253d0834258efe21f964cebe33297c1",
+     "width": 790,
+     "height": 412,
+     "printed_words": [],
+     "description": "Picha mbili chini ya jua kali. Wanafunzi wawili wamesimama kwenye nyasi, na msichana ameshika mpira kwenye ardhi ya mchanga. Kila mtu ana kivuli ardhini upande usio na jua."
+    },
+    {
+     "number": "11",
+     "caption": "Kutokea kwa taswira katika kioo bapa",
+     "page": "97",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-11.jpg",
+     "bytes": 21211,
+     "sha256": "e4a6ec7a190f9d78b224fae34e27b24f483c2fb2229d67ac8c48c88601a95716",
+     "width": 330,
+     "height": 285,
+     "printed_words": [],
+     "description": "Mvulana anachana nywele mbele ya kioo. Taswira yake inaonekana kwenye kioo."
+    },
+    {
+     "number": "12",
+     "caption": "Matokeo ya kupinda kwa miale ya mwanga",
+     "page": "98",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-12.jpg",
+     "bytes": 57711,
+     "sha256": "c8e142477dee7c7ac3d984af4456be60ea58d7742c82826c6681d1c4176e8e46",
+     "width": 799,
+     "height": 571,
+     "printed_words": [],
+     "description": "Mkono umeshika penseli ndani ya bakuli la kioo lenye maji. Sehemu ya penseli iliyo ndani ya maji inaonekana imepinda kwenye uso wa maji."
+    },
+    {
+     "number": "13",
+     "caption": "Vitendo vya kutoa sauti",
+     "page": "101",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-13.jpg",
+     "bytes": 83407,
+     "sha256": "e9524366a596d8a620792c883614b45a19bd920d289c7affb62ef53cccb038ad",
+     "width": 825,
+     "height": 621,
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)"
+     ],
+     "description": "(a) Wanafunzi wanacheza ngoma huku mmoja akipiga ngoma. (b) Mvulana aliyeketi kwenye kigoda anapiga filimbi huku watu watatu wakisikiliza. (c) Mtu ameketi kwenye nyasi na anapiga gitaa."
+    },
+    {
+     "number": "14",
+     "caption": "Kuonyesha mwangwi unavyotokea",
+     "page": "103",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-14.jpg",
+     "bytes": 22044,
+     "sha256": "04569e7bdf98c728b77532ef81dab2b31413a7402296579a8976231eaf042b0d",
+     "width": 834,
+     "height": 474,
+     "printed_words": [],
+     "description": "Msichana amesimama mbele ya ukuta wa matofali. Mistari iliyopinda inaonesha mawimbi ya sauti yakitoka kinywani mwake hadi ukutani na kurudi."
+    },
+    {
+     "number": "15",
+     "caption": "Kusafiri kwa sauti katika maji",
+     "page": "104",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-15.jpg",
+     "bytes": 34218,
+     "sha256": "0c8f0c4fb8e261784d84bb1184695620a65c4b3fefbe1f299197512ef927cfbf",
+     "width": 836,
+     "height": 334,
+     "printed_words": [],
+     "description": "Mvulana amepiga magoti kando ya chombo chenye maji, ameshika kengele chini ya maji kwa mkono mmoja na ameweka sikio lake karibu na uso wa maji."
+    },
+    {
+     "number": "16",
+     "caption": "Kusafiri kwa sauti kwenye chuma",
+     "page": "105",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-16.jpg",
+     "bytes": 43976,
+     "sha256": "1b14b846c4b89133e18287fb4f12c8be8fdadaf666b7ef49257d83525f4c9ce8",
+     "width": 848,
+     "height": 419,
+     "printed_words": [],
+     "description": "Kipande kirefu cha chuma kipo juu ya meza. Msichana anagonga upande mmoja kwa rula, na mvulana anasikiliza kwa kuweka sikio lake upande wa pili."
+    },
+    {
+     "number": "17",
+     "caption": "Baadhi ya vifaa vinavyotumia nishati ya sauti",
+     "page": "106",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-17.jpg",
+     "bytes": 59885,
+     "sha256": "df9389af410f133cde94c556fa31bc453b8e9f42e8bf1fcfb490644000be75b1",
+     "width": 835,
+     "height": 402,
+     "printed_words": [
+      "(a) Nishati ya sauti kwenye kifaatiba",
+      "(b) Nishati ya sauti kwenye ambulensi",
+      "AMBULANCE"
+     ],
+     "description": "(a) Mhudumu wa afya anampima mgonjwa kwa kifaa kinachoonesha picha kwenye skrini. (b) Gari la wagonjwa likiwa na king’ora na taa zilizowashwa."
+    },
+    {
+     "number": "18",
+     "caption": "Matumizi ya nishati ya mwanga, sauti na joto",
+     "page": "107",
+     "file": "science-std-04-km-pb-2024-ch-05-fig-18.jpg",
+     "bytes": 48523,
+     "sha256": "6cf15368bdee98f7fdeb8da66c6898affcfcc27821a69c6a703507ffb47f8b92",
+     "width": 832,
+     "height": 346,
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)"
+     ],
+     "description": "(a) Mwanafunzi anatumia tochi sehemu yenye giza. (b) Watu wameketi sebuleni na wanaangalia televisheni. (c) Msichana amesimama kwenye jiko la umeme lenye sufuria."
+    }
+   ],
+   "notes": [
+    {
+     "page": "80",
+     "note": "“ili huzuia”: Maneno yameachwa kama yalivyochapishwa."
+    },
+    {
+     "page": "82",
+     "note": "“Subiria”: Neno limeachwa kama lilivyochapishwa."
+    },
+    {
+     "page": "85",
+     "note": "Vipengele vinavyoanzia ukurasa huu vimepewa herufi (a), (b) na (e) katika kitabu; hakuna (c) wala (d)."
+    },
+    {
+     "page": "86",
+     "note": "“Jaribio namba 3”: Kitabu kinarejelea Jaribio namba 3, lakini jaribio la kusafiri kwa joto katika ombwe ni Jaribio namba 4."
+    },
+    {
+     "page": "88",
+     "note": "Kielelezo namba 6: Katika kielelezo hiki herufi (c) imechapishwa mara mbili."
+    },
+    {
+     "page": "105",
+     "note": "“kinavoonesha”: Tahajia ya kitabu; “kinavyoonesha” ndiyo tahajia ya kawaida."
+    },
+    {
+     "page": "108",
+     "note": "“msitari”: Tahajia ya kitabu; “mstari” ndiyo tahajia ya kawaida."
+    },
+    {
+     "page": "111",
+     "note": "“nafsi tupu”: Maneno yameachwa kama yalivyochapishwa; “nafasi tupu” huenda ndiyo yaliyokusudiwa."
+    }
+   ]
+  },
+  {
+   "id": "science-std-04-km-pb-2024-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Sura ya Sita",
+   "title": "Usimbaji katika kompyuta",
+   "status": "verified",
+   "printed_pages": [
+    "112",
+    "162"
+   ],
+   "pages": [
+    {
+     "printed": "112",
+     "pdf": 1,
+     "source": 119
+    },
+    {
+     "printed": "113",
+     "pdf": 2,
+     "source": 120
+    },
+    {
+     "printed": "114",
+     "pdf": 3,
+     "source": 121
+    },
+    {
+     "printed": "115",
+     "pdf": 4,
+     "source": 122
+    },
+    {
+     "printed": "116",
+     "pdf": 5,
+     "source": 123
+    },
+    {
+     "printed": "117",
+     "pdf": 6,
+     "source": 124
+    },
+    {
+     "printed": "118",
+     "pdf": 7,
+     "source": 125
+    },
+    {
+     "printed": "119",
+     "pdf": 8,
+     "source": 126
+    },
+    {
+     "printed": "120",
+     "pdf": 9,
+     "source": 127
+    },
+    {
+     "printed": "121",
+     "pdf": 10,
+     "source": 128
+    },
+    {
+     "printed": "122",
+     "pdf": 11,
+     "source": 129
+    },
+    {
+     "printed": "123",
+     "pdf": 12,
+     "source": 130
+    },
+    {
+     "printed": "124",
+     "pdf": 13,
+     "source": 131
+    },
+    {
+     "printed": "125",
+     "pdf": 14,
+     "source": 132
+    },
+    {
+     "printed": "126",
+     "pdf": 15,
+     "source": 133
+    },
+    {
+     "printed": "127",
+     "pdf": 16,
+     "source": 134
+    },
+    {
+     "printed": "128",
+     "pdf": 17,
+     "source": 135
+    },
+    {
+     "printed": "129",
+     "pdf": 18,
+     "source": 136
+    },
+    {
+     "printed": "130",
+     "pdf": 19,
+     "source": 137
+    },
+    {
+     "printed": "131",
+     "pdf": 20,
+     "source": 138
+    },
+    {
+     "printed": "132",
+     "pdf": 21,
+     "source": 139
+    },
+    {
+     "printed": "133",
+     "pdf": 22,
+     "source": 140
+    },
+    {
+     "printed": "134",
+     "pdf": 23,
+     "source": 141
+    },
+    {
+     "printed": "135",
+     "pdf": 24,
+     "source": 142
+    },
+    {
+     "printed": "136",
+     "pdf": 25,
+     "source": 143
+    },
+    {
+     "printed": "137",
+     "pdf": 26,
+     "source": 144
+    },
+    {
+     "printed": "138",
+     "pdf": 27,
+     "source": 145
+    },
+    {
+     "printed": "139",
+     "pdf": 28,
+     "source": 146
+    },
+    {
+     "printed": "140",
+     "pdf": 29,
+     "source": 147
+    },
+    {
+     "printed": "141",
+     "pdf": 30,
+     "source": 148
+    },
+    {
+     "printed": "142",
+     "pdf": 31,
+     "source": 149
+    },
+    {
+     "printed": "143",
+     "pdf": 32,
+     "source": 150
+    },
+    {
+     "printed": "144",
+     "pdf": 33,
+     "source": 151
+    },
+    {
+     "printed": "145",
+     "pdf": 34,
+     "source": 152
+    },
+    {
+     "printed": "146",
+     "pdf": 35,
+     "source": 153
+    },
+    {
+     "printed": "147",
+     "pdf": 36,
+     "source": 154
+    },
+    {
+     "printed": "148",
+     "pdf": 37,
+     "source": 155
+    },
+    {
+     "printed": "149",
+     "pdf": 38,
+     "source": 156
+    },
+    {
+     "printed": "150",
+     "pdf": 39,
+     "source": 157
+    },
+    {
+     "printed": "151",
+     "pdf": 40,
+     "source": 158
+    },
+    {
+     "printed": "152",
+     "pdf": 41,
+     "source": 159
+    },
+    {
+     "printed": "153",
+     "pdf": 42,
+     "source": 160
+    },
+    {
+     "printed": "154",
+     "pdf": 43,
+     "source": 161
+    },
+    {
+     "printed": "155",
+     "pdf": 44,
+     "source": 162
+    },
+    {
+     "printed": "156",
+     "pdf": 45,
+     "source": 163
+    },
+    {
+     "printed": "157",
+     "pdf": 46,
+     "source": 164
+    },
+    {
+     "printed": "158",
+     "pdf": 47,
+     "source": 165
+    },
+    {
+     "printed": "159",
+     "pdf": 48,
+     "source": 166
+    },
+    {
+     "printed": "160",
+     "pdf": 49,
+     "source": 167
+    },
+    {
+     "printed": "161",
+     "pdf": 50,
+     "source": 168
+    },
+    {
+     "printed": "162",
+     "pdf": 51,
+     "source": 169
+    }
+   ],
+   "words": 5163,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Sayansi Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Kwanza 2024. ISBN 978-9912-753-79-2. Sura ya Sita: Usimbaji katika kompyuta, uk. 112–162. Athanas Inspires AI Textbook Library, science-std-04-km-pb-2024, toleo 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-04-km-pb-2024-ch-06.md",
+     "bytes": 66908,
+     "sha256": "eebeddd5b2e99dd6806b239d83c35e2856ad95fc32566665adf36935410f077e"
+    },
+    "pdf": {
+     "name": "science-std-04-km-pb-2024-ch-06.pdf",
+     "bytes": 4287799,
+     "sha256": "5ea1eff1a739010e0dbeb8badcdf13e6aea9877a114542361a466c8e21e5bfa8"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "112"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "112"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya Miundo",
+     "page": "112"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "113"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "114"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuunda na kupanga maumbo kimantiki",
+     "page": "114"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kufungua program ya paint",
+     "page": "114"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uchoraji wa maumbo",
+     "page": "115"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3: Kuchora maduara yakiwa kwenye mteremko",
+     "page": "115"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuhifadhi kazi yako",
+     "page": "117"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuchora na kuunganisha maumbo",
+     "page": "121"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4: Kuchora ukuta wa matofali wenye rangi tofauti tofauti",
+     "page": "121"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi",
+     "page": "122"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuunda michezo sahili ya kompyuta",
+     "page": "123"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Usimbaji",
+     "page": "124"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kufungua programu ya Scratch",
+     "page": "124"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5: Kufungua programu ya ‘Scratch",
+     "page": "124"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kubadilisha lugha",
+     "page": "125"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sehemu za ‘Scratch window’",
+     "page": "126"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuunda michezo sahili ya kujongea",
+     "page": "126"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6: Kuunda mchezo unaomfanya ‘Sprite’ (Cat) ajongee kwenda mbele",
+     "page": "127"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuhifadhi kazi",
+     "page": "128"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7: Kuandaa programu itakayomzungusha Sprite.",
+     "page": "130"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8: Kuunda mchezo wa nenda mahali popote",
+     "page": "131"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuunganisha mwendo zaidi ya mmoja",
+     "page": "132"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9: Tumia programu ya Scratch kuunganisha mwendo zaidi ya mmoja.",
+     "page": "132"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Michezo yenye sauti",
+     "page": "134"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 10: Mchezo wenye kutoa sauti",
+     "page": "134"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Miundo ya kudhibiti programu",
+     "page": "135"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Muundo wa mlolongo katika usimbaji",
+     "page": "135"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Muundo wa marudio katika usimbaji",
+     "page": "136"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11: Mchezo wa sauti unaojirudia",
+     "page": "136"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 12: Kucheza sauti bila mwisho",
+     "page": "139"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Muundo wa maamuzi katika usimbaji",
+     "page": "140"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 13: Kutumia maamuzi katika mchezo wa sauti",
+     "page": "140"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 14: Kuunda mchezo wa kumfanya aende juu na chini ‘Sprite’ (Cat) huku akitoa sauti",
+     "page": "143"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 15: Kuunda mchezo wa kumfanya ‘Sprite’ (Cat) aende pande nne",
+     "page": "147"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 16: Kuunda mchezo wa kumfanya ‘Sprite’ (City Bus) iende uelekeo tofauti tofauti",
+     "page": "152"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "159"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "162"
+    },
+    {
+     "kind": "term",
+     "title": "Buruta",
+     "page": "162"
+    },
+    {
+     "kind": "term",
+     "title": "Kiolesura",
+     "page": "162"
+    },
+    {
+     "kind": "term",
+     "title": "Mantiki",
+     "page": "162"
+    },
+    {
+     "kind": "term",
+     "title": "Mlolongo",
+     "page": "162"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Mifano ya miundo",
+     "page": "113",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-01.jpg",
+     "bytes": 53548,
+     "sha256": "a9244c9fc1fff332a710c2f30826d417aeb93075cd11a641783e7a53ca974404",
+     "width": 815,
+     "height": 386,
+     "printed_words": [
+      "(a) Muundo wa asili",
+      "(b) Muundo wa kutengeneza"
+     ],
+     "description": "(a) Pundamilia mwenye mistari meusi na meupe. (b) Ubao wa mraba wenye miraba myekundu na ya kijani iliyopangwa kwa kupishana."
+    },
+    {
+     "number": "2",
+     "caption": "Maumbo tofauti yaliyopangiliwa kimantiki kuwa muundo",
+     "page": "113",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-02.jpg",
+     "bytes": 12536,
+     "sha256": "7d7db4b6103877975ba94aac704afbea0ceb4b32c1dc13ff06a1e6736512caab",
+     "width": 848,
+     "height": 197,
+     "printed_words": [],
+     "description": "Safu ya maumbo ya bluu kwa mpangilio huu: mstatili, mraba, pembetatu, mstatili, mraba, pembetatu."
+    },
+    {
+     "number": "3",
+     "caption": "Kufungua programu ya Paint",
+     "page": "114",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-03.jpg",
+     "bytes": 30009,
+     "sha256": "2b3aff7e2a2ad7cf190241ff041dbd3dc15059a41efb4a7e5ae0ba00f13f264f",
+     "width": 509,
+     "height": 510,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "paint",
+      "Paint"
+     ],
+     "description": "Skrini ya kuanzia ya Windows 11. Namba 1 nyekundu inaonesha kitufe cha Windows Start, namba 2 inaonesha neno paint lililoandikwa kwenye upau wa utafutaji, na namba 3 inaonesha aikoni ya Paint ya kubofya."
+    },
+    {
+     "number": "4",
+     "caption": "Vipengele vya programu ya paint",
+     "page": "115",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-04.jpg",
+     "bytes": 51225,
+     "sha256": "d52f4ee75dcd42b44ed86c745969886e722c7c3e1eb1e9e5b633dc94591ee1c2",
+     "width": 796,
+     "height": 431,
+     "printed_words": [
+      "Jaza",
+      "Maandishi",
+      "Ukubwa",
+      "Rangi",
+      "Matabaka",
+      "Penseli",
+      "Maumbo",
+      "Kifutio",
+      "Brashi",
+      "Kichagua rangi",
+      "Kuza picha",
+      "Mahali unapochora umbo"
+     ],
+     "description": "Dirisha la programu ya Paint lenye mistari myekundu ya lebo inayoonesha zana zilizo juu na eneo kubwa jeupe la kuchorea chini yake."
+    },
+    {
+     "number": "5",
+     "caption": "Kuchagua zana ya pembetatu mraba",
+     "page": "115",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-05.jpg",
+     "bytes": 36795,
+     "sha256": "ee23ecc7cfbe0d0a82e3fd16d444c55eb995bdcbdb42265972310097ca7d00b0",
+     "width": 848,
+     "height": 400,
+     "printed_words": [
+      "Right triangle",
+      "Bofya hapa",
+      "1"
+     ],
+     "description": "Sehemu ya juu ya dirisha la Paint. Namba 1 nyekundu na maneno Bofya hapa vinaonesha pembetatu mraba katika kundi la maumbo."
+    },
+    {
+     "number": "6",
+     "caption": "Kuchora umbo la pembetatu mraba",
+     "page": "116",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-06.jpg",
+     "bytes": 33352,
+     "sha256": "16bcccc0ec59f68199e455ed6acd26bf950e5cf155ff86d8a26f6ea19952e369",
+     "width": 848,
+     "height": 427,
+     "printed_words": [
+      "2",
+      "3"
+     ],
+     "description": "Eneo la kuchorea la Paint. Mshale mwekundu unatoka namba 2 juu kushoto kwenda namba 3 chini kulia, ukionesha uelekeo wa kuburuta kipanya."
+    },
+    {
+     "number": "7",
+     "caption": "Pembetatu mraba inayounda mteremko",
+     "page": "116",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-07.jpg",
+     "bytes": 31548,
+     "sha256": "4cf84997f9d5638094b5243468900da4a15c30f730d9367f2ed6a11560306144",
+     "width": 848,
+     "height": 467,
+     "printed_words": [
+      "Mteremko"
+     ],
+     "description": "Pembetatu mraba nyeusi kwenye eneo la kuchorea. Mshale mwekundu ulioandikwa Mteremko unashuka kando ya upande wake mrefu."
+    },
+    {
+     "number": "8",
+     "caption": "Pembetatu mraba na maduara",
+     "page": "117",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-08.jpg",
+     "bytes": 30227,
+     "sha256": "8f4c70929a127acbbbdb318e563f1d3bc16747ee5eda239070855b07139a6221",
+     "width": 848,
+     "height": 417,
+     "printed_words": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "description": "Pembetatu mraba yenye maduara matatu kwenye mteremko. Duara dogo lipo juu, la kati ni kubwa kiasi, na kubwa zaidi lipo chini. Zana ya mduara katika kundi la maumbo imewekewa alama."
+    },
+    {
+     "number": "9(a)",
+     "caption": "Hatua za awali za kuhifadhi kazi yako",
+     "page": "118",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-09a.jpg",
+     "bytes": 25287,
+     "sha256": "b7b6ca528ade904408f620812a011e08bd4c3789a46f24eb84f705e4741fc04b",
+     "width": 624,
+     "height": 436,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "PNG picture",
+      "JPEG picture",
+      "BMP picture"
+     ],
+     "description": "Menyu ya File katika Paint. Namba 1 inaonesha File, namba 2 inaonesha Save as na namba 3 inaonesha PNG picture."
+    },
+    {
+     "number": "9(b)",
+     "caption": "Hatua za mwisho za kuhifadhi kazi yako",
+     "page": "118",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-09b.jpg",
+     "bytes": 24701,
+     "sha256": "4e67924d34b1ea603d74d07666e4fdbe90874da8b0dac7d83a2902bf61a43eda",
+     "width": 670,
+     "height": 372,
+     "printed_words": [
+      "4",
+      "5",
+      "6",
+      "Documents",
+      "Shape 1",
+      "Save"
+     ],
+     "description": "Dirisha la Save As. Namba 4 inaonesha folda ya Documents, namba 5 inaonesha jina la faili Shape 1 na namba 6 inaonesha kitufe cha Save."
+    },
+    {
+     "number": "10",
+     "caption": "Hatua za kupaka rangi maumbo",
+     "page": "119",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-10.jpg",
+     "bytes": 39353,
+     "sha256": "928df179f3747254e910b62fe6a4849d646b00e69ecd1e2a0e2e8913d867fdb7",
+     "width": 690,
+     "height": 492,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "description": "Pembetatu na maduara kabla ya kupakwa rangi. Namba nyekundu zinaonesha rangi za kubofya, zana ya Fill, na ndani ya pembetatu ambako rangi inapakwa."
+    },
+    {
+     "number": "11",
+     "caption": "Pembetatu mraba iliyopakwa rangi nyekundu",
+     "page": "120",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-11.jpg",
+     "bytes": 25633,
+     "sha256": "793314a7c22f10e73b9adafe24254f64975950d3e190b97dfcff4002052ef3f2",
+     "width": 743,
+     "height": 419,
+     "printed_words": [],
+     "description": "Pembetatu mraba imepakwa rangi nyekundu. Maduara matatu bado ni meupe."
+    },
+    {
+     "number": "12",
+     "caption": "Pembetatu mraba na maduara yaliyopakwa rangi",
+     "page": "120",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-12.jpg",
+     "bytes": 24405,
+     "sha256": "c7564e95c76f1344e3636ac3e812bd25a0a4b2f1ed5ff56f7ff6e6091586eb15",
+     "width": 728,
+     "height": 364,
+     "printed_words": [],
+     "description": "Pembetatu ni nyekundu, duara dogo ni la njano, duara la pili ni la zambarau na duara kubwa ni la pinki."
+    },
+    {
+     "number": "13",
+     "caption": "Kuchagua umbo la mstatili",
+     "page": "121",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-13.jpg",
+     "bytes": 30981,
+     "sha256": "6a4a5b2b1f7d21483f760abc722ac4816797e32977fdd3a8327306a66a881928",
+     "width": 796,
+     "height": 257,
+     "printed_words": [
+      "Rectangle",
+      "Kuchagua umbo la pembenne"
+     ],
+     "description": "Sehemu ya juu ya dirisha la Paint. Mstari mwekundu unaonesha mstatili katika kundi la maumbo."
+    },
+    {
+     "number": "14",
+     "caption": "Tabaka la kwanza la ukuta",
+     "page": "121",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-14.jpg",
+     "bytes": 5957,
+     "sha256": "d66f2c79919b0be67b79d17a0020da762a039e656e92009a5587ebcb3c538acc",
+     "width": 848,
+     "height": 86,
+     "printed_words": [],
+     "description": "Matofali sita meupe yaliyochorwa kwa kupangwa kwenye mstari mmoja."
+    },
+    {
+     "number": "15",
+     "caption": "Tabaka la kwanza la ukuta lililopakwa rangi",
+     "page": "122",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-15.jpg",
+     "bytes": 8538,
+     "sha256": "155805161ef5f9e1bd2a29e46a7cd4ab3414d5d2a4b925d6886d7d8f29d89486",
+     "width": 830,
+     "height": 78,
+     "printed_words": [],
+     "description": "Mstari mmoja wa matofali sita kwa mpangilio huu: kijivu, kijivu, njano, kijivu, kijivu, njano."
+    },
+    {
+     "number": "16",
+     "caption": "Tabaka la kwanza na la pili la ukuta",
+     "page": "122",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-16.jpg",
+     "bytes": 10212,
+     "sha256": "0f8b3f4ad2306dbf4393195c8ea79e67ff0ff3f38da6bce68497b464355addfb",
+     "width": 848,
+     "height": 118,
+     "printed_words": [],
+     "description": "Mistari miwili ya matofali. Mstari wa juu una matofali ya rangi ya machungwa na bluu kwa kupishana. Mstari wa chini una matofali ya kijivu na njano."
+    },
+    {
+     "number": "17",
+     "caption": "Ukuta uliokamilika wenye matabaka sita",
+     "page": "122",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-17.jpg",
+     "bytes": 28342,
+     "sha256": "ccd09318176c08493de84ca9e98e351f9113cf05cbf48054bce07c4fc03a648f",
+     "width": 848,
+     "height": 275,
+     "printed_words": [],
+     "description": "Ukuta wenye mistari sita ya matofali. Mistari ya machungwa na bluu inapishana na mistari ya kijivu na njano."
+    },
+    {
+     "number": "18",
+     "caption": "Hatua za kufungua programu ya Scratch",
+     "page": "124",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-18.jpg",
+     "bytes": 51494,
+     "sha256": "74b1f64517825200754bae8f7be39b50f85a620bc1df86ee89c8f909a773d5e3",
+     "width": 848,
+     "height": 461,
+     "printed_words": [
+      "(a) Kutafuta Scratch kwenye orodha",
+      "(b) Kama Scratch haipo kwenye orodha",
+      "1",
+      "2"
+     ],
+     "description": "(a) Menyu ya kuanzia ya Windows. Namba 1 inaonesha kitufe cha Windows na namba 2 inaonesha Scratch 3 kwenye orodha ya programu. (b) Neno scratch limeandikwa kwenye upau wa kutafuta na aikoni ya Scratch 3 inaonekana kwenye matokeo."
+    },
+    {
+     "number": "19",
+     "caption": "Programu ya Scratch",
+     "page": "125",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-19.jpg",
+     "bytes": 39941,
+     "sha256": "5658d20ebacce995cb6041e25b2610a0430cfc20ca67d46120281fa755e16cc8",
+     "width": 848,
+     "height": 411,
+     "printed_words": [],
+     "description": "Programu ya Scratch 3 baada ya kufunguka: bloku upande wa kushoto, eneo tupu la kuandikia katikati, na jukwaa lenye Sprite wa paka upande wa kulia."
+    },
+    {
+     "number": "20",
+     "caption": "Kuchagua lugha ya Kiswahili katika Scratch",
+     "page": "125",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-20.jpg",
+     "bytes": 24949,
+     "sha256": "52a719e1e7fa82ce5111e1bbfd4d2ecc251194be3da00fcd44d3afcd4a5c3f41",
+     "width": 229,
+     "height": 415,
+     "printed_words": [
+      "1",
+      "2"
+     ],
+     "description": "Dirisha la Scratch likiwa na orodha ya lugha iliyofunguliwa. Namba 1 inaonesha aikoni ya dunia ya kubadilisha lugha na namba 2 inaonesha Kiswahili kwenye orodha."
+    },
+    {
+     "number": "21",
+     "caption": "Sehemu za programu ya Scratch",
+     "page": "126",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-21.jpg",
+     "bytes": 45695,
+     "sha256": "76be9127f3b7c93f753f81e96513e83245bfe586783c1f086092fe206cd4e01a",
+     "width": 811,
+     "height": 447,
+     "printed_words": [
+      "Anza mchezo",
+      "Simamisha mchezo",
+      "Bloku",
+      "Eneo la kuandikia",
+      "Jukwaa",
+      "Orodha ya Sprite",
+      "Aikoni ya Sprite"
+     ],
+     "description": "Dirisha la Scratch lenye mistari myekundu kuzunguka sehemu zake: bloku kushoto, eneo la kuandikia katikati, jukwaa juu kulia, na orodha ya Sprite pamoja na aikoni ya Sprite chini kulia. Bendera ya kijani inaanza mchezo na kitufe chekundu kinausimamisha."
+    },
+    {
+     "number": "22",
+     "caption": "Kuburuta na kudondosha bloku ya ‘wakati inapobonyezwa’ kwenye eneo la kuandikia",
+     "page": "127",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-22.jpg",
+     "bytes": 45101,
+     "sha256": "5f9b341e2f54e40882bfe5a61945e26e6ba3574fb5763b3832690683de668435",
+     "width": 848,
+     "height": 447,
+     "printed_words": [
+      "1",
+      "2",
+      "Matukio"
+     ],
+     "description": "Menyu ya Matukio katika Scratch. Namba 1 inaonesha menyu ya Matukio na namba 2 inaonesha bloku ya “wakati bendera ya kijani inapobonyezwa” ikiburutwa kwenye eneo la kuandikia."
+    },
+    {
+     "number": "23",
+     "caption": "Kuburuta na kuunganisha bloku",
+     "page": "128",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-23.jpg",
+     "bytes": 48427,
+     "sha256": "c7f1b3e5ffaedf8e33b85f23780f60f3fad14b69c66a5d1debdac8f4caf6ab24",
+     "width": 830,
+     "height": 418,
+     "printed_words": [
+      "3",
+      "4",
+      "5",
+      "Unaweza kubadilisha namba hii"
+     ],
+     "description": "Menyu ya Mwendo katika Scratch. Namba 3 inaonesha menyu ya Mwendo, namba 4 inaonesha bloku ya “songa hatua 10” ikiburutwa, na namba 5 inaonesha ikiunganishwa chini ya bloku ya “wakati inapobonyezwa”."
+    },
+    {
+     "number": "24",
+     "caption": "Kucheza mchezo wa kujongea",
+     "page": "128",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-24.jpg",
+     "bytes": 31855,
+     "sha256": "f6381354b909f9e2b7bca57fba652397fe2a4337872ab3462212cfbb496982b8",
+     "width": 848,
+     "height": 387,
+     "printed_words": [
+      "6",
+      "Bofya hapa kucheza mchezo"
+     ],
+     "description": "Dirisha la Scratch. Namba 6 na mstari mwekundu vinaonesha bendera ya kijani juu ya jukwaa."
+    },
+    {
+     "number": "25",
+     "caption": "Hatua za awali za kuhifadhi kazi yako kwenye kompyuta",
+     "page": "129",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-25.jpg",
+     "bytes": 44300,
+     "sha256": "f0417cd90ddb0269988721f71e0314b961f2bf0374c543e25d047945b489e0e3",
+     "width": 797,
+     "height": 386,
+     "printed_words": [
+      "1",
+      "2",
+      "Faili",
+      "Hariri",
+      "Mafunzo",
+      "Mpya",
+      "Pakisha kutoka kwa kompyuta yako",
+      "Hifadhi kwa kompyuta yako"
+     ],
+     "description": "Menyu ya Faili katika Scratch. Namba 1 inaonesha Faili na namba 2 inaonesha Hifadhi kwa kompyuta yako."
+    },
+    {
+     "number": "26",
+     "caption": "Hatua za mwisho za kuhifadhi kazi kwenye kompyuta",
+     "page": "129",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-26.jpg",
+     "bytes": 49414,
+     "sha256": "819cafc962dcd95940efa8073967e038d84ddf643789bddf3c0b930fd3a4d4a3",
+     "width": 791,
+     "height": 463,
+     "printed_words": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "Chagua sehemu ya kutunza mchezo wako",
+      "Andika jina la mchezo wako",
+      "Bofya ‘Save’"
+     ],
+     "description": "Dirisha la Save As. Namba 3 inaonesha kichwa cha dirisha, namba 4 jina la faili, namba 5 sehemu ya kuhifadhi (Desktop) na namba 6 kitufe cha Save."
+    },
+    {
+     "number": "27",
+     "caption": "Bloku ya zunguka digrii imeunganishwa na bloku ya wakati inapobonyezwa",
+     "page": "130",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-27.jpg",
+     "bytes": 17076,
+     "sha256": "09e003c5fe60c42dc033db041837930d1766730485072ba56235df221e90e9fe",
+     "width": 848,
+     "height": 266,
+     "printed_words": [
+      "Unaweza kubadilisha digrii"
+     ],
+     "description": "Programu ya Scratch: “wakati bendera ya kijani inapobonyezwa”, kisha “zunguka digrii ↻ 15”. Mstari mwekundu unaonesha namba 15."
+    },
+    {
+     "number": "28",
+     "caption": "Kuunganisha bloku ya enda kwa (mahali popote) na wakati inapobonyezwa",
+     "page": "131",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-28.jpg",
+     "bytes": 23410,
+     "sha256": "1e1809d0c86aaf80c111d246f7d46753ffb519d9a9eeda6c0d3c83c3cda9d0d1",
+     "width": 848,
+     "height": 262,
+     "printed_words": [],
+     "description": "Programu ya Scratch: “wakati bendera ya kijani inapobonyezwa”, kisha “enda kwa mahali popote”. Sprite wa paka yupo pembeni mwa jukwaa."
+    },
+    {
+     "number": "29",
+     "caption": "Kuunganisha bloku mbalimbali za mwendo",
+     "page": "133",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-29.jpg",
+     "bytes": 57077,
+     "sha256": "2531c905bfa2541a2ccf423e64404be191be30a53b820ad900a866fe72b04671",
+     "width": 848,
+     "height": 552,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "description": "Bloku za Mwendo zinaburutwa kwenye eneo la kuandikia na kuunganishwa. Namba nyekundu zinafuata hatua za maandishi: “wakati inapobonyezwa”, “enda kwa mahali popote”, “zunguka digrii ↺ 15” na “ikiwa kwenye ukingo wa jukwaa, rejesha”."
+    },
+    {
+     "number": "30",
+     "caption": "Programu iliyokamilika",
+     "page": "133",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-30.jpg",
+     "bytes": 21073,
+     "sha256": "60d34d7ce2e8fd50a0e9fdc1e1db8b7e70eaed403f5eb9020c0ae7cbf7d26e0b",
+     "width": 463,
+     "height": 296,
+     "printed_words": [],
+     "description": "Programu iliyokamilika: “wakati bendera ya kijani inapobonyezwa”, “enda kwa mahali popote”, “zunguka digrii ↺ 15”, “ikiwa kwenye ukingo wa jukwaa, rejesha”."
+    },
+    {
+     "number": "31",
+     "caption": "Kuunda programu ya sauti",
+     "page": "134",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-31.jpg",
+     "bytes": 34937,
+     "sha256": "97c9b4cb088a4d901a8195006ea1eddae0acc2e6fe53d52c4420f4320e712433",
+     "width": 848,
+     "height": 363,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "Menyu ya bloku za Sauti"
+     ],
+     "description": "Menyu ya Sauti katika Scratch. Bloku ya “cheza sauti Meow hadi ikamilike” inaburutwa na kuunganishwa chini ya bloku ya “wakati inapobonyezwa”."
+    },
+    {
+     "number": "32",
+     "caption": "Bloku ya ‘cheza sauti’ imeunganishwa na bloku ya ‘wakati inapobonyezwa’",
+     "page": "135",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-32.jpg",
+     "bytes": 20367,
+     "sha256": "0a65b611674f867a74b4b89ee69031640aba23b07f3adb0ab09f67acb5eb4841",
+     "width": 848,
+     "height": 276,
+     "printed_words": [],
+     "description": "Programu ya Scratch: “wakati bendera ya kijani inapobonyezwa”, kisha “cheza sauti Meow hadi ikamilike”."
+    },
+    {
+     "number": "33",
+     "caption": "Mlolongo katika usimbaji",
+     "page": "136",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-33.jpg",
+     "bytes": 23242,
+     "sha256": "fb95e3c0e25f1adaebe24e78babd889bb378c05af89f2e05eb8b94576bf1aa6d",
+     "width": 615,
+     "height": 286,
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Programu ya Scratch yenye mshale mwekundu unaoelekea chini na namba za mpangilio wa bloku: 1 “wakati inapobonyezwa”, 2 “enda kwa mahali popote”, 3 “zunguka digrii ↺ 15”, 4 “ikiwa kwenye ukingo wa jukwaa, rejesha”."
+    },
+    {
+     "number": "34",
+     "caption": "Kutumia bloku ya rudia katika mchezo",
+     "page": "137",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-34.jpg",
+     "bytes": 49123,
+     "sha256": "ad3d076da58c7e267093e35635ab020a494291bc4619026273daba3547a495de",
+     "width": 848,
+     "height": 409,
+     "printed_words": [
+      "Menyu ya bloku za Kuthibiti",
+      "Bloku ya rudia ikiwa imeungwa kwenye bloku ya wakati inapobonyezwa"
+     ],
+     "description": "Menyu ya Kidhibiti katika Scratch. Bloku ya “rudia 10” inaburutwa na kuunganishwa chini ya bloku ya “wakati inapobonyezwa”."
+    },
+    {
+     "number": "35",
+     "caption": "Kuburuta bloku ya sauti ndani ya bloku ya rudia",
+     "page": "138",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-35.jpg",
+     "bytes": 47534,
+     "sha256": "485dd736cf8610925dfba9e615b212e757e54d6cf5a327a9f91fe80251a43503",
+     "width": 835,
+     "height": 447,
+     "printed_words": [],
+     "description": "Menyu ya Sauti katika Scratch. Bloku ya “cheza sauti Meow hadi ikamilike” inaburutwa na kuingizwa ndani ya bloku ya “rudia 10”."
+    },
+    {
+     "number": "36",
+     "caption": "Programu ya kucheza sauti inayojirudia",
+     "page": "138",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-36.jpg",
+     "bytes": 22712,
+     "sha256": "dd4506cb70cd638c910119ec71b83b8ca16e5c3745fe534ec04b8e93e20dab68",
+     "width": 848,
+     "height": 283,
+     "printed_words": [
+      "Unaweza kubadilisha namba hii"
+     ],
+     "description": "Programu ya Scratch: “wakati bendera ya kijani inapobonyezwa”, kisha “rudia 10” yenye “cheza sauti Meow hadi ikamilike” ndani yake. Mstari mwekundu unaonesha namba 10."
+    },
+    {
+     "number": "37",
+     "caption": "Kutumia bloku ya milele",
+     "page": "139",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-37.jpg",
+     "bytes": 33617,
+     "sha256": "caccabb8d987cee8909d97b5d237c501c05c66544ff6deb038acf8155c8ece20",
+     "width": 848,
+     "height": 372,
+     "printed_words": [
+      "Bofya hapa kusimamisha mchezo"
+     ],
+     "description": "Programu ya Scratch: “wakati bendera ya kijani inapobonyezwa”, kisha “milele” yenye “cheza sauti Meow hadi ikamilike” ndani yake. Mstari mwekundu unaonesha kitufe chekundu cha kusimamisha."
+    },
+    {
+     "number": "38",
+     "caption": "Kutumia bloku ya ikiwa basi",
+     "page": "141",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-38.jpg",
+     "bytes": 36360,
+     "sha256": "de2cb892e6748a395a536dd58494249e1b6cb2cac7fb75995018fb66e62223f7",
+     "width": 823,
+     "height": 447,
+     "printed_words": [],
+     "description": "Menyu ya Kidhibiti katika Scratch. Bloku ya “ikiwa … basi” inaburutwa na kuunganishwa chini ya bloku ya “wakati inapobonyezwa”."
+    },
+    {
+     "number": "39",
+     "caption": "Kutumia bloku ya kubwa kuliko ndani ya bloku ya ikiwa basi",
+     "page": "141",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-39.jpg",
+     "bytes": 37096,
+     "sha256": "514a0bd81e5708747fbc6fd82c8c2ec527d572e7894062fc105be3dea72d5d7f",
+     "width": 848,
+     "height": 436,
+     "printed_words": [
+      "Menyu ya bloku za Opereta"
+     ],
+     "description": "Menyu ya Opereta katika Scratch. Bloku ya kubwa kuliko ( > 50) inaburutwa na kuingizwa kwenye nafasi ya bloku ya “ikiwa … basi”."
+    },
+    {
+     "number": "40",
+     "caption": "Kuingiza bloku ya sauti ndani ya bloku ya ikiwa basi",
+     "page": "142",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-40.jpg",
+     "bytes": 46912,
+     "sha256": "b1bd2497529d69b7563b8693dcacf9ed4d2226b86aedf4d0ec3066802aff4ad3",
+     "width": 848,
+     "height": 403,
+     "printed_words": [
+      "Unaweza kubadilisha namba hizi"
+     ],
+     "description": "Menyu ya Sauti katika Scratch. Bloku ya “cheza sauti Meow hadi ikamilike” inaburutwa na kuingizwa ndani ya bloku ya “ikiwa … basi” yenye alama ya kubwa kuliko."
+    },
+    {
+     "number": "41",
+     "caption": "Programu ya kompyuta inayocheza sauti ikiwa hali ni ya kweli",
+     "page": "142",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-41.jpg",
+     "bytes": 18446,
+     "sha256": "5dfc1fee5be52814790c11e973c0a374c57054074dfb19f1a35e9a102d7c2efe",
+     "width": 848,
+     "height": 272,
+     "printed_words": [],
+     "description": "Programu ya Scratch: “wakati bendera ya kijani inapobonyezwa”, kisha “ikiwa 10 > 6 basi” yenye “cheza sauti Meow hadi ikamilike” ndani yake."
+    },
+    {
+     "number": "42",
+     "caption": "Kuchagua ‘kishale juu’",
+     "page": "143",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-42.jpg",
+     "bytes": 20424,
+     "sha256": "01b5a2c3210786b3ae9a66e8cfd3ccbc69f9399a60e0fb96c83fb961e669ed10",
+     "width": 848,
+     "height": 366,
+     "printed_words": [
+      "nafasi",
+      "kishale juu",
+      "kishale chini",
+      "kishale kulia",
+      "kishale kushoto",
+      "kitufe chochote"
+     ],
+     "description": "Bloku ya “wakati kitufe cha kishale juu kinapobonyezwa” ikiwa na orodha yake iliyofunguliwa. Alama ya vema ipo kwenye kishale juu."
+    },
+    {
+     "number": "43",
+     "caption": "Kuweka bloku ya ‘cheza sauti hadi ikamilike’",
+     "page": "144",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-43.jpg",
+     "bytes": 25981,
+     "sha256": "964bc69ef38493b3550563ad6a3ca9ea24cc9b0ca741db9e1ae4b12e35b13ba5",
+     "width": 848,
+     "height": 286,
+     "printed_words": [],
+     "description": "Programu ya Scratch: “wakati kitufe cha kishale juu kinapobonyezwa”, “songa hatua 10”, “cheza sauti Meow hadi ikamilike”."
+    },
+    {
+     "number": "44",
+     "caption": "Kuchagua ‘kishale chini’",
+     "page": "145",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-44.jpg",
+     "bytes": 34439,
+     "sha256": "f74c69bbf79f899201d82c64e1a1570534956615eb7d991b0b6b1564820d605b",
+     "width": 823,
+     "height": 496,
+     "printed_words": [
+      "Programu kwa ajili ya kishale chini",
+      "nafasi",
+      "kishale juu",
+      "kishale chini",
+      "kishale kulia",
+      "kishale kushoto",
+      "kitufe chochote"
+     ],
+     "description": "Programu ya kwanza ipo juu. Chini yake kuna bloku ya pili ya “wakati kitufe cha kishale chini kinapobonyezwa” ikiwa na orodha yake iliyofunguliwa na alama ya vema kwenye kishale chini."
+    },
+    {
+     "number": "45",
+     "caption": "Programu kwa ajili ya kishale juu na kishale chini",
+     "page": "146",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-45.jpg",
+     "bytes": 40424,
+     "sha256": "a856e891c635e4fac8c7f6c0c839569ee6beeefa3ca566f4ac7756515bbc2a5f",
+     "width": 824,
+     "height": 519,
+     "printed_words": [],
+     "description": "Programu mbili za Scratch. Ya kwanza: “wakati kitufe cha kishale juu kinapobonyezwa”, “songa hatua 10”, “cheza sauti Meow hadi ikamilike”. Ya pili: “wakati kitufe cha kishale chini kinapobonyezwa”, “zunguka digrii ↻ 15”, “cheza sauti Meow hadi ikamilike”."
+    },
+    {
+     "number": "46",
+     "caption": "Bloku ya ‘elekeza kwa mwelekeo’ ikiwa imeungwa kwenye bloku ya ‘wakati kitufe kinapobonyezwa’",
+     "page": "147",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-46.jpg",
+     "bytes": 20125,
+     "sha256": "7d570e0a7846316c86d9f151b958218c3bb53a1268f1a856834d3af228c723a3",
+     "width": 848,
+     "height": 247,
+     "printed_words": [],
+     "description": "Programu ya Scratch: “wakati kitufe cha kishale juu kinapobonyezwa”, kisha “elekeza kwa mwelekeo 90”."
+    },
+    {
+     "number": "47",
+     "caption": "Kubadilisha nyuzi",
+     "page": "148",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-47.jpg",
+     "bytes": 23803,
+     "sha256": "ac3ccb1060828ae88082fe80e85293976a13667201421857be2e644239205b84",
+     "width": 830,
+     "height": 387,
+     "printed_words": [],
+     "description": "Programu ya Scratch: “wakati kitufe cha kishale juu kinapobonyezwa”, kisha “elekeza kwa mwelekeo 0”. Duara lililo chini ya namba lina mshale unaoelekea juu."
+    },
+    {
+     "number": "48",
+     "caption": "Programu ya kumfanya ‘Sprite’ aende juu",
+     "page": "148",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-48.jpg",
+     "bytes": 31577,
+     "sha256": "41bff8e03fa2fc0eb930128242fca6ccd1beb2adc8743d652e587a3e839d7cbf",
+     "width": 848,
+     "height": 363,
+     "printed_words": [],
+     "description": "Programu ya Scratch: “wakati kitufe cha kishale juu kinapobonyezwa”, “elekeza kwa mwelekeo 0”, “songa hatua 10”, “cheza sauti Meow hadi ikamilike”."
+    },
+    {
+     "number": "49",
+     "caption": "Programu ya kumfanya ‘Sprite’ aende juu",
+     "page": "149",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-49.jpg",
+     "bytes": 32550,
+     "sha256": "b66dee74f865a415042b3d23cbf910d6a69bbb187ea00d951883c1a8903582dc",
+     "width": 848,
+     "height": 380,
+     "printed_words": [
+      "Toa Nakala Nyingine",
+      "Ongeza Maoni",
+      "Futa Bloku"
+     ],
+     "description": "Menyu inayofunguka baada ya kubofya kitufe cha kulia cha kipanya kwenye programu, yenye chaguo tatu: Toa Nakala Nyingine, Ongeza Maoni na Futa Bloku."
+    },
+    {
+     "number": "50",
+     "caption": "Programu iliyotolewa nakala",
+     "page": "149",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-50.jpg",
+     "bytes": 35489,
+     "sha256": "e392327dc739c1122645ed4839825d7388b00db4c2289fd2be0cc0653dd05839",
+     "width": 848,
+     "height": 518,
+     "printed_words": [],
+     "description": "Programu mbili za Scratch zinazofanana, moja juu ya nyingine. Kila moja ina “wakati kitufe cha kishale juu kinapobonyezwa”, “elekeza kwa mwelekeo 0”, “songa hatua 10” na “cheza sauti Meow hadi ikamilike”."
+    },
+    {
+     "number": "51",
+     "caption": "Programu iliyotolewa nakala na kubadilishwa nyuzi na hatua",
+     "page": "150",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-51.jpg",
+     "bytes": 43742,
+     "sha256": "7933073d64e2020ebd4624194616cd89e64bcf6dc8b341582c231b26882a9ed4",
+     "width": 848,
+     "height": 584,
+     "printed_words": [],
+     "description": "Programu mbili za Scratch. Ya kwanza ni ya kishale juu yenye mwelekeo 0. Ya pili ni ya kishale chini yenye mwelekeo 180. Kila moja ina “songa hatua 10” na “cheza sauti Meow hadi ikamilike”."
+    },
+    {
+     "number": "52",
+     "caption": "Programu iliyotolewa nakala",
+     "page": "151",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-52.jpg",
+     "bytes": 48990,
+     "sha256": "e3756c83a51dc466f0cf31f56d47a32cac255ea83f5b086840352e50bc16ae75",
+     "width": 848,
+     "height": 579,
+     "printed_words": [],
+     "description": "Programu nne za Scratch zilizopangwa kwa pande nne: kishale juu, kishale kushoto, kishale kulia na kishale chini. Kila moja ina “elekeza kwa mwelekeo”, “songa hatua 10” na “cheza sauti Meow hadi ikamilike”."
+    },
+    {
+     "number": "53",
+     "caption": "Kubadilisha ‘Sprite’",
+     "page": "152",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-53.jpg",
+     "bytes": 17882,
+     "sha256": "328ff9890c55404634a23426e8115b41dc3bf96999b6be2a0437e3a0fe8dea51",
+     "width": 848,
+     "height": 276,
+     "printed_words": [
+      "Bofya hapa",
+      "Cat"
+     ],
+     "description": "Orodha ya Sprite ikiwa na Sprite wa paka (Cat). Mshale mwekundu unaonesha kitufe cha duara chini kulia cha kuongeza Sprite."
+    },
+    {
+     "number": "54",
+     "caption": "Kutafuta na kuchagua ‘Sprite",
+     "page": "152",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-54.jpg",
+     "bytes": 38723,
+     "sha256": "3330555d157c947df313a8cdc204502e331f6233b80ff450e6f1cf473010765d",
+     "width": 848,
+     "height": 313,
+     "printed_words": [
+      "Neno ‘car’",
+      "City Bus",
+      "Convertible",
+      "Convertible 2",
+      "Food Truck",
+      "Scarf",
+      "Shark 2",
+      "Truck"
+     ],
+     "description": "Maktaba ya Sprite baada ya kuandika neno car kwenye sehemu ya kutafuta. Matokeo ni City Bus, Convertible, Convertible 2, Food Truck, Scarf, Shark 2 na Truck."
+    },
+    {
+     "number": "55",
+     "caption": "Baada ya kuongeza ‘Sprite’ wa pili.",
+     "page": "153",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-55.jpg",
+     "bytes": 38879,
+     "sha256": "e32f145a5f7d9c8ec511f574e68f900c96f95cfe4004dbca8afe8519fcfb28f6",
+     "width": 830,
+     "height": 450,
+     "printed_words": [
+      "Scratch Tours",
+      "Cat",
+      "City Bus"
+     ],
+     "description": "Jukwaa linaonesha basi la ghorofa la rangi ya waridi pamoja na paka. Orodha ya Sprite chini inaonesha Sprite wote wawili."
+    },
+    {
+     "number": "56",
+     "caption": "Kumwondoa ‘Sprite’ ‘Cat’",
+     "page": "153",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-56.jpg",
+     "bytes": 40813,
+     "sha256": "4266fc4cefdb4fcf29b90241e13d7935cbec73e7bf8f12950a41472d223ce667",
+     "width": 848,
+     "height": 478,
+     "printed_words": [
+      "Bofya hapa",
+      "Scratch Tours",
+      "Cat",
+      "City Bus"
+     ],
+     "description": "Jukwaa lenye basi na paka. Katika orodha ya Sprite, mstari mwekundu unaonesha kitufe cha kufuta kwenye Sprite wa paka."
+    },
+    {
+     "number": "57",
+     "caption": "‘Sprite’ ‘City Bus’ akiwa amebaki",
+     "page": "154",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-57.jpg",
+     "bytes": 32453,
+     "sha256": "5246aa15d290b6ad89675afd4e0fbf0337ad2d5236a28c6e82158b4ac0bcdf0d",
+     "width": 830,
+     "height": 451,
+     "printed_words": [
+      "Scratch Tours",
+      "City Bus"
+     ],
+     "description": "Jukwaa sasa lina basi tu, na orodha ya Sprite ina City Bus pekee."
+    },
+    {
+     "number": "58",
+     "caption": "Bloku ya ‘weka mtindo wa mzunguko’",
+     "page": "154",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-58.jpg",
+     "bytes": 22223,
+     "sha256": "9dfe6ac0250b47d0783fb65774eb861ffd9a88eecabf56d9dd3ec1d3ee8fc018",
+     "width": 848,
+     "height": 368,
+     "printed_words": [
+      "kushoto-kulia",
+      "isizunguke",
+      "pande zote"
+     ],
+     "description": "Programu ya Scratch: “wakati bendera ya kijani inapobonyezwa”, kisha “weka mtindo wa mzunguko isizunguke”. Orodha ya mitindo ya mzunguko imefunguliwa na alama ya vema ipo kwenye isizunguke."
+    },
+    {
+     "number": "59",
+     "caption": "Kuchagua ‘kishale juu’",
+     "page": "155",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-59.jpg",
+     "bytes": 36196,
+     "sha256": "3bba284a8dc93f2b1ee46d4bdbe59a347fa208adfc0fb562c3e2b213df84c19e",
+     "width": 848,
+     "height": 512,
+     "printed_words": [
+      "nafasi",
+      "kishale juu",
+      "kishale chini",
+      "kishale kulia",
+      "kishale kushoto",
+      "kitufe chochote"
+     ],
+     "description": "Programu sasa ina “ikiwa kitufe cha kishale juu kimebonyezwa? basi” ndani ya “milele”. Orodha ya vitufe imefunguliwa na alama ya vema ipo kwenye kishale juu."
+    },
+    {
+     "number": "60",
+     "caption": "Bloku za elekeza kwa mwelekeo na songa hatua zikiwa zimeungwa",
+     "page": "156",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-60.jpg",
+     "bytes": 33680,
+     "sha256": "cc0b0000b3189bd82698e84f12818b803ba366cdf0904db7f78e6efaa21dc98c",
+     "width": 848,
+     "height": 403,
+     "printed_words": [],
+     "description": "Programu ya Scratch: “wakati bendera ya kijani inapobonyezwa”, “weka mtindo wa mzunguko isizunguke”, “milele” yenye “ikiwa kitufe cha kishale juu kimebonyezwa? basi” pamoja na “elekeza kwa mwelekeo 0” na “songa hatua 10”."
+    },
+    {
+     "number": "61",
+     "caption": "Bloku ya ikiwa basi imeungwa kwa mara ya pili",
+     "page": "156",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-61.jpg",
+     "bytes": 27483,
+     "sha256": "521a5aa6edf84acda1340ea1af882369b0eb9fecbd00b461668148a11dae12e1",
+     "width": 848,
+     "height": 406,
+     "printed_words": [],
+     "description": "Programu ileile ikiwa na bloku ya pili tupu ya “ikiwa … basi” iliyoongezwa chini ya ile ya kwanza ndani ya “milele”."
+    },
+    {
+     "number": "62",
+     "caption": "Bloku ya ikiwa basi imeungwa kwa mara ya pili",
+     "page": "157",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-62.jpg",
+     "bytes": 48841,
+     "sha256": "86039da033a6666f18eaf15c87e9c471109e3d088cc8fe78b9bac3b0cd1a3ee5",
+     "width": 848,
+     "height": 657,
+     "printed_words": [
+      "nafasi",
+      "kishale juu",
+      "kishale chini",
+      "kishale kulia",
+      "kishale kushoto",
+      "kitufe chochote"
+     ],
+     "description": "Programu ileile. Bloku ya pili ya “ikiwa” ina “kitufe cha kishale kulia kimebonyezwa?” na orodha ya vitufe imefunguliwa ikiwa na alama ya vema kwenye kishale kulia."
+    },
+    {
+     "number": "63",
+     "caption": "Bloku ya ikiwa basi imeungwa kwa mara ya pili",
+     "page": "158",
+     "file": "science-std-04-km-pb-2024-ch-06-fig-63.jpg",
+     "bytes": 50987,
+     "sha256": "a6abb196f5291bc1005e5153cfcf92c005295e7ab471f5c68e6c85d8534ad500",
+     "width": 848,
+     "height": 616,
+     "printed_words": [],
+     "description": "Programu iliyokamilika: “wakati bendera ya kijani inapobonyezwa”, “weka mtindo wa mzunguko isizunguke”, “milele” yenye sehemu mbili: kishale juu kikibonyezwa, elekeza kwa mwelekeo 0 na songa hatua 10; kishale kulia kikibonyezwa, elekeza kwa mwelekeo 90 na songa hatua 10."
+    }
+   ],
+   "notes": [
+    {
+     "page": "112",
+     "note": "“kompyuta..”: Nukta mbili zimeachwa kama zilivyochapishwa."
+    },
+    {
+     "page": "118",
+     "note": "Alama ya kufungua nukuu haipo katika maandishi yaliyochapishwa."
+    },
+    {
+     "page": "121",
+     "note": "Kitabu kinarejelea Kazi ya kufanya namba 3, lakini kazi iliyokusudiwa inaonekana kuwa namba 4."
+    },
+    {
+     "page": "124",
+     "note": "Kitabu kinarejelea Kazi ya kufanya namba 4, lakini kazi iliyokusudiwa inaonekana kuwa namba 5. Alama ya kufunga nukuu pia haipo kwenye kichwa."
+    },
+    {
+     "page": "135",
+     "note": "“hutelekezwa”: Tahajia ya kitabu; “hutekelezwa” huenda ndiyo iliyokusudiwa."
+    },
+    {
+     "page": "143",
+     "note": "“changua”: Tahajia ya kitabu; “chagua” ndiyo tahajia ya kawaida."
+    },
+    {
+     "page": "150",
+     "note": "“kishale kulia”: Hatua ya 13 inataja ‘kishale kulia’ kwa programu ya upande wa kushoto. Imeachwa kama ilivyochapishwa."
+    },
+    {
+     "page": "152",
+     "note": "Kielelezo namba 54: Alama ya kufunga nukuu haipo katika maelezo ya kielelezo."
+    },
+    {
+     "page": "155",
+     "note": "“dani”: Tahajia ya kitabu kwenye kurasa 155 hadi 158 (kwa mfano “dani”, “inavyoonekena”) imeachwa kama ilivyochapishwa."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 170,
+  "corrections_recorded": 226,
+  "figures_checked": 118,
+  "recovered_pages": [],
+  "open_issues": 0,
+  "machine_agreement": {
+   "words": 20199,
+   "read_alike_by_two_programs": 20124,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "date": "2026-12-25",
+   "compared_version": "1.0.0",
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pages": [
+    "14",
+    "26",
+    "29",
+    "48",
+    "52",
+    "63",
+    "71",
+    "73",
+    "80",
+    "103",
+    "118",
+    "151"
+   ],
+   "words": 1516,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 3,
+   "numbers_units_negatives": 108,
+   "numbers_units_negatives_differences": 0,
+   "pass_mark": "99.5% of words and all numbers, units and negatives",
+   "passed": true,
+   "corrected_in": "1.0.1"
+  },
+  "limitations": [
+   "Picha za kurasa zina alama ya maji “FOR ONLINE READING ONLY” au “FOR ONLINE USE ONLY” na, katika baadhi ya vitabu, anwani ya tovuti iliyosambaza faili. Alama hizo zilikuwa kwenye faili lililotolewa na hazikuondolewa.",
+   "Maelezo ya picha yameandikwa kwa msaada wa AI kwa kuangalia kila kielelezo. Si maandishi ya TET na yamewekewa alama kwenye faili.",
+   "Maneno madogo yaliyo ndani ya picha na picha za skrini yameorodheshwa pale tu yanapohitajika ili kuelewa kielelezo.",
+   "Ukurasa wa vi ni mtupu kwenye kitabu."
+  ]
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.1",
+   "date": "2026-12-25",
+   "summary": "Kichwa kilichorudiwa kwenye ukurasa wa cheti kimeondolewa, maneno yaliyo kwenye bidhaa mbili katika Kielelezo namba 17 na 18 yameongezwa, na matokeo ya ukaguzi huru wa usahihi yamewekwa."
+  },
+  {
+   "version": "1.0.0",
+   "date": "2026-12-25",
+   "summary": "First public version."
+  }
+ ]
+}

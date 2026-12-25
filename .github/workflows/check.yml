@@ -1,0 +1,30 @@
+name: Check the library
+
+# Runs by itself after every upload. It only checks. It never changes the website.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Check every book, file and record
+        run: python tools/validate.py --baseline-git --summary "$GITHUB_STEP_SUMMARY"
+      - name: Test the library tools
+        run: python -m unittest discover -s tools/tests
+      - name: Build a trial copy of the website and check its links
+        run: python tools/build.py --base-url https://example.org/library/ --out "$RUNNER_TEMP/site"

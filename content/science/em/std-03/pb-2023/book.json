@@ -1,0 +1,2754 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "science-std-03-em-pb-2023",
+ "status": "verified",
+ "version": "1.0.1",
+ "processed": "2026-12-25",
+ "identity": {
+  "title": "Science Pupil’s Book Standard Three",
+  "subject": "science",
+  "subject_name": "Science",
+  "medium": "em",
+  "language": "en",
+  "level": "std-03",
+  "level_name": "Standard Three",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2023,
+  "publication": "Published 2023",
+  "edition": null,
+  "isbn": "978-9987-09-954-2",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1216",
+   "date": "1st November, 2023",
+   "designation": "Textbook for Standard Three in Primary Schools in Tanzania as per 2023 Syllabus"
+  }
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2023",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2023). Science Pupil’s Book Standard Three. ISBN 978-9987-09-954-2. Athanas Inspires AI Textbook Library, science-std-03-em-pb-2023, version 1.0.1.",
+ "source": {
+  "files": [
+   {
+    "name": "Science 3.pdf",
+    "sha256": "f3f2930c1870a7e31fa14f5685ee0b9e7b18e472f0d7f20ff0a298cd5d23e2f1",
+    "bytes": 18382013,
+    "pages": 106
+   }
+  ],
+  "recovered": [
+   {
+    "pages": [
+     "i",
+     "iv",
+     "v",
+     "18"
+    ],
+    "origin": "TIE online edition, Science Pupil’s Book Standard Three",
+    "url": "https://online.fliphtml5.com/rwbnv/dneu/"
+   }
+  ]
+ },
+ "page_count": 106,
+ "complete": true,
+ "figures_pack": {
+  "name": "science-std-03-em-pb-2023-figures.zip",
+  "files": 60,
+  "cover": {
+   "file": "science-std-03-em-pb-2023-cover.jpg",
+   "bytes": 47880,
+   "sha256": "1f9dd180bdf5005868d5cae54becb2a26b27c75e3f9e041a886c3357d4687537",
+   "width": 520,
+   "height": 733
+  },
+  "bytes": 3282930,
+  "sha256": "30cadc1d9c5de5b9a803f48d70900df2cb256f4eda76b73d3c3223bd1993131c"
+ },
+ "parts": [
+  {
+   "id": "science-std-03-em-pb-2023-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "recovered": "TIE online edition, viewer page 2"
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 2
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 3
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "recovered": "TIE online edition, viewer page 5"
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "recovered": "TIE online edition, viewer page 6"
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 4
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 106
+    }
+   ],
+   "words": 639,
+   "citation": "Tanzania Institute of Education (2023). Science Pupil’s Book Standard Three. ISBN 978-9987-09-954-2. Athanas Inspires AI Textbook Library, science-std-03-em-pb-2023, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-03-em-pb-2023-front.md",
+     "bytes": 6127,
+     "sha256": "9dcd80a76b0b7495b09a938e7f13e345771292ccbf3123ad23fd1c92c45ed125"
+    },
+    "pdf": {
+     "name": "science-std-03-em-pb-2023-front.pdf",
+     "bytes": 1369224,
+     "sha256": "6248adf0344d40947fc206490386496a956884102d9c8f82e0c5ccfe260edd6e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Certificate of Approval",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of Contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgements",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "vi"
+    }
+   ],
+   "figures": [],
+   "notes": []
+  },
+  {
+   "id": "science-std-03-em-pb-2023-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Chapter One",
+   "title": "The concept of science",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "15"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 5
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 6
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 7
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 8
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 9
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 10
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 11
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 12
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 13
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 14
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 15
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 16
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 17
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 18
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 19
+    }
+   ],
+   "words": 1260,
+   "citation": "Tanzania Institute of Education (2023). Science Pupil’s Book Standard Three. ISBN 978-9987-09-954-2. Chapter 1: The concept of science, pp. 1–15. Athanas Inspires AI Textbook Library, science-std-03-em-pb-2023, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-03-em-pb-2023-ch-01.md",
+     "bytes": 14421,
+     "sha256": "c888c8b6471e1ff4b1b356ce6be292b6e06bbb36bd53fc4d3511ca9041cf8f50"
+    },
+    "pdf": {
+     "name": "science-std-03-em-pb-2023-ch-01.pdf",
+     "bytes": 1808401,
+     "sha256": "c4960a509caee331c6bd7bac85397866fb68ce801cf6f9538168e7f4762179d8"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of science",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "3"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Branches of science",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The importance of science",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Careers in Science",
+     "page": "11"
+    },
+    {
+     "kind": "table",
+     "title": "Table: Descriptions of scientific careers",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "15"
+    },
+    {
+     "kind": "term",
+     "title": "Air",
+     "page": "15"
+    },
+    {
+     "kind": "term",
+     "title": "Energy",
+     "page": "15"
+    },
+    {
+     "kind": "term",
+     "title": "Investigation",
+     "page": "15"
+    },
+    {
+     "kind": "term",
+     "title": "Laboratory",
+     "page": "15"
+    },
+    {
+     "kind": "term",
+     "title": "Matter",
+     "page": "15"
+    },
+    {
+     "kind": "term",
+     "title": "Microscope",
+     "page": "15"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Using scientific tools",
+     "page": "2",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-01.jpg",
+     "bytes": 49722,
+     "sha256": "fbd99c00c6cdcc91891666b2c0770e0d48338cd9f3a670c4038bde3a96a7c333",
+     "width": 619,
+     "height": 862,
+     "printed_words": [],
+     "description": "(a) A girl in school uniform reads a hanging spring balance and writes in a notebook; a pink bag hangs from the balance. (b) A health worker listens to a baby’s chest with a stethoscope."
+    },
+    {
+     "number": "2",
+     "caption": "Applications of science in different activities",
+     "page": "3",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-02.jpg",
+     "bytes": 65351,
+     "sha256": "88be49609483d782bcc86853a95c461b4e8660c742c664e911439dec59503b2d",
+     "width": 833,
+     "height": 584,
+     "printed_words": [],
+     "description": "(a) A pupil uses a long iron rod as a lever to move a large stone. (b) A pupil in uniform talks on a mobile phone. (c) Two children play on a swing set. (d) Two children play on a slide."
+    },
+    {
+     "number": "3",
+     "caption": "Branches of science",
+     "page": "5",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-03.jpg",
+     "bytes": 16043,
+     "sha256": "55c301ec4731d2ca9162700afdd4ad29fb57459d0226d94fe2b16aa5bd6b403b",
+     "width": 705,
+     "height": 268,
+     "printed_words": [
+      "Science",
+      "Biology",
+      "Physics",
+      "Chemistry"
+     ],
+     "description": "A tree diagram. A box labelled Science at the top has arrows to three boxes below it: Biology, Physics and Chemistry."
+    },
+    {
+     "number": "4",
+     "caption": "Living things",
+     "page": "5",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-04.jpg",
+     "bytes": 45543,
+     "sha256": "2ea4e2fb7db002e30f4b0c43d4de56d30c1337309d97dd0046d19cfa9d7a4725",
+     "width": 860,
+     "height": 351,
+     "printed_words": [],
+     "description": "An outdoor scene with a large tree, grass, cows, goats and a man standing beside the tree holding a stick."
+    },
+    {
+     "number": "5",
+     "caption": "Solar panel on the roof of a house",
+     "page": "6",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-05.jpg",
+     "bytes": 85451,
+     "sha256": "dbebc20ab3bcdd6a1aa542c611e655ff4f36134c7892070ba9e2b84f69e97240",
+     "width": 773,
+     "height": 590,
+     "printed_words": [
+      "Solar panel"
+     ],
+     "description": "A house with a red roof under a bright sun. A label line points to a flat solar panel fixed on the roof."
+    },
+    {
+     "number": "6",
+     "caption": "Three states of matter",
+     "page": "7",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-06.jpg",
+     "bytes": 44219,
+     "sha256": "66eaf7e45f16a5babec9748808c380bfc40562037d02836799552bb8e0f2964d",
+     "width": 790,
+     "height": 894,
+     "printed_words": [
+      "Solid: Stone",
+      "Liquid: Water in a jug",
+      "Gas: Balloon filled with air"
+     ],
+     "description": "Three rows, one for each state of matter: a grey stone for solid, a jug of water for liquid, and a pink balloon for gas."
+    },
+    {
+     "number": "7",
+     "caption": "Items used at home",
+     "page": "9",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-07.jpg",
+     "bytes": 65934,
+     "sha256": "cf7140cf752236b540ebe53ea5f5b3eeb42d3807fac60c14e222d1b1e344d662",
+     "width": 805,
+     "height": 736,
+     "printed_words": [
+      "Table, gas cooker and gas cylinder",
+      "Kg 50.0",
+      "Toothpaste",
+      "Bar of soap"
+     ],
+     "description": "A two-burner gas cooker stands on a wooden table, joined to an orange gas cylinder marked Kg 50.0. Below are a tube of toothpaste and a long bar of soap."
+    },
+    {
+     "number": "8",
+     "caption": "Pen and pencil",
+     "page": "9",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-08.jpg",
+     "bytes": 14484,
+     "sha256": "b6abdc689a26405df57e7db2fb11d003d3cb1a7011c31f60f62288573713999b",
+     "width": 780,
+     "height": 222,
+     "printed_words": [
+      "(a)",
+      "(b)"
+     ],
+     "description": "(a) A blue ball-point pen. (b) A green pencil with an eraser at one end."
+    },
+    {
+     "number": "9",
+     "caption": "Building materials",
+     "page": "10",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-09.jpg",
+     "bytes": 61391,
+     "sha256": "eafc4988bb0025e5e35eab9eccb5d452ee77cbaa1fe78f94664f7d220b9697f0",
+     "width": 793,
+     "height": 619,
+     "printed_words": [
+      "Iron sheets",
+      "CEMENT",
+      "Pipes"
+     ],
+     "description": "Building materials: a stack of corrugated iron sheets, two bags marked CEMENT, two long blue pipes and one blue pipe bend."
+    },
+    {
+     "number": "10",
+     "caption": "Laboratory technician using a microscope",
+     "page": "11",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-10.jpg",
+     "bytes": 27251,
+     "sha256": "3a92e97514c9d086d15b8c98f401739aee6497a70178dc84776abbda5451a43f",
+     "width": 597,
+     "height": 396,
+     "printed_words": [],
+     "description": "A laboratory technician wearing a face mask looks into a microscope on a table."
+    },
+    {
+     "number": "11",
+     "caption": "Child using a telephone to communicate",
+     "page": "11",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-11.jpg",
+     "bytes": 24477,
+     "sha256": "bab12bf906760f48d7af1962f5152cc5b647441cd25bd0ba271cf17cb7e38759",
+     "width": 870,
+     "height": 331,
+     "printed_words": [],
+     "description": "A child stands beside a small table and talks on a wired telephone."
+    },
+    {
+     "number": "12",
+     "caption": "Science professionals",
+     "page": "13",
+     "file": "science-std-03-em-pb-2023-ch-01-fig-12.jpg",
+     "bytes": 104591,
+     "sha256": "ba161625720b26febebb7074ac3feb67f6f6573ed986eeea9c05cb865b803958",
+     "width": 797,
+     "height": 615,
+     "printed_words": [
+      "Science",
+      "Science teacher",
+      "Pharmacist",
+      "Engineer",
+      "Chemist",
+      "Botanist",
+      "Veterinarian",
+      "Medical doctor"
+     ],
+     "description": "A diagram with Science in the centre and lines to seven people at work: a teacher at a blackboard, a pharmacist among medicine shelves, an engineer at a road site, a chemist with test tubes, a botanist in a garden, a veterinarian examining a dog, and a medical doctor in a white coat."
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "science-std-03-em-pb-2023-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Chapter Two",
+   "title": "Sense organs",
+   "status": "verified",
+   "printed_pages": [
+    "16",
+    "34"
+   ],
+   "pages": [
+    {
+     "printed": "16",
+     "pdf": 1,
+     "source": 20
+    },
+    {
+     "printed": "17",
+     "pdf": 2,
+     "source": 21
+    },
+    {
+     "printed": "18",
+     "pdf": 3,
+     "recovered": "TIE online edition, viewer page 25"
+    },
+    {
+     "printed": "19",
+     "pdf": 4,
+     "source": 22
+    },
+    {
+     "printed": "20",
+     "pdf": 5,
+     "source": 23
+    },
+    {
+     "printed": "21",
+     "pdf": 6,
+     "source": 26
+    },
+    {
+     "printed": "22",
+     "pdf": 7,
+     "source": 27
+    },
+    {
+     "printed": "23",
+     "pdf": 8,
+     "source": 28
+    },
+    {
+     "printed": "24",
+     "pdf": 9,
+     "source": 29
+    },
+    {
+     "printed": "25",
+     "pdf": 10,
+     "source": 30
+    },
+    {
+     "printed": "26",
+     "pdf": 11,
+     "source": 31
+    },
+    {
+     "printed": "27",
+     "pdf": 12,
+     "source": 32
+    },
+    {
+     "printed": "28",
+     "pdf": 13,
+     "source": 33
+    },
+    {
+     "printed": "29",
+     "pdf": 14,
+     "source": 34
+    },
+    {
+     "printed": "30",
+     "pdf": 15,
+     "source": 35
+    },
+    {
+     "printed": "31",
+     "pdf": 16,
+     "source": 36
+    },
+    {
+     "printed": "32",
+     "pdf": 17,
+     "source": 37
+    },
+    {
+     "printed": "33",
+     "pdf": 18,
+     "source": 38
+    },
+    {
+     "printed": "34",
+     "pdf": 19,
+     "source": 39
+    }
+   ],
+   "words": 1960,
+   "citation": "Tanzania Institute of Education (2023). Science Pupil’s Book Standard Three. ISBN 978-9987-09-954-2. Chapter 2: Sense organs, pp. 16–34. Athanas Inspires AI Textbook Library, science-std-03-em-pb-2023, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-03-em-pb-2023-ch-02.md",
+     "bytes": 18236,
+     "sha256": "6565e19744ee1cd97ef16e2853bafa561625209e9c6cf322bb3c2d137bb73f64"
+    },
+    "pdf": {
+     "name": "science-std-03-em-pb-2023-ch-02.pdf",
+     "bytes": 2399940,
+     "sha256": "da4a547f660095600764de46daaa814f00c2d23f781112048e0de986b2e001d6"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of sense organs",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Eyes",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Parts of the eyes",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Parts of the eye and their functions",
+     "page": "20"
+    },
+    {
+     "kind": "table",
+     "title": "Table 1: Parts of the eye and their functions",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Caring for the eyes",
+     "page": "21"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Tongue",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Parts of the tongue and their functions",
+     "page": "22"
+    },
+    {
+     "kind": "table",
+     "title": "Table 2: Parts of the tongue and their functions",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "23"
+    },
+    {
+     "kind": "table",
+     "title": "Table 3: Types of substances and their tastes",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Caring for the tongue",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The nose",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Caring for the nose",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The skin",
+     "page": "26"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Caring for the skin",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The ear",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Recognising sounds",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Caring for the ears",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The importance of sense organs",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "34"
+    },
+    {
+     "kind": "term",
+     "title": "Organ",
+     "page": "34"
+    },
+    {
+     "kind": "term",
+     "title": "Taste buds",
+     "page": "34"
+    },
+    {
+     "kind": "term",
+     "title": "Umami",
+     "page": "34"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Human sense organs",
+     "page": "17",
+     "file": "science-std-03-em-pb-2023-ch-02-fig-01.jpg",
+     "bytes": 63300,
+     "sha256": "4344b338b48eb22bd0b191123cae837c13ae1d7a43faab5ec767833fd381ff07",
+     "width": 893,
+     "height": 874,
+     "printed_words": [
+      "Eye",
+      "Nose",
+      "Ear",
+      "Skin",
+      "Tongue"
+     ],
+     "description": "Five separate drawings of the sense organs: an eye, a nose, an ear, a hand with a label line to the skin, and an open mouth with the tongue out."
+    },
+    {
+     "number": "2",
+     "caption": "Using sense organs",
+     "page": "18",
+     "file": "science-std-03-em-pb-2023-ch-02-fig-02.jpg",
+     "bytes": 68592,
+     "sha256": "d0e2e23fc3f4f72c39fb709d9253b0385ac46d914b1208a38e75d0c4351c9a06",
+     "width": 1065,
+     "height": 439,
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)"
+     ],
+     "description": "(a) A girl smells a red rose. (b) A boy sits on a chair and reads a Science Standard 3 book. (c) A boy holds a radio close to his ear and listens."
+    },
+    {
+     "number": "3",
+     "caption": "Outer parts of the human eye",
+     "page": "19",
+     "file": "science-std-03-em-pb-2023-ch-02-fig-03.jpg",
+     "bytes": 39277,
+     "sha256": "5a021c4fcef27c436a3865308c56ad9214773ae5ff1114b222364d0b3f80e2df",
+     "width": 949,
+     "height": 465,
+     "printed_words": [
+      "Eyebrows",
+      "Eyelashes",
+      "Eyelids"
+     ],
+     "description": "The outside of a human eye. Label lines point to the eyebrow above the eye, the eyelashes at the outer edge, and the upper and lower eyelids."
+    },
+    {
+     "number": "4",
+     "caption": "Internal parts of the human eye",
+     "page": "19",
+     "file": "science-std-03-em-pb-2023-ch-02-fig-04.jpg",
+     "bytes": 32521,
+     "sha256": "15a2ffc589268c5c918394de8a4d8b1f0da36c69c6f97796e572a57959d42e4e",
+     "width": 949,
+     "height": 380,
+     "printed_words": [
+      "Iris",
+      "Pupil",
+      "Lens",
+      "Retina"
+     ],
+     "description": "A side section of the human eyeball. Labels at the front point to the iris, the pupil and the lens. A label at the back points to the retina, the inner lining of the eyeball."
+    },
+    {
+     "number": "5",
+     "caption": "Shapes with different colours",
+     "page": "21",
+     "file": "science-std-03-em-pb-2023-ch-02-fig-05.jpg",
+     "bytes": 25427,
+     "sha256": "de0d06d98c5f00ad21cd0e3a16f4a1b8307cfd584d6e1db1113041b0a145bafc",
+     "width": 860,
+     "height": 465,
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)",
+      "(e)"
+     ],
+     "description": "Five coloured shapes: (a) a blue rectangle, (b) a red triangle, (c) a green circle, (d) a yellow shape with straight sides and slightly curved top and bottom, (e) a black rectangle."
+    },
+    {
+     "number": "6",
+     "caption": "Taste areas of the tongue",
+     "page": "22",
+     "file": "science-std-03-em-pb-2023-ch-02-fig-06.jpg",
+     "bytes": 32475,
+     "sha256": "4535be74cfb695324987e5073671162b151cd0f08046dde453d28b599f58d19f",
+     "width": 705,
+     "height": 388,
+     "printed_words": [
+      "Bitter",
+      "Sour",
+      "Umami",
+      "Salty",
+      "Sweet"
+     ],
+     "description": "A tongue divided by dotted lines into taste areas as the book teaches them: bitter at the back, sour at the back sides, umami in the middle, salty at the front sides and sweet at the tip."
+    },
+    {
+     "number": "7",
+     "caption": "Nose",
+     "page": "25",
+     "file": "science-std-03-em-pb-2023-ch-02-fig-07.jpg",
+     "bytes": 16537,
+     "sha256": "1744ccc5d8eebbb5c89d2851e31deee3779886a494fb4cd053b439a054038895",
+     "width": 862,
+     "height": 293,
+     "printed_words": [],
+     "description": "A front view of a human nose showing the two nostrils."
+    },
+    {
+     "number": "8",
+     "caption": "Parts of the skin",
+     "page": "26",
+     "file": "science-std-03-em-pb-2023-ch-02-fig-08.jpg",
+     "bytes": 43206,
+     "sha256": "a712ae3c0bb834c64dc5dc2e79b42e88c0fb7c8b91218d8a72e0ce390d32813d",
+     "width": 819,
+     "height": 520,
+     "printed_words": [
+      "Hair",
+      "Upper layer",
+      "Middle layer",
+      "Inner layer"
+     ],
+     "description": "A section through the skin. Brackets mark three layers: the thin upper layer, the thick middle layer and the yellow inner layer. A hair grows from the middle layer up through the surface."
+    },
+    {
+     "number": "9",
+     "caption": "Materials with different textures",
+     "page": "27",
+     "file": "science-std-03-em-pb-2023-ch-02-fig-09.jpg",
+     "bytes": 57831,
+     "sha256": "8fbd5fe1ad0775ef78ac0d1674f65900b3d68368902eb943c6047063af3ae81d",
+     "width": 918,
+     "height": 632,
+     "printed_words": [
+      "(a) Coconut",
+      "(b) Cotton wool",
+      "(c) Pineapple",
+      "(d) Orange"
+     ],
+     "description": "Four things to touch: (a) a brown coconut, (b) balls of white cotton wool, (c) a pineapple, (d) an orange with a leaf."
+    },
+    {
+     "number": "10",
+     "caption": "Parts on an ear",
+     "page": "28",
+     "file": "science-std-03-em-pb-2023-ch-02-fig-10.jpg",
+     "bytes": 48292,
+     "sha256": "d04f05a3eee2e40a4c0c06d1c8e48f9cf2c9682fa34d83b805651e1bc6808a93",
+     "width": 754,
+     "height": 483,
+     "printed_words": [
+      "Outer ear",
+      "Middle ear",
+      "Inner ear",
+      "Eardrum"
+     ],
+     "description": "A section through the ear. Brackets mark the outer ear, the middle ear and the inner ear from left to right. A label line points to the eardrum at the end of the ear passage."
+    }
+   ],
+   "notes": [
+    {
+     "page": "22",
+     "note": "The book teaches that each taste is detected mostly in one area of the tongue. Current science holds that all parts of the tongue with taste buds can detect all five tastes. The text is kept as printed."
+    },
+    {
+     "page": "23",
+     "note": "“arange”: Printed spelling; “arrange” is the usual spelling."
+    },
+    {
+     "page": "28",
+     "note": "“Parts on an ear”: Printed wording in the caption; “Parts of an ear” is probably meant."
+    }
+   ]
+  },
+  {
+   "id": "science-std-03-em-pb-2023-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Chapter Three",
+   "title": "Living and non-living things",
+   "status": "verified",
+   "printed_pages": [
+    "35",
+    "68"
+   ],
+   "pages": [
+    {
+     "printed": "35",
+     "pdf": 1,
+     "source": 40
+    },
+    {
+     "printed": "36",
+     "pdf": 2,
+     "source": 41
+    },
+    {
+     "printed": "37",
+     "pdf": 3,
+     "source": 42
+    },
+    {
+     "printed": "38",
+     "pdf": 4,
+     "source": 43
+    },
+    {
+     "printed": "39",
+     "pdf": 5,
+     "source": 44
+    },
+    {
+     "printed": "40",
+     "pdf": 6,
+     "source": 45
+    },
+    {
+     "printed": "41",
+     "pdf": 7,
+     "source": 46
+    },
+    {
+     "printed": "42",
+     "pdf": 8,
+     "source": 48
+    },
+    {
+     "printed": "43",
+     "pdf": 9,
+     "source": 49
+    },
+    {
+     "printed": "44",
+     "pdf": 10,
+     "source": 50
+    },
+    {
+     "printed": "45",
+     "pdf": 11,
+     "source": 51
+    },
+    {
+     "printed": "46",
+     "pdf": 12,
+     "source": 52
+    },
+    {
+     "printed": "47",
+     "pdf": 13,
+     "source": 53
+    },
+    {
+     "printed": "48",
+     "pdf": 14,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 15,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 16,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 17,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 18,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 19,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 20,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 21,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 22,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 23,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 24,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 25,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 26,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 27,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 28,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 29,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 30,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 31,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 32,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 33,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 34,
+     "source": 75
+    }
+   ],
+   "words": 3434,
+   "citation": "Tanzania Institute of Education (2023). Science Pupil’s Book Standard Three. ISBN 978-9987-09-954-2. Chapter 3: Living and non-living things, pp. 35–68. Athanas Inspires AI Textbook Library, science-std-03-em-pb-2023, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-03-em-pb-2023-ch-03.md",
+     "bytes": 32770,
+     "sha256": "b66c711c68e5d4ea689ed6e39d692972fddd97d9dc301c214c6d734d798cfda1"
+    },
+    "pdf": {
+     "name": "science-std-03-em-pb-2023-ch-03.pdf",
+     "bytes": 4364948,
+     "sha256": "9f2a01f34140d41cf8d3957f6cc02cf0b6cdfd755ebf5511662f51ab40b99aad"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Living and non-living things in the environment",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Characteristics of living things",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Nutrition",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Respiration",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sensitivity",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Movement",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "41"
+    },
+    {
+     "kind": "table",
+     "title": "Table: Comparing plants A and B before and after the experiment",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Reproduction",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Excretion",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Growth",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Groups of living things",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "47"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Animals",
+     "page": "48"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vertebrates",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Fish",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "General characteristics of fish",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Amphibians",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "General characteristics of amphibians",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Reptiles",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "General characteristics of reptiles",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Birds",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "General characteristics of birds",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mammals",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "General characteristics of mammals",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Invertebrates",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Plants",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Parts of a plant",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Roots",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Stem",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Leaves",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Flowering plants",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Non-flowering plants",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Interdependence among the living things",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Care for living things in their environment",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "68"
+    },
+    {
+     "kind": "term",
+     "title": "Carbon dioxide",
+     "page": "68"
+    },
+    {
+     "kind": "term",
+     "title": "Interdependence",
+     "page": "68"
+    },
+    {
+     "kind": "term",
+     "title": "Oxygen",
+     "page": "68"
+    },
+    {
+     "kind": "term",
+     "title": "Scute",
+     "page": "68"
+    },
+    {
+     "kind": "term",
+     "title": "Stimulus",
+     "page": "68"
+    },
+    {
+     "kind": "term",
+     "title": "Streamline",
+     "page": "68"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Living and non-living things in the environment",
+     "page": "36",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-01.jpg",
+     "bytes": 108408,
+     "sha256": "a737fcd68dae7b25679d28daa91809c4f0e1783b96bed4b8e0d3a7e806af6992",
+     "width": 867,
+     "height": 570,
+     "printed_words": [],
+     "description": "A river with a crocodile, a hippopotamus and three fish in the water. On the bank are an elephant, a giraffe, zebras, a dark horned animal, white birds, reeds, grass and trees, with rocky hills behind."
+    },
+    {
+     "number": "2",
+     "caption": "Living things feeding",
+     "page": "39",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-02.jpg",
+     "bytes": 56521,
+     "sha256": "24c5fb16a38a5a82af4a172fd820069f5a8590caf0b0472ea8c6dd4c6bcdb657",
+     "width": 949,
+     "height": 402,
+     "printed_words": [
+      "(a)",
+      "(b)"
+     ],
+     "description": "(a) A child sits at a table eating a meal, with a jug of drink. (b) A goat eats grass."
+    },
+    {
+     "number": "3",
+     "caption": "Plants responding to light stimulus",
+     "page": "40",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-03.jpg",
+     "bytes": 28300,
+     "sha256": "ef0b2c60c59571e7b46d24d9f81e9efb6a3d64be7affb552e21a227bfe818d33",
+     "width": 765,
+     "height": 340,
+     "printed_words": [
+      "Light"
+     ],
+     "description": "Three potted plants in dark boxes. With light from above, the plant grows straight up. With light from the left, the plant bends to the left. With light from the right, the plant bends to the right."
+    },
+    {
+     "number": "4",
+     "caption": "Movements in animals",
+     "page": "41",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-04.jpg",
+     "bytes": 36534,
+     "sha256": "b66240c9a939b209cdeb112179e03a6c113bfad64f4321d8e723d8b14dcc039a",
+     "width": 949,
+     "height": 307,
+     "printed_words": [
+      "Human being walking",
+      "Frog hopping",
+      "Bird flying"
+     ],
+     "description": "Three kinds of movement: a pupil walking with a school bag, a frog hopping, and a white bird flying."
+    },
+    {
+     "number": "5",
+     "caption": "Plants and a box with small hole",
+     "page": "42",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-05.jpg",
+     "bytes": 26058,
+     "sha256": "01a8cc29b1c7b4d418a4fb7cc187558183750c2348bbf55476c80c74d5c9e455",
+     "width": 839,
+     "height": 345,
+     "printed_words": [
+      "Plant A",
+      "Plant B",
+      "A box"
+     ],
+     "description": "Two similar potted plants, A and B, beside a closed cardboard box with one small round hole in its side."
+    },
+    {
+     "number": "6",
+     "caption": "Investigating how a plant moves towards light",
+     "page": "42",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-06.jpg",
+     "bytes": 33519,
+     "sha256": "56d42652daf8bf4b12eb74d567e5ee9faec78ebd956cf9155db538f26caef87b",
+     "width": 844,
+     "height": 425,
+     "printed_words": [
+      "Light",
+      "Light",
+      "Plant A under light",
+      "Plant B in the box"
+     ],
+     "description": "Plant A stands in the open with light arrows coming from above. Plant B is inside the box, and light arrows reach it only through the hole in the side."
+    },
+    {
+     "number": "7",
+     "caption": "Reproduction",
+     "page": "44",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-07.jpg",
+     "bytes": 58182,
+     "sha256": "36be49371e682bbcd7bc240058220f579e16380f8c807f4851d487bfa745f7f9",
+     "width": 824,
+     "height": 577,
+     "printed_words": [],
+     "description": "A hen sits on eggs in a nest, two chicks stand among eggs that are hatching, and a hen walks with four chicks."
+    },
+    {
+     "number": "8(a)",
+     "caption": "Growth in human beings",
+     "page": "45",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-08a.jpg",
+     "bytes": 52811,
+     "sha256": "7c11fd6605eaf87100bf67dc89e6f4ab521ddd8b7ec268386736fa904a7a373b",
+     "width": 869,
+     "height": 408,
+     "printed_words": [],
+     "description": "Five stages of human growth from left to right: a crawling baby, a child, a young man, an adult man, and an old man with a walking stick."
+    },
+    {
+     "number": "8(b)",
+     "caption": "Growth in plants",
+     "page": "46",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-08b.jpg",
+     "bytes": 52203,
+     "sha256": "bc783f9147092619ed6745f28c6013c9c1335f5d38ab560ae1145f19d265f6ca",
+     "width": 820,
+     "height": 383,
+     "printed_words": [],
+     "description": "Six stages of a maize plant from left to right: a germinating seed, a small seedling, and then taller and taller plants, ending with a tall plant with tassels. The roots are shown in the soil."
+    },
+    {
+     "number": "9",
+     "caption": "Living things",
+     "page": "47",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-09.jpg",
+     "bytes": 75800,
+     "sha256": "d9e901cc0fdddcfc7851d0909a380e38d6a371bbda2ef282cc3021e997f58b03",
+     "width": 832,
+     "height": 694,
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)",
+      "(e)",
+      "(f)",
+      "(g)",
+      "(h)",
+      "(i)"
+     ],
+     "description": "Nine living things: (a) a palm tree, (b) a horse, (c) a dog, (d) a duck, (e) a lion, (f) a tomato plant, (g) a zebra, (h) an eggplant, (i) a leopard."
+    },
+    {
+     "number": "10",
+     "caption": "Vertebrates",
+     "page": "49",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-10.jpg",
+     "bytes": 128403,
+     "sha256": "6b0d888cf69f26e049db8960ad071553e57a25b4a72af99163f40cb40d3c4ff2",
+     "width": 949,
+     "height": 1216,
+     "printed_words": [
+      "Human being",
+      "Fish",
+      "Lizard",
+      "Frog",
+      "Bird"
+     ],
+     "description": "A two-column picture table. The left column shows each animal, and the right column shows its skeleton with the vertebral column coloured red."
+    },
+    {
+     "number": "11",
+     "caption": "Fish",
+     "page": "50",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-11.jpg",
+     "bytes": 27897,
+     "sha256": "9fb96e35c11917d7c87f90e3e19ac8a275affbea9321c2b207a447bcbf7b22f5",
+     "width": 740,
+     "height": 284,
+     "printed_words": [
+      "Tilapia",
+      "Catfish"
+     ],
+     "description": "Two fish: a tilapia covered with scales, and a catfish with smooth skin."
+    },
+    {
+     "number": "12",
+     "caption": "Amphibians",
+     "page": "51",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-12.jpg",
+     "bytes": 27665,
+     "sha256": "7bcbb202caf2ac96c78fccbc10f8a7d9edb72fe298fb67c3852fc8c034240784",
+     "width": 798,
+     "height": 238,
+     "printed_words": [
+      "(a)",
+      "(b)"
+     ],
+     "description": "Two amphibians: (a) and (b) are green frogs or toads with dark spots. The book does not name them separately."
+    },
+    {
+     "number": "13",
+     "caption": "Reptiles",
+     "page": "52",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-13.jpg",
+     "bytes": 25116,
+     "sha256": "8158b83a70240137ecd0ef19c8129fc81327b15482c4c75bb5da82e05e747ab7",
+     "width": 813,
+     "height": 198,
+     "printed_words": [
+      "Crocodile",
+      "Lizard",
+      "Tortoise"
+     ],
+     "description": "Three reptiles: a crocodile, a lizard with a red and blue body, and a tortoise."
+    },
+    {
+     "number": "14",
+     "caption": "Domestic and wild birds",
+     "page": "54",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-14.jpg",
+     "bytes": 42724,
+     "sha256": "17a1066a8110f654da2815603a8b0d8a1f9998e6cc2ba77796e21309b3ef3398",
+     "width": 746,
+     "height": 517,
+     "printed_words": [
+      "Peacock",
+      "Hen",
+      "Guineafowl",
+      "Quail"
+     ],
+     "description": "Four birds: a peacock with its tail spread, a hen, a guineafowl and a quail."
+    },
+    {
+     "number": "15",
+     "caption": "A calf sucking milk",
+     "page": "56",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-15.jpg",
+     "bytes": 32757,
+     "sha256": "b5a2ea26ff94b0c0475ca2ee1399adac51727491ea15857cc96050e9aa7db585",
+     "width": 623,
+     "height": 435,
+     "printed_words": [],
+     "description": "A brown and white cow stands on grass while its calf sucks milk from it."
+    },
+    {
+     "number": "16",
+     "caption": "Invertebrates",
+     "page": "58",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-16.jpg",
+     "bytes": 30320,
+     "sha256": "a4f9b02739cd7039d6286b8cf7672a8acd18d491e4511bf93eeb6b47d6f821f5",
+     "width": 791,
+     "height": 209,
+     "printed_words": [
+      "Snail",
+      "Earthworm",
+      "Grasshopper"
+     ],
+     "description": "Three invertebrates: a snail with a shell, an earthworm and a grasshopper."
+    },
+    {
+     "number": "17",
+     "caption": "Plants which grow in water and on land",
+     "page": "59",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-17.jpg",
+     "bytes": 117484,
+     "sha256": "533c10fcea491bf12b688b5e15753af3d3c77b4c7eeaf0cbe35b0ff003105826",
+     "width": 881,
+     "height": 630,
+     "printed_words": [
+      "Water hyacinths",
+      "Pawpaw tree",
+      "Water lilies",
+      "Baobab tree"
+     ],
+     "description": "Four plants: water hyacinths and water lilies growing in water, and a pawpaw tree with fruits and a large baobab tree growing on land."
+    },
+    {
+     "number": "18",
+     "caption": "Parts of a plant",
+     "page": "60",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-18.jpg",
+     "bytes": 44073,
+     "sha256": "394afb3de5e6912c312fe23dd9372390a302bc764100c3571f7ba149de1464f4",
+     "width": 650,
+     "height": 476,
+     "printed_words": [
+      "Leaf",
+      "Stem",
+      "Root"
+     ],
+     "description": "A whole plant growing in soil. Label lines point to a leaf, the stem above the ground and the roots below the ground."
+    },
+    {
+     "number": "19",
+     "caption": "Plants that store food in roots",
+     "page": "61",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-19.jpg",
+     "bytes": 48471,
+     "sha256": "58fa065c31336fd7a49942eb45c7d2d0de272d9ab6e955bd3864a46a4493075f",
+     "width": 828,
+     "height": 443,
+     "printed_words": [
+      "Cassava",
+      "Carrot"
+     ],
+     "description": "A cassava plant with thick roots, and a carrot plant with one thick orange root."
+    },
+    {
+     "number": "20",
+     "caption": "Plants that store food in the stem",
+     "page": "62",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-20.jpg",
+     "bytes": 40157,
+     "sha256": "1bdbed645da23fea2da40b68c4b22ad76587477441b219f8b455a0752dd8a0c1",
+     "width": 721,
+     "height": 423,
+     "printed_words": [
+      "Onion",
+      "Sugarcane"
+     ],
+     "description": "An onion plant with its bulb and roots, and sugarcane growing in a field."
+    },
+    {
+     "number": "21",
+     "caption": "Parts of a flower",
+     "page": "63",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-21.jpg",
+     "bytes": 24165,
+     "sha256": "59eb2f0d666305e38ef7ad3976c4fe7e80a3f269e6bbf8be9a1d183c05268421",
+     "width": 735,
+     "height": 407,
+     "printed_words": [
+      "Petal",
+      "Sepal",
+      "Receptacle"
+     ],
+     "description": "A red flower with five petals. Label lines point to a petal, a green sepal under the petals, and the receptacle at the base of the flower."
+    },
+    {
+     "number": "22",
+     "caption": "Non-flowering plants",
+     "page": "64",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-22.jpg",
+     "bytes": 114920,
+     "sha256": "0163e06df8dfd85f8cd70194f5930cd86fe0bd712ac8026457077996d3ca0a08",
+     "width": 823,
+     "height": 532,
+     "printed_words": [
+      "Pine tree",
+      "Fern plant"
+     ],
+     "description": "Two non-flowering plants: a pine branch with cones and needles, and a fern with long divided leaves."
+    },
+    {
+     "number": "23",
+     "caption": "Caring for living things",
+     "page": "65",
+     "file": "science-std-03-em-pb-2023-ch-03-fig-23.jpg",
+     "bytes": 95611,
+     "sha256": "24eb6315790c707be14b031b1fbaab38e16660e27cd01f8d38c9a80c75a70f11",
+     "width": 949,
+     "height": 391,
+     "printed_words": [
+      "(a) Caring for plants",
+      "(b) Caring for animals"
+     ],
+     "description": "(a) Pupils plant and water seedlings in a school garden. (b) Two people give water and food to chickens."
+    }
+   ],
+   "notes": [
+    {
+     "page": "50",
+     "note": "“an examples of fish”: Printed wording in the sentence that refers to Figure 11."
+    },
+    {
+     "page": "57",
+     "note": "“youngs”: Printed word; “young” is the usual plural."
+    }
+   ]
+  },
+  {
+   "id": "science-std-03-em-pb-2023-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Chapter Four",
+   "title": "Scientific investigation",
+   "status": "verified",
+   "printed_pages": [
+    "69",
+    "82"
+   ],
+   "pages": [
+    {
+     "printed": "69",
+     "pdf": 1,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 2,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 3,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 4,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 5,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 6,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 7,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 8,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 9,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 10,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 11,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 12,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 13,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 14,
+     "source": 89
+    }
+   ],
+   "words": 1791,
+   "citation": "Tanzania Institute of Education (2023). Science Pupil’s Book Standard Three. ISBN 978-9987-09-954-2. Chapter 4: Scientific investigation, pp. 69–82. Athanas Inspires AI Textbook Library, science-std-03-em-pb-2023, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-03-em-pb-2023-ch-04.md",
+     "bytes": 15726,
+     "sha256": "2aca6b1d67e6ff308f8c80345497f5d55687f5a97980632e3624f211de2bf00c"
+    },
+    "pdf": {
+     "name": "science-std-03-em-pb-2023-ch-04.pdf",
+     "bytes": 1999140,
+     "sha256": "ce30044ee4fb205b0d673d64602a32d9944602795e39d163199c4c4a68aaa44b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "69"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of scientific investigation",
+     "page": "69"
+    },
+    {
+     "kind": "task",
+     "title": "Activity",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Reasons for conducting a scientific investigation",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Materials for scientific investigation",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Steps in conducting a scientific investigation",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Carefully, read the following passage and answer the following questions",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "1. Problem identification",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "2. Hypothesis formulation",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "3. Preparation of materials for the experiment",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "4. Conducting the experiment and collecting data",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "5. Data analysis",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "6. Interpretation of results",
+     "page": "76"
+    },
+    {
+     "kind": "table",
+     "title": "Table: Importance of water in amaranth growth",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "7. Conclusion",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "8. Writing a scientific report",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "A simple experiment on living and non-living things",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 1: Investigating excretion in plants",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 2: Investigating the differences between living and non-living things",
+     "page": "79"
+    },
+    {
+     "kind": "term",
+     "title": "Aim:",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Experiment 3: Investigating the importance of oxygen to animals",
+     "page": "80"
+    },
+    {
+     "kind": "term",
+     "title": "Aim:",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section B",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "82"
+    },
+    {
+     "kind": "term",
+     "title": "Data",
+     "page": "82"
+    },
+    {
+     "kind": "term",
+     "title": "Germination",
+     "page": "82"
+    },
+    {
+     "kind": "term",
+     "title": "Hypothesis",
+     "page": "82"
+    },
+    {
+     "kind": "term",
+     "title": "Scientific procedure",
+     "page": "82"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Various phenomena",
+     "page": "70",
+     "file": "science-std-03-em-pb-2023-ch-04-fig-01.jpg",
+     "bytes": 81087,
+     "sha256": "97beb697fc69e2c28a70144fbd5383909841f25ccb0530e18586e5e20ce94275",
+     "width": 838,
+     "height": 448,
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)"
+     ],
+     "description": "(a) A health worker listens to a baby’s chest with a stethoscope. (b) Heavy rain falls on a house. (c) A fruit falls from a mango tree."
+    },
+    {
+     "number": "2",
+     "caption": "Steps in scientific investigations",
+     "page": "73",
+     "file": "science-std-03-em-pb-2023-ch-04-fig-02.jpg",
+     "bytes": 74451,
+     "sha256": "f48309836826b5c10ad7cedb59872d4c3c322273a6cccf7265cca19f9ba39b34",
+     "width": 787,
+     "height": 826,
+     "printed_words": [
+      "1. Problem identification",
+      "2. Hypothesis formulation",
+      "3. Preparation of materials for an experiment",
+      "4. Conducting an experiment and collecting data",
+      "5. Data analysis",
+      "6. Interpretation of results",
+      "7. Conclusion",
+      "8. Writing scientific report"
+     ],
+     "description": "Eight boxes joined by downward arrows, showing the order of the steps from problem identification at the top to writing the scientific report at the bottom."
+    },
+    {
+     "number": "3",
+     "caption": "A leaf wrapped in a plastic bag",
+     "page": "78",
+     "file": "science-std-03-em-pb-2023-ch-04-fig-03.jpg",
+     "bytes": 30928,
+     "sha256": "3030aaa2af4bbdd92be0cba63af31daae14ca8de742c8e0bbed505e2203fee9e",
+     "width": 835,
+     "height": 262,
+     "printed_words": [],
+     "description": "Green leaves on a plant. One leaf is inside a transparent plastic bag that is tied at its opening."
+    },
+    {
+     "number": "4",
+     "caption": "A stone and cockroach in covered jars",
+     "page": "79",
+     "file": "science-std-03-em-pb-2023-ch-04-fig-04.jpg",
+     "bytes": 27315,
+     "sha256": "e421dfa939b9a2a5f65a9897acd1291965bf91cbd39bcd328fdff054d1f7545b",
+     "width": 949,
+     "height": 328,
+     "printed_words": [],
+     "description": "Two transparent covered jars. The left jar holds a stone and the right jar holds a cockroach."
+    },
+    {
+     "number": "5",
+     "caption": "Grasshoppers in ventilated and air tight jars",
+     "page": "81",
+     "file": "science-std-03-em-pb-2023-ch-04-fig-05.jpg",
+     "bytes": 48364,
+     "sha256": "a994d62f5d6a5d96e6ff64b68ee2a5e3224112e75a8b18405917efe89fb6ba4c",
+     "width": 949,
+     "height": 482,
+     "printed_words": [
+      "Net",
+      "Air tight lid",
+      "Fresh leaves",
+      "A",
+      "B"
+     ],
+     "description": "Two jars, each with a grasshopper and fresh leaves. Jar A is covered with a net. Jar B is closed with an air tight lid."
+    }
+   ],
+   "notes": [
+    {
+     "page": "78",
+     "note": "The printed materials line names the transparent plastic bag in an unusual way. Compare the page image before using the list."
+    }
+   ]
+  },
+  {
+   "id": "science-std-03-em-pb-2023-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Chapter Five",
+   "title": "Simple ICT games",
+   "status": "verified",
+   "printed_pages": [
+    "83",
+    "98"
+   ],
+   "pages": [
+    {
+     "printed": "83",
+     "pdf": 1,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 2,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 3,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 4,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 5,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 6,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 7,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 8,
+     "source": 97
+    },
+    {
+     "printed": "91",
+     "pdf": 9,
+     "source": 98
+    },
+    {
+     "printed": "92",
+     "pdf": 10,
+     "source": 99
+    },
+    {
+     "printed": "93",
+     "pdf": 11,
+     "source": 100
+    },
+    {
+     "printed": "94",
+     "pdf": 12,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 13,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 14,
+     "source": 103
+    },
+    {
+     "printed": "97",
+     "pdf": 15,
+     "source": 104
+    },
+    {
+     "printed": "98",
+     "pdf": 16,
+     "source": 105
+    }
+   ],
+   "words": 1586,
+   "citation": "Tanzania Institute of Education (2023). Science Pupil’s Book Standard Three. ISBN 978-9987-09-954-2. Chapter 5: Simple ICT games, pp. 83–98. Athanas Inspires AI Textbook Library, science-std-03-em-pb-2023, version 1.0.1.",
+   "files": {
+    "markdown": {
+     "name": "science-std-03-em-pb-2023-ch-05.md",
+     "bytes": 14714,
+     "sha256": "141ba941da8eae99751cbac2e4875146bdc8cf363c6a0289708ef088880b87e7"
+    },
+    "pdf": {
+     "name": "science-std-03-em-pb-2023-ch-05.pdf",
+     "bytes": 1992234,
+     "sha256": "ea86ec9d8d384748c464cc65f7206807d3c27496b8a0591fe5221a6a55fe2cea"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "83"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Simple games",
+     "page": "83"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Advantages of using simple games in learning",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The ICT games",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "87"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "87"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "88"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "90"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "90"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "92"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "92"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Rules",
+     "page": "92"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "96"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "96"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "97"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "98"
+    },
+    {
+     "kind": "term",
+     "title": "Program",
+     "page": "98"
+    },
+    {
+     "kind": "term",
+     "title": "Decoding",
+     "page": "98"
+    },
+    {
+     "kind": "term",
+     "title": "Encoding",
+     "page": "98"
+    },
+    {
+     "kind": "term",
+     "title": "Internet",
+     "page": "98"
+    },
+    {
+     "kind": "term",
+     "title": "Logic",
+     "page": "98"
+    }
+   ],
+   "figures": [
+    {
+     "number": "1",
+     "caption": "Pupils using ICT devices",
+     "page": "84",
+     "file": "science-std-03-em-pb-2023-ch-05-fig-01.jpg",
+     "bytes": 115422,
+     "sha256": "e09b7c8853ca3196bed2bf0f241a1d7bdf1442da37a594dbf0ba455f49755855",
+     "width": 876,
+     "height": 575,
+     "printed_words": [],
+     "description": "Four pupils in a classroom use ICT devices: a desktop computer, a laptop, a tablet and a mobile phone."
+    },
+    {
+     "number": "2",
+     "caption": "Maze game",
+     "page": "86",
+     "file": "science-std-03-em-pb-2023-ch-05-fig-02.jpg",
+     "bytes": 48497,
+     "sha256": "d593167c2d23716ed4a4677eb4c9231f5d41d47b72968be571162bcb92d0213e",
+     "width": 876,
+     "height": 499,
+     "printed_words": [
+      "Tux"
+     ],
+     "description": "A maze game on a screen. Tux the penguin is at the top. Red arrows show the path down, right and down to the exit door."
+    },
+    {
+     "number": "3",
+     "caption": "Path encoding game",
+     "page": "88",
+     "file": "science-std-03-em-pb-2023-ch-05-fig-03.jpg",
+     "bytes": 34703,
+     "sha256": "7986b4a839e8195c8e30b4adbfa601a4ee4f06b6cfa385a09572e0ee11f40e58",
+     "width": 834,
+     "height": 443,
+     "printed_words": [],
+     "description": "A game board on a green field. Tux is at the top of a path of grey squares that leads to a red flag. On the right are four buttons with arrows for up, down, left and right."
+    },
+    {
+     "number": "4",
+     "caption": "Path decoding game",
+     "page": "89",
+     "file": "science-std-03-em-pb-2023-ch-05-fig-04.jpg",
+     "bytes": 47722,
+     "sha256": "e69f0a8f9c7fd6aff66e8565930623d14a457c8f32a27b93cee542f7249e9597",
+     "width": 949,
+     "height": 444,
+     "printed_words": [],
+     "description": "A grid with trees, rocks and lakes. Tux is on the left and a red flag is at the lower right. A panel on the right shows a row of arrows to follow."
+    },
+    {
+     "number": "5",
+     "caption": "Simplified Tower of Hanoi game",
+     "page": "91",
+     "file": "science-std-03-em-pb-2023-ch-05-fig-05.jpg",
+     "bytes": 64052,
+     "sha256": "b9ce21d27f18f76fc21bd36407fd1d2feeeb6597ab8db728a2da049cbc35af89",
+     "width": 949,
+     "height": 498,
+     "printed_words": [
+      "Construct the tower in the empty space similar to the one on the right."
+     ],
+     "description": "Five pegs with coloured pieces. One peg is empty, and the peg on the far right shows the tower to copy."
+    },
+    {
+     "number": "6",
+     "caption": "Tower of Hanoi game",
+     "page": "93",
+     "file": "science-std-03-em-pb-2023-ch-05-fig-06.jpg",
+     "bytes": 101944,
+     "sha256": "b99e6961eec89831c4f5e2a3ba2e8821fa7ed710300062626332048d713df92b",
+     "width": 895,
+     "height": 872,
+     "printed_words": [
+      "Move the entire stack to the right peg, one disc at a time.",
+      "(a) Starting of Tower of Hanoi game",
+      "(b) End of Tower of Hanoi game"
+     ],
+     "description": "(a) Three pegs at the start: a large red disc with a smaller green disc on the left peg, a blue disc on the middle peg, and an empty right peg. (b) The end of the game: all discs are on the right peg, the largest at the bottom, and a smiling flower appears."
+    },
+    {
+     "number": "7",
+     "caption": "Simple drawing game",
+     "page": "95",
+     "file": "science-std-03-em-pb-2023-ch-05-fig-07.jpg",
+     "bytes": 144062,
+     "sha256": "9efa6a7a025bffb3ddc4811a821f9eb76d9a50163b6d3e0aba0e714fcf41e8f9",
+     "width": 897,
+     "height": 957,
+     "printed_words": [
+      "(a) Beginning of the drawing game",
+      "(b) End of the drawing game"
+     ],
+     "description": "(a) An empty grid over a field and sky, with a colour palette on the left. (b) The same grid with coloured squares that form a pink animal."
+    },
+    {
+     "number": "8",
+     "caption": "Programming maze game",
+     "page": "97",
+     "file": "science-std-03-em-pb-2023-ch-05-fig-08.jpg",
+     "bytes": 46877,
+     "sha256": "c2f329d97f3864231ba922ee4a099165f8d8d475a3f895b56708da0447c4928e",
+     "width": 949,
+     "height": 577,
+     "printed_words": [
+      "Main menu of GCompris",
+      "Choose the instructions",
+      "Catch the fish in less than 5 instructions",
+      "OK"
+     ],
+     "description": "The programming maze screen. Tux and a fish are at the ends of a short path. Below are three instruction buttons: go forward, turn left and turn right, and an OK button."
+    }
+   ],
+   "notes": [
+    {
+     "page": "96",
+     "note": "“intresting”: Printed spelling; “interesting” is the usual spelling."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 106,
+  "corrections_recorded": 161,
+  "figures_checked": 59,
+  "recovered_pages": [
+   "i",
+   "iv",
+   "v",
+   "18"
+  ],
+  "open_issues": 0,
+  "machine_agreement": {
+   "words": 10333,
+   "read_alike_by_two_programs": 10190,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "date": "2026-12-25",
+   "compared_version": "1.0.0",
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pages": [
+    "7",
+    "8",
+    "18",
+    "22",
+    "36",
+    "42",
+    "56",
+    "57",
+    "71",
+    "77",
+    "87",
+    "98"
+   ],
+   "words": 1246,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 3,
+   "numbers_units_negatives": 82,
+   "numbers_units_negatives_differences": 0,
+   "pass_mark": "99.5% of words and all numbers, units and negatives",
+   "passed": true,
+   "corrected_in": "1.0.1"
+  },
+  "limitations": [
+   "The page images carry the watermark “FOR ONLINE READING ONLY” or “FOR ONLINE USE ONLY” and, in some books, the web address of the site that shared the file. They are part of the supplied file and were not removed.",
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures and computer screenshots are listed only where they matter for understanding the figure.",
+   "The supplied file lacked printed pages i, iv, v and 18. They were recovered from the edition that TIE published online (FlipHTML5, 6 January 2024) at screen quality, so these four page images are less sharp in print.",
+   "The supplied file held four extra copies of pages (printed pages 20, 41 and 47). The copies were left out; no content was lost.",
+   "Printer’s marks and the file date at the page edges come from the supplied file.",
+   "The book does not state an edition."
+  ]
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.1",
+   "date": "2026-12-25",
+   "summary": "Removed a repeated heading on the certificate page, added one missing picture label, and recorded the independent accuracy check."
+  },
+  {
+   "version": "1.0.0",
+   "date": "2026-12-25",
+   "summary": "First public version."
+  }
+ ]
+}

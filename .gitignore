@@ -1,0 +1,12 @@
+_site/
+_release/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+# Private working material must never enter this public repository
+private/
+_private/
+*-private*
+*_PRIVATE*

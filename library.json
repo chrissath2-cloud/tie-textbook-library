@@ -1,0 +1,13 @@
+{
+  "schema": "ai-textbook-library/library/1",
+  "id": "athanas-inspires-ai-textbook-library",
+  "name": "Athanas Inspires AI Textbook Library",
+  "owner": "Athanas Inspires",
+  "description": "Tanzania school textbooks, chapter by chapter, in forms that people and AI tools can open, read and cite by page.",
+  "base_url": "",
+  "search_engines": "hide",
+  "permission_statement": "Shared by Athanas Inspires with the permission of the Tanzania Institute of Education (TIE). The permission covers processing, redistribution and public hosting, including AI-readable versions.",
+  "permission_reference": "",
+  "independence_statement": "This is an independent library by Athanas Inspires. It is not an official TIE website.",
+  "contact": ""
+}

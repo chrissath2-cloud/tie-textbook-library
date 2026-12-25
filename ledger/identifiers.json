@@ -1,0 +1,9 @@
+{
+  "note": "One line for each identifier ever used. Lines are added and never removed or reused, so an identifier always means the same book and edition.",
+  "identifiers": {
+    "science-std-03-em-pb-2023": {"isbn": "978-9987-09-954-2", "year": 2023, "edition": null, "added": "2026-12-25"},
+    "science-std-03-km-pb-2023": {"isbn": "978-9987-09-952-8", "year": 2023, "edition": "Toleo la Kwanza 2023", "added": "2026-12-25"},
+    "science-std-04-em-pb-2024": {"isbn": "978-9912-753-80-8", "year": 2024, "edition": null, "added": "2026-12-25"},
+    "science-std-04-km-pb-2024": {"isbn": "978-9912-753-79-2", "year": 2024, "edition": "Toleo la Kwanza 2024", "added": "2026-12-25"}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "subjects": {
+    "science": {"en": "Science", "sw": "Sayansi"},
+    "mathematics": {"en": "Mathematics", "sw": "Hisabati"},
+    "english": {"en": "English", "sw": "Kiingereza"},
+    "kiswahili": {"en": "Kiswahili", "sw": "Kiswahili"},
+    "geography-environment": {"en": "Geography and the Environment", "sw": "Jiografia na Mazingira"},
+    "history-ethics": {"en": "History of Tanzania and Ethics", "sw": "Historia ya Tanzania na Maadili"},
+    "arts-sports": {"en": "Arts and Sports", "sw": "Sanaa na Michezo"},
+    "french": {"en": "French", "sw": "Kifaransa"},
+    "chinese": {"en": "Chinese", "sw": "Kichina"},
+    "arabic": {"en": "Arabic", "sw": "Kiarabu"}
+  },
+  "mediums": {
+    "em": {"en": "English medium", "sw": "Mchepuo wa Kiingereza", "language": "en"},
+    "km": {"en": "Kiswahili medium", "sw": "Mchepuo wa Kiswahili", "language": "sw"},
+    "both": {"en": "Both mediums", "sw": "Michepuo yote", "language": ""}
+  },
+  "resource_types": {
+    "pb": {"en": "Pupil’s book", "sw": "Kitabu cha mwanafunzi"},
+    "tg": {"en": "Teacher’s guide", "sw": "Kiongozi cha mwalimu"},
+    "syl": {"en": "Syllabus", "sw": "Muhtasari"},
+    "ref": {"en": "Reference", "sw": "Rejea"}
+  },
+  "numbers": {
+    "en": ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven"],
+    "sw": ["", "la Kwanza", "la Pili", "la Tatu", "la Nne", "la Tano", "la Sita", "la Saba"]
+  }
+}

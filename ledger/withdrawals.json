@@ -1,0 +1,4 @@
+{
+  "note": "Books and chapters that were taken off the site on purpose. Each record has an id, a date and a reason, and is never deleted or changed. See part 9 of START-HERE.md and docs/ADDING-CONTENT.md.",
+  "withdrawals": []
+}

@@ -1,0 +1,145 @@
+name: Publish the library
+
+# Runs only when the owner presses the "Run workflow" button.
+on:
+  workflow_dispatch:
+    inputs:
+      go_back_to:
+        description: "Leave this empty to publish the newest files. To go back to an earlier version, type its name, for example published/3"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-the-library
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Check and build
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write   # to add downloads to Releases
+      pages: write      # to read the website address
+    outputs:
+      sha: ${{ steps.which.outputs.sha }}
+      next: ${{ steps.which.outputs.next }}
+      hidden: ${{ steps.hide.outcome }}
+    env:
+      GO_BACK_TO: ${{ inputs.go_back_to }}
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Choose the version to publish
+        id: which
+        run: |
+          if [ -n "$GO_BACK_TO" ]; then
+            if ! printf '%s' "$GO_BACK_TO" | grep -Eq '^published/[0-9]+$'; then
+              echo "::error::Type the earlier version exactly, for example published/3"; exit 1
+            fi
+            git rev-parse -q --verify "refs/tags/$GO_BACK_TO" >/dev/null || { echo "::error::$GO_BACK_TO does not exist. Look under Code > Tags for the names."; exit 1; }
+            sha=$(git rev-parse "refs/tags/$GO_BACK_TO^{commit}")
+          else
+            sha=$(git rev-parse HEAD)
+          fi
+          last=$(git tag --list 'published/*' | sed 's#published/##' | sort -n | tail -1)
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "next=$(( ${last:-0} + 1 ))" >> "$GITHUB_OUTPUT"
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Read the website address
+        id: pages
+        uses: actions/configure-pages@v6
+      # The newest checks and the newest list of withdrawn books are always used, also when going back.
+      - name: Check every book, and compare with what is online
+        if: ${{ inputs.go_back_to == '' }}
+        env:
+          BASE: ${{ steps.pages.outputs.base_url }}
+        run: |
+          python tools/validate.py --baseline-git --live-url "$BASE" --summary "$GITHUB_STEP_SUMMARY"
+          echo "LIBRARY=$GITHUB_WORKSPACE" >> "$GITHUB_ENV"
+      - name: Test the library tools
+        if: ${{ inputs.go_back_to == '' }}
+        run: python -m unittest discover -s tools/tests
+      - name: Prepare the earlier version, without anything withdrawn
+        if: ${{ inputs.go_back_to != '' }}
+        run: |
+          python tools/withdrawals.py go-back --tag "$GO_BACK_TO" --out "$RUNNER_TEMP/library" --cut-list "$RUNNER_TEMP/cut.txt" --summary "$GITHUB_STEP_SUMMARY"
+          echo "LIBRARY=$RUNNER_TEMP/library" >> "$GITHUB_ENV"
+      - name: Take the downloads of withdrawn books offline
+        id: hide
+        continue-on-error: true   # a problem here must not keep a withdrawn book on the website; the last job reports it
+        run: python tools/package.py --hide-withdrawn
+      - name: Put the ZIP and whole-book downloads on Releases
+        continue-on-error: true
+        env:
+          TARGET: ${{ steps.which.outputs.sha }}
+        run: |
+          sudo apt-get install -y -q qpdf >/dev/null || echo "qpdf is not available, so no whole-book PDF this time"
+          python tools/package.py --publish --target "$TARGET" --root "$LIBRARY" --ledger "$GITHUB_WORKSPACE" --skip-file "$RUNNER_TEMP/cut.txt" --out "$GITHUB_WORKSPACE/_release"
+      - name: Build the website and check its links
+        env:
+          BASE: ${{ steps.pages.outputs.base_url }}
+          LIBRARY_REF: ${{ steps.which.outputs.sha }}
+        run: python "$LIBRARY/tools/build.py" --root "$LIBRARY" --out "$GITHUB_WORKSPACE/_site" --base-url "$BASE" --assets "$GITHUB_WORKSPACE/_release/assets.json"
+      - name: Make sure that nothing withdrawn is in the website
+        run: python tools/withdrawals.py guard --site _site
+      - name: Hand the website over for publishing
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    name: Put it online
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v5
+
+  record:
+    name: Record this version
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SHA: ${{ needs.build.outputs.sha }}
+      NEXT: ${{ needs.build.outputs.next }}
+      GO_BACK_TO: ${{ inputs.go_back_to }}
+    steps:
+      - name: Save a name for going back later
+        run: |
+          if gh api "repos/$GITHUB_REPOSITORY/git/refs" -f ref="refs/tags/published/$NEXT" -f sha="$SHA" >/dev/null; then
+            echo "The website is online. This version is saved as **published/$NEXT**." >> "$GITHUB_STEP_SUMMARY"
+          elif [ -n "$GO_BACK_TO" ]; then
+            echo "::warning::The website went back to $GO_BACK_TO. No new name was needed or saved."
+          else
+            echo "::error::The website is online, but its record could not be saved. Follow 'The record is missing' in START-HERE.md before you publish again."; exit 1
+          fi
+      - name: Report withdrawn downloads that are still public
+        if: ${{ always() && needs.build.outputs.hidden != 'success' }}
+        run: |
+          echo "::error::The website is online, but a download that holds withdrawn material may still be public. Open Releases and delete it by hand. See 'Take a book off the site' in START-HERE.md."
+          exit 1
