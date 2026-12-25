@@ -1,0 +1,32 @@
+name: Check the live website
+
+# Runs only when the owner presses the "Run workflow" button.
+# It builds the website once more from the last published version, without anything that was withdrawn since, and compares
+# every page, text and file on the public website with it. It never changes anything.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-the-live-website
+  cancel-in-progress: true
+
+jobs:
+  live:
+    name: Compare every chapter
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Get the files
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0    # with the names published/1, published/2, ...
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Compare the website with the last published version
+        run: python tools/livecheck.py --full --summary "$GITHUB_STEP_SUMMARY"

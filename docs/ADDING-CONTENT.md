@@ -1,6 +1,6 @@
 # Adding books and other resources
 
-This page is for the person or AI assistant who prepares new material. The owner only needs [START-HERE.md](../START-HERE.md).
+This page describes the form of the files, versions, corrections and withdrawals. **New books are prepared with the tools and steps in [ONBOARDING-PROTOCOL.md](ONBOARDING-PROTOCOL.md)**, which write this form by themselves. The owner only needs [OWNER-CHECKLIST.md](OWNER-CHECKLIST.md) and [START-HERE.md](../START-HERE.md).
 
 ## Rules that never change
 
@@ -12,14 +12,14 @@ This page is for the person or AI assistant who prepares new material. The owner
 
 ## Identifiers and folders
 
-`{subject}-{level}-{medium}-{type}-{year}`, for example `science-std-04-em-pb-2024`.
+`{subject}-{level}-{medium}-{type}-{year}`, for example `science-std-04-em-pb-2024`. The subjects, levels, mediums and types and their names are in `taxonomy.json`. The code knows none of them, so a new one needs only a line there.
 
 | Part | Values |
 | --- | --- |
 | subject | small letters and hyphens, for example `mathematics`, `geography-environment` |
 | level | `std-01` to `std-07`, a range such as `std-03-06`, or `pre-primary` |
 | medium | `em` English, `km` Kiswahili, `both` |
-| type | `pb` pupil’s book, `tg` teacher’s guide, `syl` syllabus, `ref` reference |
+| type | `pb` pupil’s book, `tg` teacher’s guide, `syl` syllabus, `ref` reference. When there are several of one kind, a name follows: `ref-atlas` |
 | year | year of the edition, or `nd` when the book does not state one |
 
 A second edition in the same year ends in `-e2`, the next in `-e3`. An identifier is never reused. Each one is registered once in `ledger/identifiers.json` with its ISBN, year and edition. The checks refuse the same identifier with another ISBN, and the same ISBN with another identifier.
@@ -41,11 +41,12 @@ Nothing else may be in the folder. Every file is listed in `book.json` with its 
 
 - Front matter with `id`, `textbook_id`, `isbn`, `resource_version`, `status`, `language` and the other fields used in the existing files.
 - One `# ` title, `## ` and `### ` headings for topics and boxes, `#### ` for the steps inside a box.
-- Each printed page starts with a line like `**[Page 45 | PDF page 1 | source PDF page 52]**` (`**[Ukurasa 45 | ukurasa wa PDF 1 | ukurasa wa PDF chanzo 52]**` in Kiswahili books). The first number is the printed one.
+- Each printed page starts with a line like `**[Page 45 | PDF page 1 | source PDF page 52]**` (`**[Ukurasa 45 | ukurasa wa PDF 1 | ukurasa wa PDF chanzo 52]**` in Kiswahili books). The first number is the printed one. This is the long form. Web pages show the short form, `[Page 45]` or `[Ukurasa 45]`. The prompts and every `index.json` explain both, with examples that the builder takes from the book itself.
 - A figure has its caption, then `![Figure 1: caption](figures/{file})`, then the words printed in it, then the marked description.
 - Numbers and letters of lists are written exactly as printed: `15. …`, `(b) …`.
 - A heading or value that the book prints once across several columns or rows is repeated in each of them, because Markdown tables have no merged cells.
 - In a list of words with their meanings, a colon stands between the word and the meaning, also where the book shows only a space.
+- Sums and other work whose columns matter stand between two lines of three backticks. A printed line that begins like a Markdown sign, for example `- 3`, gets a backslash in front.
 - `[blank]` or `[wazi]` is an empty table cell. `____` is a space for an answer.
 - Square brackets are used only for what the library adds.
 
@@ -74,12 +75,18 @@ The checks compare every book with all published versions. A book whose version 
 
 The ZIP holds only new and changed files, a list of what it changes and which version it was made for. If the library changed in the meantime, the check refuses the package and asks for a new one.
 
+## PDF files
+
+The PDF shows the pages. The web page, the text and the Markdown file are for reading and citing. Programs that take text out of a PDF usually leave out its details and page labels, so they lose the ISBN and the printed page numbers. The first four books have both only in those details and labels, and in the page pictures.
+
+New PDFs from the onboarding tools carry the printed page mark in the hidden text of every page and the ISBN on the first page of every chapter. Do not rebuild PDFs that are already public only for this. Every `index.json` already says which printed page PDF page 1 is.
+
 ## Accuracy record
 
 Two facts are kept apart in `quality` in `book.json`, and the book page shows them apart.
 
 - `machine_agreement`: how many words two reading programs read alike. It shows where to look. It does not measure accuracy, because both programs can make the same mistake.
-- `accuracy_check`: a sample of at least 10 pages, chosen at random with pages from every chapter, typed again from the page pictures by a reviewer who has not seen the library’s text, and then compared word by word. It passes with at most 0.5% different words and with every number, unit and negative word the same. Write down who or what the reviewer was, and what stays uncertain.
+- `accuracy_check`: a sample of at least 10 pages, chosen at random with pages from every chapter, typed again from the page pictures by a reviewer who has not seen the library’s text, and then compared word by word. A shorter book has all its numbered pages in the sample. It passes with at most 0.5% different words and with every number, unit and negative word the same. Write down who or what the reviewer was, and what stays uncertain.
 
 ## Taking something off the site
 
@@ -119,4 +126,6 @@ The record stays and gets a `reinstated` part with the date, the reason and the 
 
 ## Size
 
-GitHub Pages accepts sites up to 1 GB. The first four books use about 69 MB. The builder warns at 700 MB and stops at 950 MB.
+The first four books use about 69 MB, or 17 MB for each book, mostly page pictures in the PDFs. The builder gives a notice at 700 MB, which is about 40 books, and stops at 950 MB. What to do then is in “When the website is almost full” in [ONBOARDING-PROTOCOL.md](ONBOARDING-PROTOCOL.md): new books go to a second free website, and no address changes.
+
+The indexes grow well. With 112 books, the complete `index.json` has about 780 KB and starts with the list of all subjects, mediums and standards. The index of one standard stays below 10 KB, so AI tools should use that one.

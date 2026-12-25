@@ -956,7 +956,7 @@ class Accuracy(Base):
 
     def test_small_sample_or_poor_result_is_refused(self):
         self.put(accuracy_check=dict(self.CHECK, pages=["1"]))
-        self.assertProblem("wrong number of items")
+        self.assertProblem("the accuracy check covers")
         self.put(accuracy_check=dict(self.CHECK, word_differences=6))
         self.assertProblem("more than 0.5%")
 

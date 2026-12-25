@@ -271,9 +271,9 @@ def published_registers(root, tags):
     return out
 
 
-def go_back(root, tag, out):
-    """Prepare an earlier published version for publishing again, without anything that was withdrawn since."""
-    from validate import published_tags, run
+def earlier(root, tag, out):
+    """The files of a published version, without anything that was withdrawn since."""
+    from validate import published_tags
     root, out = Path(root), Path(out)
     if not re.fullmatch(r"published/\d+", tag) or tag not in published_tags(root):
         raise SystemExit(f"{tag} does not exist. Look under Code > Tags for the names, for example published/3.")
@@ -292,6 +292,13 @@ def go_back(root, tag, out):
         t.extractall(out, filter="data") if hasattr(tarfile, "data_filter") else t.extractall(out)
     gone, cut = prune(out, register)
     save(out, register.records)
+    return register, gone, cut
+
+
+def go_back(root, tag, out):
+    """Prepare an earlier published version for publishing again, without anything that was withdrawn since."""
+    from validate import run
+    register, gone, cut = earlier(root, tag, out)
     if not discover(out):
         raise SystemExit(f"Every book in {tag} was withdrawn later. Nothing was published.")
     r, books = run(out, going_back=True)

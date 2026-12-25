@@ -1,0 +1,182 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "2026-12-library-1-0-2",
+ "date": "2026-12-25",
+ "summary": "Version 1.0.2: complete index, clearer AI prompts and a live check. No book changes.",
+ "made_for": {},
+ "adds": [],
+ "changes": {},
+ "files": [
+  {
+   "path": ".github/workflows/live-check.yml",
+   "sha256": "f8a97d4259e6f3c1c29f0010c5cd807588691724cdd95468460f5b9049abd6ca",
+   "bytes": 985
+  },
+  {
+   "path": "README.md",
+   "sha256": "5d1314a1a4cdbbb74d72e273b57de988824bb2be691eca6f3786b9765177d616",
+   "bytes": 3798
+  },
+  {
+   "path": "START-HERE.md",
+   "sha256": "6bb46dc47a8ab271eb1f27da75dd09c19e1de34d41b4b0b8e36d8e033c6b0e25",
+   "bytes": 14089
+  },
+  {
+   "path": "docs/ADDING-CONTENT.md",
+   "sha256": "4ead8ca0f42823943a0576afa5154779c2294dce52a3f5e03b05b1c2bf80d4a8",
+   "bytes": 10967
+  },
+  {
+   "path": "docs/CHANGELOG.md",
+   "sha256": "a22c15ed3d5a1e7c350eeba141cca91c4eb39f8774b9c610a4705be44d9122b2",
+   "bytes": 4477
+  },
+  {
+   "path": "docs/MASTER-PROMPT.md",
+   "sha256": "c60dd5e845bba2b2ac177f6bbc1b70075ca8450ee2d231739788ca175cfb9877",
+   "bytes": 3217
+  },
+  {
+   "path": "docs/ONBOARDING-PROTOCOL.md",
+   "sha256": "5993727c1380f84f0f62c17effdd1828910e15510111fac815ce06553d577a9a",
+   "bytes": 20711
+  },
+  {
+   "path": "docs/OWNER-CHECKLIST.md",
+   "sha256": "29dba8fc9e04c55aa418afb1ff1df0fd2967f1933e3a12dd4e89f0e9651a8622",
+   "bytes": 2848
+  },
+  {
+   "path": "schemas/book.schema.json",
+   "sha256": "d9d0e1d055bba67e6cd66003fa0c9a4fa04fed0051b6162aaa76aa6e2ae791ed",
+   "bytes": 6498
+  },
+  {
+   "path": "site/app.js",
+   "sha256": "e9057799e40342a1164e30eb7cb0a2559f0ab422849f4895c966d1f715449c91",
+   "bytes": 5604
+  },
+  {
+   "path": "site/style.css",
+   "sha256": "f59e3a93634ff48ac13698bb69f090611fb481e0ef5527c5d2d3fd87391e7df9",
+   "bytes": 13069
+  },
+  {
+   "path": "taxonomy.json",
+   "sha256": "15b86cfc5d99e75e5619561bad0c17af28239d97bee9b4a2ef6101a561a58aef",
+   "bytes": 1700
+  },
+  {
+   "path": "tools/build.py",
+   "sha256": "5abfe91d64de05ece3b3d44be2d9c410df2b3d2840199aa6a6e2e3d23442d72c",
+   "bytes": 77603
+  },
+  {
+   "path": "tools/library.py",
+   "sha256": "b59cfccd77b35e589261cedcc7f0fdbaaef0113f2a20ca27983b5195bf62739b",
+   "bytes": 8417
+  },
+  {
+   "path": "tools/livecheck.py",
+   "sha256": "8d3e050b9e3a6f08c506c63bf612c4341005a772d21c82a0e938b4e1c3874a56",
+   "bytes": 24602
+  },
+  {
+   "path": "tools/onboard.py",
+   "sha256": "b7c6496c20b64aecdef60c1f8c4c90c61a43db68c2e8804bb3545d9e61d9a089",
+   "bytes": 13679
+  },
+  {
+   "path": "tools/onboarding/__init__.py",
+   "sha256": "c52f1dbe2fe03fbe65dc8a748d6cda82adee463880929c5cea33a3a3b6316990",
+   "bytes": 114
+  },
+  {
+   "path": "tools/onboarding/audit.py",
+   "sha256": "6cac586cd45aefe576da3d1c67e03c81f4ea8ab8cea6ad6b6fa04dbe43fb7277",
+   "bytes": 9711
+  },
+  {
+   "path": "tools/onboarding/base.py",
+   "sha256": "b2abb6e5a7a01eb57cbe333d80262693793a73beff4d748869b3b7164e05e3d4",
+   "bytes": 12553
+  },
+  {
+   "path": "tools/onboarding/delivery.py",
+   "sha256": "aee3e0b3912d6d5817504c55ea4a0a4a0fe2e213f2b924addd09be664a5a099f",
+   "bytes": 13408
+  },
+  {
+   "path": "tools/onboarding/figures.py",
+   "sha256": "ed0a387f6154053a6a73b7f744de76aa8907f745580110ccd4ae8f77c684d724",
+   "bytes": 7805
+  },
+  {
+   "path": "tools/onboarding/intake.py",
+   "sha256": "9aa59cabd18d59643afb6eb3383ab285ee8388ea42e128dc4ece698ee96031a3",
+   "bytes": 16696
+  },
+  {
+   "path": "tools/onboarding/pdfs.py",
+   "sha256": "df3aaf25dad42a8329d4cb3fc88405d9841ad888ba52f5a30af9a44d0721ecf6",
+   "bytes": 21417
+  },
+  {
+   "path": "tools/onboarding/reading.py",
+   "sha256": "b6d3e098aa5e84b4e9871b108b62519b57f9fe0ea3cd204e8d88445c87665030",
+   "bytes": 28184
+  },
+  {
+   "path": "tools/onboarding/records.py",
+   "sha256": "0c6105d1773ecacbeba253b0312cf1869a5f9393e7db69e82177b344cf521e2c",
+   "bytes": 12147
+  },
+  {
+   "path": "tools/onboarding/scan.py",
+   "sha256": "49390763b754bc79c2bc993ceded74d4d8abb2c4f3d60d691e2ddcec5afeb21a",
+   "bytes": 22655
+  },
+  {
+   "path": "tools/onboarding/text.py",
+   "sha256": "357f78e61d652f36985460a6d85110201f8f5d2402757eb7d2327e201fb921a4",
+   "bytes": 23430
+  },
+  {
+   "path": "tools/tests/test_ai_access.py",
+   "sha256": "49a5bdddcb7b17d10459bba53bc511d1ff5f18bbc20d6b252cc0df4dd64c862b",
+   "bytes": 33065
+  },
+  {
+   "path": "tools/tests/test_growth.py",
+   "sha256": "9cfa3b7d9d12a07a7c57cb5d32215a276f369abd5235965aaa360c04c0f44b7d",
+   "bytes": 10481
+  },
+  {
+   "path": "tools/tests/test_library.py",
+   "sha256": "da5e31870b56965e67c3e7a170ab5304ef5a82b88388292c3ee92c6657711f4b",
+   "bytes": 50760
+  },
+  {
+   "path": "tools/tests/test_onboarding.py",
+   "sha256": "c3b3d33864e1d42293d857ad08a2463b60395eecc117c25f80b525c4532f5870",
+   "bytes": 42130
+  },
+  {
+   "path": "tools/update.py",
+   "sha256": "993075c6be3c8e1082247ecbe917fe912f20c2f34179ce6cd1600dd97d76db3e",
+   "bytes": 5626
+  },
+  {
+   "path": "tools/validate.py",
+   "sha256": "9409b9458323f8f68ac38e0ee89dc816a8b5b63c1592711ef37a59d6fa13d89a",
+   "bytes": 33495
+  },
+  {
+   "path": "tools/withdrawals.py",
+   "sha256": "28ae037538f96eed78061a378df634ee84248a9b4cfdb352cba370532292ea7b",
+   "bytes": 17619
+  }
+ ],
+ "delete_by_hand": []
+}

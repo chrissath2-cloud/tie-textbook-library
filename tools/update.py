@@ -47,12 +47,23 @@ def make(old, new, name, summary, out, date=None):
                 "adds": [i for i in now if i not in was], "changes": {i: [was[i].version, now[i].version] for i in now if i in was and now[i].fingerprint() != was[i].fingerprint()},
                 "files": [{"path": p, "sha256": sha256(b[p].read_bytes()), "bytes": b[p].stat().st_size} for p in changed], "delete_by_hand": removed}
     text = json.dumps(manifest, ensure_ascii=False, indent=1) + "\n"
-    how = [f"Update package: {name}", summary, "", f"1. Extract this ZIP. Open the folder UPLOAD-THESE.", "2. On GitHub open your repository and choose Add file, then Upload files.",
-           "3. Select everything inside UPLOAD-THESE and drag it onto the page. Keep the folders as they are.", "4. Write a short message and press Commit changes.",
-           "5. Open Actions and wait until “Check the library” shows a green tick.", "6. Open Actions, choose “Publish the library” and press Run workflow.", ""]
+    how = [f"Update package: {name}", summary, "", "First extract this ZIP and open the folder UPLOAD-THESE. Then choose one way.", "",
+           "WITH GITHUB DESKTOP",
+           "1. Choose your repository. Press Fetch origin. If the button then says Pull origin, press it too.",
+           "2. Open the menu Repository and choose Show in Explorer.",
+           "3. Copy everything that is inside UPLOAD-THESE into the folder that opens. When Windows asks, choose Replace the files in the destination.",
+           f"4. Go back to GitHub Desktop. The tab Changes shows {len(changed) + 1 + len(removed)} files{' after you deleted the files named below' if removed else ''}.",
+           "5. Write a short message at the bottom left, press Commit to main, and then press Push origin.", "",
+           "ON THE GITHUB WEBSITE",
+           "1. Open your repository and choose Add file, then Upload files.",
+           "2. Select everything inside UPLOAD-THESE and drag it onto the page. Keep the folders as they are.", "3. Write a short message and press Commit changes.", "",
+           "AFTER BOTH WAYS",
+           "1. On GitHub open Actions and wait until “Check the library” shows a green tick.", "2. In Actions choose “Publish the library” and press Run workflow. Leave the text box empty.",
+           "3. When it has finished, wait ten minutes, choose “Check the live website” in Actions and press Run workflow.", ""]
     if removed:
-        how += ["Also delete these files on GitHub (open the file, then the ... menu, then Delete file):"] + ["  " + p for p in removed] + [""]
-    how += [f"This package holds {len(changed)} files. If the check shows a red cross, nothing changes on the website. Send the message from the check to whoever made this package."]
+        how += ["Also delete these files (on GitHub: open the file, then the ... menu, then Delete file):"] + ["  " + p for p in removed] + [""]
+    count = len(changed) + 1                                # the package's own record is a file too
+    how += [f"The folder UPLOAD-THESE holds {count} file{'s' if count != 1 else ''}: {len(changed)} new or changed, and the record of this update (updates/{name}.json). If the check shows a red cross, nothing changes on the website. Send the message from the check to whoever made this package."]
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("HOW-TO-UPLOAD.txt", "\r\n".join(how))
         for p in changed:
@@ -74,7 +85,7 @@ def main():
         print(json.dumps(state(o.folder), indent=1))
         return
     man = make(o.old, o.new, o.name, o.summary, o.out)
-    print(f"{o.out}: {len(man['files'])} files. Adds {man['adds'] or 'no book'}; changes {man['changes'] or 'no book'}.")
+    print(f"{o.out}: {len(man['files']) + 1} files to copy, with its own record. Adds {man['adds'] or 'no book'}; changes {man['changes'] or 'no book'}.")
     if len(man["files"]) + 1 > 100:
         print("More than 100 files: GitHub's upload page takes 100 at a time, so this needs GitHub Desktop or several uploads.")
 

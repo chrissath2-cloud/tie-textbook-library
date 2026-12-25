@@ -9,12 +9,14 @@ import re
 import zlib
 from pathlib import Path
 
-LIBRARY_VERSION = "1.0.1"          # version of the tools, pages and guides; books have their own versions
+LIBRARY_VERSION = "1.0.2"          # version of the tools, pages and guides; books have their own versions
 ROOT = Path(__file__).resolve().parent.parent
 PUBLIC_STATUSES = ("verified", "superseded")
+# {subject}-{level}-{medium}-{type}-{year}. Which subjects, levels, mediums and types exist is written in taxonomy.json, not here.
+# A resource that is not the only one of its kind has a name after the type: science-std-04-em-ref-atlas-2024.
 ID_RE = re.compile(
-    r"^(?P<subject>[a-z]+(?:-[a-z]+)*?)-(?P<level>std-\d{2}(?:-\d{2})?|pre-primary)-"
-    r"(?P<medium>em|km|both)-(?P<type>pb|tg|syl|ref)-(?P<year>\d{4}|nd)(?P<ed>-e[2-9])?$"
+    r"^(?P<subject>[a-z]+(?:-[a-z]+)*?)-(?P<level>[a-z]{3,4}-\d{2}(?:-\d{2})?|pre-primary)-"
+    r"(?P<medium>em|km|both)-(?P<type>[a-z]{2,4})(?:-(?P<name>[a-z][a-z0-9]*(?:-[a-z][a-z0-9]*)*?))?-(?P<year>\d{4}|nd)(?P<ed>-e[2-9])?$"
 )
 
 
@@ -36,7 +38,12 @@ def expected_path(book_id):
     m = ID_RE.match(book_id)
     if not m:
         return None
-    return f"{m['subject']}/{m['medium']}/{m['level']}/{m['type']}-{m['year']}{m['ed'] or ''}"
+    return f"{m['subject']}/{m['medium']}/{m['level']}/{m['type']}-{m['name'] + '-' if m['name'] else ''}{m['year']}{m['ed'] or ''}"
+
+
+def kind_key(book_id):
+    """What an identifier is an edition of: everything but the year. Two current editions of the same thing are not allowed."""
+    return re.sub(r"-(\d{4}|nd)(-e\d)?$", "", book_id)
 
 
 def listed_files(data):
@@ -156,6 +163,27 @@ def schema_errors(value, schema, root_schema=None, where="book.json"):
             for i, v in enumerate(value):
                 out += schema_errors(v, schema["items"], root_schema, f"{where} [{i + 1}]")
     return out
+
+
+# Any printed-page mark, short or long, English or Kiswahili: [Page 16], [Ukurasa 16 | ukurasa wa PDF 1 | ...]. Also published in every index.json.
+PRINTED_PAGE = r"\[(?:Page|Ukurasa) ([0-9]+|[ivxlc]+)(?: \|[^\]]*)?\]"
+
+
+# How the library marks its own words: descriptions, notes and explanations. Books of other publishers than TIE have the general form.
+NOT_PRINTED = r"not TIE text|not the publisher’s text|si maandishi ya TET|si maandishi ya mchapishaji"
+TIE = re.compile(r"tanzania\s+institute\s+of\s+education|taasisi\s+ya\s+elimu\s+tanzania|\bTIE\b|\bTET\b", re.I)
+
+
+def site_address(fixed, repo):
+    """The public address: the fixed one from library.json, or the one GitHub Pages gives to a repository."""
+    if fixed:
+        base = fixed
+    else:
+        owner, name = repo.split("/")
+        base = f"https://{owner.lower()}.github.io/" + ("" if name.lower() == f"{owner.lower()}.github.io" else f"{name}/")
+    if base.startswith("http://") and not re.match(r"http://(localhost|127\.0\.0\.1)", base):
+        base = "https://" + base[7:]
+    return base.rstrip("/") + "/"
 
 
 PAGE_MARK = re.compile(r"^\*\*\[(?P<label>[^|\]]+?) \| [^|\]]+? (?P<pdf>\d+) \| (?P<src>[^\]]+?)\]\*\*$", re.M)

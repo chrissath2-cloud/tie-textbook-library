@@ -4,15 +4,15 @@ This guide takes you from the ZIP file to a working website. You need a GitHub a
 
 You have two ZIP files. Only one of them goes to GitHub:
 
-- `Athanas_Inspires_AI_Textbook_Library_V1.0.1_GitHub_Ready.zip`: upload what is inside.
+- `Athanas_Inspires_AI_Textbook_Library_V1.0.2_GitHub_Ready.zip`: upload what is inside.
 - The ZIP with **PRIVATE** in its name: keep it on your own computer and in your own backup. **Never upload it.** Everything in a public repository can be seen and copied by anyone, and deleting it later does not remove it from the history.
 
-**Did you already upload V1.0?** Then do only parts 3, 4 and 5 with the V1.0.1 files. They replace the old ones and nothing has to be deleted. If you have not uploaded anything yet, use only V1.0.1. In both cases, delete the V1.0 ZIP from your computer afterwards. Its older files must not be uploaded again.
+**Is the library already online?** Yours is, at https://chrissath2-cloud.github.io/tie-textbook-library/ Then skip parts 1 to 5. Use the small update package and part 7. The complete ZIP is your backup, and the way to start again if the repository is ever lost. Keep only the newest complete ZIP, because older files must not be uploaded again.
 
 ## 1. Create the repository
 
 1. Sign in at github.com. Press the **+** at the top right, then **New repository**.
-2. Repository name: `ai-textbook-library`. The name becomes part of the web address, so choose it once and keep it.
+2. Repository name: `tie-textbook-library`. The name becomes part of the web address, so keep it as it is.
 3. Choose **Public**. GitHub's free plan publishes websites only from public repositories.
 4. Turn on **Add a README file**.
 5. Press **Create repository**.
@@ -26,12 +26,10 @@ You have two ZIP files. Only one of them goes to GitHub:
 
 1. On your computer, right-click the GitHub Ready ZIP and choose **Extract All**.
 2. Open the extracted folder until you see `content`, `docs`, `tools`, `README.md` and the other items. There is also a folder named `.github`. It must be uploaded too, because it holds the publishing buttons.
-3. In the repository, press **Add file**, then **Upload files**.
-4. Select everything inside the extracted folder (Ctrl+A) and drag it onto the GitHub page. Drag the items themselves, not the folder around them.
-5. Wait until all files are listed. There are 89 files, about 67 MB, so a slow connection needs some time. GitHub accepts 100 files in one upload, so this fits in one go.
-6. Write a short message, for example “First version”. Choose **Commit directly to the main branch** and press **Commit changes**.
-
-If the upload stops halfway, do step 3 again. Files that are already there are simply replaced by the same files.
+3. Install the free program **GitHub Desktop** (desktop.github.com) and sign in with your GitHub account.
+4. In GitHub Desktop choose **File**, then **Clone repository**. Choose your new repository and press **Clone**.
+5. Open the menu **Repository** and choose **Show in Explorer**. Copy everything from the extracted folder into the folder that opens: the items themselves, not the folder around them. Replace files when Windows asks.
+6. Go back to GitHub Desktop. Write a short message at the bottom left, for example “First version”, press **Commit to main**, and then press **Push origin**. A slow connection needs some time.
 
 ## 4. Check
 
@@ -39,14 +37,14 @@ If the upload stops halfway, do step 3 again. Files that are already there are s
 2. Wait for the green tick. It takes one to three minutes.
 3. A red cross means that something is missing or damaged. Open the run and read the list. It names the file and says what to do, usually to upload that file again.
 
-If the **Actions** tab shows no run, the `.github` folder was not uploaded. Upload that folder again.
+If the **Actions** tab shows no run, the `.github` folder was not uploaded. Copy that folder again and push once more.
 
 ## 5. Publish
 
 1. In **Actions**, choose **Publish the library** on the left.
 2. Press **Run workflow**. Leave the text box empty. Press the green **Run workflow** button.
 3. Wait for three green ticks: Check and build, Put it online, Record this version.
-4. Open **Settings**, then **Pages**, to see your address. It looks like this: `https://YOUR-NAME.github.io/ai-textbook-library/`
+4. Open **Settings**, then **Pages**, to see your address. It looks like this: `https://chrissath2-cloud.github.io/tie-textbook-library/`
 
 This button is your approval. Nothing goes online without it.
 
@@ -65,11 +63,13 @@ Every level of the library has these buttons, so choose the smallest level that 
 | All books of one standard, medium or subject | The page of that standard, medium or subject |
 | All books | The home page |
 
-**Copy JSON index link** gives the address of a list that programs can read. It names every book, chapter and file of that level.
+**Copy JSON index link** gives the address of a list that programs can read. It names every book, chapter and file of that level. The complete list of the whole library is `https://chrissath2-cloud.github.io/tie-textbook-library/index.json`.
+
+An AI tool should read the web page, the text file or the Markdown file. They have the same words, the ISBN and the printed page numbers. The PDF is for looking at the pages and pictures. Do not use it for citations.
 
 The address of a chapter stays the same when the chapter is corrected. The parts are always in the same order:
 
-`https://YOUR-NAME.github.io/ai-textbook-library/science/em/std-04/pb-2024/ch-03/`
+`https://chrissath2-cloud.github.io/tie-textbook-library/science/em/std-04/pb-2024/ch-03/`
 
 | Part | Meaning |
 | --- | --- |
@@ -85,12 +85,26 @@ Check that the AI has really read the chapter. The prompt asks it to name the li
 
 Every later package is a ZIP with only new or changed files.
 
-1. Extract it and read `HOW-TO-UPLOAD.txt`.
-2. Upload everything inside `UPLOAD-THESE`, as in step 3 above.
-3. Wait for the green tick under **Check the library**.
-4. Publish, as in step 5 above.
+**With GitHub Desktop**
 
-Before you ask for a new package, download the newest repository (**Code**, then **Download ZIP**) and give it to the person or AI assistant who will prepare it, together with `docs/ADDING-CONTENT.md`. A package that was made for an older version of a book is refused by the check, so it cannot overwrite newer work.
+1. Extract the ZIP and open the folder `UPLOAD-THESE`.
+2. In GitHub Desktop, choose your repository and press **Fetch origin**. If the button then says **Pull origin**, press it too.
+3. Open the menu **Repository** and choose **Show in Explorer**.
+4. Copy everything that is inside `UPLOAD-THESE` into the folder that opens. When Windows asks, choose **Replace the files in the destination**.
+5. Go back to GitHub Desktop. The **Changes** tab shows the number of files that `HOW-TO-UPLOAD.txt` names. If it shows many more, stop and choose **Branch**, then **Discard all changes**, and start again at step 2.
+6. Write a short message at the bottom left, press **Commit to main**, and then press **Push origin**.
+
+You can also upload everything inside `UPLOAD-THESE` on the GitHub website: **Add file**, then **Upload files**, and drag it onto the page. GitHub takes 100 files at a time there.
+
+**Then, on GitHub**
+
+1. Wait for the green tick under **Check the library**.
+2. Publish, as in part 5.
+3. Wait ten minutes. Then open **Actions**, choose **Check the live website** and press **Run workflow**. It compares every page and file on the website with your library and tells you whether anything is missing, old or changed.
+
+**New textbooks.** Follow [docs/OWNER-CHECKLIST.md](docs/OWNER-CHECKLIST.md). You send the original PDFs in a ZIP together with the prompt from [docs/MASTER-PROMPT.md](docs/MASTER-PROMPT.md), and you get an update package back. The new subjects, standards and books appear on the website by themselves.
+
+A package that was made for an older version of a book is refused by the check, so it cannot overwrite newer work.
 
 Upload one package, publish it, and only then upload the next one.
 
@@ -108,6 +122,15 @@ Upload one package, publish it, and only then upload the next one.
 **The check says “this is the older version”, or “the files of an OLDER library package were uploaded”.** You uploaded an old package over a newer one. Upload the newest package again. To put an older version online on purpose, use the text box as described above. Never upload old files for that.
 
 **You deleted or replaced files by accident.** Upload the files from your **newest** full package again, and after it any later update packages in their order. If a book was taken off the site since then, the check shows a red cross. Put its record back (the check prints the line to copy) and delete the folder of that book again, as in part 9. Keep every ZIP you receive in one folder with a backup. With the free program GitHub Desktop you can also open **History**, right-click the wrong change and choose **Revert changes in commit**.
+
+**An AI tool says that it cannot open a link.** Find out where the fault is before you change anything.
+
+1. Open the link yourself. If it opens, the website works.
+2. In **Actions**, run **Check the live website**. A green tick means that every page and file is online and correct. The limit is then in the AI tool or its network.
+3. A red cross comes with a list of addresses and what is wrong with them. If you published less than ten minutes ago, wait and run it again. Otherwise publish again.
+4. For the AI tool, try the next link in the prompt, or attach the text file of the chapter. The page **Use with AI** on the website explains the usual messages.
+
+ChatGPT is a special case. It opens by itself only the exact addresses that it already knows from the public web, and can ask you to confirm the others. See `search_engines` in part 10.
 
 **The run stops at “Read the website address”.** The website is not turned on. Do part 2 again.
 
@@ -153,7 +176,7 @@ Copies that other people made on GitHub (forks) stay with them. Ask them to dele
 
 Open `library.json` in the repository and press the pencil.
 
-- `search_engines`: `hide` asks Google and other search engines not to list the site. People and AI tools with a link can still open it. Write `show` when you want the library to be found by search.
+- `search_engines`: `hide` asks Google and other search engines not to list the site. People and AI tools with a link can still open it. Write `show` when you want the library to be found by search. That may also help tools such as ChatGPT, which know addresses from the public web, but nobody can promise it.
 - `permission_reference`: the number and date of your TIE permission letter, if you want it shown on the About page.
 - `contact`: an e-mail address or web page for questions.
 
@@ -164,6 +187,6 @@ Publish again after a change.
 When you are ready for `library.athanasinspires.co.tz`:
 
 1. In **Settings**, then **Pages**, write the address under **Custom domain** and press **Save**.
-2. With the company that manages your domain, add a `CNAME` record for `library` that points to `YOUR-NAME.github.io`, without the repository name.
+2. With the company that manages your domain, add a `CNAME` record for `library` that points to `chrissath2-cloud.github.io`, without the repository name.
 3. Wait until GitHub shows that the domain works. This can take up to 24 hours. Then turn on **Enforce HTTPS**.
 4. Publish again. Every link and prompt on the website then uses the new address. GitHub sends visitors from the old address to the new one.

@@ -46,11 +46,11 @@
   var base = form.dataset.base, box = document.getElementById("results"), input = form.q, index = null, shards = {}, turn = 0;
   var KIND = { topic: "Topic", task: "Activity or exercise", figure: "Figure", table: "Table", term: "Vocabulary" };
 
-  function plain(s) { return s.toLowerCase().replace(/[’‘']/g, ""); }
-  function words(s) { return (plain(s).match(/[a-z0-9]+/g) || []); }
+  function plain(s) { return s.toLowerCase().replace(/[’‘']/g, "").normalize("NFD").replace(/[\u0300-\u036f\u0640\u064b-\u0652]/g, ""); }
+  function words(s) { return (plain(s).match(/[a-z0-9]+|[\u0600-\u06ff]+|[\u4e00-\u9fff]/g) || []); }
   function get(u) { return fetch(u).then(function (r) { if (r.ok) return r.json(); if (r.status === 404) return {}; throw new Error(r.status); }); }
   function load() { return index ? Promise.resolve(index) : get(base + "index.json").then(function (d) { return (index = d); }); }
-  function shard(w) { var k = w.slice(0, 2); return shards[k] || (shards[k] = get(base + "w/" + k + ".json")); }
+  function shard(w) { var k = /^[a-z]/.test(w) ? w.slice(0, 2) : "u" + ("000" + w.charCodeAt(0).toString(16)).slice(-4); return shards[k] || (shards[k] = get(base + "w/" + k + ".json")); }
 
   function el(tag, text, cls) { var n = document.createElement(tag); if (text != null) n.textContent = text; if (cls) n.className = cls; return n; }
   function place(p) { var g = index.pages[p], part = index.parts[g[0]]; return { url: part[2] + "#p" + g[1], page: g[1], topic: g[2], part: part[1], book: index.books[part[0]][0], b: part[0] }; }
@@ -70,7 +70,7 @@
     var ws = words(q), my = ++turn;
     if (!ws.length) { box.replaceChildren(); return; }
     box.replaceChildren(el("p", "Searching…"));
-    var long = ws.filter(function (w) { return /^[a-z]{3,}$/.test(w); });
+    var long = ws.filter(function (w) { return /^([a-z]{3,}|[\u0600-\u06ff]{2,}|[\u4e00-\u9fff])$/.test(w); });
     Promise.all([load()].concat(long.map(shard))).then(function (got) {
       if (my !== turn) return;
       var titles = index.items.filter(function (i) { var t = words(i[0]); return ws.every(function (w) { return t.some(function (x) { return x.indexOf(w) === 0; }); }); });

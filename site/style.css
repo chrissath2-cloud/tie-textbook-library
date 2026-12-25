@@ -84,6 +84,7 @@ input::placeholder { color: #66728d; }
 .label dd { margin: 0; font-weight: 700; }
 .lead { background: var(--paper); padding: 1rem 1.1rem 1.2rem; border-radius: 3px; }
 .lead p { margin-bottom: 1.1rem; }
+.lead p.stats { color: var(--soft); font-size: .95rem; }
 
 .shelf table { border-collapse: collapse; width: 100%; table-layout: fixed; }
 .shelf thead td, .shelf tbody th { width: 9.5rem; }
@@ -136,6 +137,8 @@ input::placeholder { color: #66728d; }
 .sheet h2, .sheet h3, .sheet h4 { margin-top: 1.4rem; }
 .sheet .mark + h2, .sheet .mark + h3, .sheet .mark + h4 { margin-top: 0; }
 .sheet h2 { color: var(--pen); }
+.sheet pre.sum { font: 400 1rem/1.5 ui-monospace, "Cascadia Mono", Consolas, "Liberation Mono", monospace; margin: 0 0 1rem; overflow-x: auto; }
+.sheet[dir="rtl"] .mark { direction: ltr; }
 .n, .l { padding-left: 2rem; text-indent: -2rem; margin-bottom: .55rem; }
 .n b, .l b { display: inline-block; min-width: calc(2rem - .28em); text-indent: 0; font-weight: 400; }
 .l { margin-left: 2rem; }

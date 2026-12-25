@@ -11,6 +11,10 @@
     "chinese": {"en": "Chinese", "sw": "Kichina"},
     "arabic": {"en": "Arabic", "sw": "Kiarabu"}
   },
+  "levels": {
+    "pre-primary": {"en": "Pre-primary", "sw": "Elimu ya awali"},
+    "std": {"en": "Standard", "sw": "Darasa"}
+  },
   "mediums": {
     "em": {"en": "English medium", "sw": "Mchepuo wa Kiingereza", "language": "en"},
     "km": {"en": "Kiswahili medium", "sw": "Mchepuo wa Kiswahili", "language": "sw"},
@@ -25,5 +29,12 @@
   "numbers": {
     "en": ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven"],
     "sw": ["", "la Kwanza", "la Pili", "la Tatu", "la Nne", "la Tano", "la Sita", "la Saba"]
+  },
+  "languages": {
+    "en": {"en": "English"},
+    "sw": {"en": "Kiswahili"},
+    "fr": {"en": "French"},
+    "ar": {"en": "Arabic", "direction": "rtl"},
+    "zh": {"en": "Chinese"}
   }
 }

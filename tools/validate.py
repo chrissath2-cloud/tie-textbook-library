@@ -21,7 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from library import (ID_RE, LIBRARY_VERSION, PAGE_MARK, PUBLIC_STATUSES, ROOT, Book, discover, expected_path, fingerprint_of, isbn13_ok,
-                     pdf_page_count, read_json, schema_errors, sha256, split_front_matter, version_tuple)
+                     kind_key, pdf_page_count, read_json, schema_errors, sha256, split_front_matter, version_tuple)
 from withdrawals import Register, book_of, key, published_registers, record_errors
 
 ALLOWED_TOP = {".git", ".gitattributes", ".github", ".gitignore", "content", "docs", "ledger", "schemas", "site",
@@ -29,7 +29,7 @@ ALLOWED_TOP = {".git", ".gitattributes", ".github", ".gitignore", "content", "do
                "_site", "_release"}
 OWNER_FILES = {"library.json", "ledger/withdrawals.json"}    # START-HERE.md tells the owner to edit these by hand
 BAD_NAME = re.compile(r"private|confidential|password|\.env$|\.(docx?|xlsx?|pptx?|psd|zip|rar|7z|pem|key)$", re.I)
-LIBRARY_MARK = ("Added by the library, not TIE text", "Imeongezwa na maktaba, si maandishi ya TET")
+LIBRARY_MARK = ("Added by the library, not TIE text", "Added by the library, not the publisher’s text", "Imeongezwa na maktaba, si maandishi ya TET", "Imeongezwa na maktaba, si maandishi ya mchapishaji")
 
 
 class Report:
@@ -188,6 +188,11 @@ def check_book(book, ledger, r, register=None):
         if m and m[1] != d["version"]:
             r.error(name, f"the citation says version {m[1]} but the book is version {d['version']}")
     acc = d["quality"].get("accuracy_check")
+    numbered = sum(q["printed"].isdigit() for p in d["parts"] if p["kind"] != "front" for q in p["pages"])
+    if not acc:
+        r.warn(where, "has no accuracy check on random pages. The onboarding protocol asks for one before a book is published.")
+    elif len(acc["pages"]) < min(10, numbered):
+        r.error(where, f"the accuracy check covers {len(acc['pages'])} pages, but at least {min(10, numbered)} are needed")
     if acc and acc["word_differences"] > 0.005 * acc["words"]:
         r.error(where, f"the accuracy check found {acc['word_differences']} differences in {acc['words']} words, which is more than 0.5%")
     if d["history"][0]["version"] != d["version"]:
@@ -218,8 +223,9 @@ def check_book(book, ledger, r, register=None):
         if last is not None and p["number"] != last + 1 and set(range(last + 1, p["number"])) <= removed and first.isdigit():
             may_jump.add(int(first))
         last = p["number"]
-    if any(b != a + 1 and not (b > a and b in may_jump) for a, b in zip(printed, printed[1:])):
-        gaps = sorted(set(range(min(printed), max(printed) + 1)) - set(printed))
+    unused = {int(x["printed"]) for x in d["quality"].get("numbers_not_used", [])}      # numbers that the printed book itself skips
+    if any(b != a + 1 and not (b > a and (b in may_jump or set(range(a + 1, b)) <= unused)) for a, b in zip(printed, printed[1:])) or unused & set(printed):
+        gaps = sorted(set(range(min(printed), max(printed) + 1)) - set(printed) - unused)
         r.error(where, f"printed pages are missing, repeated or out of order {('(missing: ' + ', '.join(map(str, gaps)) + ')') if gaps else ''}")
     total = sum(len(p["pages"]) for p in d["parts"])
     if total != d["page_count"] or d["quality"]["pages_checked"] != d["page_count"]:
@@ -301,6 +307,11 @@ def check_repository(root, r, going_back=False):
         check_book(b, ledger, r, register)
         if b.identity["subject"] not in tax["subjects"]:
             r.warn(b.id, f"the subject “{b.identity['subject']}” has no display name in taxonomy.json yet; the name in book.json is used")
+        if b.identity["resource_type"] not in tax["resource_types"]:
+            r.error(b.id, f"the resource type “{b.identity['resource_type']}” is not in taxonomy.json. Add its name there, or correct the identifier.")
+        levels = tax.get("levels", {"std": {}, "pre-primary": {}})      # versions before 1.0.2 had no list of levels
+        if b.identity["level"] not in levels and b.identity["level"].split("-")[0] not in levels:
+            r.error(b.id, f"the level “{b.identity['level']}” is not in taxonomy.json. Add its name there, or correct the identifier.")
 
     # across books
     by_isbn, by_sha, current = {}, {}, {}
@@ -333,7 +344,7 @@ def check_repository(root, r, going_back=False):
             by_sha[s] = n
         i = b.identity
         if b.status == "verified":
-            current.setdefault((i["subject"], i["medium"], i["level"], i["resource_type"]), []).append(b.id)
+            current.setdefault(kind_key(b.id), []).append(b.id)
         for key in ("supersedes", "superseded_by"):
             if b.data.get(key) and b.data[key] not in known:
                 r.error(b.id, f"“{key}” points to {b.data[key]}, which is not in the library")
