@@ -1,0 +1,124 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "arts-sports-std-four-english",
+ "date": "2026-12-26",
+ "summary": "Arts and Sports Standard Four, English medium; searchable-cover fix",
+ "made_for": {},
+ "adds": [
+  "arts-sports-std-04-em-pb-2024"
+ ],
+ "changes": {},
+ "files": [
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-01.md",
+   "sha256": "d71f3e868be7c7a94736eb14fd63e45f501ef8e45cff5b42de52665de0a80f39",
+   "bytes": 15391
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-01.pdf",
+   "sha256": "55cfc32f487d9da937aeabec46c493cbff7882ca3a114cbec3a5712773eb39c7",
+   "bytes": 1506469
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-02.md",
+   "sha256": "1c86257883ff0b81bc961dd680f234ba437efe689215a0632c958a92de20b0ef",
+   "bytes": 10815
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-02.pdf",
+   "sha256": "4902999792a5cae783960c13cb5558754d73b4f26d240c58a29401e2127a174f",
+   "bytes": 1077461
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-03.md",
+   "sha256": "9a28ab357e54590a5a16c18091bca2052a3b6082564277bb9579f428cefb6544",
+   "bytes": 9686
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-03.pdf",
+   "sha256": "bfc920bdacf270248c109b0f555583eb7f2a58cb75af20c24c9191cf32ec1bc1",
+   "bytes": 992776
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-04.md",
+   "sha256": "61fed0deef6902d8a4fcda7885a04aabb468f70402bd4604f1f0b74ea025ca08",
+   "bytes": 10890
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-04.pdf",
+   "sha256": "02503cab8d63eab69c51eb045752419ab12ba3e2673cf1e990f9b073db3e9793",
+   "bytes": 931295
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-05.md",
+   "sha256": "2c53e0f02d5bba639e0a7e59266f0c9b33bb3c65a99b3f1fdec201292df37790",
+   "bytes": 9990
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-05.pdf",
+   "sha256": "ec2a42a80419e3715eb0bc5ca9f79d284ec008dcfc22eeb7df840c68195682de",
+   "bytes": 926160
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-06.md",
+   "sha256": "9a5a56bb317cbe7ff3793b6200cd542a5304d669bc2f4bd0e542b85f62cf648b",
+   "bytes": 12902
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-06.pdf",
+   "sha256": "da86fe1a011c1a7dd632d3c0ef9e5fce458b4dea4a144a508448200d163fe7cd",
+   "bytes": 1310719
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-07.md",
+   "sha256": "6304d5c05ba29db992ffa6bdd04030d48ad20fb23ea72841d4fa817132598878",
+   "bytes": 12034
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-ch-07.pdf",
+   "sha256": "a0015ca8b6072bfcc753981db1b896489bd606b6ba5e3d814ca7dcb3dd0baa5c",
+   "bytes": 1282865
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-figures.zip",
+   "sha256": "ae75e06ee1c97ff82fe74246c85ece45c6adebb72096db9e69a1fa922b15132a",
+   "bytes": 2219040
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-front.md",
+   "sha256": "2a4194467733e825462279418c55f3191435e4199da0ed851ae577f7c43327f9",
+   "bytes": 7195
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-front.pdf",
+   "sha256": "1c4d2e1e77b9f77f76f0c6891260ce6a453cf28c4ec3e03bda692e08590cdef9",
+   "bytes": 808854
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-sec-08.md",
+   "sha256": "b8c3a6202f2c034849fc167282bf9d02b33a6192db8e6150b6c9c2c096ea4185",
+   "bytes": 4737
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/arts-sports-std-04-em-pb-2024-sec-08.pdf",
+   "sha256": "5c5c8281b792dae0225e16cb1610f0fb9b2cf213e8066c8854f3e27b8fac5219",
+   "bytes": 373386
+  },
+  {
+   "path": "content/arts-sports/em/std-04/pb-2024/book.json",
+   "sha256": "08b23415c9337559931be6b98e999f7b00301784f0348e2341e072cd13dad8fe",
+   "bytes": 55756
+  },
+  {
+   "path": "ledger/identifiers.json",
+   "sha256": "144d55fba479d237dbe9625bd40274cdc81cb8672639a8e1910fa20542eca588",
+   "bytes": 2119
+  },
+  {
+   "path": "tools/onboarding/pdfs.py",
+   "sha256": "65baa8b5b4d1a529bb6aef1835c38fa40a9bfa01993fe4e4f2a6a6bc0d99541c",
+   "bytes": 21711
+  }
+ ],
+ "delete_by_hand": []
+}

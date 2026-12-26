@@ -74,6 +74,12 @@ def jpeg_bytes(x):
     return raw if raw[:2] == b"\xff\xd8" else None
 
 
+def without_addresses(s):
+    """A source website's address on a page is not the book's own text, also when its letters stand apart"""
+    s = re.sub(r"(?<!\S)(?:\S ){3,}\S(?!\S)", lambda m: m[0].replace(" ", ""), s)
+    return re.sub(r"\S*(?:www\.|https?://)\S*", " ", s)
+
+
 def visible_text(book, x):
     """The text that a reader sees as real letters on this page, not as part of a picture"""
     import ctypes
@@ -310,7 +316,7 @@ def build(book, part, record, pages, out, small=None):
             fonts.LibF = F
             res.Font = fonts
             scale = (crop[2] - crop[0]) / size[0]
-            real = len(text.norm(visible_text(book, x))) > .4 * len(text.norm(" ".join(t for _, t in runs)))        # its own letters can be searched already
+            real = len(text.norm(without_addresses(visible_text(book, x)))) > .4 * len(text.norm(" ".join(t for _, t in runs)))        # its own letters can be searched already
             pg.contents_add(Stream(pdf, b"Q\n" + hidden([] if real else runs, mark, scale, crop[3] - crop[1], crop[0], crop[1])))
         else:
             if kind == "picture":

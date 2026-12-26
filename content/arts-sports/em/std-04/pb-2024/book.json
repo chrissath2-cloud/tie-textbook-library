@@ -1,0 +1,2367 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "arts-sports-std-04-em-pb-2024",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-26",
+ "identity": {
+  "title": "Arts and Sports Pupil's Book Standard Four",
+  "subject": "arts-sports",
+  "subject_name": "Arts and Sports",
+  "medium": "em",
+  "language": "en",
+  "level": "std-04",
+  "level_name": "Standard Four",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2024,
+  "publication": "First Edition 2024",
+  "edition": "First Edition 2024",
+  "isbn": "978-9912-756-12-0",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1623",
+   "date": "11th September 2024",
+   "designation": "Textbook for Standard Four"
+  }
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2024",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2024). Arts and Sports Pupil's Book Standard Four. First Edition 2024. ISBN 978-9912-756-12-0. Athanas Inspires AI Textbook Library, arts-sports-std-04-em-pb-2024, version 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "ARTS AND SPORT - Wazaelimu.com.pdf",
+    "sha256": "0dab4ebb96baef90a7b6da6ce1250b8c5f6e967c17f3fd58aa79a97de3a73ad5",
+    "bytes": 9329489,
+    "pages": 82
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 82,
+ "complete": true,
+ "figures_pack": {
+  "name": "arts-sports-std-04-em-pb-2024-figures.zip",
+  "files": 49,
+  "cover": {
+   "file": "arts-sports-std-04-em-pb-2024-cover.jpg",
+   "bytes": 69946,
+   "sha256": "1ef99c3dc07967c5917ec298c0d54e188cfc5f0b22b6737698ee0230d0699cd0",
+   "width": 520,
+   "height": 731
+  },
+  "bytes": 2219040,
+  "sha256": "ae75e06ee1c97ff82fe74246c85ece45c6adebb72096db9e69a1fa922b15132a"
+ },
+ "parts": [
+  {
+   "id": "arts-sports-std-04-em-pb-2024-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 82
+    }
+   ],
+   "words": 668,
+   "citation": "Tanzania Institute of Education (2024). Arts and Sports Pupil's Book Standard Four. First Edition 2024. ISBN 978-9912-756-12-0. Athanas Inspires AI Textbook Library, arts-sports-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-04-em-pb-2024-front.md",
+     "bytes": 7195,
+     "sha256": "2a4194467733e825462279418c55f3191435e4199da0ed851ae577f7c43327f9"
+    },
+    "pdf": {
+     "name": "arts-sports-std-04-em-pb-2024-front.pdf",
+     "bytes": 808854,
+     "sha256": "1c4d2e1e77b9f77f76f0c6891260ce6a453cf28c4ec3e03bda692e08590cdef9"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Arts and Sports",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pupil’s Book",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Standard Four",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of Contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgments",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Tanzania Institute of Education",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Tanzania Institute of Education",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Other Books by Tanzania Institute of Education",
+     "page": "back cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Standard Four",
+     "page": "back cover"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "arts-sports-std-04-em-pb-2024-front-pic-cover-1.jpg",
+     "printed_words": [
+      "Arts and Sports",
+      "Pupil’s Book",
+      "Standard 4",
+      "Tanzania Institute of Education"
+     ],
+     "description": "Cover pictures: a stick figure reading, pupils playing music with a conductor, and pupils in yellow forming a human pyramid.",
+     "bytes": 227700,
+     "sha256": "2644057e76422a683c746052d54987b5a0d088095c1ac5a1e2a7c84306d62595",
+     "width": 1583,
+     "height": 1569
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "back cover",
+     "file": "arts-sports-std-04-em-pb-2024-front-pic-back-cover-1.jpg",
+     "printed_words": [],
+     "description": "Covers of other Standard Four books: Mathematics, Science, Geography and the Environment, English, Kiswahili, Historia ya Tanzania na Maadili, Bonjour les Amis!, Kichina, and an Arabic book.",
+     "bytes": 177593,
+     "sha256": "f073f6c165689bed3987bc120e1f48b0cc35584a69315e6290c814aedf39ccb4",
+     "width": 993,
+     "height": 1373
+    }
+   ],
+   "notes": [
+    {
+     "page": "iii",
+     "note": "“18”: The contents page prints these page numbers, but several chapters begin on other pages."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-04-em-pb-2024-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Chapter One",
+   "title": "Acting",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "11"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    }
+   ],
+   "words": 2147,
+   "citation": "Tanzania Institute of Education (2024). Arts and Sports Pupil's Book Standard Four. First Edition 2024. ISBN 978-9912-756-12-0. Chapter 1: Acting, pp. 1–11. Athanas Inspires AI Textbook Library, arts-sports-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-01.md",
+     "bytes": 15391,
+     "sha256": "d71f3e868be7c7a94736eb14fd63e45f501ef8e45cff5b42de52665de0a80f39"
+    },
+    "pdf": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-01.pdf",
+     "bytes": 1506469,
+     "sha256": "55cfc32f487d9da937aeabec46c493cbff7882ca3a114cbec3a5712773eb39c7"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acting practices",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Body movement practices in acting",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Examples of body movements in acting",
+     "page": "2"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Using body movements to act out living and non-living things",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Examples of acting the body movements of living things",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Examples of acting movements of non-living things",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Importance of body movements in acting",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Exercise 1",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Emotional practices in acting",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Exercise 2",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Voice projection practices in acting",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Inhaling and exhaling practices",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Speaking at a distance practices",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Exercise 3",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabularies",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Costume",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "ICT",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Posture",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Gesture",
+     "page": "11"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "A an actor practising how to cry and B an actor practising how to laugh",
+     "page": "8",
+     "file": "arts-sports-std-04-em-pb-2024-ch-01-fig-01.jpg",
+     "printed_words": [
+      "A B"
+     ],
+     "description": "Two faces labelled A and B: A is a boy crying, B is a girl laughing.",
+     "bytes": 62301,
+     "sha256": "7cfab86f4db988488d4b09808f0b44854fbb4a10a593fb07a20083082ec828df",
+     "width": 950,
+     "height": 515
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "An actor practising speaking at a distance",
+     "page": "10",
+     "file": "arts-sports-std-04-em-pb-2024-ch-01-fig-02.jpg",
+     "printed_words": [],
+     "description": "A girl in school uniform calling out with her hand beside her mouth.",
+     "bytes": 48708,
+     "sha256": "4d4ace9df0632517d1b37dec3b32de18007207df948a130ce22d0757cccc27ed",
+     "width": 951,
+     "height": 608
+    }
+   ],
+   "notes": [
+    {
+     "page": "8",
+     "note": "“Figure 1”: The page prints “Figure.1:”."
+    },
+    {
+     "page": "10",
+     "note": "“Figure 2”: The page prints “Figure.2:”."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-04-em-pb-2024-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Chapter Two",
+   "title": "Singing and musical instruments",
+   "status": "verified",
+   "printed_pages": [
+    "12",
+    "19"
+   ],
+   "pages": [
+    {
+     "printed": "12",
+     "pdf": 1,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 2,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 3,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 4,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 5,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 6,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 7,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 8,
+     "source": 26
+    }
+   ],
+   "words": 1354,
+   "citation": "Tanzania Institute of Education (2024). Arts and Sports Pupil's Book Standard Four. First Edition 2024. ISBN 978-9912-756-12-0. Chapter 2: Singing and musical instruments, pp. 12–19. Athanas Inspires AI Textbook Library, arts-sports-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-02.md",
+     "bytes": 10815,
+     "sha256": "1c86257883ff0b81bc961dd680f234ba437efe689215a0632c958a92de20b0ef"
+    },
+    "pdf": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-02.pdf",
+     "bytes": 1077461,
+     "sha256": "4902999792a5cae783960c13cb5558754d73b4f26d240c58a29401e2127a174f"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Singing with correct diction",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Tazama Ramani",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Singing by considering tone",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Singing in two-part harmony",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Importance of singing in two-part harmony",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Singing with an accompaniment of musical instruments",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Arrangement of singers and musical instrument players",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Exercise",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "19"
+    },
+    {
+     "kind": "term",
+     "title": "Alto",
+     "page": "19"
+    },
+    {
+     "kind": "term",
+     "title": "Note",
+     "page": "19"
+    },
+    {
+     "kind": "term",
+     "title": "Pitch",
+     "page": "19"
+    },
+    {
+     "kind": "term",
+     "title": "Soprano",
+     "page": "19"
+    },
+    {
+     "kind": "term",
+     "title": "Tone",
+     "page": "19"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Pupils singing with an accompaniment of musical instruments",
+     "page": "18",
+     "file": "arts-sports-std-04-em-pb-2024-ch-02-fig-01.jpg",
+     "printed_words": [],
+     "description": "Pupils singing in a group, led by a conductor, with pupils playing wind instruments and a xylophone.",
+     "bytes": 66839,
+     "sha256": "137cd1da8bb07a3821865dd1189ada0156871db896da4b2b36a977ffeebd500e",
+     "width": 950,
+     "height": 616
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "arts-sports-std-04-em-pb-2024-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Chapter Three",
+   "title": "Drawing",
+   "status": "verified",
+   "printed_pages": [
+    "20",
+    "29"
+   ],
+   "pages": [
+    {
+     "printed": "20",
+     "pdf": 1,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 2,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 3,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 4,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 5,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 6,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 7,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 8,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 9,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 10,
+     "source": 36
+    }
+   ],
+   "words": 1185,
+   "citation": "Tanzania Institute of Education (2024). Arts and Sports Pupil's Book Standard Four. First Edition 2024. ISBN 978-9912-756-12-0. Chapter 3: Drawing, pp. 20–29. Athanas Inspires AI Textbook Library, arts-sports-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-03.md",
+     "bytes": 9686,
+     "sha256": "9a28ab357e54590a5a16c18091bca2052a3b6082564277bb9579f428cefb6544"
+    },
+    "pdf": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-03.pdf",
+     "bytes": 992776,
+     "sha256": "bfc920bdacf270248c109b0f555583eb7f2a58cb75af20c24c9191cf32ec1bc1"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Drawing images of various objects using pencils",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Steps to consider when drawing images of various objects using pencils:",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Using lines to draw stick figures",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Drawing tools",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Guidelines for drawing a stick figure",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Steps to be followed in drawing stick figure",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Steps of drawing a human stick figure",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Steps of drawing bed stick figure",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Using lines in drawing images of various objects with a pencil",
+     "page": "26"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "27"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Exercise",
+     "page": "29"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Stick figure drawings",
+     "page": "21",
+     "file": "arts-sports-std-04-em-pb-2024-ch-03-fig-01.jpg",
+     "printed_words": [],
+     "description": "Line drawings of a chair, a table and a bed.",
+     "bytes": 29812,
+     "sha256": "c401dee88fc84d64035ade8927f2c901bed2e652705a7c9203c6be560bdf5ea5",
+     "width": 951,
+     "height": 403
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "A is a human stick figure drawing with light lines and B is a human stick figure drawing with bold lines",
+     "page": "24",
+     "file": "arts-sports-std-04-em-pb-2024-ch-03-fig-02.jpg",
+     "printed_words": [
+      "A B"
+     ],
+     "description": "Two human stick figures: A in faint outline and B in bold lines.",
+     "bytes": 69066,
+     "sha256": "49d3ba8325d096da5e5775a7af84d12e0352a19b898377642f363f3ab6abba5d",
+     "width": 951,
+     "height": 1006
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "25",
+     "file": "arts-sports-std-04-em-pb-2024-ch-03-pic-025-1.jpg",
+     "printed_words": [
+      "A B C D E F"
+     ],
+     "description": "Six stick figures labelled A to F: a person standing with one leg bent, a person running, a person sitting on a stool and reading, a person standing with arms folded, a person jumping with arms raised, and a person holding a flag.",
+     "bytes": 62841,
+     "sha256": "9fbeb371610dd3e1bc3b07e422c1015fb2b7e35841fd277feb1772989adae73e",
+     "width": 950,
+     "height": 864
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "A bed stick figure",
+     "page": "26",
+     "file": "arts-sports-std-04-em-pb-2024-ch-03-fig-03.jpg",
+     "printed_words": [],
+     "description": "A line drawing of a bed with a pillow.",
+     "bytes": 17970,
+     "sha256": "9ca887314d4939426238d07e1d175076aa1644ed392a090ea24154e401c82d69",
+     "width": 951,
+     "height": 394
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "arts-sports-std-04-em-pb-2024-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Chapter Four",
+   "title": "Clay modelling",
+   "status": "verified",
+   "printed_pages": [
+    "30",
+    "38"
+   ],
+   "pages": [
+    {
+     "printed": "30",
+     "pdf": 1,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 2,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 3,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 4,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 5,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 6,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 7,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 8,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 9,
+     "source": 45
+    }
+   ],
+   "words": 1037,
+   "citation": "Tanzania Institute of Education (2024). Arts and Sports Pupil's Book Standard Four. First Edition 2024. ISBN 978-9912-756-12-0. Chapter 4: Clay modelling, pp. 30–38. Athanas Inspires AI Textbook Library, arts-sports-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-04.md",
+     "bytes": 10890,
+     "sha256": "61fed0deef6902d8a4fcda7885a04aabb468f70402bd4604f1f0b74ea025ca08"
+    },
+    "pdf": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-04.pdf",
+     "bytes": 931295,
+     "sha256": "02503cab8d63eab69c51eb045752419ab12ba3e2673cf1e990f9b073db3e9793"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Modelling by the slab method",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Materials for clay modelling",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Steps for modelling by the slab method",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Modelling using the coiling method",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Steps to be followed in modelling by the coiling method",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Modelling by slab and coiling method",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Steps for modelling by the slab and coiling method:",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Drying the model",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Steps for drying the model",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Exercise",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "38"
+    },
+    {
+     "kind": "term",
+     "title": "Cuboid",
+     "page": "38"
+    },
+    {
+     "kind": "term",
+     "title": "Cube",
+     "page": "38"
+    },
+    {
+     "kind": "term",
+     "title": "Cylinder",
+     "page": "38"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Shapes modelled by slab method",
+     "page": "30",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-01.jpg",
+     "printed_words": [],
+     "description": "A pyramid, a cuboid and a cylinder made of clay.",
+     "bytes": 14240,
+     "sha256": "a14e8761732c3859e00b9abb2547d4d3a3e05cb56255bb29014e71abcf7349cf",
+     "width": 950,
+     "height": 254
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Rolling the clay to form a slab",
+     "page": "31",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-02.jpg",
+     "printed_words": [],
+     "description": "A lump of clay on a board, and hands rolling it flat with a rolling pin.",
+     "bytes": 27699,
+     "sha256": "fa46ff033d4936c55b42ee4da3ef7a4bc8e26dcabf28872e810b6df9b0015311",
+     "width": 874,
+     "height": 310
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Cutting the clay into pieces",
+     "page": "31",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-03.jpg",
+     "printed_words": [],
+     "description": "Hands cutting the flattened clay into equal pieces on a board.",
+     "bytes": 28819,
+     "sha256": "64d7763956c44720ebd48325ece4723a7588d88120f79a12a851e09db8b234e5",
+     "width": 916,
+     "height": 358
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Joining the pieces of the clay",
+     "page": "32",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-04.jpg",
+     "printed_words": [],
+     "description": "Hands joining clay slabs on a board to form a box.",
+     "bytes": 30127,
+     "sha256": "0212456f08d3cde39336eb45a58667c95040234d7352a3fd58084e6556dccce8",
+     "width": 950,
+     "height": 340
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "Drying the object modelled by the slab method",
+     "page": "32",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-05.jpg",
+     "printed_words": [],
+     "description": "An open clay box and its lid drying on a board.",
+     "bytes": 27821,
+     "sha256": "4c2d9a90a526f54e3fd077afdcf3e71a0f765fe1651f773f1ca2e6cb0cf41def",
+     "width": 950,
+     "height": 350
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "Objects modelled by the coiling method",
+     "page": "33",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-06.jpg",
+     "printed_words": [],
+     "description": "Three clay objects: a pot, a vase and a bowl.",
+     "bytes": 22183,
+     "sha256": "16a5ab76c18806295d0ed7677ff4234225e22b87be7e4aad7eb1c31517dc27ab",
+     "width": 868,
+     "height": 385
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "Rolling the slab and cutting the base",
+     "page": "33",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-07.jpg",
+     "printed_words": [],
+     "description": "Hands rolling a slab of clay, and a round base cut from it.",
+     "bytes": 26313,
+     "sha256": "547ed8410d426c038d7ec21497c1a9e8da2d89a6f6d8745be065ad34cdd8d1c4",
+     "width": 915,
+     "height": 357
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "Joining the base and the coil",
+     "page": "34",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-08.jpg",
+     "printed_words": [],
+     "description": "A round clay base and a long clay coil.",
+     "bytes": 33645,
+     "sha256": "ae5250d8bee15ab229cf954bf20cc743cd29a007d33d657f47f223b89f3ba294",
+     "width": 951,
+     "height": 448
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "Strengthening the base and the coil",
+     "page": "34",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-09.jpg",
+     "printed_words": [],
+     "description": "A clay coil pressed around the edge of the base.",
+     "bytes": 29496,
+     "sha256": "4d613292dbf5c89a3268a281e002b10c2c1fc9e64c50dce0eb61b201687f6bf0",
+     "width": 951,
+     "height": 403
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "Joining coils by pinching",
+     "page": "35",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-10.jpg",
+     "printed_words": [],
+     "description": "A clay object with coils joined by pinching with the fingers.",
+     "bytes": 26743,
+     "sha256": "844e9808a138f1a5b70a7fb82e0d65b44466fe410d375d14262385691473c9a5",
+     "width": 867,
+     "height": 414
+    },
+    {
+     "label": "Figure",
+     "number": "11",
+     "caption": "Joining coils to get the required shape of an object",
+     "page": "35",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-11.jpg",
+     "printed_words": [],
+     "description": "Several coils joined to raise the sides of the clay object.",
+     "bytes": 32870,
+     "sha256": "99c2e8da8174cb921c36301c6d99ae5bfbc7334d52a504a80ff179ceb020580a",
+     "width": 826,
+     "height": 428
+    },
+    {
+     "label": "Figure",
+     "number": "12",
+     "caption": "Levelling the lip of an object",
+     "page": "36",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-12.jpg",
+     "printed_words": [],
+     "description": "A clay bowl with its lip made level.",
+     "bytes": 25676,
+     "sha256": "4848648d330c90c3beeb57faae9d5ca0544e3333760849c95ca320e090a9e0f4",
+     "width": 951,
+     "height": 375
+    },
+    {
+     "label": "Figure",
+     "number": "13",
+     "caption": "The object is open to drain water",
+     "page": "36",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-13.jpg",
+     "printed_words": [],
+     "description": "A finished open clay bowl with a patterned rim.",
+     "bytes": 27786,
+     "sha256": "7edaec08b1e7fd648ed127988d200b13ff3b16a895d56511a187655c16184aff",
+     "width": 951,
+     "height": 385
+    },
+    {
+     "label": "Figure",
+     "number": "14",
+     "caption": "Decorated object",
+     "page": "37",
+     "file": "arts-sports-std-04-em-pb-2024-ch-04-fig-14.jpg",
+     "printed_words": [],
+     "description": "A decorated clay bowl.",
+     "bytes": 28244,
+     "sha256": "1d3d76745a3765fd15253cb7d523a2c5abbcf24d5481a8ac988764d7f2b2f336",
+     "width": 868,
+     "height": 442
+    }
+   ],
+   "notes": [
+    {
+     "page": "30",
+     "note": "“Chaper”: The page prints “Chaper Four” for Chapter Four."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-04-em-pb-2024-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Chapter Five",
+   "title": "Physical exercises",
+   "status": "verified",
+   "printed_pages": [
+    "39",
+    "47"
+   ],
+   "pages": [
+    {
+     "printed": "39",
+     "pdf": 1,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 2,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 3,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 4,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 5,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 6,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 7,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 8,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 9,
+     "source": 54
+    }
+   ],
+   "words": 951,
+   "citation": "Tanzania Institute of Education (2024). Arts and Sports Pupil's Book Standard Four. First Edition 2024. ISBN 978-9912-756-12-0. Chapter 5: Physical exercises, pp. 39–47. Athanas Inspires AI Textbook Library, arts-sports-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-05.md",
+     "bytes": 9990,
+     "sha256": "2c53e0f02d5bba639e0a7e59266f0c9b33bb3c65a99b3f1fdec201292df37790"
+    },
+    "pdf": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-05.pdf",
+     "bytes": 926160,
+     "sha256": "ec2a42a80419e3715eb0bc5ca9f79d284ec008dcfc22eeb7df840c68195682de"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Physical exercises for body coordination and flexibility",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Circuit cones",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Tools",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "How to practise",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Some exercises to be done at each cone",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Exercise 1",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Balloon balance",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Tools:",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "How to practise:",
+     "page": "44"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Exercise 2",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Cuboid",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Cube",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Cylinder",
+     "page": "47"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Six cones arranged in circular form",
+     "page": "40",
+     "file": "arts-sports-std-04-em-pb-2024-ch-05-fig-01.jpg",
+     "printed_words": [],
+     "description": "Six cones arranged in a circle on grass.",
+     "bytes": 20345,
+     "sha256": "3f1f48bdb3f038f975d08c747d4a1802ae6c02d1dc162b0a451e9e671cec398f",
+     "width": 622,
+     "height": 314
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "A pupil stretching the back by touching the toes",
+     "page": "40",
+     "file": "arts-sports-std-04-em-pb-2024-ch-05-fig-02.jpg",
+     "printed_words": [],
+     "description": "A pupil bending forward to touch the toes.",
+     "bytes": 25236,
+     "sha256": "89cfa03e8d3ea96589b5df0ff84d0b59739f05f9526bbd4c322b29692f0910d0",
+     "width": 432,
+     "height": 432
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "A pupil stretching the thigh by holding one leg",
+     "page": "41",
+     "file": "arts-sports-std-04-em-pb-2024-ch-05-fig-03.jpg",
+     "printed_words": [],
+     "description": "A pupil standing on one leg and holding the other ankle behind.",
+     "bytes": 23791,
+     "sha256": "28a0c5811de673a54c69130230d0a04a261b2fb8ed90769c89aed61ee10b2706",
+     "width": 298,
+     "height": 543
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "A pupil stretching the back of the thighs",
+     "page": "42",
+     "file": "arts-sports-std-04-em-pb-2024-ch-05-fig-04.jpg",
+     "printed_words": [],
+     "description": "A pupil sitting on grass and bending towards one stretched leg.",
+     "bytes": 22882,
+     "sha256": "4a4bbfc629cfc623d1e63e7c1968148280758f4f4771556d4690053fa3ce6f31",
+     "width": 950,
+     "height": 352
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "A pupil stretching the calf muscles",
+     "page": "42",
+     "file": "arts-sports-std-04-em-pb-2024-ch-05-fig-05.jpg",
+     "printed_words": [],
+     "description": "A pupil with crossed legs bending forward to stretch the calf.",
+     "bytes": 26268,
+     "sha256": "859d668e9e3f14284ba1afaf003c992a948ed15594500e647439d13a6178172e",
+     "width": 377,
+     "height": 422
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "A pupil stretching the waist",
+     "page": "43",
+     "file": "arts-sports-std-04-em-pb-2024-ch-05-fig-05-2.jpg",
+     "printed_words": [],
+     "description": "A pupil with hands on the waist, turning the waist to each side.",
+     "bytes": 50491,
+     "sha256": "3c0366180dabcb080232e75cb7dac21bc509825e6e56e1ffa3d0127ad9b6a895",
+     "width": 868,
+     "height": 557
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "A pupil stretching shoulders",
+     "page": "43",
+     "file": "arts-sports-std-04-em-pb-2024-ch-05-fig-07.jpg",
+     "printed_words": [],
+     "description": "A pupil pulling one stretched arm across the chest.",
+     "bytes": 20457,
+     "sha256": "3a6fd3bd771b2610e22e9bb50b3e8741c9fa34029e22d944c257148a93d8c6c4",
+     "width": 298,
+     "height": 551
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "A pupil preventing the balloon from falling",
+     "page": "45",
+     "file": "arts-sports-std-04-em-pb-2024-ch-05-fig-08.jpg",
+     "printed_words": [],
+     "description": "A pupil catching a ball inside a square marked on the ground.",
+     "bytes": 45648,
+     "sha256": "b2f1c81c8c653e1e19488704ec63b9316dd021f20101445d45c7b5e5feeb5baf",
+     "width": 926,
+     "height": 594
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "A pupil preventing a balloon from falling while avoiding obstacles",
+     "page": "45",
+     "file": "arts-sports-std-04-em-pb-2024-ch-05-fig-09.jpg",
+     "printed_words": [],
+     "description": "A pupil catching a ball inside a square with cones in it.",
+     "bytes": 28043,
+     "sha256": "4426eb42f5404fc6f350ae6ad7bfbaf7d4e60f72af0a244a459bf7c87cc56e90",
+     "width": 807,
+     "height": 425
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "A pupil preventing two balloons from falling while avoiding obstacles",
+     "page": "46",
+     "file": "arts-sports-std-04-em-pb-2024-ch-05-fig-10.jpg",
+     "printed_words": [],
+     "description": "A pupil catching balls inside a square with cones in it.",
+     "bytes": 40614,
+     "sha256": "c20d018a96c2861683d392cea925c72d1634b87f857dbfa4e1c6e3c7802c9da7",
+     "width": 950,
+     "height": 455
+    }
+   ],
+   "notes": [
+    {
+     "page": "43",
+     "note": "“Figure 5”: The page before also has a Figure 5; the numbering is as printed."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-04-em-pb-2024-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Chapter Six",
+   "title": "Traditional and modern games",
+   "status": "verified",
+   "printed_pages": [
+    "48",
+    "59"
+   ],
+   "pages": [
+    {
+     "printed": "48",
+     "pdf": 1,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 2,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 3,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 4,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 5,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 6,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 7,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 8,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 9,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 10,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 11,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 12,
+     "source": 66
+    }
+   ],
+   "words": 1494,
+   "citation": "Tanzania Institute of Education (2024). Arts and Sports Pupil's Book Standard Four. First Edition 2024. ISBN 978-9912-756-12-0. Chapter 6: Traditional and modern games, pp. 48–59. Athanas Inspires AI Textbook Library, arts-sports-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-06.md",
+     "bytes": 12902,
+     "sha256": "9a5a56bb317cbe7ff3793b6200cd542a5304d669bc2f4bd0e542b85f62cf648b"
+    },
+    "pdf": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-06.pdf",
+     "bytes": 1310719,
+     "sha256": "da86fe1a011c1a7dd632d3c0ef9e5fce458b4dea4a144a508448200d163fe7cd"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "48"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Traditional games",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sack race",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "How to play:",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The importance of the sack race game",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Exercise 1",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Chicken chase game",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "How to play:",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Things to consider:",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Importance of chicken chase game",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Exercise 2",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Modern games",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acrobatics game",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Crab walk",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "How to play:",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Hand walk",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "How to play:",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Tower building",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Exercise 3",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "59"
+    },
+    {
+     "kind": "term",
+     "title": "Bonanza",
+     "page": "59"
+    },
+    {
+     "kind": "term",
+     "title": "Concert",
+     "page": "59"
+    },
+    {
+     "kind": "term",
+     "title": "Crab",
+     "page": "59"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Pupils competing in the sack race",
+     "page": "49",
+     "file": "arts-sports-std-04-em-pb-2024-ch-06-fig-01.jpg",
+     "printed_words": [],
+     "description": "Five pupils competing in a sack race.",
+     "bytes": 48343,
+     "sha256": "ec594cedaf2d19eac03835917ed0937ced910ee1bb21ca4c82fcc272472e68d7",
+     "width": 912,
+     "height": 448
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Pupils competing to chase a chicken",
+     "page": "51",
+     "file": "arts-sports-std-04-em-pb-2024-ch-06-fig-02.jpg",
+     "printed_words": [],
+     "description": "Pupils chasing a chicken and trying to catch it.",
+     "bytes": 81062,
+     "sha256": "aa02f845d265f87a607f4a21e4ebc42ce0acaa542888d780bacfab202488b21e",
+     "width": 951,
+     "height": 586
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "A pupil lying on his or her back to support his or her body",
+     "page": "54",
+     "file": "arts-sports-std-04-em-pb-2024-ch-06-fig-03.jpg",
+     "printed_words": [],
+     "description": "A pupil lying on his back with knees bent.",
+     "bytes": 17957,
+     "sha256": "018195a431399dbdfbee265217b814e2f8e83e2679321af7bbcf17696f2a9eb1",
+     "width": 951,
+     "height": 213
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "A pupil lifting himself or herself using his or her feet and hands",
+     "page": "54",
+     "file": "arts-sports-std-04-em-pb-2024-ch-06-fig-04.jpg",
+     "printed_words": [],
+     "description": "A pupil lifting his body into a bridge shape on hands and feet.",
+     "bytes": 36523,
+     "sha256": "39657290173b74dac6f086b5e4c35b9d80c06c67f239fb8cb92c01c8a8d2b26d",
+     "width": 951,
+     "height": 439
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "A pupil standing on her hands with support from a partner",
+     "page": "55",
+     "file": "arts-sports-std-04-em-pb-2024-ch-06-fig-05.jpg",
+     "printed_words": [],
+     "description": "A pupil doing a handstand while another pupil holds the legs.",
+     "bytes": 32797,
+     "sha256": "2b30d1e6203c6c02af0f07d81023332933bba2eb08a197df1ee82eb572bac2d2",
+     "width": 951,
+     "height": 541
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "A pupil walking by hands",
+     "page": "56",
+     "file": "arts-sports-std-04-em-pb-2024-ch-06-fig-06.jpg",
+     "printed_words": [],
+     "description": "A pupil walking on his hands with legs in the air.",
+     "bytes": 20083,
+     "sha256": "3f2a3e0b02bd7449a3413211fb45d316c4d5a994df85a0da4e5526beac7f245d",
+     "width": 951,
+     "height": 449
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "A pupil lifted with hands",
+     "page": "57",
+     "file": "arts-sports-std-04-em-pb-2024-ch-06-fig-08.jpg",
+     "printed_words": [],
+     "description": "A pupil held in the air, lying face down, by another pupil lying on the ground.",
+     "bytes": 33360,
+     "sha256": "67682f8c6f67f47fb5f7c9575c8d4589e5ca2d1062968354dd4b7a12a2cf42e7",
+     "width": 897,
+     "height": 422
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "A pupil carried by hands",
+     "page": "57",
+     "file": "arts-sports-std-04-em-pb-2024-ch-06-fig-09.jpg",
+     "printed_words": [],
+     "description": "A pupil standing on a stick carried behind the back of another pupil.",
+     "bytes": 30899,
+     "sha256": "cf22a1ab2f58063189ca150539fa703af4ea69464b253351f39ccc3b30597876",
+     "width": 951,
+     "height": 523
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "Pupils are carrying their fellow pupil on the wooden stretcher",
+     "page": "58",
+     "file": "arts-sports-std-04-em-pb-2024-ch-06-fig-10.jpg",
+     "printed_words": [],
+     "description": "Two pupils carrying a third pupil who stands on two sticks.",
+     "bytes": 34464,
+     "sha256": "6259791cadbc0bfe47d75289cc3fc2083b3129fff5f671b9358d93e6f5dff7a1",
+     "width": 951,
+     "height": 530
+    },
+    {
+     "label": "Figure",
+     "number": "11",
+     "caption": "Three pupils forming a shape by carrying each other",
+     "page": "58",
+     "file": "arts-sports-std-04-em-pb-2024-ch-06-fig-11.jpg",
+     "printed_words": [],
+     "description": "Three pupils forming a tower-like acrobatic shape.",
+     "bytes": 34164,
+     "sha256": "3785b2e9678c38e2c0546e142d3a49fb2d7565280d2891289afd4bb5b9456ea6",
+     "width": 951,
+     "height": 509
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "arts-sports-std-04-em-pb-2024-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Chapter Seven",
+   "title": "Art exhibitions, performances and sports competitions",
+   "status": "verified",
+   "printed_pages": [
+    "60",
+    "70"
+   ],
+   "pages": [
+    {
+     "printed": "60",
+     "pdf": 1,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 2,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 3,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 4,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 5,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 6,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 7,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 8,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 9,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 10,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 11,
+     "source": 77
+    }
+   ],
+   "words": 1394,
+   "citation": "Tanzania Institute of Education (2024). Arts and Sports Pupil's Book Standard Four. First Edition 2024. ISBN 978-9912-756-12-0. Chapter 7: Art exhibitions, performances and sports competitions, pp. 60–70. Athanas Inspires AI Textbook Library, arts-sports-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-07.md",
+     "bytes": 12034,
+     "sha256": "6304d5c05ba29db992ffa6bdd04030d48ad20fb23ea72841d4fa817132598878"
+    },
+    "pdf": {
+     "name": "arts-sports-std-04-em-pb-2024-ch-07.pdf",
+     "bytes": 1282865,
+     "sha256": "a0015ca8b6072bfcc753981db1b896489bd606b6ba5e3d814ca7dcb3dd0baa5c"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "60"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Art exhibitions, performances and sports competitions",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Participating in performing arts",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Fine art exhibitions",
+     "page": "63"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Singing performance",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Things to consider when participating in singing performances",
+     "page": "66"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Participate in sports competitions",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Spirit",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Rehearse",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Art exhibitions",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Art performances",
+     "page": "70"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Actors performing on stage",
+     "page": "62",
+     "file": "arts-sports-std-04-em-pb-2024-ch-07-fig-01.jpg",
+     "printed_words": [],
+     "description": "Two actors talking on a stage while an audience watches.",
+     "bytes": 48156,
+     "sha256": "bafbf5017daaa8e56d15a267160a9a1aa145858fc20c133db6827f4999c3783a",
+     "width": 951,
+     "height": 615
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Fine art exhibitions",
+     "page": "65",
+     "file": "arts-sports-std-04-em-pb-2024-ch-07-fig-02.jpg",
+     "printed_words": [],
+     "description": "Paintings on a wall and modelled objects on a table, with a pupil looking at them.",
+     "bytes": 54169,
+     "sha256": "ef3bcc07f1faccb26f09bb0d5c433b212b602aeafd93e810d6ef782ac368ec72",
+     "width": 891,
+     "height": 635
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Singers performing on a stage",
+     "page": "66",
+     "file": "arts-sports-std-04-em-pb-2024-ch-07-fig-03.jpg",
+     "printed_words": [],
+     "description": "Four pupils singing on a stage in front of an audience.",
+     "bytes": 102920,
+     "sha256": "c1923cab33db1f62dbff81bec6095bc1d06e69733a8fa67aa68eea9fbca6b1de",
+     "width": 951,
+     "height": 895
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Pupils participating in the acrobatic competitions",
+     "page": "69",
+     "file": "arts-sports-std-04-em-pb-2024-ch-07-fig-04.jpg",
+     "printed_words": [],
+     "description": "Pupils in yellow sports clothes forming a human pyramid.",
+     "bytes": 79959,
+     "sha256": "03521d085947348b975965603039c4b00fdb418e6f4d23a15c4d5cc0eb56ceaa",
+     "width": 951,
+     "height": 607
+    }
+   ],
+   "notes": [
+    {
+     "page": "60",
+     "note": "“perticipate”: The page prints “perticipate” for “participate”."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-04-em-pb-2024-sec-08",
+   "kind": "section",
+   "number": 8,
+   "label": null,
+   "title": "Test",
+   "status": "verified",
+   "printed_pages": [
+    "71",
+    "74"
+   ],
+   "pages": [
+    {
+     "printed": "71",
+     "pdf": 1,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 2,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 3,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 4,
+     "source": 81
+    }
+   ],
+   "words": 459,
+   "citation": "Tanzania Institute of Education (2024). Arts and Sports Pupil's Book Standard Four. First Edition 2024. ISBN 978-9912-756-12-0. Test, pp. 71–74. Athanas Inspires AI Textbook Library, arts-sports-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-04-em-pb-2024-sec-08.md",
+     "bytes": 4737,
+     "sha256": "b8c3a6202f2c034849fc167282bf9d02b33a6192db8e6150b6c9c2c096ea4185"
+    },
+    "pdf": {
+     "name": "arts-sports-std-04-em-pb-2024-sec-08.pdf",
+     "bytes": 373386,
+     "sha256": "5c5c8281b792dae0225e16cb1610f0fb9b2cf213e8066c8854f3e27b8fac5219"
+    }
+   },
+   "topics": [],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "74",
+     "file": "arts-sports-std-04-em-pb-2024-sec-08-pic-074-1.jpg",
+     "printed_words": [],
+     "description": "Drawing tools in the table: (i) a pencil, (ii) sheets of paper, (iii) an eraser.",
+     "bytes": 37683,
+     "sha256": "4d2233bb4d3d770108be489b388e862f2c3c8d1979839bf2917d8259c5f4c5d9",
+     "width": 932,
+     "height": 552
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "quality": {
+  "pages_checked": 82,
+  "figures_checked": 48,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures are listed only where they matter for understanding the figure."
+  ],
+  "machine_agreement": {
+   "words": 10689,
+   "read_alike_by_two_programs": 10571,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-26",
+   "pages": [
+    "9",
+    "10",
+    "14",
+    "23",
+    "24",
+    "37",
+    "47",
+    "53",
+    "55",
+    "61",
+    "63",
+    "72"
+   ],
+   "words": 1888,
+   "word_differences": 2,
+   "identification_pages": [
+    "i",
+    "ii",
+    "back cover"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 64,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "First public version."
+  }
+ ]
+}
