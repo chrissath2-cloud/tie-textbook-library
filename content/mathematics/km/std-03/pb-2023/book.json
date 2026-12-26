@@ -1,0 +1,5554 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "mathematics-std-03-km-pb-2023",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-26",
+ "identity": {
+  "title": "Hisabati Kitabu cha Mwanafunzi Darasa la Tatu",
+  "subject": "mathematics",
+  "subject_name": "Hisabati",
+  "medium": "km",
+  "language": "sw",
+  "level": "std-03",
+  "level_name": "Darasa la Tatu",
+  "resource_type": "pb",
+  "resource_type_name": "Kitabu cha Mwanafunzi",
+  "publisher": "Taasisi ya Elimu Tanzania",
+  "year": 2023,
+  "publication": "Toleo la Kwanza 2018, Toleo la Pili 2023",
+  "edition": "Toleo la Pili 2023",
+  "isbn": "978-9987-09-996-2",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1220",
+   "date": "1 Novemba 2023",
+   "designation": "Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tatu"
+  }
+ },
+ "rights": {
+  "notice": "© Taasisi ya Elimu Tanzania 2023",
+  "holder": "Taasisi ya Elimu Tanzania",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Taasisi ya Elimu Tanzania (2023). Hisabati Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-996-2. Athanas Inspires AI Textbook Library, mathematics-std-03-km-pb-2023, toleo 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Hisabati-Kitabu-Cha-Mwanafunzi-Darasa-La-Tatu.pdf",
+    "sha256": "5cd60c7114e6b638ae29a3bde865a4374936217e89e781b3784309bb6a16a5fd",
+    "bytes": 28001471,
+    "pages": 186
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 186,
+ "complete": true,
+ "figures_pack": {
+  "name": "mathematics-std-03-km-pb-2023-figures.zip",
+  "files": 164,
+  "cover": {
+   "file": "mathematics-std-03-km-pb-2023-cover.jpg",
+   "bytes": 63054,
+   "sha256": "3a4efe2d7a8ea74abf9822baf439e58d8ce0c0bdf46e5d76193f4a41bf549d32",
+   "width": 520,
+   "height": 736
+  },
+  "bytes": 10042579,
+  "sha256": "b88157f62a26378957a8f29f97ec44b38d6e20264fec7cd9300c6045018b9a8b"
+ },
+ "parts": [
+  {
+   "id": "mathematics-std-03-km-pb-2023-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Kurasa za mwanzo",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 186
+    }
+   ],
+   "words": 739,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Hisabati Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-996-2. Athanas Inspires AI Textbook Library, mathematics-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-03-km-pb-2023-front.md",
+     "bytes": 7671,
+     "sha256": "f7adf2a0f2c33ab6be12b78f19f6f6c8bfa10db696198c85a034e634d4c7347a"
+    },
+    "pdf": {
+     "name": "mathematics-std-03-km-pb-2023-front.pdf",
+     "bytes": 726578,
+     "sha256": "aa027df51f493e7dea3a1bc0f60c9a5fc19fac66e07537b7fe257b15bc1bf3ac"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shukurani",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "mathematics-std-03-km-pb-2023-front-pic-cover-1.jpg",
+     "printed_words": [
+      "Hisabati",
+      "Kitabu cha Mwanafunzi",
+      "Darasa la Tatu",
+      "Taasisi ya Elimu Tanzania"
+     ],
+     "description": "Jalada la kitabu. Wanafunzi wawili wanaweka vihesabio katika abakasi iliyo juu ya meza. Mmoja ana mkongojo.",
+     "bytes": 295307,
+     "sha256": "4ff55c36c138a26b8ec01f9ce95a5d99e73bf87fd081de73294aa621e4c4c750",
+     "width": 1573,
+     "height": 2340
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "mathematics-std-03-km-pb-2023-front-pic-i-1.jpg",
+     "printed_words": [
+      "JAMHURI YA MUUNGANO WA TANZANIA",
+      "WIZARA YA ELIMU, SAYANSI NA TEKNOLOJIA",
+      "Cheti cha Ithibati",
+      "Na. 1220",
+      "Jina la Chapisho: Hisabati Kitabu cha Mwanafunzi Darasa la Tatu",
+      "Mchapishaji: Taasisi ya Elimu Tanzania",
+      "Mwandishi: Taasisi ya Elimu Tanzania",
+      "ISBN: 978-9987-09-996-2",
+      "Kitabu hiki kimeidhinishwa na Wizara ya Elimu, Sayansi na Teknolojia tarehe 1 Novemba 2023 kuwa Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tatu katika Ngazi ya Elimu ya Msingi nchini Tanzania kulingana na Muhtasari wa Mwaka 2023.",
+      "Dkt. Lyabwene M. Mtahabwa",
+      "Kamishna wa Elimu"
+     ],
+     "description": "Cheti cha ithibati cha kitabu hiki, kilichosainiwa na Kamishna wa Elimu.",
+     "bytes": 770312,
+     "sha256": "5b658208652117f5a0c3c4884d80b6f847e8384a5f3241e6169aea46118b596e",
+     "width": 1411,
+     "height": 2084
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "back cover",
+     "file": "mathematics-std-03-km-pb-2023-front-pic-back-cover-1.jpg",
+     "printed_words": [
+      "Vitabu vingine kutoka Taasisi ya Elimu Tanzania",
+      "Darasa la Tatu",
+      "English Pupil’s Book Standard Three",
+      "Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu",
+      "Bonjour les Amis! Méthode de français Livre de l’élève 1 Enseignement primaire Troisième année",
+      "Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la 3",
+      "Sayansi Kitabu cha Mwanafunzi Darasa la Tatu",
+      "Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la 3",
+      "Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la 3",
+      "Kiarabu Kitabu cha Mwanafunzi Darasa la Tatu",
+      "Kichina Kitabu cha Mwanafunzi Darasa la Tatu",
+      "ISBN 978-9987-09-996-2",
+      "9 789987 099962"
+     ],
+     "description": "Jalada la nyuma lenye picha za majalada ya vitabu vingine tisa vya Darasa la Tatu na msimbo wa ISBN wa kitabu hiki.",
+     "bytes": 451547,
+     "sha256": "c94110c8b91b35b4b7191a5480444ac9d252be96365f4c27fb963fffdb856bf3",
+     "width": 1581,
+     "height": 2331
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "mathematics-std-03-km-pb-2023-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Sura ya Kwanza",
+   "title": "Namba nzima",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "47"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 16,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 17,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 18,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 19,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 20,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 21,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 22,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 23,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 24,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 25,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 26,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 27,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 28,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 29,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 30,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 31,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 32,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 33,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 34,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 35,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 36,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 37,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 38,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 39,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 40,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 41,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 42,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 43,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 44,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 45,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 46,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 47,
+     "source": 54
+    }
+   ],
+   "words": 5831,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Hisabati Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-996-2. Sura ya Kwanza: Namba nzima, uk. 1–47. Athanas Inspires AI Textbook Library, mathematics-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-03-km-pb-2023-ch-01.md",
+     "bytes": 52774,
+     "sha256": "db9a2c056727ad3728c479701c004ce68c33784fe9a0b0501c6cca94c0fc6ccd"
+    },
+    "pdf": {
+     "name": "mathematics-std-03-km-pb-2023-ch-01.pdf",
+     "bytes": 4270496,
+     "sha256": "0a1cbf6b2bcc4053e9025dc1a0c4a3a857aa4161482efab781bb0fb3838beddd"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Thamani ya nafasi ya tarakimu katika namba nzima",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 4",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 5",
+     "page": "3"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuandika thamani ya nafasi ya tarakimu katika namba nzima kwa kutumia abakasi",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Thamani ya tarakimu katika namba nzima",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 4",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kufafanua namba nzima",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kusoma na kuandika namba nzima",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kusoma namba nzima",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 7",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuandika namba nzima",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 8",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kusoma na kuandika namba nzima zinazozidi 10000",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 4",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 5",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 6",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 9",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kulinganisha namba nzima",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 10",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mfuatano katika namba nzima",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 4",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 5",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 11",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Maelezo",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Jikumbushe",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "41"
+    },
+    {
+     "kind": "term",
+     "title": "Mfuatano",
+     "page": "41"
+    },
+    {
+     "kind": "term",
+     "title": "Numerali",
+     "page": "41"
+    },
+    {
+     "kind": "term",
+     "title": "Tarakimu",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la Marudio",
+     "page": "41"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "3",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-003-1.jpg",
+     "printed_words": [
+      "4 6 2 8",
+      "Mamoja",
+      "Makumi",
+      "Mamia",
+      "Maelfu"
+     ],
+     "description": "Mistari inaunganisha kila tarakimu ya 4628 na jina la thamani ya nafasi yake: 8 ni mamoja, 2 ni makumi, 6 ni mamia, 4 ni maelfu.",
+     "bytes": 14738,
+     "sha256": "6dc53409b0d9f0f093148de1db89c2728014353da8be353c62ee77c8c517b8fa",
+     "width": 500,
+     "height": 308
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "3",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-003-2.jpg",
+     "printed_words": [
+      "3 4 5 6",
+      "Mamoja",
+      "Makumi",
+      "Mamia",
+      "Maelfu"
+     ],
+     "description": "Mistari inaunganisha kila tarakimu ya 3456 na jina la thamani ya nafasi yake: 6 ni mamoja, 5 ni makumi, 4 ni mamia, 3 ni maelfu.",
+     "bytes": 17098,
+     "sha256": "3141b254a54af4216a4055bf9a40e9e40b507027d45297e33966a9b60c9c91b5",
+     "width": 498,
+     "height": 308
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "3",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-003-3.jpg",
+     "printed_words": [
+      "7 3 0 4",
+      "Mamoja",
+      "Makumi",
+      "Mamia",
+      "Maelfu"
+     ],
+     "description": "Mistari inaunganisha kila tarakimu ya 7304 na jina la thamani ya nafasi yake: 4 ni mamoja, 0 ni makumi, 3 ni mamia, 7 ni maelfu.",
+     "bytes": 15669,
+     "sha256": "e29b31d63f72e251afe396f68c081db2df435ee367aa109c80bb7119e223f0ba",
+     "width": 498,
+     "height": 308
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "3",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-003-4.jpg",
+     "printed_words": [
+      "9 0 0 0",
+      "Mamoja",
+      "Makumi",
+      "Mamia",
+      "Maelfu"
+     ],
+     "description": "Mistari inaunganisha kila tarakimu ya 9000 na jina la thamani ya nafasi yake: 0 ni mamoja, 0 ni makumi, 0 ni mamia, 9 ni maelfu.",
+     "bytes": 15284,
+     "sha256": "82945854ced880a5015e1368e3f7664a02d3b886254245f42ecabbc4cf69807e",
+     "width": 499,
+     "height": 308
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "9",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-009-1.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wawili wanaweka vihesabio katika abakasi iliyo juu ya meza. Mwanafunzi mmoja ana mkongojo.",
+     "bytes": 169386,
+     "sha256": "1f161465948ade4fdbdab09349826c19630bd123ed2eaa05d4e9f90a9ec82e89",
+     "width": 1312,
+     "height": 1097
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "10",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-010-1.jpg",
+     "printed_words": [
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Maelfu 4, Mamia 2, Makumi 6, Mamoja 3.",
+     "bytes": 49772,
+     "sha256": "a42a6ea3a44d788f693974049c260bcc4d078efb9a0773b3bc9f71cd0abf7b97",
+     "width": 809,
+     "height": 825
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "10",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-010-2.jpg",
+     "printed_words": [
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Maelfu 5, Mamia 0, Makumi 8, Mamoja 0.",
+     "bytes": 56060,
+     "sha256": "be0113cedb7030791592ea1f7bf942b6ffb93a72d656f256c4a34d8bde697cc8",
+     "width": 840,
+     "height": 860
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "11",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-011-1.jpg",
+     "printed_words": [
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Maelfu 6, Mamia 0, Makumi 0, Mamoja 4.",
+     "bytes": 46546,
+     "sha256": "5cf65d787448d3e024c398b6591028dd7320337102764d357981a90f20506023",
+     "width": 849,
+     "height": 807
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "11",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-011-2.jpg",
+     "printed_words": [
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Maelfu 1, Mamia 0, Makumi 2, Mamoja 8.",
+     "bytes": 55462,
+     "sha256": "e51882325f0125668224bcd58e733c4bc7b956d4e28c573cb7e8e47e633120c8",
+     "width": 877,
+     "height": 863
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "11",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-011-3.jpg",
+     "printed_words": [
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Maelfu 3, Mamia 2, Makumi 6, Mamoja 7.",
+     "bytes": 52467,
+     "sha256": "bf313a65671bb75fed09ffbcafca79c86a87f2e9e94a9f38d61f9f2fbe1ba249",
+     "width": 807,
+     "height": 862
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "12",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-012-1.jpg",
+     "printed_words": [
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Maelfu 3, Mamia 2, Makumi 4, Mamoja 7.",
+     "bytes": 48908,
+     "sha256": "979b53536887919fdaa0a289cf8b19a3980bce43c7be5ee987cb8eb6791f3a16",
+     "width": 769,
+     "height": 847
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "12",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-012-2.jpg",
+     "printed_words": [
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Maelfu 5, Mamia 1, Makumi 2, Mamoja 0.",
+     "bytes": 43508,
+     "sha256": "25c12958a32df8403280428be9607b1e9b62034ad0987bd284ad0e7161b77334",
+     "width": 777,
+     "height": 824
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "12",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-012-3.jpg",
+     "printed_words": [
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Maelfu 3, Mamia 2, Makumi 6, Mamoja 8.",
+     "bytes": 47960,
+     "sha256": "4fafbb5231ad81efd2f8dc8cd634fd2eab9a1d212b1363da65afbcbf76c63b9e",
+     "width": 722,
+     "height": 758
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "12",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-012-4.jpg",
+     "printed_words": [
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Maelfu 4, Mamia 4, Makumi 1, Mamoja 7.",
+     "bytes": 52175,
+     "sha256": "a1cadbde4f2af62fa2b00038c161d31e0e7b74095fb624679c916495fb21fdda",
+     "width": 767,
+     "height": 785
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "13",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-013-1.jpg",
+     "printed_words": [
+      "9 6 7 2",
+      "2",
+      "70",
+      "600",
+      "9000"
+     ],
+     "description": "Mistari inaunganisha kila tarakimu ya 9672 na thamani yake: 2 ni 2, 7 ni 70, 6 ni 600 na 9 ni 9000.",
+     "bytes": 10830,
+     "sha256": "0da7b3020d7dbc8923f9ddbdc777698cf759d5a3f06276048815280dfddb99f7",
+     "width": 447,
+     "height": 308
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "16",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-016-1.jpg",
+     "printed_words": [
+      "7241",
+      "7000",
+      "200",
+      "40",
+      "1"
+     ],
+     "description": "Duara la juu lenye 7241 limeunganishwa kwa mistari na matawi manne: 7000, 200, 40, 1.",
+     "bytes": 28005,
+     "sha256": "dc0eb8e4e48e4ae083a03e3ac49188211ad6c205fca1ca834e7fdc46d66d1e0b",
+     "width": 671,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "16",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-016-2.jpg",
+     "printed_words": [
+      "1000",
+      "700",
+      "20",
+      "8"
+     ],
+     "description": "Duara la juu lenye nafasi wazi limeunganishwa kwa mistari na matawi manne: 1000, 700, 20, 8.",
+     "bytes": 23946,
+     "sha256": "84a10409402f4ce06cd961cbabe903400b80a5fedf68a97860b22042bf40778a",
+     "width": 675,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "17",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-017-1.jpg",
+     "printed_words": [
+      "9082",
+      "9000",
+      "2"
+     ],
+     "description": "Duara la juu lenye 9082 limeunganishwa kwa mistari na matawi manne: 9000, nafasi wazi, nafasi wazi, 2.",
+     "bytes": 24192,
+     "sha256": "5664251e2dd7593ee6c9ff229500159004feab9f1189482626c69e624757dd90",
+     "width": 667,
+     "height": 533
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "17",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-017-2.jpg",
+     "printed_words": [
+      "8671",
+      "600",
+      "70"
+     ],
+     "description": "Duara la juu lenye 8671 limeunganishwa kwa mistari na matawi manne: nafasi wazi, 600, 70, nafasi wazi.",
+     "bytes": 23320,
+     "sha256": "bce8649e337c3033509ba0e52e8ce0ee46c8b9e706a3832fc420e39ec0046e1c",
+     "width": 677,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "17",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-017-3.jpg",
+     "printed_words": [
+      "4000",
+      "4000",
+      "0"
+     ],
+     "description": "Duara la juu lenye 4000 limeunganishwa kwa mistari na matawi manne: 4000, nafasi wazi, nafasi wazi, 0.",
+     "bytes": 23691,
+     "sha256": "2fca77bb4b645f3a97c81a19e0869107341b13a378a761f9bdb0dee10534dd36",
+     "width": 669,
+     "height": 533
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "17",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-017-4.jpg",
+     "printed_words": [
+      "3899",
+      "3000",
+      "90",
+      "9"
+     ],
+     "description": "Duara la juu lenye 3899 limeunganishwa kwa mistari na matawi manne: 3000, nafasi wazi, 90, 9.",
+     "bytes": 29688,
+     "sha256": "3476152269faa739109afc1a06a8ae446ce03f75b60ded257251c76136821d40",
+     "width": 663,
+     "height": 533
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Jengo la Ngome Kongwe lililopo Zanzibar lilijengwa mwaka elfu moja mia sita tisini na tisa",
+     "page": "26",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-fig-01.jpg",
+     "printed_words": [],
+     "description": "Jengo kubwa la mawe lenye madirisha madogo, mlango wa mbao na nguzo ya taa. Watu kadhaa wako mlangoni.",
+     "bytes": 305362,
+     "sha256": "640f54db7961ce713e52b4548c56c7aa5b9e3da0279c8b275fcbfeb6ca6c194d",
+     "width": 1367,
+     "height": 871
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Mlima Kilimanjaro una urefu wa meta elfu tano mia nane tisini na tano",
+     "page": "26",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-fig-02.jpg",
+     "printed_words": [],
+     "description": "Mlima wenye theluji kileleni ukiwa juu ya mawingu, na miti mbele yake.",
+     "bytes": 175234,
+     "sha256": "a0e2b406169abe3a32cd316d7e6beb4bd45b40842ea171694fb12ea1da861ba3",
+     "width": 1442,
+     "height": 996
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "30",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-030-1.jpg",
+     "printed_words": [
+      "Mamia elfu",
+      "Makumi elfu",
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Mamia elfu 1, Makumi elfu 7, Maelfu 4, Mamia 0, Makumi 6, Mamoja 9.",
+     "bytes": 72601,
+     "sha256": "9984ca0b636a173e85323c1a957efee39a8f41ed86b48130ca48ae29ff348e26",
+     "width": 1128,
+     "height": 767
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "31",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-031-1.jpg",
+     "printed_words": [
+      "Mamilioni",
+      "Mamia elfu",
+      "Makumi elfu",
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Mamilioni 9, Mamia elfu 7, Makumi elfu 5, Maelfu 2, Mamia 6, Makumi 3, Mamoja 1.",
+     "bytes": 68730,
+     "sha256": "fe20f3ebb825793f98efc2cb5bd0604344486f1b6c70c794719c3a7b98d97207",
+     "width": 1034,
+     "height": 712
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "34",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-034-1.jpg",
+     "printed_words": [
+      "Sanduku A",
+      "Sanduku B"
+     ],
+     "description": "Sanduku A lina penseli saba. Sanduku B lina penseli tano.",
+     "bytes": 124874,
+     "sha256": "43890a02ba02169490848ad963b2a6e2859aeb5a464888fa1d06e27beedd7da0",
+     "width": 1209,
+     "height": 596
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "34",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-034-2.jpg",
+     "printed_words": [
+      "Fungu A",
+      "Fungu B",
+      "Fungu C"
+     ],
+     "description": "Fungu A lina vizibo viwili, Fungu B lina vizibo vitano na Fungu C lina vizibo nane.",
+     "bytes": 112752,
+     "sha256": "4e3f7fe65da46d4c0d682b4b7f2f96601848ffba2d18167c25edb179fe43e4a9",
+     "width": 1600,
+     "height": 503
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "43",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-043-1.jpg",
+     "printed_words": [
+      "Makumi elfu",
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Makumi elfu 3, Maelfu 4, Mamia 3, Makumi 3, Mamoja 4.",
+     "bytes": 82177,
+     "sha256": "a73bd920c96590c0ade0c63f6676d66c08be7a1a4e6a77acf5b02c185113e866",
+     "width": 1105,
+     "height": 985
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "44",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-044-1.jpg",
+     "printed_words": [
+      "Mamia elfu",
+      "Makumi elfu",
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Mamia elfu 6, Makumi elfu 4, Maelfu 5, Mamia 2, Makumi 3, Mamoja 5.",
+     "bytes": 88824,
+     "sha256": "8327ab9dcfe5aff94a9db9abf3259fd223f3a1bcbff497c3c509db6995dc92a0",
+     "width": 1138,
+     "height": 1015
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "44",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-044-2.jpg",
+     "printed_words": [
+      "Mamia elfu",
+      "Makumi elfu",
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Mamia elfu 3, Makumi elfu 2, Maelfu 5, Mamia 5, Makumi 6, Mamoja 7.",
+     "bytes": 106990,
+     "sha256": "323f213aaad1e24fe289332eb5512098d350eab54155ab574272a861435b1344",
+     "width": 1306,
+     "height": 1060
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "45",
+     "file": "mathematics-std-03-km-pb-2023-ch-01-pic-045-1.jpg",
+     "printed_words": [
+      "Mamilioni",
+      "Mamia elfu",
+      "Makumi elfu",
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja"
+     ],
+     "description": "Abakasi yenye vihesabio: Mamilioni 3, Mamia elfu 9, Makumi elfu 5, Maelfu 8, Mamia 3, Makumi 2, Mamoja 5.",
+     "bytes": 111844,
+     "sha256": "15ccd2ad51326ebc6cd64a1436021755152bd44c15ae9741e35ee6556a25242b",
+     "width": 1303,
+     "height": 1079
+    }
+   ],
+   "notes": [
+    {
+     "page": "3",
+     "note": "“(b) na (c)”: Imechapwa hivyo katika Njia. Katika swali, 7304 ni (c) na 9000 ni (d)."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-03-km-pb-2023-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Sura ya Pili",
+   "title": "Kujumlisha na kutoa namba nzima",
+   "status": "verified",
+   "printed_pages": [
+    "48",
+    "76"
+   ],
+   "pages": [
+    {
+     "printed": "48",
+     "pdf": 1,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 2,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 3,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 4,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 5,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 6,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 7,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 8,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 9,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 10,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 11,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 12,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 13,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 14,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 15,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 16,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 17,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 18,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 19,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 20,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 21,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 22,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 23,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 24,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 25,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 26,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 27,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 28,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 29,
+     "source": 83
+    }
+   ],
+   "words": 4028,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Hisabati Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-996-2. Sura ya Pili: Kujumlisha na kutoa namba nzima, uk. 48–76. Athanas Inspires AI Textbook Library, mathematics-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-03-km-pb-2023-ch-02.md",
+     "bytes": 31968,
+     "sha256": "1cbd0485338a782926e86f2b9c60daf473755274e7309cdbd9c49c0da0e350ae"
+    },
+    "pdf": {
+     "name": "mathematics-std-03-km-pb-2023-ch-02.pdf",
+     "bytes": 2716345,
+     "sha256": "dc7de341917be7bbc34075f12859330fb3962c3c063e72ceea56ea4555306a3e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kujumlisha namba nzima",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kujumlisha namba nzima bila kubadili",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 4",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kujumlisha namba nzima kwa kubadili",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mafumbo yenye dhana ya kujumlisha namba nzima",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutoa namba nzima",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutoa namba nzima bila kubadili",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "66"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 7",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutoa namba nzima kwa kubadili",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 8",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 9",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mafumbo yenye dhana ya kutoa namba nzima",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 10",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Maelezo",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Jikumbushe",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "75"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "49",
+     "file": "mathematics-std-03-km-pb-2023-ch-02-pic-049-1.jpg",
+     "printed_words": [
+      "3 2 4 6 + 2 3 1 2 = 5 5 5 8"
+     ],
+     "description": "Mishale inaunganisha tarakimu zenye thamani ya nafasi sawa katika namba zote mbili na tarakimu ya jibu: mamoja kwa mamoja, makumi kwa makumi, mamia kwa mamia na maelfu kwa maelfu.",
+     "bytes": 28295,
+     "sha256": "411c18dd517436cd43812b33b05c787b29655f071a6f3d06ac0d919600185b9f",
+     "width": 796,
+     "height": 266
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "50",
+     "file": "mathematics-std-03-km-pb-2023-ch-02-pic-050-1.jpg",
+     "printed_words": [
+      "6 8 9 4 2 + 3 0 0 5 1 = 9 8 9 9 3"
+     ],
+     "description": "Mishale inaunganisha tarakimu zenye thamani ya nafasi sawa katika namba zote mbili na tarakimu ya jibu.",
+     "bytes": 54584,
+     "sha256": "dfa2c458c2a630f8338193ed1781a130769b592c06e37666985b6e213ca74f2d",
+     "width": 1593,
+     "height": 448
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "50",
+     "file": "mathematics-std-03-km-pb-2023-ch-02-pic-050-2.jpg",
+     "printed_words": [
+      "3 5 2 4 1 1 + 1 3 6 5 8 7 = 4 8 8 9 9 8"
+     ],
+     "description": "Mishale inaunganisha tarakimu zenye thamani ya nafasi sawa katika namba zote mbili na tarakimu ya jibu.",
+     "bytes": 62616,
+     "sha256": "59455bfd5b9d8948dde026e4e44cffbf9fe2b00b8fac2c8039dc8c14d4bf49d3",
+     "width": 1600,
+     "height": 410
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "54",
+     "file": "mathematics-std-03-km-pb-2023-ch-02-pic-054-1.jpg",
+     "printed_words": [
+      "1 1",
+      "6 3 2 7 + 3 4 9 6 = 9 8 2 3"
+     ],
+     "description": "Mishale inaunganisha tarakimu zenye thamani ya nafasi sawa na tarakimu ya jibu. Namba 1 nyekundu ziko juu ya 3 na 2 za 6327 kuonesha mamia 1 na makumi 1 yaliyopelekwa.",
+     "bytes": 32547,
+     "sha256": "6d45d85a0b78abb712093078e63b82ecdb6dc5567970c6674a5f644e0ff4a167",
+     "width": 800,
+     "height": 349
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "55",
+     "file": "mathematics-std-03-km-pb-2023-ch-02-pic-055-1.jpg",
+     "printed_words": [
+      "1 1 1 1",
+      "5 8 2 7 1 + 3 2 9 8 9 = 9 1 2 6 0"
+     ],
+     "description": "Mishale inaunganisha tarakimu zenye thamani ya nafasi sawa na tarakimu ya jibu. Namba 1 nyekundu ziko juu ya 5, 8, 2 na 7 za 58271.",
+     "bytes": 53470,
+     "sha256": "1e971c4b3d15be7b251a6d3bac6370074b7d36d212311e93b5d58db7f0f310fa",
+     "width": 1600,
+     "height": 468
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "56",
+     "file": "mathematics-std-03-km-pb-2023-ch-02-pic-056-1.jpg",
+     "printed_words": [
+      "4 7 2 3 9 5 + 1 3 4 8 2 6 = 6 0 7 2 2 1"
+     ],
+     "description": "Mishale inaunganisha tarakimu zenye thamani ya nafasi sawa katika namba zote mbili na tarakimu ya jibu.",
+     "bytes": 56565,
+     "sha256": "e44a787f60e152017cde8422143cf9e5b450219244085e22fbb25fc186730eaa",
+     "width": 1600,
+     "height": 412
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "59",
+     "file": "mathematics-std-03-km-pb-2023-ch-02-pic-059-1.jpg",
+     "printed_words": [
+      "Mamia elfu",
+      "Makumi elfu",
+      "Maelfu",
+      "Mamia",
+      "Makumi",
+      "Mamoja",
+      "2 + 1",
+      "2 + 1",
+      "8 + 1",
+      "1 + 1",
+      "8 + 1",
+      "6",
+      "+ 3",
+      "7",
+      "4",
+      "8",
+      "9",
+      "9",
+      "6",
+      "10",
+      "13",
+      "10",
+      "18",
+      "15",
+      "6",
+      "0",
+      "3",
+      "0",
+      "8",
+      "5"
+     ],
+     "description": "Kadi ya namba yenye safu sita kwa ajili ya 228186 + 374899. Mishale inaonesha 1 kutoka kwenye 15, 18, 10, 13 na 10 ikipelekwa kwenye safu inayofuata upande wa kushoto. Mstari wa mwisho ni jibu 603085.",
+     "bytes": 72671,
+     "sha256": "44c1a28b2fee0891f11b483aa7acdc9be3828b497d615dc874ab82b83e416388",
+     "width": 1600,
+     "height": 571
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "64",
+     "file": "mathematics-std-03-km-pb-2023-ch-02-pic-064-1.jpg",
+     "printed_words": [
+      "6 8 7 4 − 2 4 3 0 = 4 4 4 4"
+     ],
+     "description": "Mishale inaunganisha tarakimu zenye thamani ya nafasi sawa katika namba zote mbili na tarakimu ya jibu.",
+     "bytes": 30189,
+     "sha256": "eb9dfe750ecea8d73ff47a25dedef39ca2d15c9f8d5a2bfb9bd9858bf6c9d334",
+     "width": 797,
+     "height": 313
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "65",
+     "file": "mathematics-std-03-km-pb-2023-ch-02-pic-065-1.jpg",
+     "printed_words": [
+      "4 6 7 8 1 – 1 0 4 1 = 4 5 7 4 0"
+     ],
+     "description": "Mishale inaunganisha tarakimu zenye thamani ya nafasi sawa katika namba zote mbili na tarakimu ya jibu.",
+     "bytes": 46654,
+     "sha256": "8810ffc57540044eaebdf9c7683ba2390b1281e9ac7a3d11684adc542b04e5d3",
+     "width": 1600,
+     "height": 364
+    }
+   ],
+   "notes": [
+    {
+     "page": "65",
+     "note": "“20”: Imechapwa bila nukta."
+    },
+    {
+     "page": "70",
+     "note": "“badili kuwa makumi 10”: Imechapwa hivyo katika hatua ya kutoa mamoja. Maelezo ya ukurasa wa 67 yanasema “badili kuwa mamoja 10”."
+    },
+    {
+     "page": "76",
+     "note": "“12”: Imechapwa bila nukta."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-03-km-pb-2023-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Sura ya Tatu",
+   "title": "Vipimo vya urefu, uzani na ujazo",
+   "status": "verified",
+   "printed_pages": [
+    "77",
+    "92"
+   ],
+   "pages": [
+    {
+     "printed": "77",
+     "pdf": 1,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 2,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 3,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 4,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 5,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 6,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 7,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 8,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 9,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 10,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 11,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 12,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 13,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 14,
+     "source": 97
+    },
+    {
+     "printed": "91",
+     "pdf": 15,
+     "source": 98
+    },
+    {
+     "printed": "92",
+     "pdf": 16,
+     "source": 99
+    }
+   ],
+   "words": 2156,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Hisabati Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-996-2. Sura ya Tatu: Vipimo vya urefu, uzani na ujazo, uk. 77–92. Athanas Inspires AI Textbook Library, mathematics-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-03-km-pb-2023-ch-03.md",
+     "bytes": 20919,
+     "sha256": "1b25f89ae724b8f55ed6a4f9471a3a32dca978b2ac71866be1db59f0e536ecbe"
+    },
+    "pdf": {
+     "name": "mathematics-std-03-km-pb-2023-ch-03.pdf",
+     "bytes": 1586683,
+     "sha256": "b6ff8c8f98719457338c7c6aba324e55dda38a9543c89815b66d087def85c7be"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipimo vya urefu",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipimio visivyo rasmi vya urefu",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 1: Kupima urefu wa darasa",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipimio rasmi vya urefu",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 2: Kupima urefu wa vitu mbalimbali",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 3: Kupima urefu wa daftari",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "81"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 4: Kupima urefu wa vitu katika meta",
+     "page": "81"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipimo vya uzani",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipimio visivyo rasmi vya uzani",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipimio rasmi vya uzani",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kilogramu na gramu",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 5: Kupima uzani wa vitu katika gramu na kilogramu",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipimo vya ujazo",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipimio visivyo rasmi vya ujazo",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 6: Kupima ujazo wa maji",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipimio rasmi vya ujazo",
+     "page": "87"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 7: Kupima ujazo wa maji",
+     "page": "88"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "88"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 8: Chunguza vipimio mbalimbali katika maisha ya kila siku",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 9",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Maelezo",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Jikumbushe",
+     "page": "90"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Urefu",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Kipimio",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Uzani",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Ujazo",
+     "page": "90"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la Marudio",
+     "page": "90"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "78",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-078-1.jpg",
+     "printed_words": [],
+     "description": "Mwanafunzi anapima urefu wa meza kwa kutumia kiganja cha mkono. Mwanafunzi mwingine amesimama nyuma yake.",
+     "bytes": 56007,
+     "sha256": "ca6248860f6af374e315a3716ccd6b886712284c3d6c6c7cb990aef6d289cf70",
+     "width": 829,
+     "height": 617
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "79",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-079-1.jpg",
+     "printed_words": [
+      "0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30"
+     ],
+     "description": "Rula ndefu yenye alama za sentimeta kutoka 0 hadi 30.",
+     "bytes": 40224,
+     "sha256": "4d68294e8287a4acfea8da5b39e14c08b8a4fe35bda6caf209ad8d1a489dec3e",
+     "width": 1505,
+     "height": 219
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "79",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-079-2.jpg",
+     "printed_words": [],
+     "description": "Futikamba tatu: ya kitambaa iliyokunjwa, ya chuma yenye kasha, na ya duara yenye utepe wa njano.",
+     "bytes": 101199,
+     "sha256": "fc32bf062e678b319e7387a8ef7d048bb814b0511228d080212b058ca3732168",
+     "width": 1600,
+     "height": 449
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "80",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-080-1.jpg",
+     "printed_words": [
+      "sm",
+      "0 1 2 3 4 5 6"
+     ],
+     "description": "Kipande cha kitambaa cha kijani kimewekwa juu ya rula, kutoka alama ya 0 hadi alama ya 5.",
+     "bytes": 15192,
+     "sha256": "3a9f8ab87b1e773ff0bbce4661b196ff9795c802990cdd3b8a5fb5b7ef731467",
+     "width": 683,
+     "height": 238
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "80",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-080-2.jpg",
+     "printed_words": [
+      "sm",
+      "0 1 2 3 4 5 6"
+     ],
+     "description": "Kipande cha ubao kimewekwa juu ya rula, kutoka alama ya 0 hadi katikati ya alama ya 3 na 4.",
+     "bytes": 28077,
+     "sha256": "0586568a730df8790cd2d8c501c712e0ca677ba79f8cf0e0c5c56bedc8b30350",
+     "width": 813,
+     "height": 279
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "81",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-081-1.jpg",
+     "printed_words": [
+      "sm",
+      "0 10 20 30 40 50 60 70 80 90 100"
+     ],
+     "description": "Rula yenye alama za kila sentimeta 10 kutoka 0 hadi 100. Mstari mwekundu unaonesha urefu wote.",
+     "bytes": 36861,
+     "sha256": "6aa8064f574f8d4789385683599ef8faef8dab2cf1be225d84f72ce24ecdb537",
+     "width": 1300,
+     "height": 186
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "82",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-082-1.jpg",
+     "printed_words": [
+      "0 1sm 2 3 4 5 6 7 8 9 10"
+     ],
+     "description": "Kalamu iko juu ya rula. Mwisho wake mmoja uko kwenye alama ya 1 na ncha yake iko katikati ya alama ya 6 na 7.",
+     "bytes": 21760,
+     "sha256": "acceddaf95c5ea42cff7883c101b035182260289735cb5d2a91345a208a755e2",
+     "width": 963,
+     "height": 216
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "83",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-083-1.jpg",
+     "printed_words": [
+      "Ndoo A",
+      "Ndoo B"
+     ],
+     "description": "Ndoo mbili nyekundu zenye mchele. Mchele wa ndoo A uko karibu na ukingo, na wa ndoo B umejaa na kufanya lundo juu ya ukingo.",
+     "bytes": 81995,
+     "sha256": "a974cb591db678f577bb0d647f29a538c8107c76e9329ccbd3bbf96ff24490ac",
+     "width": 1253,
+     "height": 764
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "83",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-083-2.jpg",
+     "printed_words": [
+      "000g"
+     ],
+     "description": "Mizani tatu: mizani yenye sahani mbili, mizani ya kusimama juu yake, na mizani ya kielektroniki.",
+     "bytes": 64084,
+     "sha256": "50bf9c111477dae64cc71c3b22f3623313eeb332f378e6d27810399a63d0ddfd",
+     "width": 1541,
+     "height": 396
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "86",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-086-1.jpg",
+     "printed_words": [],
+     "description": "Watoto wawili wanamimina maji kwa vikombe kwenye ndoo mbili zilizo sawa. Nyuma yao kuna pipa la maji na bomba.",
+     "bytes": 146696,
+     "sha256": "28f3b29d09690332489a2e525e046db8523f8d235d7fb3133cc82ecbc34d0e54",
+     "width": 1424,
+     "height": 1014
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "87",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-087-1.jpg",
+     "printed_words": [
+      "ml",
+      "100",
+      "80",
+      "60",
+      "40",
+      "20"
+     ],
+     "description": "Bika: chombo cha kioo chenye mdomo na alama kutoka 20 hadi 100.",
+     "bytes": 17006,
+     "sha256": "4533f7c2fa8eb021b1df559a05d486c39f822ad02c34aa3e2b10251d7df995d1",
+     "width": 409,
+     "height": 453
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "87",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-087-2.jpg",
+     "printed_words": [
+      "ml",
+      "100",
+      "90",
+      "80",
+      "70",
+      "60",
+      "50",
+      "40",
+      "30",
+      "20",
+      "10"
+     ],
+     "description": "Silinda kipimo: chombo chembamba kirefu chenye alama kutoka 10 hadi 100.",
+     "bytes": 19647,
+     "sha256": "3a81608a7021eeadefd385021ab60763e33db9fc140e99e65dc846babdf0cc0f",
+     "width": 245,
+     "height": 683
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "87",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-087-3.jpg",
+     "printed_words": [
+      "ml",
+      "100",
+      "50",
+      "10"
+     ],
+     "description": "Chupa ya mtoto yenye alama za vipimo.",
+     "bytes": 20738,
+     "sha256": "3186a9c3860a6ec4926799982879746d68b1c5927610759c910877b903f9a575",
+     "width": 280,
+     "height": 663
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "89",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-089-1.jpg",
+     "printed_words": [
+      "500 mL",
+      "400 mL",
+      "300 mL",
+      "200 mL",
+      "100 mL"
+     ],
+     "description": "Jagi lenye alama tano. Kimiminika kimefika kwenye alama ya 300 mL.",
+     "bytes": 8892,
+     "sha256": "16d79c0b128bf9a627a133b2ba17c3f0376be1ba1a5b2fc383b47b5677efa2d7",
+     "width": 287,
+     "height": 214
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "89",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-089-2.jpg",
+     "printed_words": [
+      "4 L",
+      "3 L",
+      "2 L",
+      "1 L"
+     ],
+     "description": "Jagi lenye alama nne. Kimiminika kimefika kati ya alama ya 2 L na 3 L.",
+     "bytes": 11156,
+     "sha256": "b86a1feba20e64cf5081961e94bebb1027e3ba3644bf3837d059e5ccc15c3399",
+     "width": 409,
+     "height": 302
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "91",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-091-1.jpg",
+     "printed_words": [],
+     "description": "Yai moja la kuku lenye rangi ya kahawia.",
+     "bytes": 7109,
+     "sha256": "67ee5b614779fe62a13c10d1fab0524fa3d5fa1f36c1a0eb7125f06ec8f66c82",
+     "width": 365,
+     "height": 233
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "91",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-091-2.jpg",
+     "printed_words": [],
+     "description": "Kizibo cha chupa.",
+     "bytes": 12423,
+     "sha256": "0fb94ef2d3258dc5832c757a053f1bcf5fa82270232bbe077609d2e998a8c04f",
+     "width": 276,
+     "height": 172
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "91",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-091-3.jpg",
+     "printed_words": [],
+     "description": "Ng’ombe mwenye pembe ndefu.",
+     "bytes": 44026,
+     "sha256": "914d56b68c5136c10aa4ae0a6c971d4450cd2ed55584feb2b321c527e5a40834",
+     "width": 601,
+     "height": 486
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "91",
+     "file": "mathematics-std-03-km-pb-2023-ch-03-pic-091-4.jpg",
+     "printed_words": [],
+     "description": "Penseli moja yenye kifutio.",
+     "bytes": 7998,
+     "sha256": "014df15ff782bccef08f0806699b384f36bcabbe65f6c609453b82ce6293deab",
+     "width": 583,
+     "height": 96
+    }
+   ],
+   "notes": [
+    {
+     "page": "90",
+     "note": "“namba inayoandikwa kwa kutumia tarakimu”: Imechapwa hivyo kwa neno Kipimio. Maneno hayohayo yanaeleza Numerali katika ukurasa wa 41."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-03-km-pb-2023-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Sura ya Nne",
+   "title": "Maumbo",
+   "status": "verified",
+   "printed_pages": [
+    "93",
+    "109"
+   ],
+   "pages": [
+    {
+     "printed": "93",
+     "pdf": 1,
+     "source": 100
+    },
+    {
+     "printed": "94",
+     "pdf": 2,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 3,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 4,
+     "source": 103
+    },
+    {
+     "printed": "97",
+     "pdf": 5,
+     "source": 104
+    },
+    {
+     "printed": "98",
+     "pdf": 6,
+     "source": 105
+    },
+    {
+     "printed": "99",
+     "pdf": 7,
+     "source": 106
+    },
+    {
+     "printed": "100",
+     "pdf": 8,
+     "source": 107
+    },
+    {
+     "printed": "101",
+     "pdf": 9,
+     "source": 108
+    },
+    {
+     "printed": "102",
+     "pdf": 10,
+     "source": 109
+    },
+    {
+     "printed": "103",
+     "pdf": 11,
+     "source": 110
+    },
+    {
+     "printed": "104",
+     "pdf": 12,
+     "source": 111
+    },
+    {
+     "printed": "105",
+     "pdf": 13,
+     "source": 112
+    },
+    {
+     "printed": "106",
+     "pdf": 14,
+     "source": 113
+    },
+    {
+     "printed": "107",
+     "pdf": 15,
+     "source": 114
+    },
+    {
+     "printed": "108",
+     "pdf": 16,
+     "source": 115
+    },
+    {
+     "printed": "109",
+     "pdf": 17,
+     "source": 116
+    }
+   ],
+   "words": 1829,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Hisabati Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-996-2. Sura ya Nne: Maumbo, uk. 93–109. Athanas Inspires AI Textbook Library, mathematics-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-03-km-pb-2023-ch-04.md",
+     "bytes": 23092,
+     "sha256": "5db7c85110e6b18131a745b7fe1e11080b544ca3b331ce6f3bcd6f611e6bc564"
+    },
+    "pdf": {
+     "name": "mathematics-std-03-km-pb-2023-ch-04.pdf",
+     "bytes": 1378749,
+     "sha256": "21403c87eba1d64b92c8e72829aa1dcc123cc4fe26e737171c14b8f7e2569fa7"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Nukta, mstari, kipande cha mstari na mwale",
+     "page": "93"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 1: Kuonesha mahali kwa kutumia nukta",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 2: Kuchora kipande cha mstari",
+     "page": "95"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "96"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "97"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "97"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 4",
+     "page": "97"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "98"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 3: Kuchora mwale",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 4: Kuchora mstari mnyoofu",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "100"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuunda maumbo bapa",
+     "page": "101"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 5: Kuunda maumbo bapa kwa kutumia nukta",
+     "page": "101"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "102"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Majina ya maumbo bapa",
+     "page": "103"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 6: Kuchora maumbo bapa kwa kutumia TEHAMA (Teknolojia ya Habari na Mawasiliano)",
+     "page": "104"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano",
+     "page": "104"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "105"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 7",
+     "page": "106"
+    },
+    {
+     "kind": "task",
+     "title": "Maelezo",
+     "page": "106"
+    },
+    {
+     "kind": "task",
+     "title": "Jikumbushe",
+     "page": "106"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "106"
+    },
+    {
+     "kind": "term",
+     "title": "Heksagoni",
+     "page": "106"
+    },
+    {
+     "kind": "term",
+     "title": "Mraba",
+     "page": "106"
+    },
+    {
+     "kind": "term",
+     "title": "Mstatili",
+     "page": "106"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "107"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "93",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-093-1.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C"
+     ],
+     "description": "Nukta tatu: A na B ziko sambamba juu, na C iko chini kati yake.",
+     "bytes": 4156,
+     "sha256": "a05c6d36b1459fbc42ced26e6649f5f4f41a03421bb06a93305e8f969a605e9f",
+     "width": 271,
+     "height": 192
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "94",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-094-1.jpg",
+     "printed_words": [
+      "E",
+      "F",
+      "C",
+      "D",
+      "A",
+      "B"
+     ],
+     "description": "Mistari mitatu yenye mishale kila mwisho: mstari wenye nukta F na E, mstari wa wima wenye nukta C na D, na mstari wa ulalo wenye nukta A na B.",
+     "bytes": 11481,
+     "sha256": "3aefd6bcd974dbbd27a3ee45c4394bd42c287d5e6567b08df6647568ded5a2fa",
+     "width": 443,
+     "height": 330
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "94",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-094-2.jpg",
+     "printed_words": [
+      "A",
+      "sm 10",
+      "B"
+     ],
+     "description": "Mstari wenye mshale kila mwisho. Umbali kati ya nukta A na B ni sm 10.",
+     "bytes": 6715,
+     "sha256": "7c1e3b09a7ff74e9d6ac11c1b8d119025bbb1654b3d722a4b86715cb33dbacd8",
+     "width": 947,
+     "height": 72
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "95",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-095-1.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "description": "Nukta sita ambazo hazijaunganishwa: A, B, C, D, E na F.",
+     "bytes": 7518,
+     "sha256": "16361c5ec1527c4b0acc88744dfe676bc3ff57582277bbbfd00338160521ade5",
+     "width": 503,
+     "height": 432
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "95",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-095-2.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "description": "Nukta sita ambazo hazijaunganishwa: A, B, C, D, E na F.",
+     "bytes": 8383,
+     "sha256": "7f7167eecbd397d7aeeae0a21aa3868c494a1ad9c3b9f4cf7630b0db111041e1",
+     "width": 503,
+     "height": 428
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "96",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-096-1.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "C",
+      "D"
+     ],
+     "description": "Vipande vitatu vya mstari vilivyonyooka: AB, FE na CD. Kila kimoja kina nukta kwenye miisho yake.",
+     "bytes": 12506,
+     "sha256": "c492e68142dec0808031c9767071e2072be4dc9aff3ffe095cbfcb3ecf74d983",
+     "width": 582,
+     "height": 613
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "96",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-096-2.jpg",
+     "printed_words": [
+      "(a)",
+      "A",
+      "B"
+     ],
+     "description": "(a) Mstari wenye mshale kila mwisho na alama A na B.",
+     "bytes": 11124,
+     "sha256": "c4b0ca5d507030d34e41623122599e00f035008a8a3770e080a723481fad2379",
+     "width": 508,
+     "height": 295
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "96",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-096-3.jpg",
+     "printed_words": [
+      "(b)",
+      "A",
+      "B"
+     ],
+     "description": "(b) Mstari wenye mwisho A na mwisho B, bila mishale.",
+     "bytes": 10351,
+     "sha256": "ee26977eb9f57f0df9834f8424ff6d3c685201f3b97b7b079d86d425fd5dfde2",
+     "width": 601,
+     "height": 349
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "96",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-096-4.jpg",
+     "printed_words": [
+      "(c)",
+      "L"
+     ],
+     "description": "(c) Mstari wenye mshale upande wa L na mwisho wa kawaida upande mwingine.",
+     "bytes": 9244,
+     "sha256": "90931c250104b9b903690bc5bb2fbacd186461cb60d516b6dffe4b269c449d91",
+     "width": 499,
+     "height": 341
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "97",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-097-1.jpg",
+     "printed_words": [
+      "(a)",
+      "D",
+      "Q",
+      "(b)",
+      "C",
+      "D",
+      "(c)",
+      "A",
+      "B"
+     ],
+     "description": "Vipande vitatu vya mstari: (a) kutoka D hadi Q, (b) kutoka C hadi D, na (c) kutoka A hadi B.",
+     "bytes": 18336,
+     "sha256": "17e97f92a1d7c674020f0bdf63618a8167ec1b8482c171f6dd27cff55ecc8415",
+     "width": 1600,
+     "height": 308
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "97",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-097-2.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "description": "Mstari mmoja wa ulalo wenye nukta A, B, C na D zilizofuatana, na nukta moja kila mwisho isiyo na jina.",
+     "bytes": 8011,
+     "sha256": "0f462aceaf3a9945e7c7a3e008edc99db9dcf06b8f8b4529c6b33a9a6f35075b",
+     "width": 1266,
+     "height": 88
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "97",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-097-3.jpg",
+     "printed_words": [],
+     "description": "Umbo la nyota yenye ncha nne na nukta nane kwenye kona zake.",
+     "bytes": 15226,
+     "sha256": "f5deeb2c3e71b0a69576d8220c05925adb6bea48e54f01d340e46816a43368cd",
+     "width": 434,
+     "height": 425
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "98",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-098-1.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "description": "Miale mitatu: kutoka A kupita B, kutoka C kupita D kwenda chini, na kutoka E kupita F.",
+     "bytes": 8714,
+     "sha256": "0c6734882e6d4e98354766d2d6b3246dd621e3437e193a0cd5b632d64c0fdf6d",
+     "width": 378,
+     "height": 368
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "99",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-099-1.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "description": "Miale minne inaanzia nukta A: mmoja kupita B, mmoja kupita C, mmoja kupita D na mmoja kupita E.",
+     "bytes": 14631,
+     "sha256": "26e26ae099b11780d1ff50e06856b5f8954f56bc6500ca7714730a03fdd05726",
+     "width": 669,
+     "height": 452
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "99",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-099-2.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "description": "Miale mitano inaanzia nukta A na kupita nukta B, C, D, E na F. Miale ya B na E inaelekea pande zinazopingana.",
+     "bytes": 17172,
+     "sha256": "47c6972e9d8558b80345e436e85cda4f5d0d4074eaf324bdc2ee666c69937b15",
+     "width": 736,
+     "height": 448
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "100",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-100-1.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "description": "Duara lenye kitovu A. Miale mitatu inaanzia A: mmoja unapita D na E, mmoja unapita B na C, na mmoja unapita F na G.",
+     "bytes": 8609,
+     "sha256": "3e8ec7023e11635e767b0e9cf13ec5bac20c71de25f6197788c90d6ca443b647",
+     "width": 306,
+     "height": 292
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "101",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-101-1.jpg",
+     "printed_words": [
+      "M",
+      "O",
+      "N"
+     ],
+     "description": "Mstari wenye mshale kila mwisho na nukta tatu: M, O na N.",
+     "bytes": 6290,
+     "sha256": "38545d12895ebe66484d049391bdd817692520ea6e586acf3d799cd4b74e2010",
+     "width": 1079,
+     "height": 93
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "101",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-101-2.jpg",
+     "printed_words": [
+      "B",
+      "A",
+      "C",
+      "D"
+     ],
+     "description": "Nukta nne: B juu, A kushoto, C kulia na D chini.",
+     "bytes": 8156,
+     "sha256": "84b209f320b5c11930109cd85e658f82aa5a9d15d2b433cb638587aef6a2abe0",
+     "width": 560,
+     "height": 582
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "102",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-102-1.jpg",
+     "printed_words": [
+      "G",
+      "F",
+      "E",
+      "H"
+     ],
+     "description": "Nukta nne: G juu kulia, F juu kushoto, E chini kushoto na H chini kulia.",
+     "bytes": 13024,
+     "sha256": "a88a896d2018937b427e927895b83c46af93c7cab984cbbb93bbb5be80c161b0",
+     "width": 640,
+     "height": 665
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "102",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-102-2.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "description": "Mstari ulionyooka wenye nukta A, B, C na D zilizofuatana.",
+     "bytes": 8682,
+     "sha256": "1a57c2d6eaa82ab9e5c1c1b1459ae3470745db02ab12a7bc4bc8ae4a5c151073",
+     "width": 1480,
+     "height": 101
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "103",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-103-1.jpg",
+     "printed_words": [
+      "Pembetatu",
+      "Mraba",
+      "Mstatili",
+      "Duara",
+      "Pentagoni",
+      "Heksagoni"
+     ],
+     "description": "Maumbo bapa sita, kila moja likiwa na jina lake: pembetatu, mraba, mstatili, duara, pentagoni yenye pande tano na heksagoni yenye pande sita.",
+     "bytes": 61080,
+     "sha256": "8210a4b375d7337d704c6c69754c6a7d334fe87effb6627e032d484278e2faea",
+     "width": 1038,
+     "height": 1206
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "104",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-104-1.jpg",
+     "printed_words": [
+      "(a)",
+      "STOP"
+     ],
+     "description": "(a) Alama ya barabarani nyekundu yenye pande nane.",
+     "bytes": 16586,
+     "sha256": "e97e96e5b9a1d6a3143ca92f9d498368bd1a3c8ecde3bbd498e67275183b4de0",
+     "width": 337,
+     "height": 342
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "104",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-104-2.jpg",
+     "printed_words": [
+      "(b)"
+     ],
+     "description": "(b) Alama ya barabarani ya njano yenye pande nne na picha ya watoto wawili wanaotembea.",
+     "bytes": 25644,
+     "sha256": "c311da97393ec735146d62f7cfe33be132bd8ababf4fe53831252accf93446e1",
+     "width": 405,
+     "height": 409
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "104",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-104-3.jpg",
+     "printed_words": [
+      "(c)"
+     ],
+     "description": "(c) Alama ya barabarani yenye pande tatu na picha ya mtu anayefanya kazi.",
+     "bytes": 23059,
+     "sha256": "c70210c2323d9e0ed6da550a87df9235c96c2c717b841032184f1ab801385933",
+     "width": 458,
+     "height": 325
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "104",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-104-4.jpg",
+     "printed_words": [
+      "(d)",
+      "P"
+     ],
+     "description": "(d) Alama ya barabarani ya duara yenye herufi P iliyokatwa kwa mstari mwekundu.",
+     "bytes": 18346,
+     "sha256": "bb4f1c57f629c9cc39d40b04b13e03f70500ab4d6f89d2e7e03ad94d259fe535",
+     "width": 355,
+     "height": 367
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "105",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-105-1.jpg",
+     "printed_words": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "j"
+     ],
+     "description": "Maumbo bapa kumi: a lenye ncha tatu na pande nne, b la mshale unaoelekea juu, c lenye pande tano, d lenye pande nne ambalo upande mmoja umeinama, e la pembetatu, f lenye pande tano, g la duara dogo, h lisilo na pande zilizonyooka, i la duara kubwa na j la mstatili.",
+     "bytes": 63747,
+     "sha256": "08ffbd6388939b609d47706b9c6c4ed7e1d0c1e3ff25b41cc4b86b4b5006b544",
+     "width": 1600,
+     "height": 720
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "105",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-105-2.jpg",
+     "printed_words": [],
+     "description": "Nyumba iliyochorwa kwa maumbo bapa: paa la pembetatu, ukuta wa mstatili, madirisha mawili ya mraba, mlango, ngazi na dohani.",
+     "bytes": 20634,
+     "sha256": "abe8577cfe6b865da26ef677aadf1cad2e3c6848ed6cb7fec35e9492050a9afd",
+     "width": 592,
+     "height": 684
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "107",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-107-1.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "description": "Miale minne inaanzia nukta C: mmoja unapita A kwenda kushoto, mmoja unapita B kwenda kulia, mmoja unapita D na mmoja unapita E kwenda juu.",
+     "bytes": 14597,
+     "sha256": "1f4be867bbe35e185ab11c3c22324465a533b05ca149b0459fd547978b339848",
+     "width": 766,
+     "height": 432
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "107",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-107-2.jpg",
+     "printed_words": [],
+     "description": "Umbo la mistari mitatu inayokatana: miwili inaanzia juu na kushuka, na mmoja ni wa ulalo wenye mshale kila mwisho.",
+     "bytes": 18419,
+     "sha256": "186a7ed33f3d561f608ae1a40785925cc3353180412823fba286046ba47736f3",
+     "width": 739,
+     "height": 522
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "107",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-107-3.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H"
+     ],
+     "description": "Mistari minne yenye mishale: mstari wa FE na GH ni ya wima, mstari wa DC ni wa ulalo, na mstari wa AB umeinama.",
+     "bytes": 24762,
+     "sha256": "df3b053a17800628b97c67a1e33c8283cc0e9e3fa06c8df46aac23948408a16d",
+     "width": 750,
+     "height": 745
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "108",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-108-1.jpg",
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+     ],
+     "description": "Maumbo manne: (a) pande nne, upande wa juu ni mfupi kuliko wa chini; (b) umbo linalofanana na mstatili lakini pande zake hazijanyooka; (c) pande nne, upande wa chini umeinama; (d) umbo lenye pande nne zilizonyooka na pembe za mraba.",
+     "bytes": 27631,
+     "sha256": "b6856eb2d51dbef7adffc754c943abd9bca5bb7ea649ae027913562fae282196",
+     "width": 1070,
+     "height": 685
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "108",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-108-2.jpg",
+     "printed_words": [],
+     "description": "Pembetatu kubwa iliyogawanywa kwa mistari mitatu katika pembetatu ndogo nne.",
+     "bytes": 12090,
+     "sha256": "dcdcaf913bb6cb964a6027643aa30b3ed45860d9a8151c614a9089236545f901",
+     "width": 354,
+     "height": 384
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "109",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-109-1.jpg",
+     "printed_words": [],
+     "description": "Umbo la mraba lenye pembetatu juu yake.",
+     "bytes": 9102,
+     "sha256": "4df218b0f2359d984ebb6da416bd4bed2a7fc28430950f51098bcd1c499801f5",
+     "width": 374,
+     "height": 602
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "109",
+     "file": "mathematics-std-03-km-pb-2023-ch-04-pic-109-2.jpg",
+     "printed_words": [
+      "R",
+      "S",
+      "T",
+      "U",
+      "V",
+      "W"
+     ],
+     "description": "Mstari wa ulalo wenye mishale unapita R, S na T. Kutoka S kuna miale mitatu inayopita U, V na W.",
+     "bytes": 26625,
+     "sha256": "ea1681f4e21247179911945f5c5e5aa00eaf1c4260434e901c4327ec2047a41e",
+     "width": 833,
+     "height": 623
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "mathematics-std-03-km-pb-2023-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Sura ya Tano",
+   "title": "Sehemu",
+   "status": "verified",
+   "printed_pages": [
+    "110",
+    "130"
+   ],
+   "pages": [
+    {
+     "printed": "110",
+     "pdf": 1,
+     "source": 117
+    },
+    {
+     "printed": "111",
+     "pdf": 2,
+     "source": 118
+    },
+    {
+     "printed": "112",
+     "pdf": 3,
+     "source": 119
+    },
+    {
+     "printed": "113",
+     "pdf": 4,
+     "source": 120
+    },
+    {
+     "printed": "114",
+     "pdf": 5,
+     "source": 121
+    },
+    {
+     "printed": "115",
+     "pdf": 6,
+     "source": 122
+    },
+    {
+     "printed": "116",
+     "pdf": 7,
+     "source": 123
+    },
+    {
+     "printed": "117",
+     "pdf": 8,
+     "source": 124
+    },
+    {
+     "printed": "118",
+     "pdf": 9,
+     "source": 125
+    },
+    {
+     "printed": "119",
+     "pdf": 10,
+     "source": 126
+    },
+    {
+     "printed": "120",
+     "pdf": 11,
+     "source": 127
+    },
+    {
+     "printed": "121",
+     "pdf": 12,
+     "source": 128
+    },
+    {
+     "printed": "122",
+     "pdf": 13,
+     "source": 129
+    },
+    {
+     "printed": "123",
+     "pdf": 14,
+     "source": 130
+    },
+    {
+     "printed": "124",
+     "pdf": 15,
+     "source": 131
+    },
+    {
+     "printed": "125",
+     "pdf": 16,
+     "source": 132
+    },
+    {
+     "printed": "126",
+     "pdf": 17,
+     "source": 133
+    },
+    {
+     "printed": "127",
+     "pdf": 18,
+     "source": 134
+    },
+    {
+     "printed": "128",
+     "pdf": 19,
+     "source": 135
+    },
+    {
+     "printed": "129",
+     "pdf": 20,
+     "source": 136
+    },
+    {
+     "printed": "130",
+     "pdf": 21,
+     "source": 137
+    }
+   ],
+   "words": 2672,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Hisabati Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-996-2. Sura ya Tano: Sehemu, uk. 110–130. Athanas Inspires AI Textbook Library, mathematics-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-03-km-pb-2023-ch-05.md",
+     "bytes": 22410,
+     "sha256": "d71a85d4a2d31cd543d494c5470a523912de2c65b92f8617abc03cad58195e36"
+    },
+    "pdf": {
+     "name": "mathematics-std-03-km-pb-2023-ch-05.pdf",
+     "bytes": 1816497,
+     "sha256": "fd64c3d4f33984d2f5dbfd738e45fee3630ea47607dd2e65fea22c4b54c66da8"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "110"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutambua sehemu",
+     "page": "110"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 1: Utambuzi wa sehemu",
+     "page": "110"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "111"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "111"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "112"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kujumlisha sehemu zenye asili moja",
+     "page": "115"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "115"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "116"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "116"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mafumbo yenye dhana ya kujumlisha sehemu",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "118"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "119"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutoa sehemu zenye asili moja",
+     "page": "120"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "120"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "122"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "122"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "123"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mafumbo yenye dhana ya kutoa sehemu",
+     "page": "124"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "124"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "124"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5",
+     "page": "125"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 2",
+     "page": "126"
+    },
+    {
+     "kind": "task",
+     "title": "Maelezo",
+     "page": "126"
+    },
+    {
+     "kind": "task",
+     "title": "Jikumbushe",
+     "page": "126"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "127"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la Marudio",
+     "page": "127"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "111",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-111-1.jpg",
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)",
+      "(e)",
+      "(f)"
+     ],
+     "description": "Maumbo sita yaliyogawanywa katika sehemu sawa: (a) pembetatu, sehemu 1 kati ya 2 ina kivuli; (b) duara 3, moja lina kivuli; (c) duara lenye sehemu 3, sehemu 2 zina kivuli; (d) duara lenye sehemu 8, sehemu 1 ina kivuli; (e) duara lenye sehemu 4, zote zina kivuli; (f) duara lenye sehemu 8, sehemu 3 zina kivuli.",
+     "bytes": 76273,
+     "sha256": "d7d29c5bfe775a540b53aff59397ba8827cb76e25f8150a3d60b136831d2f63a",
+     "width": 1600,
+     "height": 719
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "112",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-112-1.jpg",
+     "printed_words": [],
+     "description": "Mvulana na msichana wamesimama. Mvulana ameshika vipande viwili vya chungwa na anampa msichana kimoja.",
+     "bytes": 171065,
+     "sha256": "abe014b71c411e6d2834e82caebec1ea7e4c264e7e249b2f3a38d760f0459036",
+     "width": 1552,
+     "height": 1171
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "113",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-113-1.jpg",
+     "printed_words": [],
+     "description": "Michoro mitano isiyotiwa kivuli: (a) visanduku 4, (b) mistatili 3, (c) duara lenye sehemu 8, (d) pembetatu 5 na (e) visanduku 12.",
+     "bytes": 83602,
+     "sha256": "ab89242ddb76544c060f59409d93429a72aa81ae051735acdd34eaf5a839b10e",
+     "width": 1069,
+     "height": 1191
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "113",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-113-2.jpg",
+     "printed_words": [],
+     "description": "Duara saba zilizopangwa mstari mmoja. Duara la 1, 3, 5, 6 na 7 zina kivuli.",
+     "bytes": 17927,
+     "sha256": "538c092f6accde319ec7046703b09b1785bf49f9d04afe8629274defff321659",
+     "width": 917,
+     "height": 145
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "114",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-114-1.jpg",
+     "printed_words": [],
+     "description": "Mstatili uliogawanywa katika sehemu 9 sawa. Sehemu 2 za kwanza zina kivuli.",
+     "bytes": 9065,
+     "sha256": "c045c56e38d2cc80aacae9da0c2498c5c997cc2b7e8361ff435ede6bc509b054",
+     "width": 1115,
+     "height": 139
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "114",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-114-2.jpg",
+     "printed_words": [],
+     "description": "Duara lililogawanywa katika sehemu 3 sawa. Sehemu 1 ina kivuli.",
+     "bytes": 11663,
+     "sha256": "498657764e253fcd1f15baa89232a808f038dd0d6d6211b56aa93b13d649f9d6",
+     "width": 402,
+     "height": 403
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "114",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-114-3.jpg",
+     "printed_words": [],
+     "description": "Mstatili uliogawanywa katika sehemu 13 sawa. Sehemu ya 1, 4, 7, 10 na 13 zina kivuli.",
+     "bytes": 11638,
+     "sha256": "e6ac8ab2da1865d0aceb09d04249c91b62b477b9960e37f81ae96a26bc91d8f6",
+     "width": 1199,
+     "height": 132
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "115",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-115-1.jpg",
+     "printed_words": [
+      "+ =",
+      "3⁄4 + 1⁄4 = 4⁄4"
+     ],
+     "description": "Robo tatu ya duara yenye kivuli, kujumlisha robo ya duara yenye kivuli, ni sawa na duara zima lenye kivuli. Mshale unaonesha robo ikijaza nafasi iliyo wazi.",
+     "bytes": 32704,
+     "sha256": "b78a3abff55b92e233b6bdd0b4f43410a376a8918322d1916277513235ab6823",
+     "width": 1139,
+     "height": 469
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "121",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-121-1.jpg",
+     "printed_words": [
+      "− =",
+      "3⁄3 − 1⁄3 = 2⁄3"
+     ],
+     "description": "Duara lenye sehemu tatu zenye kivuli, kutoa sehemu moja, ni sawa na sehemu mbili. Mshale unaonesha sehemu iliyoondolewa.",
+     "bytes": 46308,
+     "sha256": "3dd624552e6d149a273e209056f035f34285c877fef9d19086c47dcac3e1ea0b",
+     "width": 1489,
+     "height": 606
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "122",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-122-1.jpg",
+     "printed_words": [
+      "− =",
+      "5⁄6 − 1⁄6 = 4⁄6"
+     ],
+     "description": "Sehemu tano kati ya sita za duara, kutoa sehemu moja, ni sawa na sehemu nne. Mshale unaonesha sehemu iliyoondolewa.",
+     "bytes": 40212,
+     "sha256": "4d77b150319ae9d664e49568e0c9bef83982dcaa547fe62f9618d8bb85389690",
+     "width": 1434,
+     "height": 526
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "128",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-128-1.jpg",
+     "printed_words": [],
+     "description": "Duara lililogawanywa katika sehemu 16 sawa. Sehemu 12 zina kivuli na 4 hazina.",
+     "bytes": 37698,
+     "sha256": "7347836ed405b6eba3898f0028838b852d7fd659ad875c6da69e56da649b989b",
+     "width": 539,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "128",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-128-2.jpg",
+     "printed_words": [],
+     "description": "Mstatili wenye visanduku 35 vilivyopangwa katika mistari 7 yenye visanduku 5 kila mmoja. Visanduku 21 vina kivuli na 14 havina.",
+     "bytes": 22211,
+     "sha256": "d8c112e134af6825d1ffddd507d458860cdc76b82ce55c051cbde72f11d44298",
+     "width": 749,
+     "height": 518
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "128",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-128-3.jpg",
+     "printed_words": [],
+     "description": "Duara 20 zilizopangwa katika mistari 4 yenye duara 5 kila mmoja. Duara 13 zina kivuli na 7 hazina.",
+     "bytes": 47410,
+     "sha256": "80e9c297b3c13283466defa776d6ed0cfa887abf0796ce904ccfafe853fcd1f8",
+     "width": 730,
+     "height": 591
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "129",
+     "file": "mathematics-std-03-km-pb-2023-ch-05-pic-129-1.jpg",
+     "printed_words": [],
+     "description": "Mwalimu ameshika muwa na kisu. Mbele yake kuna wanafunzi wanne.",
+     "bytes": 30620,
+     "sha256": "02a72e5f9b8a18e0ec80df7ac3cd58678e9f45b63d3e52e51bcf4a8b567d9caa",
+     "width": 434,
+     "height": 308
+    }
+   ],
+   "notes": [
+    {
+     "page": "123",
+     "note": "“8”: Alama ya kutoa haikuchapwa kati ya 7⁄8 na 5⁄8 katika swali la 8."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-03-km-pb-2023-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Sura ya Sita",
+   "title": "Vipimo vya muda",
+   "status": "verified",
+   "printed_pages": [
+    "131",
+    "152"
+   ],
+   "pages": [
+    {
+     "printed": "131",
+     "pdf": 1,
+     "source": 138
+    },
+    {
+     "printed": "132",
+     "pdf": 2,
+     "source": 139
+    },
+    {
+     "printed": "133",
+     "pdf": 3,
+     "source": 140
+    },
+    {
+     "printed": "134",
+     "pdf": 4,
+     "source": 141
+    },
+    {
+     "printed": "135",
+     "pdf": 5,
+     "source": 142
+    },
+    {
+     "printed": "136",
+     "pdf": 6,
+     "source": 143
+    },
+    {
+     "printed": "137",
+     "pdf": 7,
+     "source": 144
+    },
+    {
+     "printed": "138",
+     "pdf": 8,
+     "source": 145
+    },
+    {
+     "printed": "139",
+     "pdf": 9,
+     "source": 146
+    },
+    {
+     "printed": "140",
+     "pdf": 10,
+     "source": 147
+    },
+    {
+     "printed": "141",
+     "pdf": 11,
+     "source": 148
+    },
+    {
+     "printed": "142",
+     "pdf": 12,
+     "source": 149
+    },
+    {
+     "printed": "143",
+     "pdf": 13,
+     "source": 150
+    },
+    {
+     "printed": "144",
+     "pdf": 14,
+     "source": 151
+    },
+    {
+     "printed": "145",
+     "pdf": 15,
+     "source": 152
+    },
+    {
+     "printed": "146",
+     "pdf": 16,
+     "source": 153
+    },
+    {
+     "printed": "147",
+     "pdf": 17,
+     "source": 154
+    },
+    {
+     "printed": "148",
+     "pdf": 18,
+     "source": 155
+    },
+    {
+     "printed": "149",
+     "pdf": 19,
+     "source": 156
+    },
+    {
+     "printed": "150",
+     "pdf": 20,
+     "source": 157
+    },
+    {
+     "printed": "151",
+     "pdf": 21,
+     "source": 158
+    },
+    {
+     "printed": "152",
+     "pdf": 22,
+     "source": 159
+    }
+   ],
+   "words": 3932,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Hisabati Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-996-2. Sura ya Sita: Vipimo vya muda, uk. 131–152. Athanas Inspires AI Textbook Library, mathematics-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-03-km-pb-2023-ch-06.md",
+     "bytes": 33057,
+     "sha256": "20882031c29ebd7408916e40e764ad171d324d2175c9438e66f5e4f8112d120a"
+    },
+    "pdf": {
+     "name": "mathematics-std-03-km-pb-2023-ch-06.pdf",
+     "bytes": 2110015,
+     "sha256": "97a50b8324f37916da15c9da88030140a03cb62e7210665e412fb467390d1289"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "131"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipimo vya muda",
+     "page": "131"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipimio vya muda",
+     "page": "132"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "132"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kusoma muda kwa mtindo wa saa 12",
+     "page": "133"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "135"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "136"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "136"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 4",
+     "page": "137"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 5",
+     "page": "137"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "139"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kusoma muda kwa mtindo wa saa 24",
+     "page": "142"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "144"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "144"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "144"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "144"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "145"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uhusiano katika muda",
+     "page": "146"
+    },
+    {
+     "kind": "table",
+     "title": "Majina ya siku katika wiki",
+     "page": "146"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5",
+     "page": "147"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kalenda",
+     "page": "147"
+    },
+    {
+     "kind": "table",
+     "title": "Sikukuu za Tanzania - 2019",
+     "page": "148"
+    },
+    {
+     "kind": "table",
+     "title": "Sikukuu za Tanzania - 2020",
+     "page": "149"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6",
+     "page": "150"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya: Siku yangu",
+     "page": "150"
+    },
+    {
+     "kind": "task",
+     "title": "Maelezo",
+     "page": "150"
+    },
+    {
+     "kind": "task",
+     "title": "Jikumbushe",
+     "page": "150"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "150"
+    },
+    {
+     "kind": "term",
+     "title": "Nusu saa",
+     "page": "150"
+    },
+    {
+     "kind": "term",
+     "title": "Robo saa",
+     "page": "150"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "151"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "131",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-131-1.jpg",
+     "printed_words": [
+      "sekunde moja",
+      "Sekunde 60",
+      "dakika moja",
+      "Dakika 60",
+      "saa moja"
+     ],
+     "description": "Mishale inaonesha kuwa sekunde 60 ni dakika moja, na dakika 60 ni saa moja.",
+     "bytes": 42865,
+     "sha256": "f3379145f33d24110915ba0622598f7a52f0e8b521ec1a6443512626af29ffb9",
+     "width": 1130,
+     "height": 588
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "132",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-132-1.jpg",
+     "printed_words": [
+      "Saa ya mshale",
+      "Saa ya kidigiti",
+      "Kalenda",
+      "12:35 PM",
+      "Kalenda",
+      "Juni 2022"
+     ],
+     "description": "Saa ya mkononi ya mshale, saa ya kidigiti inayoonesha 12:35, na kalenda ya mwezi Juni 2022.",
+     "bytes": 147898,
+     "sha256": "66b964446413fe673f92046045ee415058c4e18d40b5945095f6ae9ad41c2e84",
+     "width": 1600,
+     "height": 714
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "133",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-133-1.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11",
+      "mshale wa sekunde",
+      "mshale wa dakika",
+      "mshale wa saa"
+     ],
+     "description": "Uso wa saa ya mshale wenye mishale mitatu, kila mmoja ukiwa na jina lake.",
+     "bytes": 102198,
+     "sha256": "c0781ef638a95de58114460abb924d233646adaf8db09dc684bea72e08b5e0f5",
+     "width": 1583,
+     "height": 986
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "133",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-133-2.jpg",
+     "printed_words": [
+      "03:00"
+     ],
+     "description": "Saa ya kidigiti inayoonesha 03:00.",
+     "bytes": 23638,
+     "sha256": "46ded84f45f0c8908e21b9b1a49ef68c2f0096e99d93d37e5019e979acca36ae",
+     "width": 726,
+     "height": 310
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "134",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-134-1.jpg",
+     "printed_words": [
+      "60",
+      "5",
+      "10",
+      "15",
+      "20",
+      "25",
+      "30",
+      "35",
+      "40",
+      "45",
+      "50",
+      "55",
+      "12 1 2 3 4 5 6 7 8 9 10 11",
+      "5"
+     ],
+     "description": "Uso wa saa wote una kivuli cha bluu. Kati ya kila namba mbili kuna dakika 5, na dakika zimehesabiwa kutoka 5 hadi 60.",
+     "bytes": 85208,
+     "sha256": "1fe9cc93774a87de4a7075c4842c2be0b2a24075f66276d9c5eb925e64d0d6e9",
+     "width": 976,
+     "height": 998
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "134",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-134-2.jpg",
+     "printed_words": [
+      "Nusu saa",
+      "60",
+      "5",
+      "10",
+      "15",
+      "20",
+      "25",
+      "30",
+      "35",
+      "40",
+      "45",
+      "50",
+      "55"
+     ],
+     "description": "Uso wa saa wenye kivuli kutoka 12 hadi 6 upande wa kulia, yaani dakika 30.",
+     "bytes": 45254,
+     "sha256": "3de74d8f4e8a71a63a188152b1f82a8da7448877f5f5ce75539477ee72dfe845",
+     "width": 825,
+     "height": 615
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "134",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-134-3.jpg",
+     "printed_words": [
+      "Robo saa",
+      "60",
+      "5",
+      "10",
+      "15",
+      "20",
+      "25",
+      "30",
+      "35",
+      "40",
+      "45",
+      "50",
+      "55"
+     ],
+     "description": "Uso wa saa wenye kivuli kutoka 12 hadi 3, yaani dakika 15.",
+     "bytes": 37179,
+     "sha256": "96d52fa6511916cd832d7de7b3c026dc5d6d04e9e995f4a928e3f52023c00508",
+     "width": 736,
+     "height": 589
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "135",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-135-1.jpg",
+     "printed_words": [
+      "60",
+      "5",
+      "10",
+      "15",
+      "20",
+      "25",
+      "30",
+      "35",
+      "40",
+      "45",
+      "50",
+      "55",
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa wenye alama 12 bila mishale. Nje yake kuna dakika kutoka 5 hadi 60.",
+     "bytes": 40344,
+     "sha256": "249572fc47cbb77489ee19e8d394758c06d7ccc584165c4ba2155c750c280402",
+     "width": 700,
+     "height": 700
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "135",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-135-2.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kwenye 4, mshale mrefu na mshale wa sekunde ziko kwenye 12.",
+     "bytes": 30910,
+     "sha256": "e4dc09a50a116e4bda3509cf9eccff2065ad7a16db51db3e697c29ab5ededc52",
+     "width": 534,
+     "height": 530
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "136",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-136-1.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11",
+      "5",
+      "5",
+      "5"
+     ],
+     "description": "Uso wa saa: mshale mfupi umepita kidogo 7 na mshale mrefu uko kwenye 3. Kutoka 12 hadi 3 kuna mishale mitatu ya dakika 5.",
+     "bytes": 39797,
+     "sha256": "f953e225eef4411fbb1747ccf3d654019bf04b3fcefbadaf5c2f8ab966f72ef0",
+     "width": 633,
+     "height": 648
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "136",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-136-2.jpg",
+     "printed_words": [
+      "(a)",
+      "01:00",
+      "(b)",
+      "02:00",
+      "(c)",
+      "06:00"
+     ],
+     "description": "Saa tatu za mshale na chini yake saa tatu za kidigiti: (a) 01:00, (b) 02:00 na (c) 06:00.",
+     "bytes": 93021,
+     "sha256": "7a17c1c715b2dd26753cead853e944a7edafadb8c070e353afc4fef2892b9079",
+     "width": 1484,
+     "height": 540
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "137",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-137-1.jpg",
+     "printed_words": [
+      "01:15",
+      "10:30",
+      "08:45"
+     ],
+     "description": "Saa tatu za mshale zisizo na namba na chini yake saa tatu za kidigiti: (a) 01:15, (b) 10:30 na (c) 08:45.",
+     "bytes": 93520,
+     "sha256": "d9cf8e49e74f4ed8151413fcad916aa87f58f8f9b56550ec709a1008c2de1e06",
+     "width": 1594,
+     "height": 617
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "137",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-137-2.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kati ya 10 na 11 na mshale mrefu uko kwenye 2.",
+     "bytes": 33075,
+     "sha256": "ebb407cc87dcc60dfd0d72e994f63235de35d27cad34e1009558c4ebff622256",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "137",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-137-3.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kati ya 6 na 7 na mshale mrefu uko kwenye 4.",
+     "bytes": 30058,
+     "sha256": "d01dfbb4228997b550d9c6b8695ab8e42c1d77773a35d294c64aaafd5db85025",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "138",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-138-1.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kati ya 7 na 8 na mshale mrefu uko kwenye 7.",
+     "bytes": 29960,
+     "sha256": "98cd29f66f7211f2facf635ee8fd0ebee22ed8ed406f5f3ad30dc0a99183ce23",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "138",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-138-2.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi umepita kidogo 2 na mshale mrefu uko kwenye 1.",
+     "bytes": 30648,
+     "sha256": "b7808df21f0820d2f6857029469b993107c28377c417ce17b0b7ee9264a153f5",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "138",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-138-3.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kati ya 12 na 1 na mshale mrefu uko kwenye 9.",
+     "bytes": 29871,
+     "sha256": "57a3d7d75e07f5172c3614f760c455d6e125e78d3bf48d777f1d34f79fb388c4",
+     "width": 534,
+     "height": 533
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "138",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-138-4.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kati ya 5 na 6 na mshale mrefu uko kwenye 9.",
+     "bytes": 34742,
+     "sha256": "d5f7981c29033754357cec895d716be4405b63971dcbf4cd689474bc3468eb0c",
+     "width": 534,
+     "height": 533
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "138",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-138-5.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kati ya 9 na 10 na mshale mrefu uko kwenye 9.",
+     "bytes": 31082,
+     "sha256": "7ad910ccd0a170b6c4c50048fa2c5735bde5f119340323be199b6e59427f9617",
+     "width": 529,
+     "height": 530
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "138",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-138-6.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko karibu na 3 na mshale mrefu uko kwenye 10.",
+     "bytes": 31286,
+     "sha256": "e20f6d5a4d9fa5404c7ff95d63e73970660e443f3064ce39e35d8645a21c2d05",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "138",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-138-7.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kati ya 6 na 7 na mshale mrefu uko kwenye 8.",
+     "bytes": 30914,
+     "sha256": "61bbafeaa01e4834f39283c202a9efb814a53fbe6950aabc01e465a1d06db8bf",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "138",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-138-8.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko karibu na 5 na mshale mrefu uko kwenye 11.",
+     "bytes": 30850,
+     "sha256": "51d06578b8fbb2927dbbbf3d4a0a9fa221856b6068391bca236958548b208400",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "139",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-139-1.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Saa ya mshale: mshale mfupi uko kwenye 3 na mshale mrefu uko kwenye 12.",
+     "bytes": 41878,
+     "sha256": "506205ba6aa9b2d627233b60b654ee34ee86fa8d8a8bc65763f2a6a27adf703f",
+     "width": 562,
+     "height": 562
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "139",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-139-2.jpg",
+     "printed_words": [
+      "03:00"
+     ],
+     "description": "Saa ya kidigiti inayoonesha 03:00.",
+     "bytes": 18878,
+     "sha256": "326aa165c3ce7ab06e4115231755c7df49056e8c116720d142c841c5d010baa5",
+     "width": 603,
+     "height": 261
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "140",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-140-1.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kati ya 11 na 12 na mshale mrefu uko kwenye 5.",
+     "bytes": 30421,
+     "sha256": "54ab60f5eabe7fe8a883e99256abe79a63a73c1e2284a48f3666398c9d241df9",
+     "width": 530,
+     "height": 530
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "140",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-140-2.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kati ya 1 na 2 na mshale mrefu uko kwenye 10.",
+     "bytes": 31269,
+     "sha256": "f3ac1180877045bc24956deadc15e38cbea31e356542846db2f14d3b80098f3c",
+     "width": 530,
+     "height": 530
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "140",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-140-3.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kati ya 12 na 1 na mshale mrefu uko kwenye 4.",
+     "bytes": 32781,
+     "sha256": "4b606ab910c8292058b5000718fc90055974e22414ff07d78821a91a621a730c",
+     "width": 536,
+     "height": 542
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "140",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-140-4.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko kati ya 5 na 6 na mshale mrefu uko kwenye 9.",
+     "bytes": 31189,
+     "sha256": "07baf0e9a8bef06290d8db61e865445e56eae8ef62f5118630973ec72b270aa4",
+     "width": 513,
+     "height": 513
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "140",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-140-5.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi umepita kidogo 2 na mshale mrefu uko kwenye 2.",
+     "bytes": 32132,
+     "sha256": "ed67e392bbe4f378178ee51451e566d199d0e98976f17c36358b1181347e522a",
+     "width": 530,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "140",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-140-6.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa: mshale mfupi uko karibu na 9 na mshale mrefu uko kwenye 10.",
+     "bytes": 30876,
+     "sha256": "adaf2d510fc6742c68efb05d2c505511094aff772c80d57d3055763e7299becb",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "141",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-141-1.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa usio na mishale.",
+     "bytes": 28695,
+     "sha256": "0e26ae8283b1a5506d86668da4658e99df32e9dbabe0ac4f159b06caaaa71511",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "141",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-141-2.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa usio na mishale.",
+     "bytes": 28925,
+     "sha256": "7d78175c7144e7bd8a2619c7b654c7144bf2d57338e2ebbc110d5d385fbe622e",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "141",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-141-3.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa usio na mishale.",
+     "bytes": 29184,
+     "sha256": "4dffda44b57d35d2b8a3e5bf7f4249868b01730db380f1b74c56ee5a68a5c4d0",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "141",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-141-4.jpg",
+     "printed_words": [
+      "12 1 2 3 4 5 6 7 8 9 10 11"
+     ],
+     "description": "Uso wa saa usio na mishale.",
+     "bytes": 30904,
+     "sha256": "cd6ade7ea03238eb4f1fde2bc139b82c394a645a08ae57e408007b8c2402f780",
+     "width": 534,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "142",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-142-1.jpg",
+     "printed_words": [
+      "1 2 3 4 5 6 7 8 9 10 11 12",
+      "13 14 15 16 17 18 19 20 21 22 23 24"
+     ],
+     "description": "Duara mbili. La ndani lina namba 1 hadi 12 kama uso wa saa. La nje lina namba 13 hadi 24: 13 iko nje ya 1, 14 nje ya 2, na kuendelea hadi 24 nje ya 12.",
+     "bytes": 140985,
+     "sha256": "761d995ab74ac94f349719db72878160e4e3d301523b816a0a3902d3efe7dbfd",
+     "width": 1242,
+     "height": 1243
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "146",
+     "file": "mathematics-std-03-km-pb-2023-ch-06-pic-146-1.jpg",
+     "printed_words": [
+      "Saa",
+      "Saa 24",
+      "Siku",
+      "Siku 7",
+      "Wiki",
+      "Wiki 4",
+      "Mwezi",
+      "Miezi 12",
+      "Mwaka"
+     ],
+     "description": "Mawingu matano yanayopanda kama ngazi: saa 24 ni siku, siku 7 ni wiki, wiki 4 ni mwezi, na miezi 12 ni mwaka.",
+     "bytes": 60411,
+     "sha256": "24f321e5686995dcaec9c96c17a69edcf718351c21c87138501f69472a9fb4c5",
+     "width": 1017,
+     "height": 790
+    }
+   ],
+   "notes": [
+    {
+     "page": "139",
+     "note": "“saa 6 kasoro dakika au 5:45”: Imechapwa hivyo katika jibu (f). Idadi ya dakika haikuandikwa."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-03-km-pb-2023-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Sura ya Saba",
+   "title": "Fedha ya Tanzania",
+   "status": "verified",
+   "printed_pages": [
+    "153",
+    "178"
+   ],
+   "pages": [
+    {
+     "printed": "153",
+     "pdf": 1,
+     "source": 160
+    },
+    {
+     "printed": "154",
+     "pdf": 2,
+     "source": 161
+    },
+    {
+     "printed": "155",
+     "pdf": 3,
+     "source": 162
+    },
+    {
+     "printed": "156",
+     "pdf": 4,
+     "source": 163
+    },
+    {
+     "printed": "157",
+     "pdf": 5,
+     "source": 164
+    },
+    {
+     "printed": "158",
+     "pdf": 6,
+     "source": 165
+    },
+    {
+     "printed": "159",
+     "pdf": 7,
+     "source": 166
+    },
+    {
+     "printed": "160",
+     "pdf": 8,
+     "source": 167
+    },
+    {
+     "printed": "161",
+     "pdf": 9,
+     "source": 168
+    },
+    {
+     "printed": "162",
+     "pdf": 10,
+     "source": 169
+    },
+    {
+     "printed": "163",
+     "pdf": 11,
+     "source": 170
+    },
+    {
+     "printed": "164",
+     "pdf": 12,
+     "source": 171
+    },
+    {
+     "printed": "165",
+     "pdf": 13,
+     "source": 172
+    },
+    {
+     "printed": "166",
+     "pdf": 14,
+     "source": 173
+    },
+    {
+     "printed": "167",
+     "pdf": 15,
+     "source": 174
+    },
+    {
+     "printed": "168",
+     "pdf": 16,
+     "source": 175
+    },
+    {
+     "printed": "169",
+     "pdf": 17,
+     "source": 176
+    },
+    {
+     "printed": "170",
+     "pdf": 18,
+     "source": 177
+    },
+    {
+     "printed": "171",
+     "pdf": 19,
+     "source": 178
+    },
+    {
+     "printed": "172",
+     "pdf": 20,
+     "source": 179
+    },
+    {
+     "printed": "173",
+     "pdf": 21,
+     "source": 180
+    },
+    {
+     "printed": "174",
+     "pdf": 22,
+     "source": 181
+    },
+    {
+     "printed": "175",
+     "pdf": 23,
+     "source": 182
+    },
+    {
+     "printed": "176",
+     "pdf": 24,
+     "source": 183
+    },
+    {
+     "printed": "177",
+     "pdf": 25,
+     "source": 184
+    },
+    {
+     "printed": "178",
+     "pdf": 26,
+     "source": 185
+    }
+   ],
+   "words": 3002,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Hisabati Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-996-2. Sura ya Saba: Fedha ya Tanzania, uk. 153–178. Athanas Inspires AI Textbook Library, mathematics-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-03-km-pb-2023-ch-07.md",
+     "bytes": 27461,
+     "sha256": "b0af55fe0dd06f02e9717fda7449fa63e69276e88808d0d3d93e6969c0a53045"
+    },
+    "pdf": {
+     "name": "mathematics-std-03-km-pb-2023-ch-07.pdf",
+     "bytes": 2344594,
+     "sha256": "08cad0173af097fc2e848b6150fd339574be9df81959b510317c811068d23128"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "153"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Fedha ya Tanzania",
+     "page": "153"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sarafu za Tanzania",
+     "page": "153"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "153"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "154"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "154"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "154"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Noti za Tanzania",
+     "page": "155"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano",
+     "page": "155"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "156"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "158"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuandika fedha ya Tanzania katika shilingi na senti",
+     "page": "159"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "159"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "159"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "160"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kujumlisha fedha",
+     "page": "161"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "161"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "162"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "162"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5",
+     "page": "163"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mafumbo yenye dhana ya kujumlisha fedha",
+     "page": "164"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "164"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "164"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6",
+     "page": "165"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutoa fedha",
+     "page": "166"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "166"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "166"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 3",
+     "page": "167"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 4",
+     "page": "168"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 7",
+     "page": "168"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mafumbo yenye dhana ya kutoa fedha ya Tanzania",
+     "page": "171"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 1",
+     "page": "171"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa 2",
+     "page": "171"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 8",
+     "page": "172"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya",
+     "page": "173"
+    },
+    {
+     "kind": "task",
+     "title": "Maelezo",
+     "page": "173"
+    },
+    {
+     "kind": "task",
+     "title": "Jikumbushe",
+     "page": "173"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "173"
+    },
+    {
+     "kind": "term",
+     "title": "Noti",
+     "page": "173"
+    },
+    {
+     "kind": "term",
+     "title": "Sarafu",
+     "page": "173"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la Marudio",
+     "page": "174"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "154",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-154-1.jpg",
+     "printed_words": [
+      "500",
+      "SHILINGI MIA TANO"
+     ],
+     "description": "Sarafu ya rangi ya fedha: upande mmoja una picha ya mtu na upande mwingine una nyati na namba 500.",
+     "bytes": 85822,
+     "sha256": "d427592e4153d774b53c9e4dbc2ad213dccc404ff55d60f9222799c971c74464",
+     "width": 1166,
+     "height": 429
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "154",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-154-2.jpg",
+     "printed_words": [
+      "200",
+      "SHILINGI MIA MBILI"
+     ],
+     "description": "Sarafu ya rangi ya dhahabu: upande mmoja una picha ya mtu na upande mwingine una simba wawili na namba 200.",
+     "bytes": 89163,
+     "sha256": "59de7719c1b360854ee42409ed34d801c7257550ab13e13a64db2415ccc978b2",
+     "width": 1165,
+     "height": 437
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "155",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-155-1.jpg",
+     "printed_words": [
+      "100",
+      "SHILINGI MIA MOJA"
+     ],
+     "description": "Sarafu ya rangi ya dhahabu: upande mmoja una picha ya Mwalimu Julius K. Nyerere na upande mwingine una swala wanne na namba 100.",
+     "bytes": 91664,
+     "sha256": "e39ffcad06d350d1d720a6ec28f4a88a99656681e5500bb0dc33d642ffdc744f",
+     "width": 1175,
+     "height": 432
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "155",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-155-2.jpg",
+     "printed_words": [
+      "50",
+      "SHILINGI HAMSINI"
+     ],
+     "description": "Sarafu ya rangi ya dhahabu: upande mmoja una picha ya mtu na upande mwingine una kifaru na namba 50.",
+     "bytes": 93603,
+     "sha256": "339c1990650bcf0a1da0d52571c2dc174d5d70b38aaeea1f0ecfd0edbed2fdd2",
+     "width": 1155,
+     "height": 413
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "156",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-156-1.jpg",
+     "printed_words": [
+      "1000",
+      "BENKI KUU YA TANZANIA",
+      "SHILINGI ELFU MOJA",
+      "Mfano"
+     ],
+     "description": "Upande wa mbele wa noti ya bluu ya shilingi 1000 wenye picha ya Mwalimu Julius K. Nyerere na nembo ya Taifa.",
+     "bytes": 132876,
+     "sha256": "1df584a0a4cac158ba43ca7ab96c42fa8337bdd0522f05ec736ecc3331c19cf9",
+     "width": 1235,
+     "height": 560
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "156",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-156-2.jpg",
+     "printed_words": [
+      "1000",
+      "BANK OF TANZANIA",
+      "ONE THOUSAND SHILLINGS",
+      "Mfano"
+     ],
+     "description": "Upande wa nyuma wa noti ya shilingi 1000 wenye picha ya jengo kubwa lenye bendera.",
+     "bytes": 125811,
+     "sha256": "fbe384d506af05b1fd7ddf685876108443e197c0d4918d89a483c3b20e0ebe1b",
+     "width": 1235,
+     "height": 551
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "156",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-156-3.jpg",
+     "printed_words": [
+      "2000",
+      "BENKI KUU YA TANZANIA",
+      "SHILINGI ELFU MBILI",
+      "Mfano"
+     ],
+     "description": "Upande wa mbele wa noti ya kahawia ya shilingi 2000 wenye picha ya simba na nembo ya Taifa.",
+     "bytes": 179907,
+     "sha256": "7ceb73d77a967cab8f7c2e2954d7d7125537f9bd741f6b54618bbc50e20288e8",
+     "width": 1247,
+     "height": 534
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "156",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-156-4.jpg",
+     "printed_words": [
+      "2000",
+      "BANK OF TANZANIA",
+      "TWO THOUSAND SHILLINGS",
+      "Mfano"
+     ],
+     "description": "Upande wa nyuma wa noti ya shilingi 2000 wenye picha ya ngome ya mawe.",
+     "bytes": 205371,
+     "sha256": "94efa55f689278b3f8ec8fcc5fb9cc97b6194e4f914cd4ac0df99ca34e772c2f",
+     "width": 1226,
+     "height": 560
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "157",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-157-1.jpg",
+     "printed_words": [
+      "5000",
+      "BENKI KUU YA TANZANIA",
+      "SHILINGI ELFU TANO",
+      "Mfano"
+     ],
+     "description": "Upande wa mbele wa noti ya zambarau ya shilingi 5000 wenye picha ya kifaru na nembo ya Taifa.",
+     "bytes": 137732,
+     "sha256": "6523e048bfc43834c4887f366aafc32dc8b06ef023afbfe6558c980664638ad4",
+     "width": 1298,
+     "height": 628
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "157",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-157-2.jpg",
+     "printed_words": [
+      "5000",
+      "BANK OF TANZANIA",
+      "FIVE THOUSAND SHILLINGS",
+      "Mfano"
+     ],
+     "description": "Upande wa nyuma wa noti ya shilingi 5000 wenye picha ya kiwanda na mashine.",
+     "bytes": 144283,
+     "sha256": "7a5e1e579295247a10db10ce707a9d8deb3b33c6230d1b84c55e578ab8818439",
+     "width": 1285,
+     "height": 614
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "157",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-157-3.jpg",
+     "printed_words": [
+      "10000",
+      "BENKI KUU YA TANZANIA",
+      "SHILINGI ELFU KUMI",
+      "Mfano"
+     ],
+     "description": "Upande wa mbele wa noti nyekundu ya shilingi 10000 wenye picha ya tembo na nembo ya Taifa.",
+     "bytes": 151448,
+     "sha256": "579feae32fc047d3ca56137686e9e3cc8bf30628717dc90ae3519c405447255f",
+     "width": 1285,
+     "height": 614
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "157",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-157-4.jpg",
+     "printed_words": [
+      "10000",
+      "BANK OF TANZANIA",
+      "TEN THOUSAND SHILLINGS",
+      "Mfano"
+     ],
+     "description": "Upande wa nyuma wa noti ya shilingi 10000 wenye picha ya majengo marefu.",
+     "bytes": 146953,
+     "sha256": "6ee5c7431468694c50b280475da1bd206e2f74ecbeb51bad0395275476e04409",
+     "width": 1285,
+     "height": 601
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "158",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-158-1.jpg",
+     "printed_words": [],
+     "description": "Picha za bidhaa tano katika jedwali: sahani, samaki, mboga za majani, mkate na sufuria.",
+     "bytes": 122064,
+     "sha256": "1dcd8deb79f7b34c51dbd4d0a32ecda013bce9a54927ec3fd41762463353cb38",
+     "width": 1089,
+     "height": 1101
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "174",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-174-1.jpg",
+     "printed_words": [
+      "5000",
+      "BENKI KUU YA TANZANIA",
+      "SHILINGI ELFU TANO",
+      "Mfano"
+     ],
+     "description": "Upande wa mbele wa noti ya zambarau ya shilingi 5000 wenye picha ya kifaru na nembo ya Taifa.",
+     "bytes": 136072,
+     "sha256": "b6dc5a6542eb518f6129cc1ca09644f78545ea83eb26c88a72a121a58129d183",
+     "width": 1280,
+     "height": 640
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "174",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-174-2.jpg",
+     "printed_words": [
+      "5000",
+      "BANK OF TANZANIA",
+      "FIVE THOUSAND SHILLINGS",
+      "Mfano"
+     ],
+     "description": "Upande wa nyuma wa noti ya shilingi 5000 wenye picha ya kiwanda na mashine.",
+     "bytes": 152035,
+     "sha256": "e33b757b2a348f0e06bbdab146ca994c699e052aa24f0f43cfe9ba74a102903c",
+     "width": 1285,
+     "height": 653
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "174",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-174-3.jpg",
+     "printed_words": [
+      "10000",
+      "BENKI KUU YA TANZANIA",
+      "SHILINGI ELFU KUMI",
+      "Mfano"
+     ],
+     "description": "Upande wa mbele wa noti nyekundu ya shilingi 10000 wenye picha ya tembo na nembo ya Taifa.",
+     "bytes": 152702,
+     "sha256": "bdc7706980eaf84036d37eeed0fc24f50dbf6b95c739fa6249e833323b8e8b0b",
+     "width": 1285,
+     "height": 640
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "175",
+     "file": "mathematics-std-03-km-pb-2023-ch-07-pic-175-1.jpg",
+     "printed_words": [
+      "10000",
+      "BANK OF TANZANIA",
+      "TEN THOUSAND SHILLINGS",
+      "Mfano"
+     ],
+     "description": "Upande wa nyuma wa noti ya shilingi 10000 wenye picha ya majengo marefu.",
+     "bytes": 137646,
+     "sha256": "19740cb54bc7a4e18bc13b02b0091adfa1546a1233ece5ed5eb3f63410762635",
+     "width": 1196,
+     "height": 587
+    }
+   ],
+   "notes": [
+    {
+     "page": "166",
+     "note": "“Andika st 50”: Imechapwa hivyo. Hesabu inaonesha st 45."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 186,
+  "figures_checked": 163,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Maelezo ya picha yameandikwa kwa msaada wa AI kwa kuangalia kila kielelezo. Si maandishi ya TET na yamewekewa alama kwenye faili.",
+   "Maneno madogo yaliyo ndani ya picha yameorodheshwa pale tu yanapohitajika ili kuelewa kielelezo.",
+   "Picha za kurasa kwenye PDF ni nakala ndogo za picha za awali, kwa ajili ya kusoma kwenye skrini."
+  ],
+  "machine_agreement": {
+   "words": 24189,
+   "read_alike_by_two_programs": 22768,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-26",
+   "pages": [
+    "2",
+    "4",
+    "40",
+    "44",
+    "58",
+    "67",
+    "87",
+    "93",
+    "117",
+    "148",
+    "160",
+    "175"
+   ],
+   "words": 1808,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii",
+    "back cover"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 713,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "Toleo la kwanza la umma."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "2026-12-hisabati-3",
+ "date": "2026-12-26",
+ "summary": "Adds Hisabati for Standard Three",
+ "made_for": {},
+ "adds": [
+  "mathematics-std-03-km-pb-2023"
+ ],
+ "changes": {},
+ "files": [
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/book.json",
+   "sha256": "f8781e6cbb14432eb9ffc9ce55a42cb04b2cda7ba8c0fb52eea19233e0ee7566",
+   "bytes": 131471
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-01.md",
+   "sha256": "db9a2c056727ad3728c479701c004ce68c33784fe9a0b0501c6cca94c0fc6ccd",
+   "bytes": 52774
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-01.pdf",
+   "sha256": "0a1cbf6b2bcc4053e9025dc1a0c4a3a857aa4161482efab781bb0fb3838beddd",
+   "bytes": 4270496
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-02.md",
+   "sha256": "1cbd0485338a782926e86f2b9c60daf473755274e7309cdbd9c49c0da0e350ae",
+   "bytes": 31968
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-02.pdf",
+   "sha256": "dc7de341917be7bbc34075f12859330fb3962c3c063e72ceea56ea4555306a3e",
+   "bytes": 2716345
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-03.md",
+   "sha256": "1b25f89ae724b8f55ed6a4f9471a3a32dca978b2ac71866be1db59f0e536ecbe",
+   "bytes": 20919
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-03.pdf",
+   "sha256": "b6ff8c8f98719457338c7c6aba324e55dda38a9543c89815b66d087def85c7be",
+   "bytes": 1586683
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-04.md",
+   "sha256": "5db7c85110e6b18131a745b7fe1e11080b544ca3b331ce6f3bcd6f611e6bc564",
+   "bytes": 23092
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-04.pdf",
+   "sha256": "21403c87eba1d64b92c8e72829aa1dcc123cc4fe26e737171c14b8f7e2569fa7",
+   "bytes": 1378749
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-05.md",
+   "sha256": "d71a85d4a2d31cd543d494c5470a523912de2c65b92f8617abc03cad58195e36",
+   "bytes": 22410
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-05.pdf",
+   "sha256": "fd64c3d4f33984d2f5dbfd738e45fee3630ea47607dd2e65fea22c4b54c66da8",
+   "bytes": 1816497
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-06.md",
+   "sha256": "20882031c29ebd7408916e40e764ad171d324d2175c9438e66f5e4f8112d120a",
+   "bytes": 33057
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-06.pdf",
+   "sha256": "97a50b8324f37916da15c9da88030140a03cb62e7210665e412fb467390d1289",
+   "bytes": 2110015
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-07.md",
+   "sha256": "b0af55fe0dd06f02e9717fda7449fa63e69276e88808d0d3d93e6969c0a53045",
+   "bytes": 27461
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-ch-07.pdf",
+   "sha256": "08cad0173af097fc2e848b6150fd339574be9df81959b510317c811068d23128",
+   "bytes": 2344594
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-figures.zip",
+   "sha256": "b88157f62a26378957a8f29f97ec44b38d6e20264fec7cd9300c6045018b9a8b",
+   "bytes": 10042579
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-front.md",
+   "sha256": "f7adf2a0f2c33ab6be12b78f19f6f6c8bfa10db696198c85a034e634d4c7347a",
+   "bytes": 7671
+  },
+  {
+   "path": "content/mathematics/km/std-03/pb-2023/mathematics-std-03-km-pb-2023-front.pdf",
+   "sha256": "aa027df51f493e7dea3a1bc0f60c9a5fc19fac66e07537b7fe257b15bc1bf3ac",
+   "bytes": 726578
+  },
+  {
+   "path": "ledger/identifiers.json",
+   "sha256": "650bb84f82ff0b07aa70a4f367cb618728c5943847285b2a4193349b8a0e057c",
+   "bytes": 1263
+  }
+ ],
+ "delete_by_hand": []
+}
