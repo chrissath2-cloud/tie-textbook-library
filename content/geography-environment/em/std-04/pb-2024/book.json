@@ -1,0 +1,3384 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "geography-environment-std-04-em-pb-2024",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-26",
+ "identity": {
+  "title": "Geography and the Environment Pupil's Book Standard Four",
+  "subject": "geography-environment",
+  "subject_name": "Geography and the Environment",
+  "medium": "em",
+  "language": "en",
+  "level": "std-04",
+  "level_name": "Standard Four",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2024,
+  "publication": "Published 2024",
+  "edition": null,
+  "isbn": "978-9912-756-00-7",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1624",
+   "date": "11th September 2024",
+   "designation": "Textbook for Standard Four"
+  }
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2024",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2024). Geography and the Environment Pupil's Book Standard Four. ISBN 978-9912-756-00-7. Athanas Inspires AI Textbook Library, geography-environment-std-04-em-pb-2024, version 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Geography and the Envr New STD 4.pdf",
+    "sha256": "bccffacacfe25202bf384965fc55051e2091b4cd48d2163782aae85ccb436032",
+    "bytes": 10126386,
+    "pages": 98
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 98,
+ "complete": true,
+ "figures_pack": {
+  "name": "geography-environment-std-04-em-pb-2024-figures.zip",
+  "files": 66,
+  "cover": {
+   "file": "geography-environment-std-04-em-pb-2024-cover.jpg",
+   "bytes": 64415,
+   "sha256": "cf20e4218b10347848cd1f80434e41a089e5c749370cec4ea5172622516a222a",
+   "width": 520,
+   "height": 734
+  },
+  "bytes": 3719791,
+  "sha256": "c73ed8aabb85121a1aa97e12da6c78b66e2252768342fe0bf9f879b7ce560d38"
+ },
+ "parts": [
+  {
+   "id": "geography-environment-std-04-em-pb-2024-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 98
+    }
+   ],
+   "words": 686,
+   "citation": "Tanzania Institute of Education (2024). Geography and the Environment Pupil's Book Standard Four. ISBN 978-9912-756-00-7. Athanas Inspires AI Textbook Library, geography-environment-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-em-pb-2024-front.md",
+     "bytes": 7309,
+     "sha256": "7d8ba2faff9726cb293ed8f2969b1d541499d730eeb54522fe4b576afb1b4d6e"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-em-pb-2024-front.pdf",
+     "bytes": 715693,
+     "sha256": "1c10c7c0f7c60056cc0d7225bfe40b1d6597142c1bb4a5ef86af665dc6aa3b7b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Geography and the Environment",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pupil’s Book",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Standard 4",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of Contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgments",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "geography-environment-std-04-em-pb-2024-front-pic-cover-1.jpg",
+     "printed_words": [
+      "Geography and the Environment",
+      "Pupil’s Book",
+      "Standard 4",
+      "Tanzania Institute of Education"
+     ],
+     "description": "Cover picture: a map of Tanzania with its regions in different colours, the names of neighbouring countries, lakes and the Indian Ocean.",
+     "bytes": 297892,
+     "sha256": "a9b6cf2c10160d4dcd0ff1131e8139871211c48486f3c56e9d11943fd02b05d2",
+     "width": 1581,
+     "height": 2194
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "geography-environment-std-04-em-pb-2024-front-pic-i-1.jpg",
+     "printed_words": [
+      "THE UNITED REPUBLIC OF TANZANIA",
+      "MINISTRY OF EDUCATION, SCIENCE AND TECHNOLOGY",
+      "Certificate of Approval",
+      "No. 1624",
+      "Title of Publication: Geography and the Environment Pupil’s Book Standard Four",
+      "Publisher: Tanzania Institute of Education",
+      "Author: Tanzania Institute of Education",
+      "ISBN: 978-9912-756-00-7",
+      "This book was approved by the Ministry of Education, Science and Technology on 11th September 2024 as a Textbook for Standard Four in Primary Schools in Tanzania as per 2023 Syllabus.",
+      "Dr Lyabwene M. Mtahabwa",
+      "Commissioner for Education"
+     ],
+     "description": "The certificate of approval of the book.",
+     "bytes": 26921,
+     "sha256": "5d4d7c325f2fef1b829aac7d773ab769478b8cad75e24c0f92a8cf2a2f2a3ccc",
+     "width": 888,
+     "height": 223
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "back cover",
+     "file": "geography-environment-std-04-em-pb-2024-front-pic-back-cover-1.jpg",
+     "printed_words": [
+      "Other books from Tanzania Institute of Education",
+      "Standard 4",
+      "Historia ya Tanzania na Maadili",
+      "Mathematics Teacher’s Guide",
+      "Kiswahili",
+      "Bonjour les Amis!",
+      "Science",
+      "Arts and Sports",
+      "English",
+      "Kichina",
+      "ISBN 978-9912-756-00-7",
+      "9 789912 756007",
+      "Geography and the Environment Pupil’s Book Standard Four"
+     ],
+     "description": "The back cover shows the covers of other Standard Four books, the ISBN and its barcode.",
+     "bytes": 166064,
+     "sha256": "720f4b6ebf27ab7166fb0f60ca9f4b5c4f3b566cd9d30e0f5fafb08aba35e5e0",
+     "width": 849,
+     "height": 1316
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-04-em-pb-2024-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Chapter One",
+   "title": "The Concept of a map",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "17"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 16,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 17,
+     "source": 24
+    }
+   ],
+   "words": 2773,
+   "citation": "Tanzania Institute of Education (2024). Geography and the Environment Pupil's Book Standard Four. ISBN 978-9912-756-00-7. Chapter 1: The Concept of a map, pp. 1–17. Athanas Inspires AI Textbook Library, geography-environment-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-em-pb-2024-ch-01.md",
+     "bytes": 22647,
+     "sha256": "2373e525225b8690bcc40ec4ea6facc88d6d1b97c35c6340e2f8c4b1f34a6f11"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-em-pb-2024-ch-01.pdf",
+     "bytes": 1878288,
+     "sha256": "98c021a62b99de10e1541929bf7b5b6c1a8363fbbb1c70431d2de34a95e923bf"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of a map",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Types of maps",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "General maps",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Topographical maps",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Political maps",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Road and railway maps",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Thematic maps",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Population map",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Weather maps",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Urban planning maps",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Essential elements of a map",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Characteristics of good maps",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Importance of maps",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision exercise",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "17"
+    },
+    {
+     "kind": "term",
+     "title": "Compass",
+     "page": "17"
+    },
+    {
+     "kind": "term",
+     "title": "Consistency",
+     "page": "17"
+    },
+    {
+     "kind": "term",
+     "title": "Landscape",
+     "page": "17"
+    },
+    {
+     "kind": "term",
+     "title": "Man-made features",
+     "page": "17"
+    },
+    {
+     "kind": "term",
+     "title": "Physical visit",
+     "page": "17"
+    },
+    {
+     "kind": "term",
+     "title": "Population density",
+     "page": "17"
+    },
+    {
+     "kind": "term",
+     "title": "Surveyor",
+     "page": "17"
+    },
+    {
+     "kind": "term",
+     "title": "Urban planning",
+     "page": "17"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Topographical map of Tanga region",
+     "page": "3",
+     "file": "geography-environment-std-04-em-pb-2024-ch-01-fig-01.jpg",
+     "printed_words": [
+      "Topographical Map of Tanga Region",
+      "KENYA",
+      "Kilimanjaro",
+      "Manyara",
+      "Morogoro",
+      "Pwani",
+      "Kaskazini Unguja",
+      "Mjini Magharibi",
+      "Indian Ocean",
+      "Key: Road",
+      "River",
+      "Contour",
+      "Forest",
+      "Ocean",
+      "Regional Boundary",
+      "International Boundary",
+      "Source: National Bureau Statistics (NBS) (2019), USGS, RCMRD and ESRI",
+      "Author: Tanzania Institute of Education (TIE)",
+      "100 0 100 km"
+     ],
+     "description": "A map of Tanga region showing roads, rivers, contours, forests, the ocean and boundaries.",
+     "bytes": 105279,
+     "sha256": "f72abc39774efc2e70028bd525e6e1f10d6e87d03ca9afc518bff14c7fe64aca",
+     "width": 951,
+     "height": 688
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Regional administrative boundaries",
+     "page": "4",
+     "file": "geography-environment-std-04-em-pb-2024-ch-01-fig-02.jpg",
+     "printed_words": [
+      "Tanzania Regional Administrative Map",
+      "UGANDA",
+      "RWANDA",
+      "BURUNDI",
+      "KENYA",
+      "ZAMBIA",
+      "MALAWI",
+      "MOZAMBIQUE",
+      "DEMOCRATIC REPUBLIC OF CONGO",
+      "INDIAN OCEAN",
+      "Lake Victoria",
+      "Lake Natron",
+      "Lake Eyasi",
+      "Lake Manyara",
+      "Lake Tanganyika",
+      "Lake Rukwa",
+      "Lake Nyasa",
+      "Kagera",
+      "Mara",
+      "Mwanza",
+      "Geita",
+      "Simiyu",
+      "Shinyanga",
+      "Arusha",
+      "Kilimanjaro",
+      "Manyara",
+      "Kigoma",
+      "Tabora",
+      "Singida",
+      "Dodoma",
+      "Tanga",
+      "Kaskazini Pemba",
+      "Kusini Pemba",
+      "Kaskazini Unguja",
+      "Mjini Unguja",
+      "Dar es Salaam",
+      "Pwani",
+      "Morogoro",
+      "Iringa",
+      "Katavi",
+      "Rukwa",
+      "Songwe",
+      "Mbeya",
+      "Njombe",
+      "Ruvuma",
+      "Lindi",
+      "Mtwara",
+      "Key: Regional Boundary",
+      "International Boundary",
+      "Water Body",
+      "Source: National Bureau of Statistics (NBS) (2019)",
+      "Author: Tanzania Institute of Education (TIE)",
+      "500 0 500 km"
+     ],
+     "description": "A map of Tanzania with each region in its own colour and its boundaries.",
+     "bytes": 85701,
+     "sha256": "28a71a1dc6cd1771a11787b2fab97e23a4eafdd0dcf771423b015d4706badaa7",
+     "width": 951,
+     "height": 933
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Road and railway map",
+     "page": "5",
+     "file": "geography-environment-std-04-em-pb-2024-ch-01-fig-03.jpg",
+     "printed_words": [
+      "Tanzania Roads and Railways Network Map",
+      "UGANDA",
+      "RWANDA",
+      "BURUNDI",
+      "KENYA",
+      "ZAMBIA",
+      "MALAWI",
+      "MOZAMBIQUE",
+      "DEMOCRATIC REPUBLIC OF CONGO",
+      "INDIAN OCEAN",
+      "Key: Regional Boundary",
+      "International Boundary",
+      "Road",
+      "Railway",
+      "Water",
+      "Source: National Bureau of Statistics (NBS) (2019), ICPAC",
+      "Author: Tanzania Institute of Education (TIE)",
+      "500 0 500 km"
+     ],
+     "description": "A map of Tanzania showing the network of roads and railways.",
+     "bytes": 125494,
+     "sha256": "24f180fa624e943b9c818abf08044a9e730de384d115e15a3c6cae0abaa89dbc",
+     "width": 867,
+     "height": 944
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Population distribution in Tabora Region",
+     "page": "6",
+     "file": "geography-environment-std-04-em-pb-2024-ch-01-fig-04.jpg",
+     "printed_words": [
+      "Tabora Population Distribution Map",
+      "Geita",
+      "Shinyanga",
+      "Simiyu",
+      "Kigoma",
+      "Singida",
+      "Katavi",
+      "Rukwa",
+      "Songwe",
+      "Mbeya",
+      "Nzega DC",
+      "Nzega TC",
+      "Igunga DC",
+      "Kaliua DC",
+      "Tabora MC",
+      "Uyui DC",
+      "Urambo DC",
+      "Sikonge DC",
+      "Key: District Boundary",
+      "Regional Boundary",
+      "Water",
+      "Number of People: Very small number of people",
+      "Small number of people",
+      "Moderate number of people",
+      "Large number of people",
+      "Very large number of people",
+      "Source: National Bureau of Statistics (NBS) (2022)",
+      "Author: Tanzania Istitute of Education (TIE)",
+      "100 0 100 200 km"
+     ],
+     "description": "A map of the districts of Tabora Region, shaded from light to dark by the number of people.",
+     "bytes": 78354,
+     "sha256": "f59463aedaef8837bd34b6af619bcb8e45bda9fb78ebb48cfe54554f5157eebd",
+     "width": 950,
+     "height": 669
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "Rainfall distribution in Iringa Region",
+     "page": "7",
+     "file": "geography-environment-std-04-em-pb-2024-ch-01-fig-05.jpg",
+     "printed_words": [
+      "Rainfall Distribution in Iringa Region",
+      "Singida",
+      "Dodoma",
+      "Mbeya",
+      "Morogoro",
+      "Njombe",
+      "Iringa DC",
+      "Iringa MC",
+      "Kilolo DC",
+      "Mufindi DC",
+      "Mafinga TC",
+      "Key: Region Boundary",
+      "District Boundary",
+      "Amount of Rainfall: Very low rainfall",
+      "Low rainfall",
+      "Moderate rainfall",
+      "High rainfall",
+      "Very high rainfall",
+      "Source: CHIRPS (2023)",
+      "Author: Tanzania Institute of Education (TIE)",
+      "100 0 100 200 km"
+     ],
+     "description": "A map of the districts of Iringa Region, shaded in blues by the amount of rainfall.",
+     "bytes": 65151,
+     "sha256": "ec479bcfab7d4b56e16c50ff4b6ee9d76e1d65cc160f23293d2cf18fe9bada73",
+     "width": 919,
+     "height": 672
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "Urban planning map",
+     "page": "8",
+     "file": "geography-environment-std-04-em-pb-2024-ch-01-fig-06.jpg",
+     "printed_words": [
+      "Town Plan",
+      "Area ‘A’",
+      "Area ‘B’",
+      "Area ‘C’",
+      "Area ‘D’",
+      "Area ‘E’",
+      "Market",
+      "Garden",
+      "Playing ground",
+      "Police post",
+      "Dispensary",
+      "Fire station",
+      "Primary school",
+      "Key: Residential area",
+      "Social services",
+      "Open space",
+      "Author: Tanzania Institute of Education (TIE)",
+      "150 0 150 m"
+     ],
+     "description": "A town plan with coloured blocks for residential areas, social services and open spaces.",
+     "bytes": 54373,
+     "sha256": "e3430ee5133a82eccbad524fe15498155b21b6a2cba6d6b1400294c741beb140",
+     "width": 867,
+     "height": 709
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "Types of map",
+     "page": "9",
+     "file": "geography-environment-std-04-em-pb-2024-ch-01-fig-07.jpg",
+     "printed_words": [
+      "A: Key: Contour",
+      "B: Kilosa kwa Mpepo",
+      "Ruwanja",
+      "Ketaketa",
+      "Nambecha",
+      "Likuyuseka Maganga",
+      "Key: Coffee",
+      "Groundnut",
+      "Paddy",
+      "Cotton",
+      "Banana",
+      "C: Key: Rainfall Distribution: 909mm - 987mm",
+      "987mm - 1043mm",
+      "1043 mm - 1093mm",
+      "1093mm - 1149mm",
+      "1149mm - 1235mm",
+      "D: Key: Road",
+      "Residential area",
+      "Commercial area",
+      "School area",
+      "Agricultural area",
+      "Investment area",
+      "Industrial area"
+     ],
+     "description": "Four small maps labelled A to D: a contour map, a map of crops in coloured areas, a map of rainfall distribution and a town land use map.",
+     "bytes": 98574,
+     "sha256": "be24ce848fe1cf076643456971204a5f9114eface5784343a20f80408ff7d26e",
+     "width": 894,
+     "height": 629
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "Essential elements of a map",
+     "page": "11",
+     "file": "geography-environment-std-04-em-pb-2024-ch-01-fig-08.jpg",
+     "printed_words": [
+      "MAP OF TANZANIA",
+      "UGANDA",
+      "RWANDA",
+      "BURUNDI",
+      "KENYA",
+      "ZAMBIA",
+      "MALAWI",
+      "MOZAMBIQUE",
+      "DEMOCRATIC REPUBLIC OF CONGO",
+      "INDIAN OCEAN",
+      "Lake Victoria",
+      "Lake Natron",
+      "Lake Eyasi",
+      "Lake Manyara",
+      "Lake Tanganyika",
+      "Lake Rukwa",
+      "Lake Nyasa",
+      "DODOMA",
+      "Grid: 30",
+      "33",
+      "36",
+      "39",
+      "-3",
+      "-6",
+      "-9",
+      "-12",
+      "N",
+      "Key: International Boundary",
+      "Regional Boundary",
+      "Capital City",
+      "Water Body",
+      "Source: National Bureau of Statistics (NBS) (2019)",
+      "Author: Tanzania Institute of Education (TIE)",
+      "500 0 500 km"
+     ],
+     "description": "A map of Tanzania with a title, a grid, a North arrow, a key, a source and a scale.",
+     "bytes": 129693,
+     "sha256": "99e4d078c087e86461b3d865217452b84d03f7c93457332c517e071046b2a16e",
+     "width": 951,
+     "height": 1097
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "Mwendapole Village",
+     "page": "12",
+     "file": "geography-environment-std-04-em-pb-2024-ch-01-fig-09.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "Mosque Road",
+      "Church Road",
+      "Ujamaa Road",
+      "Mwendapole Road",
+      "River Mavuno",
+      "100",
+      "100",
+      "110",
+      "110",
+      "120",
+      "120",
+      "130"
+     ],
+     "description": "A village map with roads, a river, houses, trees and contour lines, with the letters A, B, C and D placed around it.",
+     "bytes": 96350,
+     "sha256": "586cb3f35b0d6cf8b66e034715e88aa882684ae31d3939057b875a437bd3ade2",
+     "width": 894,
+     "height": 782
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-04-em-pb-2024-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Chapter Two",
+   "title": "The Cardinal Directions",
+   "status": "verified",
+   "printed_pages": [
+    "18",
+    "31"
+   ],
+   "pages": [
+    {
+     "printed": "18",
+     "pdf": 1,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 2,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 3,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 4,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 5,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 6,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 7,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 8,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 9,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 10,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 11,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 12,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 13,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 14,
+     "source": 38
+    }
+   ],
+   "words": 2229,
+   "citation": "Tanzania Institute of Education (2024). Geography and the Environment Pupil's Book Standard Four. ISBN 978-9912-756-00-7. Chapter 2: The Cardinal Directions, pp. 18–31. Athanas Inspires AI Textbook Library, geography-environment-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-em-pb-2024-ch-02.md",
+     "bytes": 18504,
+     "sha256": "f36cde308ef41c1ba5721c5d3f39b7c0d2596e4ad49ae0d7118d73ca3997ece2"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-em-pb-2024-ch-02.pdf",
+     "bytes": 1574277,
+     "sha256": "760f06a99731b81fcbea2a90891cad11ddb4409c401b4cfb40d6010eb2c25026"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The meaning of Cardinal Directions",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Methods of determining the Cardinal Directions",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Determining the Cardinal Directions using the sunrise and sunset",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Determining the Cardinal Directions using the shadow",
+     "page": "21"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Determining Cardinal Directions using maps",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Determining the Cardinal Directions through a compass",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Steps to determine Cardinal Directions using a digital compass",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The intercardinal directions",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Steps to draw the intercardinal directions;",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "27"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The importance of Cardinal Directions",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision exercise",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Short answer questions",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "31"
+    },
+    {
+     "kind": "term",
+     "title": "Analog",
+     "page": "31"
+    },
+    {
+     "kind": "term",
+     "title": "Compass",
+     "page": "31"
+    },
+    {
+     "kind": "term",
+     "title": "Digital",
+     "page": "31"
+    },
+    {
+     "kind": "term",
+     "title": "Sunrise",
+     "page": "31"
+    },
+    {
+     "kind": "term",
+     "title": "Sunset",
+     "page": "31"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "The Cardinal Directions",
+     "page": "20",
+     "file": "geography-environment-std-04-em-pb-2024-ch-02-fig-01.jpg",
+     "printed_words": [
+      "N",
+      "S",
+      "E",
+      "W"
+     ],
+     "description": "Two crossed arrows pointing to N at the top, S at the bottom, E on the right and W on the left.",
+     "bytes": 18418,
+     "sha256": "7349745460354cba7d9e19c61dbd489c58b9ac5a3b903fc29bd8b1d20c002fad",
+     "width": 951,
+     "height": 691
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Determining Cardinal Directions through the direction of shadow",
+     "page": "22",
+     "file": "geography-environment-std-04-em-pb-2024-ch-02-fig-02.jpg",
+     "printed_words": [
+      "Morning",
+      "Noon",
+      "Late afternoon"
+     ],
+     "description": "Three pictures of a boy standing in the sun in the morning, at noon and in the late afternoon, showing where his shadow falls.",
+     "bytes": 32308,
+     "sha256": "a605c19d9de59b825268c5fe03a226c11805eb9b5f58273b08879b374581d1a6",
+     "width": 884,
+     "height": 386
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Ziwani street",
+     "page": "23",
+     "file": "geography-environment-std-04-em-pb-2024-ch-02-fig-03.jpg",
+     "printed_words": [
+      "A Simple Map of Ziwani Street",
+      "N",
+      "Key: Tricyle stop",
+      "Trees",
+      "Camp sites",
+      "Settlements",
+      "Church",
+      "Mosque",
+      "Ferry terminal",
+      "Road",
+      "Playgrounds",
+      "Lake"
+     ],
+     "description": "A simple map showing roads, a lake, playgrounds, houses, trees, camp sites and other places, with a key and a North arrow.",
+     "bytes": 58484,
+     "sha256": "aeed6256e159eac45579b9a72d06cca1e45640f88df46a8ed3fecd421e971d97",
+     "width": 951,
+     "height": 667
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "A digital compass",
+     "page": "24",
+     "file": "geography-environment-std-04-em-pb-2024-ch-02-fig-04.jpg",
+     "printed_words": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW",
+      "0",
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100",
+      "110",
+      "120",
+      "130",
+      "140",
+      "150",
+      "160",
+      "170",
+      "180",
+      "190",
+      "200",
+      "210",
+      "220",
+      "230",
+      "240",
+      "250",
+      "260",
+      "270",
+      "280",
+      "290",
+      "300",
+      "310",
+      "320",
+      "330",
+      "340",
+      "350"
+     ],
+     "description": "A round compass with a red and blue needle, the letters N, NE, E, SE, S, SW, W and NW and degree marks around it.",
+     "bytes": 52983,
+     "sha256": "0e11d3516a29c4e01c1b446c721385e9fc58b24dcfa5fc271bc62ff070e2e5b2",
+     "width": 720,
+     "height": 536
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "The intercardinal directions",
+     "page": "26",
+     "file": "geography-environment-std-04-em-pb-2024-ch-02-fig-05.jpg",
+     "printed_words": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW"
+     ],
+     "description": "Eight arrows from one point, labelled with the cardinal and intercardinal directions.",
+     "bytes": 30442,
+     "sha256": "a486c6c0780aaadbb837eaebf4fe2b25350380f90e096fcd48e2bde38e6c8196",
+     "width": 951,
+     "height": 708
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "Identifying the direction",
+     "page": "27",
+     "file": "geography-environment-std-04-em-pb-2024-ch-02-fig-06.jpg",
+     "printed_words": [
+      "N",
+      "Library",
+      "Hotel",
+      "Dispensary",
+      "Play grounds",
+      "Dam",
+      "School",
+      "Home",
+      "Market",
+      "HOTEL",
+      "LIBRARY",
+      "DISPENSARY"
+     ],
+     "description": "A girl stands in the middle of eight direction lines, surrounded by pictures of places.",
+     "bytes": 100685,
+     "sha256": "5592259a55441ef3e439586c96c75b9bb5d467330c98cee17c3d081e8cfbef1c",
+     "width": 888,
+     "height": 794
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "Recreation and playground area",
+     "page": "30",
+     "file": "geography-environment-std-04-em-pb-2024-ch-02-fig-07.jpg",
+     "printed_words": [
+      "N",
+      "Swimming pool",
+      "Restaurant",
+      "Tree plantation",
+      "Gate 2",
+      "Playground",
+      "Picnic area",
+      "Football pitch",
+      "Gate 1"
+     ],
+     "description": "A plan of a recreation area with winding paths, a swimming pool, a restaurant, trees, a playground, a picnic area, a football pitch and two gates.",
+     "bytes": 52986,
+     "sha256": "f03cf07d3347ce2d1a1d880a80ca7dc315b9fff423e0be1a055bfb8ff8ac76af",
+     "width": 951,
+     "height": 659
+    }
+   ],
+   "notes": [
+    {
+     "page": "23",
+     "note": "“Tricyle”: The key of the map prints “Tricyle”."
+    },
+    {
+     "page": "29",
+     "note": "“Norh”: The page prints “Norh”."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-04-em-pb-2024-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Chapter Three",
+   "title": "Drawing a simple map",
+   "status": "verified",
+   "printed_pages": [
+    "32",
+    "53"
+   ],
+   "pages": [
+    {
+     "printed": "32",
+     "pdf": 1,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 2,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 3,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 4,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 5,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 6,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 7,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 8,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 9,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 10,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 11,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 12,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 13,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 14,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 15,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 16,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 17,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 18,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 19,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 20,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 21,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 22,
+     "source": 60
+    }
+   ],
+   "words": 3260,
+   "citation": "Tanzania Institute of Education (2024). Geography and the Environment Pupil's Book Standard Four. ISBN 978-9912-756-00-7. Chapter 3: Drawing a simple map, pp. 32–53. Athanas Inspires AI Textbook Library, geography-environment-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-em-pb-2024-ch-03.md",
+     "bytes": 26502,
+     "sha256": "8ac478f8ee7680492823dc84bd1672eefbf43abd0f76d275ce4d89d829534f9b"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-em-pb-2024-ch-03.pdf",
+     "bytes": 2158528,
+     "sha256": "6706657029afbf399c4a28b0cd18e01b0f478499fc2f3abc42443796b04589a6"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The concept of map drawing",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Features that can be shown on a map",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Map symbols",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Map scale",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "As a statement",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "As a Representative Fraction (R.F) or ratio",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "As a linear",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Map drawing tools",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Drawing a simple map",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Steps for drawing a simple map",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Drawing a simple map of a classroom",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Drawing a simple map of a school",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Drawing a map of a ward",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Drawing a map of a district",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Drawing a map of Tanzania",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "44"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Digital map Drawing",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Things to consider",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Steps for drawing maps using Google My Maps’ software",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision exercise",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "53"
+    },
+    {
+     "kind": "term",
+     "title": "Browser",
+     "page": "53"
+    },
+    {
+     "kind": "term",
+     "title": "Interface",
+     "page": "53"
+    },
+    {
+     "kind": "term",
+     "title": "Mouse",
+     "page": "53"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Map symbols",
+     "page": "34",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-01.jpg",
+     "printed_words": [
+      "River",
+      "Mountain",
+      "Tree",
+      "School (Sc)",
+      "Railway",
+      "Mosque",
+      "Bridge",
+      "Church",
+      "Building",
+      "Hospital (H)"
+     ],
+     "description": "A table of ten map symbols, each with its name.",
+     "bytes": 59282,
+     "sha256": "8574aef092208dcf0382052f8c513cf05683351f02a4381a09dd0049d8c719fe",
+     "width": 951,
+     "height": 776
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Map of Mbuga Primary School",
+     "page": "35",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-02.jpg",
+     "printed_words": [
+      "A Simple Map of Mbuga Primary School",
+      "N",
+      "Classrooms",
+      "Garden",
+      "Ofice",
+      "Toilets",
+      "Library",
+      "Key"
+     ],
+     "description": "A simple map of a school with roads, a river, a bridge, trees, a church, a mosque, classrooms, an office, a garden, toilets and a library, and a key with blank lines.",
+     "bytes": 78693,
+     "sha256": "14f031904d471f82f396519c9846fb7031a16d1eb31cc095d3d23ef14636b47b",
+     "width": 951,
+     "height": 772
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Linear scale",
+     "page": "36",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-03.jpg",
+     "printed_words": [
+      "Metre",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Kilometre"
+     ],
+     "description": "A bar divided into parts, marked in metres on the left of zero and in kilometres on the right.",
+     "bytes": 16335,
+     "sha256": "c22011938de5a309728220455313986d3ff2cc67db925297f5ee5254d2040a32",
+     "width": 922,
+     "height": 238
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Some of the map drawing tools",
+     "page": "37",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-04.jpg",
+     "printed_words": [
+      "Ruler",
+      "Pencil",
+      "A pair of dividers",
+      "Protractor",
+      "Eraser",
+      "Pen"
+     ],
+     "description": "A ruler, a pencil, a pair of dividers, a protractor, an eraser and a pen.",
+     "bytes": 55446,
+     "sha256": "939f550c7c3432512671fde00cf32693c816ab87b97f133e61332078141cabf8",
+     "width": 923,
+     "height": 582
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "A map of Sinza Ward",
+     "page": "41",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-05.jpg",
+     "printed_words": [
+      "A Map of Sinza Ward",
+      "N",
+      "MAKONGO",
+      "KIJITONYAMA",
+      "UBUNGO",
+      "MANZESE",
+      "Sam Nujoma Road",
+      "Mori Road",
+      "Shekilango Road",
+      "Mlandizi Road",
+      "Ng’ombe River",
+      "Ward Office",
+      "Key: Public Office",
+      "Hospital",
+      "Mosque",
+      "Road",
+      "School",
+      "Church",
+      "River",
+      "Ward Boundary",
+      "Dispensary"
+     ],
+     "description": "A map of Sinza Ward showing roads, a river, the ward boundary and places marked by symbols.",
+     "bytes": 76649,
+     "sha256": "e29eeebe75e99edf7ca87f804e7586b43d669781a2867c6c662aacadd03657f6",
+     "width": 878,
+     "height": 892
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "A map of Dodoma Region",
+     "page": "42",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-06.jpg",
+     "printed_words": [
+      "A Simple Map of Dodoma Region",
+      "N",
+      "Kondoa DC",
+      "Chemba DC",
+      "Kongwa DC",
+      "Dodoma CC",
+      "Bahi DC",
+      "Chamwino DC",
+      "Mpwapwa DC",
+      "Key: District headquarter",
+      "Hospital",
+      "Market",
+      "District boundary",
+      "Regional boundary",
+      "Forest"
+     ],
+     "description": "A map of Dodoma Region with its districts in different colours and symbols for places.",
+     "bytes": 49577,
+     "sha256": "1a287cbcb5a5539dbf9ec9848deb45768501712234bd746b462f1d909ceb147b",
+     "width": 950,
+     "height": 578
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "Website browser",
+     "page": "45",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-07.jpg",
+     "printed_words": [
+      "About 2,520,000,000 results (0.37 seconds)",
+      "Not your computer? Use Guest mode to sign in privately",
+      "google my maps",
+      "Google My Maps",
+      "My Maps",
+      "Maps",
+      "Sign in"
+     ],
+     "description": "A screen picture of a Google search for “google my maps”.",
+     "bytes": 30231,
+     "sha256": "9c38729660007937684126a75b0c33c1cdc1bac859535e635381d29cbb260712",
+     "width": 861,
+     "height": 464
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "Menu for creating maps in Google My Maps",
+     "page": "46",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-08.jpg",
+     "printed_words": [
+      "Google My Maps",
+      "CREATE A NEW MAP",
+      "ALL",
+      "OWNED",
+      "NOT OWNED",
+      "SHARED",
+      "RECENT"
+     ],
+     "description": "A screen picture of the Google My Maps menu bar with a button to create a new map.",
+     "bytes": 6748,
+     "sha256": "698d35021d3f43770400476a923853f3a463c1396d07b8d9843e918613a5cf9b",
+     "width": 933,
+     "height": 132
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "Google My Maps interface for searching geographical area or location",
+     "page": "46",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-09.jpg",
+     "printed_words": [
+      "swaga swaga game reserve",
+      "Untitled map",
+      "Add layer",
+      "Share",
+      "Preview",
+      "Untitled layer",
+      "Import",
+      "Base map"
+     ],
+     "description": "A screen picture of a map with a search box and the “Untitled map” window.",
+     "bytes": 44536,
+     "sha256": "a58b1ce63a64ec290cf1965849de958c81a9ddfaf0df347849784eedfc5ce4e2",
+     "width": 951,
+     "height": 404
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "Selecting different drawing tools",
+     "page": "47",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-10.jpg",
+     "printed_words": [
+      "Untitled map",
+      "(1)",
+      "Add line or shape (2)",
+      "Add driving route",
+      "Add biking route",
+      "Add walking route",
+      "Swaga Swaga Game Reserve"
+     ],
+     "description": "A screen picture showing the drawing tool marked (1) and its menu, with “Add line or shape” marked (2).",
+     "bytes": 39852,
+     "sha256": "9385b9aa0d06a9c1f892aa0a9c3b4a1cd325676a93b24c464e312194c5463c06",
+     "width": 933,
+     "height": 429
+    },
+    {
+     "label": "Figure",
+     "number": "11",
+     "caption": "Drawing a boundary of Swaga Swaga Game Reserve",
+     "page": "47",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-11.jpg",
+     "printed_words": [
+      "Starting point"
+     ],
+     "description": "A screen picture of a map with a line of points drawn along the edge of the reserve.",
+     "bytes": 25642,
+     "sha256": "b549f15edf45f16bc3a659a9ab4cb6654981d833f3173c1173f9b04c51e65343",
+     "width": 933,
+     "height": 411
+    },
+    {
+     "label": "Figure",
+     "number": "12",
+     "caption": "A Complete outline of the map of Swaga Swaga Game Reserve",
+     "page": "48",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-12.jpg",
+     "printed_words": [
+      "Polygon 1",
+      "Save",
+      "Cancel"
+     ],
+     "description": "A screen picture of the shaded reserve with a box holding the name “Polygon 1” and a Save button.",
+     "bytes": 22666,
+     "sha256": "19658e9511acf38cfc97690514543c30c2d0325c73057f396f341b699cfb183f",
+     "width": 899,
+     "height": 418
+    },
+    {
+     "label": "Figure",
+     "number": "13",
+     "caption": "Changing the colour on the map",
+     "page": "48",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-13.jpg",
+     "printed_words": [
+      "Swaga swaga",
+      "Style",
+      "Color",
+      "Polygon transparency",
+      "Border width"
+     ],
+     "description": "A screen picture of the reserve with a style window of colours, polygon transparency and border width.",
+     "bytes": 32775,
+     "sha256": "5ef7b17850e9358c7059fa19baf8e494f7ad4e5b7ba67e3a6763adaf35b1830c",
+     "width": 913,
+     "height": 427
+    },
+    {
+     "label": "Figure",
+     "number": "14",
+     "caption": "Inserting a key on the map you have drawn",
+     "page": "49",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-14.jpg",
+     "printed_words": [
+      "2 views",
+      "Last edit was 27 minutes ago",
+      "Swaga swaga map",
+      "Key (1)",
+      "Rename this layer (2)",
+      "Delete this layer",
+      "Edit layer name",
+      "Key (3)",
+      "Save (4)",
+      "Cancel"
+     ],
+     "description": "Two screen pictures: the layer menu and the “Edit layer name” box.",
+     "bytes": 30878,
+     "sha256": "681f30933f52274b00c00d0ba3c4a84d5343e716f77852b3a40a2e091b038077",
+     "width": 931,
+     "height": 405
+    },
+    {
+     "label": "Figure",
+     "number": "15",
+     "caption": "Printing a map",
+     "page": "49",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-15.jpg",
+     "printed_words": [
+      "Swaga swaga map (1)",
+      "New map",
+      "Copy map",
+      "Open a map",
+      "Move to Trash",
+      "Set default view",
+      "Embed on my site",
+      "Export to KML/KMZ",
+      "Print map (2)",
+      "View in Google Earth",
+      "Print map",
+      "Paper size: Letter (8.5\" x 11\") (3)",
+      "Orientation: Portrait, Landscape (4)",
+      "Output type: PDF, Image (5)",
+      "Print (6)",
+      "Cancel"
+     ],
+     "description": "Two screen pictures: the map menu and the “Print map” box.",
+     "bytes": 34209,
+     "sha256": "733b9a252333fe8f252c9c5411863ba77faf280fbd7d59b393827e7d8cfd057b",
+     "width": 928,
+     "height": 438
+    },
+    {
+     "label": "Figure",
+     "number": "16",
+     "caption": "A map of Swaga Swaga Game Reserve",
+     "page": "50",
+     "file": "geography-environment-std-04-em-pb-2024-ch-03-fig-16.jpg",
+     "printed_words": [
+      "Swaga swaga map",
+      "Key",
+      "Swaga swaga",
+      "Majimalolo",
+      "Handa",
+      "Swaga Swaga Game Reserve"
+     ],
+     "description": "A printed digital map with the reserve shaded green and a key.",
+     "bytes": 31606,
+     "sha256": "eaf14ed9d8e4d348b6ebc7a57742d5d1cf848ce86df4ae10ba3df625cc22e74c",
+     "width": 900,
+     "height": 523
+    }
+   ],
+   "notes": [
+    {
+     "page": "35",
+     "note": "“Ofice”: The map prints “Ofice”."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-04-em-pb-2024-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Chapter Four",
+   "title": "The uses of map",
+   "status": "verified",
+   "printed_pages": [
+    "54",
+    "83"
+   ],
+   "pages": [
+    {
+     "printed": "54",
+     "pdf": 1,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 2,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 3,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 4,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 5,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 6,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 7,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 8,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 9,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 10,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 11,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 12,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 13,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 14,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 15,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 16,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 17,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 18,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 19,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 20,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 21,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 22,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 23,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 24,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 25,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 26,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 27,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 28,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 29,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 30,
+     "source": 90
+    }
+   ],
+   "words": 4646,
+   "citation": "Tanzania Institute of Education (2024). Geography and the Environment Pupil's Book Standard Four. ISBN 978-9912-756-00-7. Chapter 4: The uses of map, pp. 54–83. Athanas Inspires AI Textbook Library, geography-environment-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-em-pb-2024-ch-04.md",
+     "bytes": 39836,
+     "sha256": "6fa79c744846ef11e6f90949316d8fa85ae595c6e5667674bcb3b6c7079c07cc"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-em-pb-2024-ch-04.pdf",
+     "bytes": 3009205,
+     "sha256": "882f4c659bd1a8e5c13915565566612028c59fd89a0df50bb133013cc354863f"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uses of maps to determine direction and location",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uses of maps to determine distance",
+     "page": "57"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "57"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Measurement of straight distance",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Measurement of curved distance",
+     "page": "65"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "69"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Measuring distance digitally",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Using a map to identify administrative boundaries",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Using maps to identify Earth’s relief",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 10",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Using maps to determine the distribution of features and people",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 11",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 12",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 13: Use Google My Maps software",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision exercise",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section B. Matching items",
+     "page": "82"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Map of the school",
+     "page": "55",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-01.jpg",
+     "printed_words": [
+      "N",
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI",
+      "Office",
+      "Toilet",
+      "Key: Tree",
+      "Main road",
+      "Bridge",
+      "River",
+      "Fence"
+     ],
+     "description": "A map of a school with a football ground, classrooms, an office, a toilet, trees, a road, a river, a bridge and a fence.",
+     "bytes": 65904,
+     "sha256": "ebc171d4e3b3c47defc1538000b536b6e454f6b353bb0b61cd77b3dac244a3c2",
+     "width": 900,
+     "height": 608
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Songambele street",
+     "page": "56",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-02.jpg",
+     "printed_words": [
+      "A simple map of Songambele Street",
+      "N",
+      "Katherin",
+      "David",
+      "Court",
+      "Library",
+      "Juma",
+      "Market",
+      "Mwajuma",
+      "Hawa",
+      "Jose",
+      "Festo",
+      "Songambele Primary School",
+      "Warioba Road",
+      "Uzunguni Road",
+      "Library Road",
+      "Majengo Road",
+      "Muungano Road",
+      "Key: Garden",
+      "House",
+      "Market",
+      "Road",
+      "Institution"
+     ],
+     "description": "A street plan with houses, a court, a library, a market, a school, gardens and named roads.",
+     "bytes": 110285,
+     "sha256": "330a62c0c92d0aacf1d1bdc9841debb74afba0daf238d37e7c518d39476a47b3",
+     "width": 951,
+     "height": 827
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Makuti Street",
+     "page": "57",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-03.jpg",
+     "printed_words": [
+      "School",
+      "Office",
+      "Play ground",
+      "Lake",
+      "Church",
+      "Dispensary",
+      "Teachers’ house",
+      "Mosque"
+     ],
+     "description": "A picture map of a street with a school, an office, a play ground, a lake, houses, a church, a dispensary and a mosque joined by roads.",
+     "bytes": 75650,
+     "sha256": "2a3469ebea9c2b06bfb52742246468e3756221ffd75c666c7630ed4173df5d20",
+     "width": 951,
+     "height": 637
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Straight-line connecting points A and B",
+     "page": "58",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-04.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "A straight line with a dot at each end, marked A and B.",
+     "bytes": 6207,
+     "sha256": "c2d72bc10002df1dfd08c2b0720739d17a794e9de56c6a4ddb1a09262e59424a",
+     "width": 887,
+     "height": 152
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "Measurement of distance from points A and B using a piece of paper",
+     "page": "59",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-05.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "Folded paper"
+     ],
+     "description": "A line AB above a folded paper marked with the same two points.",
+     "bytes": 14742,
+     "sha256": "9d6cf7599635079aa81f2c2536404029ed808a5e0b1e265185ac7b13bad9e4ed",
+     "width": 868,
+     "height": 184
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "Point B is aligned with the number 3, representing a distance of 3 kilometres from point A to point B",
+     "page": "59",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-06.jpg",
+     "printed_words": [
+      "Metre",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Kilometre",
+      "A",
+      "Folded paper",
+      "B"
+     ],
+     "description": "A linear scale above a folded paper on which point A is at 0 and point B is at 3 kilometres.",
+     "bytes": 20540,
+     "sha256": "da45c06bbcc802859e2261e9c59814bf1c7215975c015ca1b250ef1a0742a241",
+     "width": 893,
+     "height": 203
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "Convert the map distance to ground distance when point B is between two numbers on the right side of the linear scale",
+     "page": "60",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-07.jpg",
+     "printed_words": [
+      "(a): (1)",
+      "Metre",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Kilometre",
+      "A",
+      "Folded paper",
+      "2",
+      "B",
+      "(b): (2)",
+      "Metre",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Kilometre",
+      "A",
+      "Folded paper",
+      "2",
+      "500",
+      "B",
+      "(3)"
+     ],
+     "description": "Two drawings, (a) and (b), of a folded paper moved along a linear scale, with a red mark at 2 kilometres and at 500 metres.",
+     "bytes": 48503,
+     "sha256": "2ee80c0d2a87659d8ebe2dfec52fe1f0d04fcdd1da1f784903fa990c31787f78",
+     "width": 951,
+     "height": 608
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "61",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-pic-061-1.jpg",
+     "printed_words": [
+      "A simple map of Faidika",
+      "N",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "Faidika road",
+      "Umoja road",
+      "Bwawani road"
+     ],
+     "description": "Figure 8: a map with roads, buildings, trees, a lake and five points A to E.",
+     "bytes": 45556,
+     "sha256": "15631acfff1fbf1c415fcdd26471a409989e7cb58c6a0e864a14967199b39e84",
+     "width": 851,
+     "height": 418
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "A straight line connecting point A and point B",
+     "page": "62",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-09.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "A straight line with its ends marked A and B.",
+     "bytes": 6287,
+     "sha256": "36cb07ce492846870eb0dd51f22c1188bb2d3cb704789588d3ec53a8d13a0291",
+     "width": 833,
+     "height": 119
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "Measuring straight distance using a ruler",
+     "page": "62",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-10.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "(1)",
+      "(2)"
+     ],
+     "description": "A ruler lying along the line from A to B, with red marks (1) at A and (2) at B.",
+     "bytes": 23655,
+     "sha256": "b86879e77af63902084b16f094d590dde7538548779418b07dd5cc70614ec4f7",
+     "width": 785,
+     "height": 330
+    },
+    {
+     "label": "Figure",
+     "number": "11",
+     "caption": "Converting map distance to ground distance when the right red mark representing point B is between two numbers on a linear scale.",
+     "page": "63",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-11.jpg",
+     "printed_words": [
+      "Metre",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Kilometre",
+      "(3)",
+      "(4)",
+      "(5)"
+     ],
+     "description": "Two drawings of a ruler placed against a linear scale, before and after moving it to the left.",
+     "bytes": 41955,
+     "sha256": "3bb12b6e7f3419c54af758cd90808c020ca3cbbccc0d5c98fcc5664733ec1f52",
+     "width": 830,
+     "height": 509
+    },
+    {
+     "label": "Figure",
+     "number": "12",
+     "caption": "A map of Gezaulole",
+     "page": "64",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-12.jpg",
+     "printed_words": [
+      "Hamlet Office",
+      "Kitunda mission"
+     ],
+     "description": "A small map of an area with a road, a few named places and straight lines between some of them, a North arrow and a scale written in the corner. The small names on the map are blurred in the copy used.",
+     "bytes": 33771,
+     "sha256": "73f40aa54a54a38c6783b393c8ca02dfa16138d41b70002dd5725a702a8ed630",
+     "width": 897,
+     "height": 574
+    },
+    {
+     "label": "Figure",
+     "number": "13",
+     "caption": "The divided segments to be measured from point A to B.",
+     "page": "65",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-13.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "A curved road from A to B divided into short parts.",
+     "bytes": 9587,
+     "sha256": "522af63dea505cbc8af86b98784f0b7d880b2a176c407a77e869d3fd41644e30",
+     "width": 853,
+     "height": 182
+    },
+    {
+     "label": "Figure",
+     "number": "14",
+     "caption": "Tracing the line with a thread from point A to B.",
+     "page": "65",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-14.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "A curved line from A to B with small coloured marks along it.",
+     "bytes": 10242,
+     "sha256": "f69c7e3fbbdb4d728e3d08b3b3a53f77307fb396bfe1b1eded823ec64ebd7e80",
+     "width": 877,
+     "height": 242
+    },
+    {
+     "label": "Figure",
+     "number": "15",
+     "caption": "Converting map distance measured by thread into the ground distance",
+     "page": "66",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-15.jpg",
+     "printed_words": [
+      "Metre",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Kilometre",
+      "(1)",
+      "(3)",
+      "(2)"
+     ],
+     "description": "A thread with knots placed along a linear scale, then moved to the left.",
+     "bytes": 35265,
+     "sha256": "262a0b5da98e9bd9fdfcdbdb154d9be3172a07d0db693a4cf9f5367143173889",
+     "width": 846,
+     "height": 567
+    },
+    {
+     "label": "Figure",
+     "number": "16",
+     "caption": "The curved distance to be measured from point A to B",
+     "page": "67",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-16.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "A curved road from A to B.",
+     "bytes": 15334,
+     "sha256": "9a491467ef765f0c132a7759de4c64e511b75355d920e7067cd660a2304044bf",
+     "width": 874,
+     "height": 186
+    },
+    {
+     "label": "Figure",
+     "number": "17",
+     "caption": "The divided straight segments to be measured from point A to B",
+     "page": "67",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-17.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "The curved road from A to B divided into short straight parts.",
+     "bytes": 18138,
+     "sha256": "73655772908bca26348ca7e2e36475110235e0d3d46c4efad9c2a9f3e5d05e93",
+     "width": 887,
+     "height": 202
+    },
+    {
+     "label": "Figure",
+     "number": "18",
+     "caption": "The measured distance of a curved line using a pair of dividers",
+     "page": "68",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-18.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "A pair of dividers standing on one short part of the curved road.",
+     "bytes": 17560,
+     "sha256": "4d1ec38b5ebfcc2db07e7439c97ebd4c3eaa8c6ce3b33f8e5cff770f6ea34b68",
+     "width": 878,
+     "height": 227
+    },
+    {
+     "label": "Figure",
+     "number": "19",
+     "caption": "A ruler and a pair of dividers",
+     "page": "68",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-19.jpg",
+     "printed_words": [
+      "cm",
+      "1 to 17",
+      "TENTHS",
+      "Helix",
+      "Z82"
+     ],
+     "description": "A pair of dividers placed against a ruler marked in centimetres and tenths.",
+     "bytes": 24846,
+     "sha256": "6ad4e3a2b29aa5f7044682bcc82f1c515f20d1d30eac9c057a18fae695b124e0",
+     "width": 877,
+     "height": 317
+    },
+    {
+     "label": "Figure",
+     "number": "20",
+     "caption": "A map of Ulole",
+     "page": "69",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-20.jpg",
+     "printed_words": [
+      "N",
+      "3870 m",
+      "Bariadi River",
+      "Hekima",
+      "Kilimani",
+      "Lake Gagadi",
+      "1 0.5 0 1 2 3 Km"
+     ],
+     "description": "A map with a mountain, a river, a lake, a railway, roads, houses, trees, two named places and a scale.",
+     "bytes": 61958,
+     "sha256": "8d9b76cc98c849048380b446ce141df78778933938b61091ff94ed7ce7623d37",
+     "width": 895,
+     "height": 615
+    },
+    {
+     "label": "Figure",
+     "number": "21",
+     "caption": "Opening Google My Map software",
+     "page": "70",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-21.jpg",
+     "printed_words": [
+      "google my maps",
+      "Google My Maps",
+      "My Maps",
+      "Sign in Use your Google Account",
+      "Maps"
+     ],
+     "description": "A screen picture of a search for “google my maps”, with “My Maps” marked by a red box. The menu words are in Kiswahili.",
+     "bytes": 21062,
+     "sha256": "3f37820660d0ec54835d716a296c21baed1cbdaabbd84336810b503ed174d0cc",
+     "width": 867,
+     "height": 363
+    },
+    {
+     "label": "Figure",
+     "number": "22",
+     "caption": "Search for the area where you want to measure a distance",
+     "page": "70",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-22.jpg",
+     "printed_words": [
+      "13 views",
+      "Last edit was 4 days ago",
+      "Swaga swaga map",
+      "Munguri FDC",
+      "MUNGURI FDC Kondoa"
+     ],
+     "description": "A screen picture of the map with “Munguri FDC” typed in the search box.",
+     "bytes": 26023,
+     "sha256": "4885ca3158e670ab6125fd1e277089258df804ff9c2590d4d9a7a7fba892fb88",
+     "width": 881,
+     "height": 324
+    },
+    {
+     "label": "Figure",
+     "number": "23",
+     "caption": "Zooming out to show the route connecting the two points",
+     "page": "71",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-23.jpg",
+     "printed_words": [
+      "13 views",
+      "Last edit was 4 days ago",
+      "(a) Before zooming out",
+      "MUNGURI FDC",
+      "(b) After zooming out",
+      "Munguri Primary School",
+      "MUNGURI FDC"
+     ],
+     "description": "Two screen pictures, (a) and (b), of the map before and after zooming out.",
+     "bytes": 62521,
+     "sha256": "83678ae0599bf4d3584b3f97467a7d2b68f523b2d108396717f9177cbc50eba9",
+     "width": 899,
+     "height": 980
+    },
+    {
+     "label": "Figure",
+     "number": "24",
+     "caption": "Selecting the ruler icon for distance measurement",
+     "page": "72",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-24.jpg",
+     "printed_words": [
+      "Measure distances and areas"
+     ],
+     "description": "A screen picture of the tool bar with the words “Measure distances and areas” under the ruler icon.",
+     "bytes": 17640,
+     "sha256": "f3a9f7e4db77313867b7c8da6a20f705ad7aa320b66adcdfaa892cb282c86ca2",
+     "width": 930,
+     "height": 247
+    },
+    {
+     "label": "Figure",
+     "number": "25",
+     "caption": "Tracing the route to measure the distance from Munguri FDC to Munguri Primary School",
+     "page": "72",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-25.jpg",
+     "printed_words": [
+      "(1)",
+      "(2)",
+      "(3)",
+      "(4)",
+      "MUNGURI FDC",
+      "Munguri Primary School",
+      "559 m",
+      "1.46 km"
+     ],
+     "description": "Two screen pictures of a dotted route with numbered marks, from Munguri FDC to Munguri Primary School.",
+     "bytes": 26350,
+     "sha256": "58c66d0ed0d487ea2011c2e790a7bc3482a7691b8e1bc24df5426bf3330a3852",
+     "width": 836,
+     "height": 527
+    },
+    {
+     "label": "Figure",
+     "number": "26",
+     "caption": "Kasulu District",
+     "page": "74",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-26.jpg",
+     "printed_words": [
+      "A Map of Kasulu District",
+      "BURUNDI",
+      "Kibondo",
+      "Buhigwe",
+      "Kigoma",
+      "Uvinza",
+      "Makere",
+      "Moyowosi",
+      "Kitaga",
+      "Kwaga",
+      "Nyamidaho",
+      "Key: Ward",
+      "Road",
+      "River",
+      "International Boundary",
+      "District Boundary",
+      "Ward Boundary",
+      "Forest",
+      "Game Reserve",
+      "50 0 50 km"
+     ],
+     "description": "A map of Kasulu District showing wards, roads, rivers, forests, a game reserve and boundaries, with a key and a scale.",
+     "bytes": 93972,
+     "sha256": "cf8e549bca04d7638c29c8146b5e0e60d7a0344848fbba975d41f973b8e0d28b",
+     "width": 890,
+     "height": 771
+    },
+    {
+     "label": "Figure",
+     "number": "27",
+     "caption": "A map of the Mtwara Region",
+     "page": "75",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-27.jpg",
+     "printed_words": [
+      "N",
+      "Lindi",
+      "Ruvuma",
+      "MOZAMBIQUE",
+      "Indian Ocean",
+      "Mtwara Municipal",
+      "Mtwara",
+      "Nanyamba Town",
+      "Tandahimba",
+      "Newala",
+      "Newala Town",
+      "Masasi",
+      "Masasi Town",
+      "Nanyumbu",
+      "Key: International Boundary",
+      "Regional Boundary",
+      "District Boundary",
+      "40 20 0 40 Km"
+     ],
+     "description": "A map of Mtwara Region showing its districts and the international, regional and district boundaries.",
+     "bytes": 59540,
+     "sha256": "3697d7cf809ea2e30e9874bd0c49aad64308b0eba8e18859d1557ce2fd40f7e3",
+     "width": 892,
+     "height": 584
+    },
+    {
+     "label": "Figure",
+     "number": "28",
+     "caption": "Relief of Karatu district",
+     "page": "77",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-28.jpg",
+     "printed_words": [
+      "A Map of Karatu District",
+      "N",
+      "Ngorongoro DC",
+      "Monduli DC",
+      "SIMIYU",
+      "SINGIDA",
+      "MANYARA",
+      "Lake Eyasi",
+      "Lake Manyara",
+      "Forest Reserve",
+      "Key: Elevation (m) 2,169 to 800",
+      "Trunk Road",
+      "River",
+      "Contour",
+      "District Boundary",
+      "Region Boundary",
+      "Forest Reserve",
+      "Lake",
+      "25 0 25 km"
+     ],
+     "description": "A relief map of Karatu District coloured by height, with roads, rivers, lakes and boundaries.",
+     "bytes": 60404,
+     "sha256": "88967dbe48dc95be3d880c2590a9ee9025c9d7e6dfba39ff17942c420cade117",
+     "width": 890,
+     "height": 568
+    },
+    {
+     "label": "Figure",
+     "number": "29",
+     "caption": "Population distribution in Tanzania",
+     "page": "79",
+     "file": "geography-environment-std-04-em-pb-2024-ch-04-fig-29.jpg",
+     "printed_words": [
+      "Population Distribution in Tanzania",
+      "UGANDA",
+      "KENYA",
+      "RWANDA",
+      "BURUNDI",
+      "ZAMBIA",
+      "MALAWI",
+      "MOZAMBIQUE",
+      "DEMOCRATIC REPUBLIC OF CONGO",
+      "INDIAN OCEAN",
+      "N",
+      "Lake Victoria",
+      "Lake Natron",
+      "Lake Eyasi",
+      "Lake Manyara",
+      "Lake Tanganyika",
+      "Lake Rukwa",
+      "Lake Nyasa",
+      "Kagera 2989299",
+      "Mara 2372015",
+      "Mwanza 3699872",
+      "Geita 2977608",
+      "Simiyu 2140497",
+      "Arusha 2356255",
+      "Kilimanjaro 1861934",
+      "Shinyanga 2241299",
+      "Kigoma 2470967",
+      "Manyara 1892502",
+      "Tanga 2615597",
+      "Tabora 3391679",
+      "Singida 2008058",
+      "Dodoma 3085625",
+      "Katavi 1152958",
+      "Dar es Salaam 5383728",
+      "Pwani 2024947",
+      "Rukwa 1540519",
+      "Songwe 1344687",
+      "Mbeya 2343754",
+      "Iringa 1192728",
+      "Morogoro 3197104",
+      "Lindi 1194028",
+      "Njombe 889946",
+      "Ruvuma 1848794",
+      "Mtwara 1634947",
+      "Kusini Pemba 271350",
+      "Kaskazini Pemba 272091",
+      "Mjini Magharibi 893169",
+      "Kaskazini Unguja 257290",
+      "Kusini Unguja 195873",
+      "Key: Number of People: 195873 - 250000",
+      "250001 - 500000",
+      "500001 - 750000",
+      "750001 - 1500000",
+      "1500001 - 2500000",
+      "2500001 - 3500000",
+      "3500001 - 5383728",
+      "Source: National Bureau of Statistics (NBS) (2022)",
+      "Author: Tanzania Institute of Education (TIE)",
+      "200 0 200 km"
+     ],
+     "description": "A map of the regions of Tanzania, each shaded by its number of people and labelled with that number.",
+     "bytes": 141658,
+     "sha256": "f27d3a59b7da329ee3c723d0f1d3802c38f5b59da1b14db66ee58d5838091b89",
+     "width": 950,
+     "height": 1086
+    }
+   ],
+   "notes": [
+    {
+     "page": "62",
+     "note": "“connecting”: A mark on the scanned page covers part of this word of the caption."
+    },
+    {
+     "page": "63",
+     "note": "“distance”: A mark on the scanned page covers part of this word."
+    },
+    {
+     "page": "79",
+     "note": "“2989299”: The red watermark crosses some figures on this map (for example those of Kagera, Mwanza, Tanga, Dar es Salaam, Pwani, Rukwa and Mtwara)."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-04-em-pb-2024-sec-05",
+   "kind": "section",
+   "number": 5,
+   "label": null,
+   "title": "Test",
+   "status": "verified",
+   "printed_pages": [
+    "84",
+    "90"
+   ],
+   "pages": [
+    {
+     "printed": "84",
+     "pdf": 1,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 2,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 3,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 4,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 5,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 6,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 7,
+     "source": 97
+    }
+   ],
+   "words": 920,
+   "citation": "Tanzania Institute of Education (2024). Geography and the Environment Pupil's Book Standard Four. ISBN 978-9912-756-00-7. Test, pp. 84–90. Athanas Inspires AI Textbook Library, geography-environment-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-em-pb-2024-sec-05.md",
+     "bytes": 7735,
+     "sha256": "78f08b8a0351047ac20a76bc86b9b016acb7317db4312c15ab786e759342446a"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-em-pb-2024-sec-05.pdf",
+     "bytes": 582059,
+     "sha256": "370900a73956e4006641d22414397dc71caa713fbb7d323f4c22f2cea7439437"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "84"
+    },
+    {
+     "kind": "term",
+     "title": "Contour",
+     "page": "84"
+    },
+    {
+     "kind": "term",
+     "title": "GPS",
+     "page": "84"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "30",
+     "caption": "Map of Tanzania showing administrative boundaries",
+     "page": "89",
+     "file": "geography-environment-std-04-em-pb-2024-sec-05-fig-30.jpg",
+     "printed_words": [
+      "Tanzania Map",
+      "UGANDA",
+      "KENYA",
+      "RWANDA",
+      "BURUNDI",
+      "ZAMBIA",
+      "MALAWI",
+      "MOZAMBIQUE",
+      "DEMOCRATIC REPUBLIC OF CONGO",
+      "INDIAN OCEAN",
+      "N",
+      "Lake Victoria",
+      "Lake Natron",
+      "Lake Eyasi",
+      "Lake Manyara",
+      "Lake Tanganyika",
+      "Lake Rukwa",
+      "Lake Nyasa",
+      "Kilimanjaro Mt 5895 metre",
+      "Kagera",
+      "Mara",
+      "Mwanza",
+      "Geita",
+      "Simiyu",
+      "Shinyanga",
+      "Arusha",
+      "Kilimanjaro",
+      "Manyara",
+      "Kigoma",
+      "Tabora",
+      "Singida",
+      "Dodoma",
+      "Tanga",
+      "Kaskazini Pemba",
+      "Kusini Pemba",
+      "Kaskazini Unguja",
+      "Mjini Unguja",
+      "Dar es Salaam",
+      "Pwani",
+      "Morogoro",
+      "Iringa",
+      "Katavi",
+      "Rukwa",
+      "Songwe",
+      "Mbeya",
+      "Njombe",
+      "Ruvuma",
+      "Lindi",
+      "Mtwara",
+      "Key: Regional Boundary",
+      "International Boundary",
+      "Capital City",
+      "Mountain",
+      "Water Body",
+      "Source: National Bureau of Statistics (NBS) (2019)",
+      "Author: Tanzania Institute of Education (TIE)",
+      "200 0 200 km"
+     ],
+     "description": "A map of Tanzania with its regional boundaries, lakes, neighbouring countries, the capital city and Mount Kilimanjaro.",
+     "bytes": 136488,
+     "sha256": "50b025b22e7128d792f1b04c4c2cde52441b90ad4d0c8140abb9e85fabb65888",
+     "width": 951,
+     "height": 1067
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "quality": {
+  "pages_checked": 98,
+  "figures_checked": 65,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures are listed only where they matter for understanding the figure."
+  ],
+  "machine_agreement": {
+   "words": 14514,
+   "read_alike_by_two_programs": 13728,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-26",
+   "pages": [
+    "2",
+    "17",
+    "23",
+    "26",
+    "41",
+    "42",
+    "45",
+    "59",
+    "72",
+    "75",
+    "83",
+    "85"
+   ],
+   "words": 1648,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii",
+    "back cover"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 82,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "First public version."
+  }
+ ]
+}

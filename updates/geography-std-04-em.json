@@ -1,0 +1,89 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "geography-std-04-em",
+ "date": "2026-12-26",
+ "summary": "Add Geography and the Environment Standard Four (English Medium)",
+ "made_for": {},
+ "adds": [
+  "geography-environment-std-04-em-pb-2024"
+ ],
+ "changes": {},
+ "files": [
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/book.json",
+   "sha256": "4b536583f84b0dd354b512f3dd657c6c6e8faa0a8da79de59b5145fefcf35792",
+   "bytes": 80318
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-01.md",
+   "sha256": "2373e525225b8690bcc40ec4ea6facc88d6d1b97c35c6340e2f8c4b1f34a6f11",
+   "bytes": 22647
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-01.pdf",
+   "sha256": "98c021a62b99de10e1541929bf7b5b6c1a8363fbbb1c70431d2de34a95e923bf",
+   "bytes": 1878288
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-02.md",
+   "sha256": "f36cde308ef41c1ba5721c5d3f39b7c0d2596e4ad49ae0d7118d73ca3997ece2",
+   "bytes": 18504
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-02.pdf",
+   "sha256": "760f06a99731b81fcbea2a90891cad11ddb4409c401b4cfb40d6010eb2c25026",
+   "bytes": 1574277
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-03.md",
+   "sha256": "8ac478f8ee7680492823dc84bd1672eefbf43abd0f76d275ce4d89d829534f9b",
+   "bytes": 26502
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-03.pdf",
+   "sha256": "6706657029afbf399c4a28b0cd18e01b0f478499fc2f3abc42443796b04589a6",
+   "bytes": 2158528
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-04.md",
+   "sha256": "6fa79c744846ef11e6f90949316d8fa85ae595c6e5667674bcb3b6c7079c07cc",
+   "bytes": 39836
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-04.pdf",
+   "sha256": "882f4c659bd1a8e5c13915565566612028c59fd89a0df50bb133013cc354863f",
+   "bytes": 3009205
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-figures.zip",
+   "sha256": "c73ed8aabb85121a1aa97e12da6c78b66e2252768342fe0bf9f879b7ce560d38",
+   "bytes": 3719791
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-front.md",
+   "sha256": "7d8ba2faff9726cb293ed8f2969b1d541499d730eeb54522fe4b576afb1b4d6e",
+   "bytes": 7309
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-front.pdf",
+   "sha256": "1c10c7c0f7c60056cc0d7225bfe40b1d6597142c1bb4a5ef86af665dc6aa3b7b",
+   "bytes": 715693
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-sec-05.md",
+   "sha256": "78f08b8a0351047ac20a76bc86b9b016acb7317db4312c15ab786e759342446a",
+   "bytes": 7735
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-sec-05.pdf",
+   "sha256": "370900a73956e4006641d22414397dc71caa713fbb7d323f4c22f2cea7439437",
+   "bytes": 582059
+  },
+  {
+   "path": "ledger/identifiers.json",
+   "sha256": "23bd991347957852dcc6c48731bf9e6701745c8e820f356e426e950432c5fd3d",
+   "bytes": 2251
+  }
+ ],
+ "delete_by_hand": []
+}
