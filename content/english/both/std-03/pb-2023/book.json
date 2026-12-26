@@ -1,0 +1,2170 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "english-std-03-both-pb-2023",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-26",
+ "identity": {
+  "title": "English Pupil’s Book Standard Three",
+  "subject": "english",
+  "subject_name": "English",
+  "medium": "both",
+  "language": "en",
+  "level": "std-03",
+  "level_name": "Standard Three",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2023,
+  "publication": "Published 2018, Third Edition 2023",
+  "edition": "Third Edition 2023",
+  "isbn": "978-9987-09-913-9",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1210",
+   "date": "1st November, 2023",
+   "designation": "Textbook for Standard Three in Primary Schools in Tanzania as per 2023 Syllabus"
+  }
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2023",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2023). English Pupil’s Book Standard Three. Third Edition 2023. ISBN 978-9987-09-913-9. Athanas Inspires AI Textbook Library, english-std-03-both-pb-2023, version 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "English 3 c.pdf",
+    "sha256": "1f7d727a94cd18c6189d584ac50a7cfcbf03260fbf43d904971a53d75ac3764e",
+    "bytes": 20375464,
+    "pages": 74
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 74,
+ "complete": true,
+ "figures_pack": {
+  "name": "english-std-03-both-pb-2023-figures.zip",
+  "files": 60,
+  "cover": {
+   "file": "english-std-03-both-pb-2023-cover.jpg",
+   "bytes": 64622,
+   "sha256": "13d25672fc417dcf8d2a80664550e0116df2b7f882010e280f8ef8cec9be87f1",
+   "width": 520,
+   "height": 736
+  },
+  "bytes": 10178434,
+  "sha256": "c415c64a25bc4755cff4ba412a253c056933740d70a2209e7c0d66833dedae6c"
+ },
+ "parts": [
+  {
+   "id": "english-std-03-both-pb-2023-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 74
+    }
+   ],
+   "words": 813,
+   "citation": "Tanzania Institute of Education (2023). English Pupil’s Book Standard Three. Third Edition 2023. ISBN 978-9987-09-913-9. Athanas Inspires AI Textbook Library, english-std-03-both-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-03-both-pb-2023-front.md",
+     "bytes": 8549,
+     "sha256": "046a85bcf859342cb79cb38629f0b00172db7328fae97a05f466d7f0e2c4a68b"
+    },
+    "pdf": {
+     "name": "english-std-03-both-pb-2023-front.pdf",
+     "bytes": 2006238,
+     "sha256": "e352d3fbdcabf4d31ec4f2fd51fd1b57159cb73080399de70502a0e0ac31cddd"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgements",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "english-std-03-both-pb-2023-front-pic-cover-1.jpg",
+     "printed_words": [
+      "English",
+      "Pupil’s Book",
+      "Standard Three",
+      "Tanzania Institute of Education"
+     ],
+     "description": "The cover of the book. Pupils in white and blue uniforms sit in small groups around tables in a classroom and talk, read and write together. One pupil sits in a wheelchair.",
+     "bytes": 324311,
+     "sha256": "79e264d868afff52e595b94a821528650a84b47bcf105ba6f8e259f3685166e9",
+     "width": 1600,
+     "height": 2246
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "english-std-03-both-pb-2023-front-pic-i-1.jpg",
+     "printed_words": [
+      "THE UNITED REPUBLIC OF TANZANIA",
+      "MINISTRY OF EDUCATION, SCIENCE AND TECHNOLOGY",
+      "Certificate of Approval",
+      "No. 1210",
+      "Title of Publication: English Pupil’s Book Standard Three",
+      "Publisher: Tanzania Institute of Education",
+      "Author: Tanzania Institute of Education",
+      "ISBN: 978-9987-09-913-9",
+      "This book was approved by the Ministry of Education, Science and Technology on 1st November, 2023 as a Textbook for Standard Three in Primary Schools in Tanzania as per 2023 Syllabus.",
+      "Dr Lyabwene M. Mtahabwa",
+      "Commissioner for Education"
+     ],
+     "description": "The certificate of approval of this book, signed by the Commissioner for Education.",
+     "bytes": 448842,
+     "sha256": "1dc9db630d6801af1d667d5905865e3064398cb13cfe514e15acb572d1e8d8f6",
+     "width": 1130,
+     "height": 1620
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "vi",
+     "file": "english-std-03-both-pb-2023-front-pic-vi-1.jpg",
+     "printed_words": [],
+     "description": "A QR code that leads to the TIE e-Library.",
+     "bytes": 17983,
+     "sha256": "8ded2da2c8af07dbe59970a6de859c4c5812a2605502b6830eb2c324d45ee311",
+     "width": 245,
+     "height": 254
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "back cover",
+     "file": "english-std-03-both-pb-2023-front-pic-back-cover-1.jpg",
+     "printed_words": [
+      "Other Books by Tanzania Institute of Education",
+      "Standard Three",
+      "Hisabati Kitabu cha Mwanafunzi Darasa la Tatu",
+      "Kiswahili",
+      "Bonjour les Amis!",
+      "Jiografia na Mazingira",
+      "Sanaa na Michezo",
+      "Sayansi",
+      "Kiarabu",
+      "Historia ya Tanzania na Maadili",
+      "Kichina",
+      "ISBN 978-9987-09-913-9",
+      "9 789987 099139"
+     ],
+     "description": "The back cover shows small covers of nine other Standard Three books of the Tanzania Institute of Education, a barcode with the ISBN, and the emblem of the institute.",
+     "bytes": 361523,
+     "sha256": "9deebc1506a3bf952598fe59af3e02fd38a9d6861526bcd47b02f5408e91b9bd",
+     "width": 1600,
+     "height": 2262
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "english-std-03-both-pb-2023-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Unit One",
+   "title": "Listening and speaking",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "9"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    }
+   ],
+   "words": 724,
+   "citation": "Tanzania Institute of Education (2023). English Pupil’s Book Standard Three. Third Edition 2023. ISBN 978-9987-09-913-9. Unit One: Listening and speaking, pp. 1–9. Athanas Inspires AI Textbook Library, english-std-03-both-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-03-both-pb-2023-ch-01.md",
+     "bytes": 9753,
+     "sha256": "d4e4106d896cd7c148201f9257013a569daa49d427ed520d6b87ee788f4be5da"
+    },
+    "pdf": {
+     "name": "english-std-03-both-pb-2023-ch-01.pdf",
+     "bytes": 2188050,
+     "sha256": "114d5d8f1b8988997c4eb972b4b548cb1eeff9aaf013b6edd7e079ea2915ba60"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Listening and writing",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Naming various things orally",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Describing actions orally",
+     "page": "3"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4: Describing uses of common objects",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5: Describing locations of objects",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6: Listening to oral texts",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7: Reading aloud and answering oral questions",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "A trip to the Serengeti National Park",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8: Oral practice",
+     "page": "9"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "1",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-001-1.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Four numbered pictures of animals: 1 a donkey, 2 an elephant, 3 a hyena and 4 a zebra.",
+     "bytes": 106352,
+     "sha256": "9cbe0c076fd94cf07cdd286fcbf93cc5c53d588d98cbda5f5d8c6d80c8b790d4",
+     "width": 1600,
+     "height": 502
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "2",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-002-1.jpg",
+     "printed_words": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "description": "Four more numbered pictures of animals: 5 a gorilla, 6 a brown cow with horns, 7 a brown horse and 8 an antelope.",
+     "bytes": 98948,
+     "sha256": "a68687247b7f65ec94fd81f3df88695622d151bcfbb5fc26afc37ac5df24a5ee",
+     "width": 1600,
+     "height": 489
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "2",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-002-2.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "description": "Eight numbered pictures of insects: 1 a mosquito, 2 a fly, 3 an ant, 4 a cockroach-like beetle, 5 a bee, 6 a red butterfly, 7 a wasp and 8 a grasshopper.",
+     "bytes": 197937,
+     "sha256": "69922abbb74ceda70b6bf19528a2b81c7090963805490571e017399014337041",
+     "width": 1600,
+     "height": 1092
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "2",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-002-3.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3"
+     ],
+     "description": "Three numbered pictures of objects: 1 a pen, 2 a red comb and 3 a pencil.",
+     "bytes": 48705,
+     "sha256": "6ec48b456773f5ad7b1df2accbfc2ff4a269885ccb77804a665209145dc7ba20",
+     "width": 1600,
+     "height": 356
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "3",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-003-1.jpg",
+     "printed_words": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "description": "Six more numbered pictures of objects: 4 a hammer, 5 a key, 6 a torch, 7 a spoon, 8 an umbrella and 9 a clay pot.",
+     "bytes": 113068,
+     "sha256": "41c4a2297d3e81d1838ebb7b2c852712a403b9fd5ce4a9cad4d48a01b63fad1e",
+     "width": 1600,
+     "height": 857
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "3",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-003-2.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "He is ...",
+      "He is ...",
+      "She is ...",
+      "He is ...",
+      "He is ...",
+      "They are ..."
+     ],
+     "description": "Six numbered pictures of people in action: 1 a rider on a horse, 2 a boy playing badminton, 3 a swimmer with a cap and goggles, 4 a cricket player with a bat, 5 a boy with a football and 6 two people playing table tennis. Below each picture is the beginning of a sentence.",
+     "bytes": 240907,
+     "sha256": "3be83ebaab4f1bc9cb854988a7fdb3bd55e3c16aefbfc7c2e9fafbb4bd320f2c",
+     "width": 1600,
+     "height": 1243
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "4",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-004-1.jpg",
+     "printed_words": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "He is ...",
+      "He is ...",
+      "They are ...",
+      "He is ...",
+      "They are ...",
+      "She is ..."
+     ],
+     "description": "Six more numbered pictures of people in action: 7 a boy throwing a ball at a basketball hoop, 8 a man running, 9 girls playing a ball game at a net, 10 a boy on a skateboard, 11 girls playing with a ball and 12 a girl riding a bicycle. Below each picture is the beginning of a sentence.",
+     "bytes": 319783,
+     "sha256": "a234eb3397edda2cdcaf14c97da43981765ef907bd2cc7d9b718e9ba10d57d7a",
+     "width": 1600,
+     "height": 1420
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "4",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-004-2.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "pen",
+      "comb",
+      "pencil"
+     ],
+     "description": "Three numbered pictures with names: 1 a pen, 2 a comb and 3 a pencil.",
+     "bytes": 51108,
+     "sha256": "6d39afd0ee9f0db2cef5a36511558a738204db5ae1fc9842c4c6b839b31ed114",
+     "width": 1600,
+     "height": 378
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "5",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-005-1.jpg",
+     "printed_words": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "hammer",
+      "key",
+      "torch",
+      "spoon",
+      "umbrella",
+      "pot"
+     ],
+     "description": "Six numbered pictures with names: 4 a hammer, 5 a key, 6 a torch, 7 a spoon, 8 an umbrella and 9 a pot.",
+     "bytes": 120800,
+     "sha256": "15d63fc15dcd565bce671e3ba83b518160c022d1d25a9507dba2fd34e31e61b6",
+     "width": 1600,
+     "height": 796
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "5",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-005-2.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "description": "Six numbered pictures of objects and furniture: 1 a ball under a chair, 2 a bottle under a table, 3 a cat under a table, 4 a school bag on a table, 5 a radio on a table and 6 an open box on a table.",
+     "bytes": 181878,
+     "sha256": "2225ae20f59ca15ce69a5dfd20877eb9961bdd25cc10db431b18ec2b2dfe998a",
+     "width": 1600,
+     "height": 1004
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "6",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-006-1.jpg",
+     "printed_words": [
+      "7",
+      "8",
+      "9"
+     ],
+     "description": "Three numbered pictures: 7 a jug in a cupboard, 8 green fruits in a basket and 9 a cat in an open box.",
+     "bytes": 105689,
+     "sha256": "526c4d139dc975bd252adbc5e8525454adbc82a1019fc7c03bf50a8688d5f535",
+     "width": 1531,
+     "height": 633
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "7",
+     "file": "english-std-03-both-pb-2023-ch-01-pic-007-1.jpg",
+     "printed_words": [
+      "GEOGRAPHY AND THE ENVIRONMENT"
+     ],
+     "description": "A teacher in a green dress stands at the blackboard and points at the words. Pupils in white shirts sit at their desks and look at her.",
+     "bytes": 65433,
+     "sha256": "5d0ee20b6f6ecf4060d48d7ef92da69130c53e2144206b576ad82815328305a2",
+     "width": 713,
+     "height": 523
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "english-std-03-both-pb-2023-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Unit Two",
+   "title": "Using personal pronouns",
+   "status": "verified",
+   "printed_pages": [
+    "10",
+    "19"
+   ],
+   "pages": [
+    {
+     "printed": "10",
+     "pdf": 1,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 2,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 3,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 4,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 5,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 6,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 7,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 8,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 9,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 10,
+     "source": 26
+    }
+   ],
+   "words": 886,
+   "citation": "Tanzania Institute of Education (2023). English Pupil’s Book Standard Three. Third Edition 2023. ISBN 978-9987-09-913-9. Unit Two: Using personal pronouns, pp. 10–19. Athanas Inspires AI Textbook Library, english-std-03-both-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-03-both-pb-2023-ch-02.md",
+     "bytes": 9115,
+     "sha256": "13c529bb28a0a19d969b58cf615491567dab41fd14d013bd850edcdf27a9465a"
+    },
+    "pdf": {
+     "name": "english-std-03-both-pb-2023-ch-02.pdf",
+     "bytes": 2010237,
+     "sha256": "c3f867ce871a5f0980b598cae9879893aeaef91a9e14601df71082f50809f45b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "10"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Recognising pronouns",
+     "page": "10"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Practising using pronouns orally",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "An interview with a farmer",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Who is Happy?",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Verse 1:",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Verse 2:",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Reading practice",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Our school sports day",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4: Writing practice",
+     "page": "18"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "10",
+     "file": "english-std-03-both-pb-2023-ch-02-pic-010-1.jpg",
+     "printed_words": [
+      "WE ARE PERSONAL PRONOUNS I, YOU, SHE, HE, IT, WE, THEY"
+     ],
+     "description": "A smiling boy in a yellow shirt and blue shorts holds a poster above his head.",
+     "bytes": 121682,
+     "sha256": "a6cca4a9c10609772e0fd49c24a066fd3317cc75542ed4c1178c70bf62660727",
+     "width": 1196,
+     "height": 1355
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "12",
+     "file": "english-std-03-both-pb-2023-ch-02-pic-012-1.jpg",
+     "printed_words": [
+      "I",
+      "I am Musa. This is my sister, Aisha.",
+      "I am Aisha. I like my brother, Musa."
+     ],
+     "description": "A boy, Musa, and a girl, Aisha, stand beside each other. Each has a speech bubble. The heading of the picture is the pronoun I.",
+     "bytes": 148655,
+     "sha256": "aef100e46f8b3e118206a86fe8048e6d34016896c04fccbad2172b1c5d0d2756",
+     "width": 1596,
+     "height": 1208
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "12",
+     "file": "english-std-03-both-pb-2023-ch-02-pic-012-2.jpg",
+     "printed_words": [
+      "We",
+      "We are siblings. We like each other.",
+      "We are boys. We are friends."
+     ],
+     "description": "On the left, Musa and Aisha speak together. On the right, three boys in school uniform stand close together and speak. The heading of the picture is the pronoun We.",
+     "bytes": 188833,
+     "sha256": "8bb71c818545e29ea0d23f76dbf149c8ce499a6fb0af1ef274257cd50070778d",
+     "width": 1596,
+     "height": 1106
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "13",
+     "file": "english-std-03-both-pb-2023-ch-02-pic-013-1.jpg",
+     "printed_words": [
+      "You",
+      "Maria, you took my exercise book.",
+      "No! I did not take your exercise book. You must have misplaced it."
+     ],
+     "description": "A boy in school uniform points at a girl who stands with folded arms. Each has a speech bubble. The heading of the picture is the pronoun You.",
+     "bytes": 160758,
+     "sha256": "5c1326b241ca655bcb22a99ee19a8c39c1f77ac96a5f781eeb2ee5ae20bba4d3",
+     "width": 1594,
+     "height": 1289
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "13",
+     "file": "english-std-03-both-pb-2023-ch-02-pic-013-2.jpg",
+     "printed_words": [
+      "You are stubborn. I don’t like you.",
+      "No! We are not stubbon! We are your friends. We like you."
+     ],
+     "description": "A girl in school uniform points at three boys, and the boys answer. Each side has a speech bubble.",
+     "bytes": 191779,
+     "sha256": "570b617d76b0755fa0c52864a69e44893d654062848a0625ad346198bd3ce728",
+     "width": 1594,
+     "height": 1263
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "14",
+     "file": "english-std-03-both-pb-2023-ch-02-pic-014-1.jpg",
+     "printed_words": [
+      "They",
+      "These boys are stubborn. They make a lot of noise in class."
+     ],
+     "description": "A girl points at three boys who play with an exercise book. She has a speech bubble. The heading of the picture is the pronoun They.",
+     "bytes": 191668,
+     "sha256": "f377a4e319d0164707fad817e7815c82aa3c855ee934c28ee527f9a22d222cc9",
+     "width": 1593,
+     "height": 1343
+    }
+   ],
+   "notes": [
+    {
+     "page": "13",
+     "note": "“stubbon”: Printed like this in the second bubble. The first bubble has “stubborn”."
+    }
+   ]
+  },
+  {
+   "id": "english-std-03-both-pb-2023-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Unit Three",
+   "title": "Expressing possession",
+   "status": "verified",
+   "printed_pages": [
+    "20",
+    "28"
+   ],
+   "pages": [
+    {
+     "printed": "20",
+     "pdf": 1,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 2,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 3,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 4,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 5,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 6,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 7,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 8,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 9,
+     "source": 35
+    }
+   ],
+   "words": 870,
+   "citation": "Tanzania Institute of Education (2023). English Pupil’s Book Standard Three. Third Edition 2023. ISBN 978-9987-09-913-9. Unit Three: Expressing possession, pp. 20–28. Athanas Inspires AI Textbook Library, english-std-03-both-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-03-both-pb-2023-ch-03.md",
+     "bytes": 9429,
+     "sha256": "d21bb894056aa86a46f97e5feede91a670caf46b9a6fb03cbd34a6ac570cc9b4"
+    },
+    "pdf": {
+     "name": "english-std-03-both-pb-2023-ch-03.pdf",
+     "bytes": 2102843,
+     "sha256": "d388cd403f73f7e623b2f90117d26ae7cdbe218b69138fd2777bf37267ec3a34"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Listening and oral practice",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Have and Has Song",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "At the fruit point",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Reading practice",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Poultry farm",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Writing practice",
+     "page": "26"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "20",
+     "file": "english-std-03-both-pb-2023-ch-03-pic-020-1.jpg",
+     "printed_words": [],
+     "description": "A boy on the left and a girl on the right of the song each hold a star.",
+     "bytes": 94635,
+     "sha256": "7e095af72fa96900ff6def78e581ae4fad01d21edf6fe61d5361f8cefaf1b442",
+     "width": 1600,
+     "height": 455
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "21",
+     "file": "english-std-03-both-pb-2023-ch-03-pic-021-1.jpg",
+     "printed_words": [],
+     "description": "A girl on the left and a boy on the right of the song each hold a hat.",
+     "bytes": 64331,
+     "sha256": "bceb528d59ad8640aa65d10b7ad8f6034ac4cef97e2ab196a50d67c3fcbbce0f",
+     "width": 1127,
+     "height": 366
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "22",
+     "file": "english-std-03-both-pb-2023-ch-03-pic-022-1.jpg",
+     "printed_words": [],
+     "description": "A tall giraffe with brown spots stands in front of its small calf.",
+     "bytes": 93467,
+     "sha256": "a16768ef840ee25fd6e67f6c964deb42a78024eb37f2c52d0e32363a800a98c9",
+     "width": 917,
+     "height": 1133
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "english-std-03-both-pb-2023-ch-03-pic-023-1.jpg",
+     "printed_words": [],
+     "description": "A man with a white cap sells fruits at a market stall to a woman with a green headscarf and a basket. There are oranges, pineapples, watermelons and bananas.",
+     "bytes": 358596,
+     "sha256": "2ac99b42c4f70d59067d936db299d366def48bb7a4afb1527a30994237709b2e",
+     "width": 1600,
+     "height": 1100
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "english-std-03-both-pb-2023-ch-03-pic-026-1.jpg",
+     "printed_words": [],
+     "description": "Two pictures. For sentence 1, a monkey with a long tail. For sentence 2, a donkey with long ears.",
+     "bytes": 58945,
+     "sha256": "86af69181d65432959e6e5b63f715d7494c69a9084ba6288f133d3a2c0f5806e",
+     "width": 1600,
+     "height": 528
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "english-std-03-both-pb-2023-ch-03-pic-027-1.jpg",
+     "printed_words": [],
+     "description": "Two pictures. For sentence 3, two hands hold two tomatoes. For sentence 4, a boy sits on a yellow bicycle.",
+     "bytes": 103330,
+     "sha256": "6818b292e16cd467e23de7d030033f8c3750110a4603cfc60cab2aeae9c2ff73",
+     "width": 1600,
+     "height": 726
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "english-std-03-both-pb-2023-ch-03-pic-027-2.jpg",
+     "printed_words": [],
+     "description": "Two pictures. For sentence 5, a boy carries a pile of books. For sentence 6, two hands hold a bunch of red flowers.",
+     "bytes": 76904,
+     "sha256": "38c61b3a88b8867bbdea45e74e152dbcc8c4c76373ef02937a6583f637c77a3c",
+     "width": 1600,
+     "height": 600
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "english-std-03-both-pb-2023-ch-03-pic-027-3.jpg",
+     "printed_words": [],
+     "description": "Two pictures. For sentence 7, a brown hare sits. For sentence 8, a duck stands.",
+     "bytes": 53132,
+     "sha256": "22ed4f39c83f51ebc7cb7ed638f86ac054cfb251411075e6bd8b0f780725d4cc",
+     "width": 1600,
+     "height": 353
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "28",
+     "file": "english-std-03-both-pb-2023-ch-03-pic-028-1.jpg",
+     "printed_words": [],
+     "description": "Two pictures. For sentence 9, a zebra and a monkey. For sentence 10, a boy with a pink school bag on his back.",
+     "bytes": 75650,
+     "sha256": "b2a3ca2e63c41612fa7b66d122448b2f472c09ae9da2fff1d3b93669a8eccab5",
+     "width": 1600,
+     "height": 485
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "28",
+     "file": "english-std-03-both-pb-2023-ch-03-pic-028-2.jpg",
+     "printed_words": [],
+     "description": "Two pictures. For sentence 11, a giraffe. For sentence 12, two rats.",
+     "bytes": 75452,
+     "sha256": "da6bb3ca8383bb5b9079a10d7cefe5c6a50096e8b7db9a616678c8e1635e7ab2",
+     "width": 1600,
+     "height": 701
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "28",
+     "file": "english-std-03-both-pb-2023-ch-03-pic-028-3.jpg",
+     "printed_words": [],
+     "description": "Two pictures. For sentence 13, a woman holds four baskets in her hands. For sentence 14, an old woman walks with a stick.",
+     "bytes": 116454,
+     "sha256": "64d876a2c2750daf4275b9fef340b73ef68e217ba77c4d7dbf191aa9ec4d4704",
+     "width": 1600,
+     "height": 686
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "english-std-03-both-pb-2023-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Unit Four",
+   "title": "Describing routines",
+   "status": "verified",
+   "printed_pages": [
+    "29",
+    "37"
+   ],
+   "pages": [
+    {
+     "printed": "29",
+     "pdf": 1,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 2,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 3,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 4,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 5,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 6,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 7,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 8,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 9,
+     "source": 44
+    }
+   ],
+   "words": 956,
+   "citation": "Tanzania Institute of Education (2023). English Pupil’s Book Standard Three. Third Edition 2023. ISBN 978-9987-09-913-9. Unit Four: Describing routines, pp. 29–37. Athanas Inspires AI Textbook Library, english-std-03-both-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-03-both-pb-2023-ch-04.md",
+     "bytes": 10330,
+     "sha256": "57fbbe066b08263886461f2d94b0fcdffaaa81cef1b043d30c4d92e71322dc0b"
+    },
+    "pdf": {
+     "name": "english-std-03-both-pb-2023-ch-04.pdf",
+     "bytes": 2100331,
+     "sha256": "c7e4740c1eaacedb3bf8432355fe60af3c50968e2fb30ad6041513b840c9861f"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Listening and oral practice",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Reading practice",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "My day",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Writing practice",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "“My daily routine”",
+     "page": "37"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "30",
+     "file": "english-std-03-both-pb-2023-ch-04-pic-030-1.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "I eat a mango every day.",
+      "I weigh objects at school every Friday."
+     ],
+     "description": "Two numbered pictures with speech bubbles: 1 a boy eats a mango, 2 a girl weighs a bag on a hanging scale and writes.",
+     "bytes": 112487,
+     "sha256": "9076a211a5b33859541e7681c19efe8345733e2ba01e60da6f3014c13da6c6d4",
+     "width": 1600,
+     "height": 714
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "30",
+     "file": "english-std-03-both-pb-2023-ch-04-pic-030-2.jpg",
+     "printed_words": [
+      "3",
+      "4",
+      "I plait my hair every week.",
+      "I eat papaya every evening."
+     ],
+     "description": "Two numbered pictures with speech bubbles: 3 a girl with plaited hair, seen from behind, 4 a boy eats a slice of papaya.",
+     "bytes": 123684,
+     "sha256": "9bb5d90989ff639a96a3f87180f2299f49ecd8e3903d7b680278b5dd72f6e9bf",
+     "width": 1600,
+     "height": 722
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "30",
+     "file": "english-std-03-both-pb-2023-ch-04-pic-030-3.jpg",
+     "printed_words": [
+      "5",
+      "6",
+      "I go to school every morning.",
+      "I go home every evening after school."
+     ],
+     "description": "Two numbered pictures with speech bubbles: 5 a girl with a school bag, 6 a boy with a school bag.",
+     "bytes": 128924,
+     "sha256": "867a196ac0ed6843f68633497fb817e54101641aa1bb0df95070db7b0f6c86fb",
+     "width": 1600,
+     "height": 819
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "31",
+     "file": "english-std-03-both-pb-2023-ch-04-pic-031-1.jpg",
+     "printed_words": [
+      "7",
+      "8",
+      "I clean the toilet every morning.",
+      "I water the plants every morning."
+     ],
+     "description": "Two numbered pictures with speech bubbles: 7 a boy cleans a toilet floor with a brush, 8 a girl waters plants with a watering can.",
+     "bytes": 158510,
+     "sha256": "1af39dd443b71abdaf7670cd6fe4ebec24dbb1ba118a6c2ee7559abb404ff77d",
+     "width": 1600,
+     "height": 841
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "31",
+     "file": "english-std-03-both-pb-2023-ch-04-pic-031-2.jpg",
+     "printed_words": [],
+     "description": "Three small pictures beside the verses: a girl combs her hair, washes her face over a basin and rides a bicycle.",
+     "bytes": 55792,
+     "sha256": "84847e948d68d0bedb4a2cc2a13bfe227f34e666004fcd53ac8207a4331bd3cd",
+     "width": 304,
+     "height": 1269
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "32",
+     "file": "english-std-03-both-pb-2023-ch-04-pic-032-1.jpg",
+     "printed_words": [],
+     "description": "Pupils sit at their desks in a classroom, and the teacher sits at the table in front of them.",
+     "bytes": 47690,
+     "sha256": "46e517292e0383930d0a83847a4ca53463e69b1cccb278b25e8e0048cc79bea5",
+     "width": 474,
+     "height": 394
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "33",
+     "file": "english-std-03-both-pb-2023-ch-04-pic-033-1.jpg",
+     "printed_words": [
+      "Monday",
+      "Tuesday",
+      "She ___ the flowers on ___.",
+      "She ___ the compound on ___."
+     ],
+     "description": "Two pictures: on Monday a woman waters flowers with a watering can, on Tuesday a girl sweeps the compound.",
+     "bytes": 151116,
+     "sha256": "da656f2fb211fb8d8d1dbdf13dd11956bddfae747d0d9b1c74dd3d80695b90bf",
+     "width": 1600,
+     "height": 830
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "33",
+     "file": "english-std-03-both-pb-2023-ch-04-pic-033-2.jpg",
+     "printed_words": [
+      "Wednesday",
+      "Thursday",
+      "She ___ the drum at school on ___.",
+      "She ___ her bicycle on ___."
+     ],
+     "description": "Two pictures: on Wednesday a girl beats a drum, on Thursday a girl rides a bicycle.",
+     "bytes": 114887,
+     "sha256": "d6edce4bea6a7c2c75aa997cf519b394d6ce306f701eb1ef3cb8105a492dfc5a",
+     "width": 1600,
+     "height": 838
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "34",
+     "file": "english-std-03-both-pb-2023-ch-04-pic-034-1.jpg",
+     "printed_words": [
+      "Friday",
+      "Saturday",
+      "She ___ rope on ___.",
+      "She ___ the kitchen on ___."
+     ],
+     "description": "Two pictures: on Friday a girl skips with a rope, on Saturday a woman cleans at the kitchen sink.",
+     "bytes": 140942,
+     "sha256": "b6defc00732adf77fd01906f7c3353ad78aba1e41608a29e3b9bce00616053a7",
+     "width": 1600,
+     "height": 813
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "37",
+     "file": "english-std-03-both-pb-2023-ch-04-pic-037-1.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "06:00 am",
+      "____________"
+     ],
+     "description": "Six numbered pictures: 1 a boy brushes his teeth, 2 a girl walks with a school bag, 3 a child with a school bag comes home and a woman waits at the door, 4 a girl sweeps, 5 a boy eats at a table, 6 a child writes at a desk under a lamp. Below picture 1 stands a time, below the others an empty line.",
+     "bytes": 155322,
+     "sha256": "ff289a136180f080bb4df94f1fa5d0482a633a498be42002cbe37edec5d890c2",
+     "width": 1538,
+     "height": 829
+    }
+   ],
+   "notes": [
+    {
+     "page": "29",
+     "note": "“everning”: Printed like this in question (iii)."
+    }
+   ]
+  },
+  {
+   "id": "english-std-03-both-pb-2023-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Unit Five",
+   "title": "Describing ongoing activities",
+   "status": "verified",
+   "printed_pages": [
+    "38",
+    "45"
+   ],
+   "pages": [
+    {
+     "printed": "38",
+     "pdf": 1,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 2,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 3,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 4,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 5,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 6,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 7,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 8,
+     "source": 52
+    }
+   ],
+   "words": 485,
+   "citation": "Tanzania Institute of Education (2023). English Pupil’s Book Standard Three. Third Edition 2023. ISBN 978-9987-09-913-9. Unit Five: Describing ongoing activities, pp. 38–45. Athanas Inspires AI Textbook Library, english-std-03-both-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-03-both-pb-2023-ch-05.md",
+     "bytes": 7730,
+     "sha256": "39c3dc56add605915d4100e10b0a268ab219e1e6c75907a2dbd0384785bdb32d"
+    },
+    "pdf": {
+     "name": "english-std-03-both-pb-2023-ch-05.pdf",
+     "bytes": 2051927,
+     "sha256": "493f74d3966ca2926654da032ae36a13b8091ae87e4cefcf03560c74c8ff5d3f"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Listening and oral practice",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Writing practice",
+     "page": "43"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "38",
+     "file": "english-std-03-both-pb-2023-ch-05-pic-038-1.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "She is _____________.",
+      "She is _____________."
+     ],
+     "description": "Two numbered pictures: 1 a girl rides a bicycle, 2 a girl reads a book.",
+     "bytes": 91922,
+     "sha256": "2ed5e1f4b64bda742b68c0eebb490b9bab6eb21825318960ec4266c6d6725d1f",
+     "width": 1600,
+     "height": 579
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "39",
+     "file": "english-std-03-both-pb-2023-ch-05-pic-039-1.jpg",
+     "printed_words": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "He is _____________.",
+      "He is _____________.",
+      "She is _____________.",
+      "He is _____________.",
+      "She is _____________.",
+      "She is _____________."
+     ],
+     "description": "Six numbered pictures: 3 a boy washes clothes in a basin, 4 a boy dances beside a radio, 5 a girl mops the floor, 6 a boy cooks on a stove beside a woman, 7 a girl watches cartoons on television, 8 a girl waters flowers with a hose.",
+     "bytes": 391824,
+     "sha256": "552cd8cada34cdbc0e14aa6e67fad956cfa3700f81baaf6f9ce64262617fbc65",
+     "width": 1600,
+     "height": 2114
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "40",
+     "file": "english-std-03-both-pb-2023-ch-05-pic-040-1.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "They are __________."
+     ],
+     "description": "Six numbered pictures with the same beginning of a sentence below each: 1 two people dig a farm with hoes, 2 people swim in a pool, 3 pupils study at tables, 4 two people water vegetables, 5 boys play basketball, 6 a family eats at a table.",
+     "bytes": 545145,
+     "sha256": "1a448506ec6eeb353d585f5a558465660ad17c0188628d2766ca33264d8f7734",
+     "width": 1600,
+     "height": 2029
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "41",
+     "file": "english-std-03-both-pb-2023-ch-05-pic-041-1.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "ENGLISH",
+      "He is _________.",
+      "He is _________.",
+      "He is _________.",
+      "He is _________.",
+      "She is _________.",
+      "She is _________."
+     ],
+     "description": "Six numbered pictures: 1 a boy cleans a blackboard, 2 a teacher teaches pupils at a blackboard, 3 a boy sweeps a classroom, 4 a man reads a book outside a house, 5 a girl plays a drum, 6 a girl sings into a microphone.",
+     "bytes": 444575,
+     "sha256": "e928fad65fb9b83622e3c1b1962aaa5ddea3a866fa25d93d648e3dc1431c8ecd",
+     "width": 1600,
+     "height": 2316
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "42",
+     "file": "english-std-03-both-pb-2023-ch-05-pic-042-1.jpg",
+     "printed_words": [
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "He is _________.",
+      "He is _________.",
+      "They are _________.",
+      "They are _________.",
+      "They are _________.",
+      "They are _________."
+     ],
+     "description": "Six numbered pictures: 7 a boy runs, 8 a boy eats a mango, 9 pupils clean a classroom, 10 boys run a race on a track, 11 pupils stand in a group and sing while one leads them, 12 three girls play rope skipping.",
+     "bytes": 408502,
+     "sha256": "1dda152a17503ee58fcfdd95c31e57e2b7068b7f9370de781426d7f96d7d50de",
+     "width": 1600,
+     "height": 2003
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "43",
+     "file": "english-std-03-both-pb-2023-ch-05-pic-043-1.jpg",
+     "printed_words": [
+      "1",
+      "2"
+     ],
+     "description": "Two numbered pictures: 1 a boy picks up a mango under a tree, 2 the boy eats the mango.",
+     "bytes": 94775,
+     "sha256": "aa8e69f1730ad9eac3296bcae697e8a311b1b349ff71b9c568a2acdf51f36496",
+     "width": 1365,
+     "height": 517
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "44",
+     "file": "english-std-03-both-pb-2023-ch-05-pic-044-1.jpg",
+     "printed_words": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "HOSPITAL"
+     ],
+     "description": "Four numbered pictures: 3 the boy holds his stomach and cries beside his parents, 4 the parents take him to a hospital, 5 he lies in a hospital bed with a drip while his parents are with him, 6 he walks out of the hospital with his parents.",
+     "bytes": 307551,
+     "sha256": "8f9ac2cab9a3f4e2139f62d36659573b8bb2b8edac1d2a67f5773b70f6d0f287",
+     "width": 1599,
+     "height": 1247
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "english-std-03-both-pb-2023-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Unit Six",
+   "title": "Connecting ideas using ‘and’ and ‘but’",
+   "status": "verified",
+   "printed_pages": [
+    "46",
+    "52"
+   ],
+   "pages": [
+    {
+     "printed": "46",
+     "pdf": 1,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 2,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 3,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 4,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 5,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 6,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 7,
+     "source": 59
+    }
+   ],
+   "words": 684,
+   "citation": "Tanzania Institute of Education (2023). English Pupil’s Book Standard Three. Third Edition 2023. ISBN 978-9987-09-913-9. Unit Six: Connecting ideas using ‘and’ and ‘but’, pp. 46–52. Athanas Inspires AI Textbook Library, english-std-03-both-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-03-both-pb-2023-ch-06.md",
+     "bytes": 7464,
+     "sha256": "984108775b989ff391573f2776536272c0624328e0a714fda8022f0feeb71356"
+    },
+    "pdf": {
+     "name": "english-std-03-both-pb-2023-ch-06.pdf",
+     "bytes": 1629039,
+     "sha256": "f70b50c4fa8ba18ce2720934ea7e4497968df86834dcfac040208c7d1b19ac08"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Listening and oral practice",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Writing practice",
+     "page": "48"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Listening and oral practice",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4: Writing practice",
+     "page": "51"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "46",
+     "file": "english-std-03-both-pb-2023-ch-06-pic-046-1.jpg",
+     "printed_words": [
+      "I like English.",
+      "I like Kiswahili.",
+      "I like English.",
+      "John",
+      "Sarah"
+     ],
+     "description": "John and Sarah stand side by side in school uniform with school bags. John has two speech bubbles about English and Kiswahili, and Sarah has one about English.",
+     "bytes": 166454,
+     "sha256": "f33b2df3962bd6dc0c6288212ec755512c354d9656825d8556d61f979bb6fa62",
+     "width": 1497,
+     "height": 1005
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "47",
+     "file": "english-std-03-both-pb-2023-ch-06-pic-047-1.jpg",
+     "printed_words": [
+      "I enjoy rope skipping.",
+      "I like rope skipping.",
+      "I like netball.",
+      "I enjoy rope skipping.",
+      "Neema",
+      "Asha",
+      "Jane"
+     ],
+     "description": "Three girls skip with a rope. Neema and Jane turn the rope, and Asha jumps. Neema and Jane each have one speech bubble, and Asha has two.",
+     "bytes": 205282,
+     "sha256": "43b530ec6ac7b389c52c7969c3d7f51f19025c1157f23ae1c42d65b79346d6ab",
+     "width": 1340,
+     "height": 1086
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "48",
+     "file": "english-std-03-both-pb-2023-ch-06-pic-048-1.jpg",
+     "printed_words": [
+      "I am happy.",
+      "I am healthy.",
+      "I have one sister.",
+      "I have one brother.",
+      "Dorika"
+     ],
+     "description": "A pupil named Dorika, with a hand at the chin, has four speech bubbles.",
+     "bytes": 110935,
+     "sha256": "d3e6a2833f7b38a775caa67d63b2c9c28b0f9e83f5742878ebf8e9a7181bd690",
+     "width": 1254,
+     "height": 820
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "49",
+     "file": "english-std-03-both-pb-2023-ch-06-pic-049-1.jpg",
+     "printed_words": [
+      "I like football.",
+      "I don’t like netball.",
+      "I like netball.",
+      "I don’t like football.",
+      "John",
+      "Sarah"
+     ],
+     "description": "John and Sarah stand side by side in school uniform with school bags. Each has two speech bubbles.",
+     "bytes": 180224,
+     "sha256": "aa04f88c7c9cb497211a3f312bb7f52fe31c7379235911b3138f6d9a1753160c",
+     "width": 1600,
+     "height": 958
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "50",
+     "file": "english-std-03-both-pb-2023-ch-06-pic-050-1.jpg",
+     "printed_words": [
+      "I like netball.",
+      "I like rope skipping.",
+      "I don’t like football.",
+      "I like football.",
+      "Neema",
+      "Asha",
+      "Jane"
+     ],
+     "description": "Three girls skip with a rope. Neema and Jane turn the rope, and Asha jumps. Neema and Jane each have one speech bubble, and Asha has two.",
+     "bytes": 215377,
+     "sha256": "b69a332aafe4037c57bd3cab8375337d712b6c90b8c39f57434a304c92cf9d5c",
+     "width": 1251,
+     "height": 1244
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "51",
+     "file": "english-std-03-both-pb-2023-ch-06-pic-051-1.jpg",
+     "printed_words": [
+      "I am not happy.",
+      "My parents are rich.",
+      "I have two sisters.",
+      "I don’t have a brother.",
+      "Dorika"
+     ],
+     "description": "A pupil named Dorika, with a hand at the chin, has four speech bubbles.",
+     "bytes": 114300,
+     "sha256": "25c9d6aa7441e4be764232a648098d018936457dd04a26b868597fd9b0b306a0",
+     "width": 1277,
+     "height": 820
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "english-std-03-both-pb-2023-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Unit Seven",
+   "title": "Reading a variety of texts",
+   "status": "verified",
+   "printed_pages": [
+    "53",
+    "59"
+   ],
+   "pages": [
+    {
+     "printed": "53",
+     "pdf": 1,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 2,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 3,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 4,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 5,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 6,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 7,
+     "source": 66
+    }
+   ],
+   "words": 843,
+   "citation": "Tanzania Institute of Education (2023). English Pupil’s Book Standard Three. Third Edition 2023. ISBN 978-9987-09-913-9. Unit Seven: Reading a variety of texts, pp. 53–59. Athanas Inspires AI Textbook Library, english-std-03-both-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-03-both-pb-2023-ch-07.md",
+     "bytes": 7718,
+     "sha256": "df79db4bf7b39f752f7eb5f0e1b17a4be1219b8159ccf8a849a1b386463a3c25"
+    },
+    "pdf": {
+     "name": "english-std-03-both-pb-2023-ch-07.pdf",
+     "bytes": 1696322,
+     "sha256": "99b67b05168c8f81fd3e5dd8d683ac99308d478e260cf0b8bc9c99d49b117571"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Reading two-syllable words",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Reading multi-syllable words",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Reading aloud grade-level texts",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "A bad man paid the price",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Two friends went fishing",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4: Oral practice",
+     "page": "58"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "53",
+     "file": "english-std-03-both-pb-2023-ch-07-pic-053-1.jpg",
+     "printed_words": [
+      "bas-ket",
+      "buck-et",
+      "pump-kin",
+      "scis-sors",
+      "egg-plant",
+      "lem-on"
+     ],
+     "description": "Six pictures with their names in syllables: a basket, a blue bucket, a pumpkin, a pair of scissors, an eggplant and a green lemon.",
+     "bytes": 172276,
+     "sha256": "6d382ff6987d1f10beb5ebd1ec5953427c282d27a62b27258363df1c7877649e",
+     "width": 1600,
+     "height": 991
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "54",
+     "file": "english-std-03-both-pb-2023-ch-07-pic-054-1.jpg",
+     "printed_words": [
+      "man-go",
+      "car-rot",
+      "on-ion",
+      "tooth-brush",
+      "or-ange",
+      "cab-bage"
+     ],
+     "description": "Six pictures with their names in syllables: a mango, a carrot, a red onion, a toothbrush, an orange and a cabbage.",
+     "bytes": 85149,
+     "sha256": "8ed6d8c5aba999fd9db22d7f87c27b04fd4d8abe785706f91682c4ef26eb900e",
+     "width": 1198,
+     "height": 816
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "55",
+     "file": "english-std-03-both-pb-2023-ch-07-pic-055-1.jpg",
+     "printed_words": [
+      "ba-na-na",
+      "co-co-nut",
+      "spec-ta-cles",
+      "um-brel-la",
+      "aer-o-plane",
+      "pa-pa-ya",
+      "ra-zor-blade",
+      "wa-ter-mel-on",
+      "sun-flow-er",
+      "to-ma-toes",
+      "mil-li-pede",
+      "wheel-bar-row",
+      "broc-co-li",
+      "mi-cro-phone",
+      "hip-po-po-tam-us"
+     ],
+     "description": "Fifteen pictures with their names in syllables: a banana, half a coconut, spectacles, an umbrella, an aeroplane, a papaya, a razor blade, a watermelon, a sunflower with seeds, tomatoes, a millipede, a wheelbarrow, broccoli, a microphone and a hippopotamus.",
+     "bytes": 402415,
+     "sha256": "59680723d7c250d6e9583d6fbb91271832724c387dfcb76f6e4e9a0d1f9bde23",
+     "width": 1600,
+     "height": 2211
+    }
+   ],
+   "notes": [
+    {
+     "page": "53",
+     "note": "“intonantion”: Printed like this in the introduction."
+    }
+   ]
+  },
+  {
+   "id": "english-std-03-both-pb-2023-ch-08",
+   "kind": "chapter",
+   "number": 8,
+   "label": "Unit Eight",
+   "title": "Recognising the basic features of spoken English",
+   "status": "verified",
+   "printed_pages": [
+    "60",
+    "66"
+   ],
+   "pages": [
+    {
+     "printed": "60",
+     "pdf": 1,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 2,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 3,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 4,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 5,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 6,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 7,
+     "source": 73
+    }
+   ],
+   "words": 881,
+   "citation": "Tanzania Institute of Education (2023). English Pupil’s Book Standard Three. Third Edition 2023. ISBN 978-9987-09-913-9. Unit Eight: Recognising the basic features of spoken English, pp. 60–66. Athanas Inspires AI Textbook Library, english-std-03-both-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-03-both-pb-2023-ch-08.md",
+     "bytes": 7056,
+     "sha256": "64c52eea8d3a68238ebb6ce59f8564008434d32e19c4babd84500ad7bb8ae262"
+    },
+    "pdf": {
+     "name": "english-std-03-both-pb-2023-ch-08.pdf",
+     "bytes": 1562537,
+     "sha256": "6f3f5647b140ade1d23606c04cdd6e8121efbfa09d161f3e410b99bdaec6430f"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "60"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Reading words with short vowels",
+     "page": "60"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Reading words with long vowels",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Reading words with short and long vowels",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4: Reading sentences containing words with short and long vowels",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maswi, the lucky boy",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5: Oral practice",
+     "page": "66"
+    }
+   ],
+   "figures": [],
+   "notes": []
+  }
+ ],
+ "quality": {
+  "pages_checked": 74,
+  "figures_checked": 59,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures are listed only where they matter for understanding the figure.",
+   "The page pictures in the PDFs are smaller copies of the originals, made for reading on a screen."
+  ],
+  "machine_agreement": {
+   "words": 7142,
+   "read_alike_by_two_programs": 6962,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-26",
+   "pages": [
+    "1",
+    "5",
+    "16",
+    "19",
+    "22",
+    "25",
+    "35",
+    "37",
+    "44",
+    "47",
+    "54",
+    "61"
+   ],
+   "words": 1056,
+   "word_differences": 3,
+   "identification_pages": [
+    "i",
+    "ii",
+    "back cover"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 67,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "First public version."
+  },
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "First public version."
+  }
+ ]
+}

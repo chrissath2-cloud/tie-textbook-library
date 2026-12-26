@@ -1,0 +1,2690 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "kiswahili-std-03-both-pb-2023",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-26",
+ "identity": {
+  "title": "Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu",
+  "subject": "kiswahili",
+  "subject_name": "Kiswahili",
+  "medium": "both",
+  "language": "sw",
+  "level": "std-03",
+  "level_name": "Darasa la Tatu",
+  "resource_type": "pb",
+  "resource_type_name": "Kitabu cha Mwanafunzi",
+  "publisher": "Taasisi ya Elimu Tanzania",
+  "year": 2023,
+  "publication": "Toleo la Kwanza 2018, Toleo la Pili 2023",
+  "edition": "Toleo la Pili 2023",
+  "isbn": "978-9987-09-877-4",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1117",
+   "date": "23 Oktoba, 2023",
+   "designation": "Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tatu"
+  }
+ },
+ "rights": {
+  "notice": "© Taasisi ya Elimu Tanzania 2023",
+  "holder": "Taasisi ya Elimu Tanzania",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Kiswahili 3 c.pdf",
+    "sha256": "c629bb591263ae400d4369345b2b2b57ea5ebf7667115e72e305e8f8d3d1515e",
+    "bytes": 26122266,
+    "pages": 98
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 98,
+ "complete": true,
+ "figures_pack": {
+  "name": "kiswahili-std-03-both-pb-2023-figures.zip",
+  "files": 68,
+  "cover": {
+   "file": "kiswahili-std-03-both-pb-2023-cover.jpg",
+   "bytes": 77768,
+   "sha256": "e071dbdc583c670b5bd28e682ce20d67d20205cca2f604671e8a215197c1b269",
+   "width": 520,
+   "height": 736
+  },
+  "bytes": 8232291,
+  "sha256": "745fb0baa9a5cde974dbaf1833f66f3e76f5ec3e67e9776c6767d0a5fb14e50d"
+ },
+ "parts": [
+  {
+   "id": "kiswahili-std-03-both-pb-2023-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Kurasa za mwanzo",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 98
+    }
+   ],
+   "words": 675,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-front.md",
+     "bytes": 7660,
+     "sha256": "02fdab4d951bdfbf37722a9921e65c1addff6f386b4fd18488d157144f2b96c9"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-front.pdf",
+     "bytes": 1284445,
+     "sha256": "17815c4fa08364885d0811673dc81688fef451e838b71211103d2901c60f2fa9"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shukurani",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "kiswahili-std-03-both-pb-2023-front-pic-cover-1.jpg",
+     "printed_words": [
+      "Kiswahili",
+      "Kitabu cha Mwanafunzi",
+      "Darasa la Tatu",
+      "Taasisi ya Elimu Tanzania",
+      "DARASA LA PILI",
+      "DARASA LA TATU"
+     ],
+     "description": "Jalada la kitabu. Wanafunzi waliovaa sare na mabegi mgongoni wanaingia kwa mstari katika chumba cha Darasa la Tatu, na mwalimu anawapokea mlangoni.",
+     "bytes": 382954,
+     "sha256": "3ff897988183eaf9f63125ed1dd49233a63a84eb5eca1c7c4bb6b96d6d1582d8",
+     "width": 1600,
+     "height": 2269
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "kiswahili-std-03-both-pb-2023-front-pic-i-1.jpg",
+     "printed_words": [
+      "JAMHURI YA MUUNGANO WA TANZANIA",
+      "WIZARA YA ELIMU, SAYANSI NA TEKNOLOJIA",
+      "Cheti cha Ithibati",
+      "Na. 1117",
+      "Jina la Chapisho: Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu",
+      "Mchapishaji: Taasisi ya Elimu Tanzania",
+      "Mwandishi: Taasisi ya Elimu Tanzania",
+      "ISBN: 978-9987-09-877-4",
+      "Kitabu hiki kimeidhinishwa na Wizara ya Elimu, Sayansi na Teknolojia tarehe 23 Oktoba, 2023 kuwa Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tatu katika Ngazi ya Elimu ya Msingi nchini Tanzania kulingana na Muhtasari wa Mwaka 2023.",
+      "Dkt. Lyabwene M. Mtahabwa",
+      "Kamishna wa Elimu"
+     ],
+     "description": "Cheti cha ithibati cha kitabu hiki, kilichosainiwa na Kamishna wa Elimu.",
+     "bytes": 381092,
+     "sha256": "a5071144bb5bc312d88a962602c3d15156f3d968606b264535cab6664a47781d",
+     "width": 1116,
+     "height": 1643
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "vi",
+     "file": "kiswahili-std-03-both-pb-2023-front-pic-vi-1.jpg",
+     "printed_words": [],
+     "description": "Msimbo wa QR unaoelekeza kwenye maktaba mtandao ya TET.",
+     "bytes": 17778,
+     "sha256": "fbbdc8b551b1c22695497cb00c6a4f622f5295d3b8f8c11790d611534d656a72",
+     "width": 253,
+     "height": 252
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "back cover",
+     "file": "kiswahili-std-03-both-pb-2023-front-pic-back-cover-1.jpg",
+     "printed_words": [
+      "Vitabu kutoka Taasisi ya Elimu Tanzania",
+      "Darasa la Tatu",
+      "English Pupil’s Book Standard Three",
+      "Sayansi",
+      "Jiografia na Mazingira",
+      "Hisabati",
+      "Kiarabu",
+      "Bonjour les Amis!",
+      "Kichina",
+      "Historia ya Tanzania na Maadili",
+      "Sanaa na Michezo",
+      "ISBN 978-9987-09-877-4",
+      "9 789987 098774"
+     ],
+     "description": "Jalada la nyuma lina picha ndogo za majalada ya vitabu vingine tisa vya Darasa la Tatu vya Taasisi ya Elimu Tanzania, msimbopau wenye ISBN na nembo ya taasisi.",
+     "bytes": 382247,
+     "sha256": "a84d54716892d4db54938fa6a06de4104cc7317cd2a8ef00d801fa6fa7f152eb",
+     "width": 1600,
+     "height": 2263
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Sura ya Kwanza",
+   "title": "Sauti za herufi mwambatano",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "10"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    }
+   ],
+   "words": 1049,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Kwanza: Sauti za herufi mwambatano, uk. 1–10. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-01.md",
+     "bytes": 11078,
+     "sha256": "e58b5132f4afcbc75c96e3725d09f022a99dfdbeaa512237b463669d72255b2b"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-01.pdf",
+     "bytes": 1787179,
+     "sha256": "61f4da3256ec76162ca8c358d632738b0eff20a2e952bd9ce99639dc806e0e58"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Aina za herufi katika shairi hili",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Darasa jipya",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "3"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Utungaji",
+     "page": "10"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "3",
+     "file": "kiswahili-std-03-both-pb-2023-ch-01-pic-003-1.jpg",
+     "printed_words": [
+      "DARASA LA PILI",
+      "DARASA LA TATU"
+     ],
+     "description": "Wanafunzi waliovaa sare wanaingia kwa mstari katika chumba cha Darasa la Tatu, na mwalimu anawapokea mlangoni.",
+     "bytes": 328006,
+     "sha256": "7aad3731b87a8c299e07ed2e5235121b6d7fd8d56ec4b862da638f8aff1dc943",
+     "width": 1600,
+     "height": 1221
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "5",
+     "file": "kiswahili-std-03-both-pb-2023-ch-01-pic-005-1.jpg",
+     "printed_words": [],
+     "description": "Picha mbili za sehemu A: (i) chungwa lenye jani na (ii) dimbwi la maji ardhini.",
+     "bytes": 111719,
+     "sha256": "281c7bf960fc4d80fbb4a7019a308d9aa72037f05ae4768457282c78593036e9",
+     "width": 934,
+     "height": 1076
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "6",
+     "file": "kiswahili-std-03-both-pb-2023-ch-01-pic-006-1.jpg",
+     "printed_words": [],
+     "description": "Picha tatu za sehemu A: (iii) mtumbwi majini, (iv) fyekeo na (v) mwanafunzi mwenye begi mgongoni.",
+     "bytes": 103404,
+     "sha256": "3bac63e86a3a6e72a3f15e90932c65afee25117b291bb5f5c96ed7a583c36cc7",
+     "width": 936,
+     "height": 1920
+    }
+   ],
+   "notes": [
+    {
+     "page": "5",
+     "note": "“MTUMBWI”: Katika jedwali la swali C, herufi za neno la mfano zimezungushiwa mstari mwekundu."
+    }
+   ]
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Sura ya Pili",
+   "title": "Kuzungumza",
+   "status": "verified",
+   "printed_pages": [
+    "11",
+    "15"
+   ],
+   "pages": [
+    {
+     "printed": "11",
+     "pdf": 1,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 2,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 3,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 4,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 5,
+     "source": 22
+    }
+   ],
+   "words": 528,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Pili: Kuzungumza, uk. 11–15. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-02.md",
+     "bytes": 5898,
+     "sha256": "0587fe1c214287ad4dc1723e3425fa1de987db3e33ab588c01d2e3a8893b314b"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-02.pdf",
+     "bytes": 950448,
+     "sha256": "b4d5fdb13ea59aea9391c38c59731ab3da0ca22c92c7f8ecd43087742eb7fad4"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya Kufanya",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Utungaji",
+     "page": "15"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "11",
+     "file": "kiswahili-std-03-both-pb-2023-ch-02-pic-011-1.jpg",
+     "printed_words": [],
+     "description": "Chui ameketi juu ya jiwe kubwa na anazungumza na Sungura aliyesimama chini kwenye majani.",
+     "bytes": 269263,
+     "sha256": "a3c7617e868ec763893989d4b9cb84b09ceeb84b181f413dbf4bd7d7662eb92b",
+     "width": 1476,
+     "height": 1055
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "13",
+     "file": "kiswahili-std-03-both-pb-2023-ch-02-pic-013-1.jpg",
+     "printed_words": [
+      "1.",
+      "2.",
+      "3.",
+      "4.",
+      "5."
+     ],
+     "description": "Jedwali la picha lenye mistari mitano. Kila mstari una kitu kimoja upande wa kushoto na vinne upande wa kulia: 1 kiti, 2 mti, 3 mpira, 4 chungwa na 5 daftari.",
+     "bytes": 254718,
+     "sha256": "62bdfbcb494ac953eba923bd75c53133d85bfd4c183bf313738f70fa5d4b7ab9",
+     "width": 1600,
+     "height": 1485
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Sura ya Tatu",
+   "title": "Kutumia msamiati",
+   "status": "verified",
+   "printed_pages": [
+    "16",
+    "20"
+   ],
+   "pages": [
+    {
+     "printed": "16",
+     "pdf": 1,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 2,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 3,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 4,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 5,
+     "source": 27
+    }
+   ],
+   "words": 626,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Tatu: Kutumia msamiati, uk. 16–20. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-03.md",
+     "bytes": 6313,
+     "sha256": "a163494ce105b667c36b5128c49a3457c0ec0450a6f3f135e9e7a27f6ff50ef7"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-03.pdf",
+     "bytes": 990941,
+     "sha256": "c06b437f3cf65c68cdf712ffc3010577e9821e08a4941d62a6221af779d088ae"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Basi la Lipayo",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Miundo",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya Kufanya",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Utungaji",
+     "page": "20"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "17",
+     "file": "kiswahili-std-03-both-pb-2023-ch-03-pic-017-1.jpg",
+     "printed_words": [
+      "Lipayo",
+      "Lipayo"
+     ],
+     "description": "Abiria wenye mizigo wanapanda basi kubwa linaloitwa Lipayo. Kondakta anapokea nauli kando ya mlango.",
+     "bytes": 272516,
+     "sha256": "e35621f8dc6e20e49d60119f0c5b622f5fea34090ec56d3e131df4371a8e947d",
+     "width": 1600,
+     "height": 1267
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Sura ya Nne",
+   "title": "Visawe na vinyume",
+   "status": "verified",
+   "printed_pages": [
+    "21",
+    "30"
+   ],
+   "pages": [
+    {
+     "printed": "21",
+     "pdf": 1,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 2,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 3,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 4,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 5,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 6,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 7,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 8,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 9,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 10,
+     "source": 37
+    }
+   ],
+   "words": 847,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Nne: Visawe na vinyume, uk. 21–30. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-04.md",
+     "bytes": 11889,
+     "sha256": "557b63e4f2ca5d50abf26447137b03feeb4b3575c4a9b142c3a21a94cfed555b"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-04.pdf",
+     "bytes": 1748590,
+     "sha256": "7fedcbe69cd97ebb40253e56898a1c48677c4b46cebff0b4cfd241d9eaad1842"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "21"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ndovu na Mbogo",
+     "page": "21"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Utungaji",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mfalme mjinga",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi",
+     "page": "30"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-023-1.jpg",
+     "printed_words": [
+      "(i)",
+      "(ii)"
+     ],
+     "description": "Picha mbili: (i) gari jeupe na (ii) tembo.",
+     "bytes": 87377,
+     "sha256": "8d253d3c6e5d687e35924e546a057369d8f103f321641a9e42500f2c8f07c1b1",
+     "width": 1600,
+     "height": 427
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-023-2.jpg",
+     "printed_words": [
+      "(iii)",
+      "(iv)",
+      "10000",
+      "Mfano"
+     ],
+     "description": "Picha mbili: (iii) pipi tatu na (iv) sarafu na noti ya shilingi elfu kumi.",
+     "bytes": 91130,
+     "sha256": "39fbcc3be5ad1c6ea9d2c14df310d47752f0fe4f159e99f2d625877eb0e14d4d",
+     "width": 1600,
+     "height": 391
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-023-3.jpg",
+     "printed_words": [
+      "(v)",
+      "(vi)"
+     ],
+     "description": "Picha mbili: (v) kalamu ya wino na (vi) kijana anayepanda mnazi.",
+     "bytes": 99315,
+     "sha256": "8b46a9672aa416876ce67ce8354a6be8d8d0dd6a4dd3166a1091d356a5920a99",
+     "width": 1600,
+     "height": 424
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-024-1.jpg",
+     "printed_words": [
+      "Mfano",
+      "(i)",
+      "treni",
+      "garimoshi"
+     ],
+     "description": "Mfano (i): picha ya treni ya moshi, na kando yake majina mawili.",
+     "bytes": 37235,
+     "sha256": "59fabbcb40e9f0d683125a2baba2bba8a53f5c577b4306c3408a7d87bef20085",
+     "width": 748,
+     "height": 294
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "25",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-025-1.jpg",
+     "printed_words": [
+      "(ii)",
+      "(iii)"
+     ],
+     "description": "Picha mbili zenye nafasi wazi ya kuandika majina: (ii) rundo la dagaa na (iii) televisheni.",
+     "bytes": 142356,
+     "sha256": "907b19d7b7ca3cbb14a4573e5b8ad6049e9fade8d33ba2e775586b9c0c6139bd",
+     "width": 1600,
+     "height": 1076
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "25",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-025-2.jpg",
+     "printed_words": [
+      "(iv)",
+      "(v)"
+     ],
+     "description": "Picha mbili zenye nafasi wazi ya kuandika majina: (iv) mende na (v) bibi kizee anayetembea kwa mkongojo.",
+     "bytes": 128474,
+     "sha256": "d47c9a94933d737a0c7a26f52e17651ab37706ae3e70e90608cba85ff5f2cc7d",
+     "width": 1600,
+     "height": 1253
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-026-1.jpg",
+     "printed_words": [
+      "tembea",
+      "kimbia"
+     ],
+     "description": "Picha mbili za mwanafunzi mwenye begi: katika ya kwanza anatembea, katika ya pili anakimbia.",
+     "bytes": 119899,
+     "sha256": "04ed2cb849bd49f60a754800744881b24898fc91b5e512cc73a13a5c9384321e",
+     "width": 1600,
+     "height": 776
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-027-1.jpg",
+     "printed_words": [
+      "(i)"
+     ],
+     "description": "Mwanafunzi anapanda ngazi, na mwanafunzi anashuka ngazi.",
+     "bytes": 67007,
+     "sha256": "5a291e64655da65328e6b12f50cc4ad7b36e8b0e6d6a079b8ab40cf1fdadea0d",
+     "width": 1600,
+     "height": 563
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-027-2.jpg",
+     "printed_words": [
+      "(ii)"
+     ],
+     "description": "Nyumba chafu iliyochakaa, na nyumba safi iliyopakwa rangi.",
+     "bytes": 125108,
+     "sha256": "be2a0e8b305368eab301bf952ce743de76efc366ff7adeaf484116af53c182cd",
+     "width": 1600,
+     "height": 580
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-027-3.jpg",
+     "printed_words": [
+      "(iii)"
+     ],
+     "description": "Ndege inapaa juu ya uwanja, na ndege imetua kwenye uwanja.",
+     "bytes": 126620,
+     "sha256": "794f1f6b422e7e27bd7fd8a296fbb940549d83d0a14065118b19ee23f8954ab0",
+     "width": 1600,
+     "height": 568
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-027-4.jpg",
+     "printed_words": [
+      "(iv)"
+     ],
+     "description": "Mwanafunzi ameketi kwenye kiti, na mwanafunzi amesimama kando ya kiti.",
+     "bytes": 85918,
+     "sha256": "138c9c5e63b81192de64aa1a4145dd6750d79b6665ff84e4c153abc719f709ee",
+     "width": 1600,
+     "height": 623
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "28",
+     "file": "kiswahili-std-03-both-pb-2023-ch-04-pic-028-1.jpg",
+     "printed_words": [
+      "(v)"
+     ],
+     "description": "Mwanafunzi anafungua mlango, na mwanafunzi anafunga mlango.",
+     "bytes": 78343,
+     "sha256": "da039ce888e42120575f0be6063a72ec9350ab0e33dadbdcfa23f86ecb2b15d2",
+     "width": 1600,
+     "height": 688
+    }
+   ],
+   "notes": [
+    {
+     "page": "22",
+     "note": "“Maneno yaliyokozwa wino katika hadithi “Ndovu na Mbogo”: Ukurasa wa 21: Ndovu, Mbogo, nyanya, gulioni, dagaa, jamvi. Ukurasa wa 22: motokaa, tumbili, ubwabwa, peremende."
+    },
+    {
+     "page": "26",
+     "note": "“Maneno yaliyokozwa wino katika zoezi F”: alipanda, alikwea; (i) wakae; (ii) katani; (iii) sikukuu; (iv) Paka; (v) madawati (sehemu “dawati”)."
+    },
+    {
+     "page": "28",
+     "note": "“iliyowachwa”: Imechapwa hivyo katika swali I."
+    }
+   ]
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Sura ya Tano",
+   "title": "Methali, nahau na vitendawili",
+   "status": "verified",
+   "printed_pages": [
+    "31",
+    "41"
+   ],
+   "pages": [
+    {
+     "printed": "31",
+     "pdf": 1,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 2,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 3,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 4,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 5,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 6,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 7,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 8,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 9,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 10,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 11,
+     "source": 48
+    }
+   ],
+   "words": 1367,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Tano: Methali, nahau na vitendawili, uk. 31–41. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-05.md",
+     "bytes": 14952,
+     "sha256": "ac19eb3895b1f447cfe95d22ec64000ab1e7e08572593cb9445c434581d64c1b"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-05.pdf",
+     "bytes": 2272210,
+     "sha256": "e70c16dbee00304b3dfa079c9f534c36c76952ac947a1135d3e702543acccc1e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "31"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "31"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Rushwa ni adui wa haki",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Methali",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kwanza ya kufanya",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Nahau",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya pili ya kufanya",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Vitendawili",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya tatu ya kufanya",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Utungaji",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Madhara ya dawa za kulevya",
+     "page": "41"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "35",
+     "file": "kiswahili-std-03-both-pb-2023-ch-05-pic-035-1.jpg",
+     "printed_words": [
+      "1."
+     ],
+     "description": "Bomba lenye uso linamwaga maji kwenye ndoo nyekundu yenye uso wa tabasamu.",
+     "bytes": 53227,
+     "sha256": "743ba20d2de5b4a2874833a128cb2fb15cf826ac5e640fda4c74d977da003d28",
+     "width": 725,
+     "height": 731
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "35",
+     "file": "kiswahili-std-03-both-pb-2023-ch-05-pic-035-2.jpg",
+     "printed_words": [
+      "2."
+     ],
+     "description": "Ndoo nyekundu yenye uso wa tabasamu imejaa maji.",
+     "bytes": 56615,
+     "sha256": "787faafd96d91a40dcabd765bc518bad4b47eec5be20f80103deaf7aa0e6228e",
+     "width": 746,
+     "height": 657
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "35",
+     "file": "kiswahili-std-03-both-pb-2023-ch-05-pic-035-3.jpg",
+     "printed_words": [
+      "3."
+     ],
+     "description": "Nyuki wanaruka kuzunguka mzinga wenye masega ya asali kwenye mti.",
+     "bytes": 125148,
+     "sha256": "b307220b28fd212a6b6a569bb6317d96ba2be1537ea4253cfe837005d650fcc3",
+     "width": 796,
+     "height": 663
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "kiswahili-std-03-both-pb-2023-ch-05-pic-036-1.jpg",
+     "printed_words": [
+      "4."
+     ],
+     "description": "Nyegere anakula asali kwenye masega huku nyuki wakiruka karibu yake.",
+     "bytes": 61021,
+     "sha256": "2525c3f45d63f1054a87bfb2cd702bb1f615db97d38dce4817b1796c8bf44731",
+     "width": 810,
+     "height": 625
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "kiswahili-std-03-both-pb-2023-ch-05-pic-036-2.jpg",
+     "printed_words": [
+      "5."
+     ],
+     "description": "Sungura anaruka.",
+     "bytes": 59851,
+     "sha256": "171de2b51e3cc079376fbc390bde4cde5dffd89aabe5c67b951cf3cc0447f984",
+     "width": 682,
+     "height": 733
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "kiswahili-std-03-both-pb-2023-ch-05-pic-036-3.jpg",
+     "printed_words": [
+      "6."
+     ],
+     "description": "Fisi mwenye madoa amesimama.",
+     "bytes": 57693,
+     "sha256": "ac815b2b4784a10d420b121439210dec6429ec4754bcb85c595436217abbdfe0",
+     "width": 785,
+     "height": 564
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "37",
+     "file": "kiswahili-std-03-both-pb-2023-ch-05-pic-037-1.jpg",
+     "printed_words": [],
+     "description": "Picha ya redio katika sehemu B.",
+     "bytes": 20443,
+     "sha256": "944a174b7e2aacd4f6d059bd43c1aba1cd4bbf1d1f9064a85a097f97afdb6545",
+     "width": 489,
+     "height": 310
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "38",
+     "file": "kiswahili-std-03-both-pb-2023-ch-05-pic-038-1.jpg",
+     "printed_words": [],
+     "description": "Picha sita za sehemu B kutoka juu kwenda chini: yai, mhogo wenye mizizi, nanasi, kinyonga, uyoga na mhindi.",
+     "bytes": 160029,
+     "sha256": "5c9f13e42e0562978c30de2c87015b4d7e5cf826395fa13e4e98ad1c222da49b",
+     "width": 708,
+     "height": 2503
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "40",
+     "file": "kiswahili-std-03-both-pb-2023-ch-05-pic-040-1.jpg",
+     "printed_words": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)",
+      "(e)",
+      "(f)"
+     ],
+     "description": "Picha sita: (a) panzi, (b) nge, (c) kiwavi kwenye jani, (d) buibui, (e) nyuki na (f) siafu wanaotembea kwa mstari.",
+     "bytes": 170163,
+     "sha256": "77074a32783d68ce5dbe204a9a482f99deabb27644349953c667c264b4ed21ed",
+     "width": 1600,
+     "height": 1368
+    }
+   ],
+   "notes": [
+    {
+     "page": "37",
+     "note": "“Nahau zilizopigiwa mstari katika Zoezi la 4”: alikata shauri; amua; amepata jiko; amevaa miwani; mkono mrefu; bega kwa bega; mkono wa birika."
+    }
+   ]
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Sura ya Sita",
+   "title": "Alama za uandishi",
+   "status": "verified",
+   "printed_pages": [
+    "42",
+    "51"
+   ],
+   "pages": [
+    {
+     "printed": "42",
+     "pdf": 1,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 2,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 3,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 4,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 5,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 6,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 7,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 8,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 9,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 10,
+     "source": 58
+    }
+   ],
+   "words": 860,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Sita: Alama za uandishi, uk. 42–51. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-06.md",
+     "bytes": 11860,
+     "sha256": "c3022f33e079bb37d86ea85247945935441862b109347795fe8db0fe4d6a18e8"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-06.pdf",
+     "bytes": 1929752,
+     "sha256": "51ec6a4c1cd037f3eb82f6ba98ecd49800c1d1832d0c80242b82a10be5e3d8ef"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kituo cha afya",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "44"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maswali",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Utungaji",
+     "page": "51"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "43",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-043-1.jpg",
+     "printed_words": [
+      "CHUMBA CHA DAKTARI"
+     ],
+     "description": "Wagonjwa wameketi kwenye benchi nje ya chumba cha daktari. Muuguzi aliyevaa sare nyeupe amesimama na karatasi mbele ya wavulana wawili.",
+     "bytes": 333238,
+     "sha256": "83fddbb77c28b3d11be0c883bff0443d5d5f69a3cf0d396cd7aa25734085518f",
+     "width": 1600,
+     "height": 1075
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "45",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-045-1.jpg",
+     "printed_words": [
+      "(i)"
+     ],
+     "description": "Mpira upo chini ya kiti cha mbao.",
+     "bytes": 43196,
+     "sha256": "a94cb66120ea2f84872822a3f3555ff61a94bc20f5d5a8b207a243cef2bd7193",
+     "width": 926,
+     "height": 706
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "45",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-045-2.jpg",
+     "printed_words": [
+      "(ii)"
+     ],
+     "description": "Begi la shule lipo juu ya meza.",
+     "bytes": 47815,
+     "sha256": "359a5847f9fcfd93adbbb835907f3edc83b680bfd19ffaa33456d79ff766210f",
+     "width": 926,
+     "height": 664
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "46",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-046-1.jpg",
+     "printed_words": [
+      "(iii)"
+     ],
+     "description": "Msichana amesimama nyuma ya ndoo nyekundu.",
+     "bytes": 44423,
+     "sha256": "7b66ad5fe3368eaf16b24e83fbd96a2e6dc148db9cb2416f0ca77e58860f018d",
+     "width": 853,
+     "height": 651
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "46",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-046-2.jpg",
+     "printed_words": [
+      "(iv)"
+     ],
+     "description": "Kikombe cha rangi ya waridi kipo ndani ya kabati.",
+     "bytes": 55974,
+     "sha256": "c9e09a6b176e83787b600def0c70aecca72136c0ce72d330bc9127ee78818fd6",
+     "width": 850,
+     "height": 651
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "47",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-047-1.jpg",
+     "printed_words": [],
+     "description": "Mvulana na msichana waliovaa sare wamesimama kando kwa kando. Msichana anamnyooshea mvulana mkono.",
+     "bytes": 78044,
+     "sha256": "9477c5d98762fafb45880883f33bf303d43ca14cbe666e6b2e4e28bcae8efd18",
+     "width": 1332,
+     "height": 784
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "47",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-047-2.jpg",
+     "printed_words": [],
+     "description": "Basi la njano linafuata lori la zambarau barabarani.",
+     "bytes": 158289,
+     "sha256": "ceabd402ce63386be434e7254b5b29242d4322bc53ecd37d1441cca977b3b505",
+     "width": 1332,
+     "height": 909
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "48",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-048-1.jpg",
+     "printed_words": [],
+     "description": "Ng’ombe mweusi na mweupe anatembea mbele, na mbuzi yupo nyuma yake.",
+     "bytes": 226555,
+     "sha256": "915ed6d8ea3670b1f0c7dd110ac7c96e66ade69b0dce749e78da86dba3c06811",
+     "width": 1600,
+     "height": 609
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "48",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-048-2.jpg",
+     "printed_words": [],
+     "description": "Mtoto aliyevaa sare na begi anatembea ukingoni mwa barabara.",
+     "bytes": 227970,
+     "sha256": "ffcebe80ce0e2109d83ed0c013d8e32aaaaa278e26b58099a744e5c0b6a530e5",
+     "width": 1600,
+     "height": 1222
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "48",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-048-3.jpg",
+     "printed_words": [],
+     "description": "Mtoto amesimama kati ya mama na baba, wote wakiwa wameshikana mikono.",
+     "bytes": 106780,
+     "sha256": "9c41c1aea87c135c98b36dee088772824267d2f4f3eaf3d59efc41005f07286b",
+     "width": 1600,
+     "height": 847
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "49",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-049-1.jpg",
+     "printed_words": [],
+     "description": "Mvulana ameketi juu ya mwembe kando ya nyumba na kuchuma maembe. Watoto wawili chini wanaokota maembe na kuyatia ndooni.",
+     "bytes": 142428,
+     "sha256": "261782a8149ba9ba1994883d0e970be74ecb829cce14034699fcfba161141408",
+     "width": 920,
+     "height": 447
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "50",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-050-1.jpg",
+     "printed_words": [
+      "(i)",
+      "."
+     ],
+     "description": "Msichana ameshika kadi yenye alama ya nukta.",
+     "bytes": 24982,
+     "sha256": "08f6c6140450750f875a49cc0a26f3d2d59329a57ef77ea7ced18973feb3176b",
+     "width": 413,
+     "height": 616
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "50",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-050-2.jpg",
+     "printed_words": [
+      "(ii)",
+      ","
+     ],
+     "description": "Mvulana ameshika kadi yenye alama ya mkato.",
+     "bytes": 23305,
+     "sha256": "31edaab56a5043e118b1ecdd46b11d0fcf448237422fdbc8f562c1d507742d42",
+     "width": 410,
+     "height": 579
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "50",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-050-3.jpg",
+     "printed_words": [
+      "(iii)",
+      "!"
+     ],
+     "description": "Msichana ameshika kadi yenye alama ya mshangao.",
+     "bytes": 27171,
+     "sha256": "6953fee0ec5fdec0001904b00943ec846e7d9e14e8f9e71a5f71b0d7eac97039",
+     "width": 424,
+     "height": 640
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "50",
+     "file": "kiswahili-std-03-both-pb-2023-ch-06-pic-050-4.jpg",
+     "printed_words": [
+      "(iv)",
+      "?"
+     ],
+     "description": "Mvulana ameshika kadi yenye alama ya kiulizo.",
+     "bytes": 31719,
+     "sha256": "cf8e6f57edbc8b15234e0622fb9259a822e8e95fbc6e228f874fce537c24551e",
+     "width": 360,
+     "height": 644
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Sura ya Saba",
+   "title": "Kusikiliza mazungumzo",
+   "status": "verified",
+   "printed_pages": [
+    "52",
+    "56"
+   ],
+   "pages": [
+    {
+     "printed": "52",
+     "pdf": 1,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 2,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 3,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 4,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 5,
+     "source": 63
+    }
+   ],
+   "words": 664,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Saba: Kusikiliza mazungumzo, uk. 52–56. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-07.md",
+     "bytes": 6786,
+     "sha256": "ef596bcac426e36f634a61100177366b1314e97dded1dbbd4b94ad593d9bdfaa"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-07.pdf",
+     "bytes": 1075352,
+     "sha256": "6f873a6a5d758810ee546b9b92d4d172088595c691d437fa26c16f043cd80bf6"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kusoma ni haki yetu",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Utungaji",
+     "page": "56"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "53",
+     "file": "kiswahili-std-03-both-pb-2023-ch-07-pic-053-1.jpg",
+     "printed_words": [],
+     "description": "Watoto watatu wanazungumza njiani malishoni. Kando yao kuna mbuzi na ng’ombe wenye pembe ndefu.",
+     "bytes": 186352,
+     "sha256": "c2b0737b392df866d9b7dc9f536c6ed0ad6ac175b29594139c8125d58bc208ad",
+     "width": 1273,
+     "height": 749
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-08",
+   "kind": "chapter",
+   "number": 8,
+   "label": "Sura ya Nane",
+   "title": "Kutumia kamusi",
+   "status": "verified",
+   "printed_pages": [
+    "57",
+    "63"
+   ],
+   "pages": [
+    {
+     "printed": "57",
+     "pdf": 1,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 2,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 3,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 4,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 5,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 6,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 7,
+     "source": 70
+    }
+   ],
+   "words": 805,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Nane: Kutumia kamusi, uk. 57–63. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-08.md",
+     "bytes": 7500,
+     "sha256": "2494d2a7c2c3d86eae520d524492a5663998aa009b847fc684d0660a0bdc7331"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-08.pdf",
+     "bytes": 1291281,
+     "sha256": "dbcd2af96983687993f11f39bc8da89eca2ce9f4b811b410f1b33eee06fafde7"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "57"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "57"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Tutumie kamusi",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Ufahamu",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Msamiati",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Ufahamu",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Mazoezi ya lugha",
+     "page": "63"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya",
+     "page": "63"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Utungaji",
+     "page": "63"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "59",
+     "file": "kiswahili-std-03-both-pb-2023-ch-08-pic-059-1.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wameketi kwenye madawati kwa makundi na kusoma kamusi.",
+     "bytes": 112962,
+     "sha256": "64e3a0567bb8643cbaecedd47950d4a1518b3c007829e3d6e4dec0b19af2ce75",
+     "width": 932,
+     "height": 641
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-09",
+   "kind": "chapter",
+   "number": 9,
+   "label": "Sura ya Tisa",
+   "title": "Kusoma kwa ufahamu na ufasaha",
+   "status": "verified",
+   "printed_pages": [
+    "64",
+    "69"
+   ],
+   "pages": [
+    {
+     "printed": "64",
+     "pdf": 1,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 2,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 3,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 4,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 5,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 6,
+     "source": 76
+    }
+   ],
+   "words": 682,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Tisa: Kusoma kwa ufahamu na ufasaha, uk. 64–69. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-09.md",
+     "bytes": 7102,
+     "sha256": "d46d2427d236b8a252835a2805f0730a6fa2c818fe90e136f9e5e4f7222244fc"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-09.pdf",
+     "bytes": 1234883,
+     "sha256": "9c04703ffaad1f9678963e312e4a9a1b0f9252ca7f4195e2ae7817dc78cb2005"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mtoto mwema",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "66"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya",
+     "page": "69"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Utungaji",
+     "page": "69"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "65",
+     "file": "kiswahili-std-03-both-pb-2023-ch-09-pic-065-1.jpg",
+     "printed_words": [],
+     "description": "Mvulana anaosha vyombo kwenye beseni nje ya nyumba, na mwanamke anafagia uwanja.",
+     "bytes": 208018,
+     "sha256": "720d7dac59f79499c29af1fcb7fc4738a81f5a98f8725414afbb77bc4f9dd860",
+     "width": 1057,
+     "height": 656
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "66",
+     "file": "kiswahili-std-03-both-pb-2023-ch-09-pic-066-1.jpg",
+     "printed_words": [],
+     "description": "Bibi kizee aliyebeba kuni kichwani anatembea kwa mkongojo. Mwanafunzi anatembea kando yake akiwa amebeba kikapu kichwani.",
+     "bytes": 160495,
+     "sha256": "ceeae6b28555da40faa9889ba725185ba04bf0bc4cab599c505ba9b45adde964",
+     "width": 1166,
+     "height": 846
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-10",
+   "kind": "chapter",
+   "number": 10,
+   "label": "Sura ya Kumi",
+   "title": "Ninaweza kuandika",
+   "status": "verified",
+   "printed_pages": [
+    "70",
+    "74"
+   ],
+   "pages": [
+    {
+     "printed": "70",
+     "pdf": 1,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 2,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 3,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 4,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 5,
+     "source": 81
+    }
+   ],
+   "words": 678,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Kumi: Ninaweza kuandika, uk. 70–74. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-10.md",
+     "bytes": 6756,
+     "sha256": "cda8d74df2577a24d8e1fb7dde58484a84f15bce0755b471842ed4f292f88894"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-10.pdf",
+     "bytes": 1085634,
+     "sha256": "57526de83e04d60707844382419854755306c7c1d542540359cbe3b26f072db4"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "70"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Siku ambayo sitaisahau",
+     "page": "70"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Utungaji",
+     "page": "74"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "71",
+     "file": "kiswahili-std-03-both-pb-2023-ch-10-pic-071-1.jpg",
+     "printed_words": [],
+     "description": "Lori lililobeba mchanga linaingia kwenye makutano ya barabara yenye taa za kuongozea magari, na gari dogo jeupe linakuja kutoka upande mwingine.",
+     "bytes": 277479,
+     "sha256": "8895b1662fd3a7c8266c7dca784c2cd3e43eb67f5fcbced747f78b275b41d794",
+     "width": 1600,
+     "height": 1166
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-11",
+   "kind": "chapter",
+   "number": 11,
+   "label": "Sura ya Kumi na Moja",
+   "title": "Kuchambua matini",
+   "status": "verified",
+   "printed_pages": [
+    "75",
+    "78"
+   ],
+   "pages": [
+    {
+     "printed": "75",
+     "pdf": 1,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 2,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 3,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 4,
+     "source": 85
+    }
+   ],
+   "words": 447,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Kumi na Moja: Kuchambua matini, uk. 75–78. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-11.md",
+     "bytes": 5205,
+     "sha256": "e8fd2a014d7fe19efc5c3cf7b4fbe1ceb043787febf524f504a564dce14aeaae"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-11.pdf",
+     "bytes": 781615,
+     "sha256": "7b0b12b1e75ded3555c53a18f5ea7b12c8aeb98475772da12f0cdd0e19032a76"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shairi",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Tuyatunze mazingira",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Habari",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Utungaji",
+     "page": "78"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "76",
+     "file": "kiswahili-std-03-both-pb-2023-ch-11-pic-076-1.jpg",
+     "printed_words": [],
+     "description": "Watu wanne wanafanya usafi kuzunguka nyumba yenye paa jekundu: mmoja anafyeka, mmoja anafagia, mmoja anaokota taka na mmoja anamwagilia maua. Kuna pipa la taka.",
+     "bytes": 89162,
+     "sha256": "0c9ec725a7fc39b43b61c7f2d39fb5d46e5f2a8729877861a3f0d7216713b070",
+     "width": 838,
+     "height": 584
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-03-both-pb-2023-ch-12",
+   "kind": "chapter",
+   "number": 12,
+   "label": "Sura ya Kumi na Mbili",
+   "title": "Kusimulia hadithi",
+   "status": "verified",
+   "printed_pages": [
+    "79",
+    "90"
+   ],
+   "pages": [
+    {
+     "printed": "79",
+     "pdf": 1,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 2,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 3,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 4,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 5,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 6,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 7,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 8,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 9,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 10,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 11,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 12,
+     "source": 97
+    }
+   ],
+   "words": 1283,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Pili 2023. ISBN 978-9987-09-877-4. Sura ya Kumi na Mbili: Kusimulia hadithi, uk. 79–90. Athanas Inspires AI Textbook Library, kiswahili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-12.md",
+     "bytes": 14595,
+     "sha256": "56504b2f70865772a67a667ca3713a99c78187e171c290bb772de4b63b8bbbb4"
+    },
+    "pdf": {
+     "name": "kiswahili-std-03-both-pb-2023-ch-12.pdf",
+     "bytes": 2387798,
+     "sha256": "d32716b33d80f8969a774bbb22d4d0f2d5931c315a937de0076d12ef25002e70"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ndege wetu",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Urafiki wa uongo",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Ufahamu",
+     "page": "86"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Mazoezi ya lugha",
+     "page": "86"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya Kufanya",
+     "page": "88"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Tanzania katika ukombozi wa Afrika",
+     "page": "88"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Utungaji",
+     "page": "90"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "80",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-080-1.jpg",
+     "printed_words": [],
+     "description": "Kuku jike ameatamia mayai kwenye kiota, na jogoo amesimama juu ya sanduku na kuwika.",
+     "bytes": 135786,
+     "sha256": "02e61621c51917eafa7778eeed39e8807a43b620aaff01a0de029d88283ff111",
+     "width": 1422,
+     "height": 728
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "80",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-080-2.jpg",
+     "printed_words": [],
+     "description": "Mwewe anaruka juu ya miti.",
+     "bytes": 230095,
+     "sha256": "39befd8b1e364a874ab7637a21616e194f2c5a40b4e9579237c9be429fb2bc74",
+     "width": 1578,
+     "height": 1062
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "81",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-081-1.jpg",
+     "printed_words": [],
+     "description": "Kasuku mwenye rangi nyingi ameketi kwenye tawi.",
+     "bytes": 73349,
+     "sha256": "db776e16e750e83a5891be96228aa5ed536b7ff5a4d78f24f30aba6f5b7a8560",
+     "width": 1039,
+     "height": 860
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "81",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-081-2.jpg",
+     "printed_words": [],
+     "description": "Batamzinga ametanua mkia wake.",
+     "bytes": 126222,
+     "sha256": "8dc43a183e77dc4be6d4dd52015a9eabc8d108b66c90e27f19fc0e7573ab203c",
+     "width": 1039,
+     "height": 860
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "82",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-082-1.jpg",
+     "printed_words": [],
+     "description": "Mbuni anakimbia.",
+     "bytes": 30275,
+     "sha256": "7b86072cb785538aa0dfea7065d5d2d6083ff89c1f07eb7d6fee81dc664eaddb",
+     "width": 667,
+     "height": 553
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "82",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-082-2.jpg",
+     "printed_words": [],
+     "description": "Kunguru mwenye shingo nyeupe ameketi kwenye tawi.",
+     "bytes": 46415,
+     "sha256": "c1b15b34b21d9936e23cd576e5c2615542c817d85f31ac9fc0697ecffda468a4",
+     "width": 667,
+     "height": 553
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "83",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-083-1.jpg",
+     "printed_words": [],
+     "description": "Chiriku wa rangi ya njano.",
+     "bytes": 30732,
+     "sha256": "c97aacbca150c0539bebf6cda62b4a18ca1364dad05e7f5d6a98a2f1fc4c8966",
+     "width": 628,
+     "height": 414
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "83",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-083-2.jpg",
+     "printed_words": [],
+     "description": "Bundi mwenye macho makubwa ameketi kwenye tawi.",
+     "bytes": 37788,
+     "sha256": "8620d1bf1fb0326c5ab3cf916334293e6d5614871c5dd10a6c28ea92e36aa43e",
+     "width": 628,
+     "height": 417
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "85",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-085-1.jpg",
+     "printed_words": [],
+     "description": "Mwewe na watoto wake wapo kwenye kiota juu ya mti. Kuku na vifaranga vyake wapo chini kwenye majani karibu na nyumba.",
+     "bytes": 150978,
+     "sha256": "5fa53c3fff2b41fcb0af002b1971b833401e79239150c9c467e5d3ca03ad12e0",
+     "width": 850,
+     "height": 779
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "88",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-088-1.jpg",
+     "printed_words": [],
+     "description": "Picha ndogo ya kiongozi kando ya ubeti unaomtaja Nyerere.",
+     "bytes": 29348,
+     "sha256": "2082e0c70401444a60adc3e09601fc21455a98507ce89f8a4b6221aee144a688",
+     "width": 385,
+     "height": 378
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "88",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-088-2.jpg",
+     "printed_words": [],
+     "description": "Picha ndogo ya kiongozi kando ya ubeti unaomtaja Neto.",
+     "bytes": 32241,
+     "sha256": "866277a0b168af14021fee41c1c5e134b953923d83c6258d294ee0b1467a0a38",
+     "width": 382,
+     "height": 378
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "88",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-088-3.jpg",
+     "printed_words": [],
+     "description": "Picha ndogo ya kiongozi kando ya ubeti unaomtaja Samora.",
+     "bytes": 35627,
+     "sha256": "eb1319951a83aed8a002725b6451d6a85e48b2bd343a559120d7b1e1a2eca1ff",
+     "width": 386,
+     "height": 378
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "89",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-089-1.jpg",
+     "printed_words": [],
+     "description": "Picha ndogo ya kiongozi kando ya ubeti unaomtaja Robert Mugabe.",
+     "bytes": 39668,
+     "sha256": "9fb4dba231e9c17dc678f1f253b353a3b86bc83e1bd4b8493b87ca2964a516af",
+     "width": 444,
+     "height": 437
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "89",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-089-2.jpg",
+     "printed_words": [],
+     "description": "Picha ndogo ya kiongozi kando ya ubeti unaomtaja Mandela.",
+     "bytes": 43315,
+     "sha256": "237b4156f4e5d088bb7a17c1c1af67729cd3d456b41ce3355710ed55308dda00",
+     "width": 456,
+     "height": 433
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "89",
+     "file": "kiswahili-std-03-both-pb-2023-ch-12-pic-089-3.jpg",
+     "printed_words": [],
+     "description": "Picha ndogo ya kiongozi kando ya ubeti unaomtaja Nujoma.",
+     "bytes": 37812,
+     "sha256": "2945de984e903f929edb586bb09c483807b850327a5884a77379faee0f328b72",
+     "width": 446,
+     "height": 436
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "quality": {
+  "pages_checked": 98,
+  "figures_checked": 67,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Maelezo ya picha yameandikwa kwa msaada wa AI kwa kuangalia kila kielelezo. Si maandishi ya TET na yamewekewa alama kwenye faili.",
+   "Maneno madogo yaliyo ndani ya picha yameorodheshwa pale tu yanapohitajika ili kuelewa kielelezo.",
+   "Picha za kurasa kwenye PDF ni nakala ndogo za picha za awali, kwa ajili ya kusoma kwenye skrini."
+  ],
+  "machine_agreement": {
+   "words": 10511,
+   "read_alike_by_two_programs": 10320,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-26",
+   "pages": [
+    "5",
+    "12",
+    "20",
+    "22",
+    "36",
+    "47",
+    "56",
+    "59",
+    "66",
+    "73",
+    "78",
+    "84"
+   ],
+   "words": 1296,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii",
+    "back cover"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 105,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "Toleo la kwanza la umma."
+  },
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "Toleo la kwanza la umma."
+  }
+ ]
+}

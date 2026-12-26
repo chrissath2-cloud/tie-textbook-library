@@ -49,7 +49,7 @@ class Growth(base.Base):
         return f
 
     def test_every_kind_of_resource_and_level(self):
-        for n, i in enumerate(("mathematics-std-01-em-pb-2025", "mathematics-std-07-km-tg-2026", "kiswahili-pre-primary-both-syl-2024", "geography-environment-std-03-07-em-ref-atlas-2024", "geography-environment-std-03-07-em-ref-map-skills-2024", "arts-sports-std-06-km-pb-nd", "history-ethics-std-05-em-pb-2025-e2"), 10):
+        for n, i in enumerate(("mathematics-std-01-em-pb-2025", "mathematics-std-07-km-tg-2026", "kiswahili-pre-primary-both-syl-2024", "geography-environment-std-03-07-em-ref-atlas-2024", "geography-environment-std-03-07-em-ref-map-skills-2024", "arts-sports-std-06-km-pb-nd", "historia-ya-tanzania-na-maadili-std-05-em-pb-2025-e2"), 10):
             m = library.ID_RE.match(i)
             self.assertTrue(m, i)
             add_book(self.root, i, n)
@@ -62,6 +62,25 @@ class Growth(base.Base):
         level = json.loads((out / "geography-environment/em/std-03-07/index.json").read_text(encoding="utf-8"))
         self.assertEqual(sorted(level["current"]), ["ref-atlas", "ref-map-skills"])
         self.assertTrue((out / "latest/geography-environment-std-03-07-em-ref-atlas/index.html").is_file())
+
+    def test_historia_keeps_its_official_name(self):
+        """Decision of the owner: this subject has its Kiswahili name everywhere, in every medium. See docs/ONBOARDING-PROTOCOL.md, “Fixed names”."""
+        key, name = "historia-ya-tanzania-na-maadili", "Historia ya Tanzania na Maadili"
+        real = Path(__file__).resolve().parents[2]
+        subjects = json.loads((real / "taxonomy.json").read_text(encoding="utf-8"))["subjects"]
+        self.assertEqual(subjects[key], {"en": name, "sw": name})
+        used = list(subjects) + list(json.loads((real / "ledger/identifiers.json").read_text(encoding="utf-8"))["identifiers"])
+        self.assertEqual([i for i in used if i.startswith("history")], [])
+        for f in (real / "content").rglob("book.json"):
+            d = json.loads(f.read_text(encoding="utf-8"))
+            if name.lower() in d["identity"]["title"].lower():
+                self.assertTrue(d["id"].startswith(key + "-"), d["id"])
+        for n, medium in enumerate(("em", "both"), 12):
+            add_book(self.root, f"{key}-std-05-{medium}-pb-2025", n)
+        self.assertEqual(self.errors(), [])
+        out = self.site()
+        self.assertIn(name, (out / "index.html").read_text(encoding="utf-8"))
+        self.assertIn(f"<h1>{name}</h1>", (out / key / "index.html").read_text(encoding="utf-8"))
 
     def test_two_current_editions_are_still_refused(self):
         add_book(self.root, "science-std-05-em-pb-2027", 10)

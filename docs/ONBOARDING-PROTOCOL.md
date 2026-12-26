@@ -69,6 +69,18 @@ The name for a book is never chosen by hand. The tools compare with the library 
 
 If one book came as several PDFs: `join --book 1 --with 2`.
 
+#### Fixed names
+
+**Historia ya Tanzania na Maadili** keeps its official Kiswahili name in every medium and every standard. This is a decision of the owner and it is permanent.
+
+| Where | Write |
+| --- | --- |
+| Name of the subject on the website, in the catalogue, headings and prompts, in English and in Kiswahili | `Historia ya Tanzania na Maadili` |
+| `subject` in `identity.json`, folder and address | `historia-ya-tanzania-na-maadili`, for example `historia-ya-tanzania-na-maadili-std-04-both-pb-2024` |
+| Names of files for people, such as a renamed original PDF or a ZIP for the owner | `Historia_ya_Tanzania_na_Maadili-3`, with the number of the standard at the end |
+
+Never translate the name and never shorten it, for example to “History”, “History of Tanzania and Ethics” or `history-ethics`. The words of the book, its captions and the descriptions of its figures stay in Kiswahili. The medium is `both`, because the books of both mediums list the same Historia book on their back covers. A test of the tools checks the name.
+
 ### 2. Pages
 
 ```

@@ -1,0 +1,386 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "2026-12-english-kiswahili-historia-ya-tanzania-na-maadili-3",
+ "date": "2026-12-26",
+ "summary": "Adds English, Kiswahili and Historia ya Tanzania na Maadili for Standard Three",
+ "made_for": {},
+ "adds": [
+  "english-std-03-both-pb-2023",
+  "historia-ya-tanzania-na-maadili-std-03-both-pb-2023",
+  "kiswahili-std-03-both-pb-2023"
+ ],
+ "changes": {},
+ "files": [
+  {
+   "path": "content/english/both/std-03/pb-2023/book.json",
+   "sha256": "da19eb6df8db53320de4d3f31c62e89d8f31b37ead84c5ec63ffe87dcd07d3c4",
+   "bytes": 57387
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-01.md",
+   "sha256": "d4e4106d896cd7c148201f9257013a569daa49d427ed520d6b87ee788f4be5da",
+   "bytes": 9753
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-01.pdf",
+   "sha256": "114d5d8f1b8988997c4eb972b4b548cb1eeff9aaf013b6edd7e079ea2915ba60",
+   "bytes": 2188050
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-02.md",
+   "sha256": "13c529bb28a0a19d969b58cf615491567dab41fd14d013bd850edcdf27a9465a",
+   "bytes": 9115
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-02.pdf",
+   "sha256": "c3f867ce871a5f0980b598cae9879893aeaef91a9e14601df71082f50809f45b",
+   "bytes": 2010237
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-03.md",
+   "sha256": "d21bb894056aa86a46f97e5feede91a670caf46b9a6fb03cbd34a6ac570cc9b4",
+   "bytes": 9429
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-03.pdf",
+   "sha256": "d388cd403f73f7e623b2f90117d26ae7cdbe218b69138fd2777bf37267ec3a34",
+   "bytes": 2102843
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-04.md",
+   "sha256": "57fbbe066b08263886461f2d94b0fcdffaaa81cef1b043d30c4d92e71322dc0b",
+   "bytes": 10330
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-04.pdf",
+   "sha256": "c7e4740c1eaacedb3bf8432355fe60af3c50968e2fb30ad6041513b840c9861f",
+   "bytes": 2100331
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-05.md",
+   "sha256": "39c3dc56add605915d4100e10b0a268ab219e1e6c75907a2dbd0384785bdb32d",
+   "bytes": 7730
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-05.pdf",
+   "sha256": "493f74d3966ca2926654da032ae36a13b8091ae87e4cefcf03560c74c8ff5d3f",
+   "bytes": 2051927
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-06.md",
+   "sha256": "984108775b989ff391573f2776536272c0624328e0a714fda8022f0feeb71356",
+   "bytes": 7464
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-06.pdf",
+   "sha256": "f70b50c4fa8ba18ce2720934ea7e4497968df86834dcfac040208c7d1b19ac08",
+   "bytes": 1629039
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-07.md",
+   "sha256": "df79db4bf7b39f752f7eb5f0e1b17a4be1219b8159ccf8a849a1b386463a3c25",
+   "bytes": 7718
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-07.pdf",
+   "sha256": "99b67b05168c8f81fd3e5dd8d683ac99308d478e260cf0b8bc9c99d49b117571",
+   "bytes": 1696322
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-08.md",
+   "sha256": "64c52eea8d3a68238ebb6ce59f8564008434d32e19c4babd84500ad7bb8ae262",
+   "bytes": 7056
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-ch-08.pdf",
+   "sha256": "6f3f5647b140ade1d23606c04cdd6e8121efbfa09d161f3e410b99bdaec6430f",
+   "bytes": 1562537
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-figures.zip",
+   "sha256": "c415c64a25bc4755cff4ba412a253c056933740d70a2209e7c0d66833dedae6c",
+   "bytes": 10178434
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-front.md",
+   "sha256": "046a85bcf859342cb79cb38629f0b00172db7328fae97a05f466d7f0e2c4a68b",
+   "bytes": 8549
+  },
+  {
+   "path": "content/english/both/std-03/pb-2023/english-std-03-both-pb-2023-front.pdf",
+   "sha256": "e352d3fbdcabf4d31ec4f2fd51fd1b57159cb73080399de70502a0e0ac31cddd",
+   "bytes": 2006238
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/book.json",
+   "sha256": "f571fb2794833e2457aa4f47e537d58f1ba321c2221427077712aad900abcdb7",
+   "bytes": 107186
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01.md",
+   "sha256": "d3d5f3f1b78741b765f810bf4a63b2d3b28c4bcab27763bf35bca387d957117c",
+   "bytes": 31133
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01.pdf",
+   "sha256": "7f17beecdd7d4827c2f4c6433000547752f26bb979f97d6e7e50c0c441107938",
+   "bytes": 3173595
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02.md",
+   "sha256": "11764b7f5454a6217c513b9c7816259031d024fd903bc598a7f5a62b81892638",
+   "bytes": 26670
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02.pdf",
+   "sha256": "27f149fcf9c87d788f26ad12adff6cf3981456c9bca3491fd2d51480bf79bc7d",
+   "bytes": 2928136
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03.md",
+   "sha256": "affe7af09861066144070af7f4bfa0eafa03bb04c2cdc8e39c8bde0393ebae3f",
+   "bytes": 17952
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03.pdf",
+   "sha256": "9ef4f2c8a57b7524f166793e4c8055778f084f71dcbf923db34f90371b1b3e7e",
+   "bytes": 1742306
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04.md",
+   "sha256": "6ca44ac6dc8eb804a202328e3c9beb7797e5f6fd27f3e81f5aeb8987ea30287b",
+   "bytes": 16130
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04.pdf",
+   "sha256": "0f5527cb00eda12dad202505f3c8852a4aace7903c53b4f0ba7b7c10971bf0fd",
+   "bytes": 1544792
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05.md",
+   "sha256": "8103a5822c6cce148b846e8a8267c99a7cf47fe93a80b3a3dfdd9c0e11a76322",
+   "bytes": 28261
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05.pdf",
+   "sha256": "193ed75ba7716bd5195b179c6935a6d63d90dfc58a2a9b4b65c35cf15c32da61",
+   "bytes": 2861517
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06.md",
+   "sha256": "df37202a765d451d4d911ddef1d012b8453ca97067b9fbbe8d064ea418fff7d0",
+   "bytes": 21252
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06.pdf",
+   "sha256": "0c9b5715a7e4faf9be6b5d9124233b9c478f8dc2748cb87ef94a0ec8911ee240",
+   "bytes": 2093617
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07.md",
+   "sha256": "c6e0113c0e341bb5b75fbd132dbe0b33c732309aaf36f8fa5240ce3b59cfc127",
+   "bytes": 13699
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07.pdf",
+   "sha256": "580a656180ffa4a83595420bad164cfbf206c993046b22fd438fba9956c9a13d",
+   "bytes": 1303778
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08.md",
+   "sha256": "78ab9f5f459cb098f173c51e5f04b54623c542c50753450a03ab5ce3d44bb64c",
+   "bytes": 21489
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08.pdf",
+   "sha256": "e8c6fa321c14ae2ee3fee161509b6574e039ecc043ea2d3dcd117031d38c7785",
+   "bytes": 2053526
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09.md",
+   "sha256": "8f93e5edf817c850df8221d8bfda061d21bee787771c8ea0d401ad4f33a570d3",
+   "bytes": 19972
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09.pdf",
+   "sha256": "aa5b3b820c3250b9a094344c6ae8e10a626cdbf0392ba1caeb539590137af675",
+   "bytes": 1904827
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-figures.zip",
+   "sha256": "a37730fd8f67514290bca1b945afa34d4f2a8affc716831e5d044e6fb58add3e",
+   "bytes": 21457762
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-front.md",
+   "sha256": "70b373c04f6e2e84d0cf53aff9a3f9d80dce272793c234cd8aa21cd8e1717557",
+   "bytes": 8268
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-03/pb-2023/historia-ya-tanzania-na-maadili-std-03-both-pb-2023-front.pdf",
+   "sha256": "29278ce13df418b6329f5098e616399d1c7906f8e0c8770f671b6e14ca7f7fbf",
+   "bytes": 729809
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/book.json",
+   "sha256": "8d361ecaf59ffcdd36cf395ccac5fc22456025989ee871ad050d05220745ee2c",
+   "bytes": 64977
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-01.md",
+   "sha256": "e58b5132f4afcbc75c96e3725d09f022a99dfdbeaa512237b463669d72255b2b",
+   "bytes": 11078
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-01.pdf",
+   "sha256": "61f4da3256ec76162ca8c358d632738b0eff20a2e952bd9ce99639dc806e0e58",
+   "bytes": 1787179
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-02.md",
+   "sha256": "0587fe1c214287ad4dc1723e3425fa1de987db3e33ab588c01d2e3a8893b314b",
+   "bytes": 5898
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-02.pdf",
+   "sha256": "b4d5fdb13ea59aea9391c38c59731ab3da0ca22c92c7f8ecd43087742eb7fad4",
+   "bytes": 950448
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-03.md",
+   "sha256": "a163494ce105b667c36b5128c49a3457c0ec0450a6f3f135e9e7a27f6ff50ef7",
+   "bytes": 6313
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-03.pdf",
+   "sha256": "c06b437f3cf65c68cdf712ffc3010577e9821e08a4941d62a6221af779d088ae",
+   "bytes": 990941
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-04.md",
+   "sha256": "557b63e4f2ca5d50abf26447137b03feeb4b3575c4a9b142c3a21a94cfed555b",
+   "bytes": 11889
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-04.pdf",
+   "sha256": "7fedcbe69cd97ebb40253e56898a1c48677c4b46cebff0b4cfd241d9eaad1842",
+   "bytes": 1748590
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-05.md",
+   "sha256": "ac19eb3895b1f447cfe95d22ec64000ab1e7e08572593cb9445c434581d64c1b",
+   "bytes": 14952
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-05.pdf",
+   "sha256": "e70c16dbee00304b3dfa079c9f534c36c76952ac947a1135d3e702543acccc1e",
+   "bytes": 2272210
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-06.md",
+   "sha256": "c3022f33e079bb37d86ea85247945935441862b109347795fe8db0fe4d6a18e8",
+   "bytes": 11860
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-06.pdf",
+   "sha256": "51ec6a4c1cd037f3eb82f6ba98ecd49800c1d1832d0c80242b82a10be5e3d8ef",
+   "bytes": 1929752
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-07.md",
+   "sha256": "ef596bcac426e36f634a61100177366b1314e97dded1dbbd4b94ad593d9bdfaa",
+   "bytes": 6786
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-07.pdf",
+   "sha256": "6f873a6a5d758810ee546b9b92d4d172088595c691d437fa26c16f043cd80bf6",
+   "bytes": 1075352
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-08.md",
+   "sha256": "2494d2a7c2c3d86eae520d524492a5663998aa009b847fc684d0660a0bdc7331",
+   "bytes": 7500
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-08.pdf",
+   "sha256": "dbcd2af96983687993f11f39bc8da89eca2ce9f4b811b410f1b33eee06fafde7",
+   "bytes": 1291281
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-09.md",
+   "sha256": "d46d2427d236b8a252835a2805f0730a6fa2c818fe90e136f9e5e4f7222244fc",
+   "bytes": 7102
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-09.pdf",
+   "sha256": "9c04703ffaad1f9678963e312e4a9a1b0f9252ca7f4195e2ae7817dc78cb2005",
+   "bytes": 1234883
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-10.md",
+   "sha256": "cda8d74df2577a24d8e1fb7dde58484a84f15bce0755b471842ed4f292f88894",
+   "bytes": 6756
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-10.pdf",
+   "sha256": "57526de83e04d60707844382419854755306c7c1d542540359cbe3b26f072db4",
+   "bytes": 1085634
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-11.md",
+   "sha256": "e8fd2a014d7fe19efc5c3cf7b4fbe1ceb043787febf524f504a564dce14aeaae",
+   "bytes": 5205
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-11.pdf",
+   "sha256": "7b0b12b1e75ded3555c53a18f5ea7b12c8aeb98475772da12f0cdd0e19032a76",
+   "bytes": 781615
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-12.md",
+   "sha256": "56504b2f70865772a67a667ca3713a99c78187e171c290bb772de4b63b8bbbb4",
+   "bytes": 14595
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-ch-12.pdf",
+   "sha256": "d32716b33d80f8969a774bbb22d4d0f2d5931c315a937de0076d12ef25002e70",
+   "bytes": 2387798
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-figures.zip",
+   "sha256": "745fb0baa9a5cde974dbaf1833f66f3e76f5ec3e67e9776c6767d0a5fb14e50d",
+   "bytes": 8232291
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-front.md",
+   "sha256": "02fdab4d951bdfbf37722a9921e65c1addff6f386b4fd18488d157144f2b96c9",
+   "bytes": 7660
+  },
+  {
+   "path": "content/kiswahili/both/std-03/pb-2023/kiswahili-std-03-both-pb-2023-front.pdf",
+   "sha256": "17815c4fa08364885d0811673dc81688fef451e838b71211103d2901c60f2fa9",
+   "bytes": 1284445
+  },
+  {
+   "path": "docs/ONBOARDING-PROTOCOL.md",
+   "sha256": "e9f64e7a82db6adafc42d07802cd66254fd2989b16dfba1078c56f74dac3a8f5",
+   "bytes": 21759
+  },
+  {
+   "path": "ledger/identifiers.json",
+   "sha256": "24669e8dfdef2607f02831c5e4344830d2b1e1f0fb504df5083f5153a01ca831",
+   "bytes": 1125
+  },
+  {
+   "path": "taxonomy.json",
+   "sha256": "785bcb6347126882567308de166ca0d5d0316065c37ce4adf2c84381277d3404",
+   "bytes": 1717
+  },
+  {
+   "path": "tools/tests/test_growth.py",
+   "sha256": "4cc62926f973a0eded68491fa30b73ec895f7bff8633700cbcc7d880b5cc3e77",
+   "bytes": 11831
+  }
+ ],
+ "delete_by_hand": []
+}

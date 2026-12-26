@@ -1,0 +1,4305 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-26",
+ "identity": {
+  "title": "Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu",
+  "subject": "historia-ya-tanzania-na-maadili",
+  "subject_name": "Historia ya Tanzania na Maadili",
+  "medium": "both",
+  "language": "sw",
+  "level": "std-03",
+  "level_name": "Darasa la Tatu",
+  "resource_type": "pb",
+  "resource_type_name": "Kitabu cha Mwanafunzi",
+  "publisher": "Taasisi ya Elimu Tanzania",
+  "year": 2023,
+  "publication": "Toleo la Kwanza 2023",
+  "edition": "Toleo la Kwanza 2023",
+  "isbn": "978-9987-09-950-4",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1177",
+   "date": "23 Oktoba, 2023",
+   "designation": "Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tatu"
+  }
+ },
+ "rights": {
+  "notice": "© Taasisi ya Elimu Tanzania 2023",
+  "holder": "Taasisi ya Elimu Tanzania",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Historia Ya Tanzania na Maadili 3.pdf",
+    "sha256": "17fe49cd0b5f57d16b5028f4eb6d1e5c951d2409a4221191571b01c0744a3ad8",
+    "bytes": 54906247,
+    "pages": 154
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 154,
+ "complete": true,
+ "figures_pack": {
+  "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-figures.zip",
+  "files": 95,
+  "cover": {
+   "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-cover.jpg",
+   "bytes": 72062,
+   "sha256": "4cc99e8d3b09e5638b779b33680c400230b8c65dfd325131b130db3f95aaaad8",
+   "width": 520,
+   "height": 736
+  },
+  "bytes": 21457762,
+  "sha256": "a37730fd8f67514290bca1b945afa34d4f2a8affc716831e5d044e6fb58add3e"
+ },
+ "parts": [
+  {
+   "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Kurasa za mwanzo",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 154
+    }
+   ],
+   "words": 755,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-front.md",
+     "bytes": 8268,
+     "sha256": "70b373c04f6e2e84d0cf53aff9a3f9d80dce272793c234cd8aa21cd8e1717557"
+    },
+    "pdf": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-front.pdf",
+     "bytes": 729809,
+     "sha256": "29278ce13df418b6329f5098e616399d1c7906f8e0c8770f671b6e14ca7f7fbf"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shukurani",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "v"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-front-pic-cover-1.jpg",
+     "printed_words": [
+      "Historia ya Tanzania na Maadili",
+      "Kitabu cha Mwanafunzi",
+      "Darasa la 3",
+      "Taasisi ya Elimu Tanzania"
+     ],
+     "description": "Jalada la kitabu. Picha mbili: gofu la ngome ya kale iliyozungukwa na kuta za mawe, na wanafunzi waliokaa chini ya mti mbele ya shule wakisoma pamoja.",
+     "bytes": 383656,
+     "sha256": "ac716e9189dcdc49b0ad2870077708bef40095513f40e3fb74ab002f75fcbb1d",
+     "width": 1600,
+     "height": 2276
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-front-pic-i-1.jpg",
+     "printed_words": [
+      "JAMHURI YA MUUNGANO WA TANZANIA",
+      "WIZARA YA ELIMU, SAYANSI NA TEKNOLOJIA",
+      "Cheti cha Ithibati",
+      "Na. 1177",
+      "Jina la Chapisho: Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu",
+      "Mchapishaji: Taasisi ya Elimu Tanzania",
+      "Mwandishi: Taasisi ya Elimu Tanzania",
+      "ISBN: 978-9987-09-950-4",
+      "Kitabu hiki kimeidhinishwa na Wizara ya Elimu, Sayansi na Teknolojia tarehe 23 Oktoba, 2023 kuwa Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tatu katika ngazi ya Elimu ya Msingi nchini Tanzania kulingana na Muhtasari wa Mwaka 2023.",
+      "Dkt. Lyabwene M. Mtahabwa",
+      "Kamishna wa Elimu"
+     ],
+     "description": "Cheti cha ithibati cha kitabu hiki, kilichosainiwa na Kamishna wa Elimu.",
+     "bytes": 354438,
+     "sha256": "3eeadad46b3e5a8a2a939a1343ac45598ab1d18987ec6207b5b81736206c534e",
+     "width": 1206,
+     "height": 1691
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "back cover",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-front-pic-back-cover-1.jpg",
+     "printed_words": [
+      "Taasisi ya Elimu Tanzania",
+      "Vitabu vingine vya Darasa la Tatu",
+      "Hisabati Kitabu cha Mwanafunzi Darasa la Tatu",
+      "English Pupil’s Book Standard Three",
+      "Kiswahili Kitabu cha Mwanafunzi Darasa la Tatu",
+      "Sayansi Kitabu cha Mwanafunzi Darasa la Tatu",
+      "Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la 3",
+      "Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la 3",
+      "Bonjour les Amis! Méthode de français",
+      "Kiarabu",
+      "Kichina",
+      "ISBN 978-9987-09-950-4",
+      "9 789987 099504"
+     ],
+     "description": "Jalada la nyuma lenye picha za majalada ya vitabu vingine tisa vya Darasa la Tatu na msimbo wa ISBN wa kitabu hiki.",
+     "bytes": 383365,
+     "sha256": "271869e240e7ed8ae66f257deb68e9e4c90067f5ead72d70b1c94a51240ab355",
+     "width": 1600,
+     "height": 2270
+    }
+   ],
+   "notes": [
+    {
+     "page": "iii",
+     "note": "“113”: Imechapwa hivyo katika mstari wa mwisho wa Yaliyomo. Sura ya Tisa inaanza ukurasa wa 133."
+    }
+   ]
+  },
+  {
+   "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Sura ya Kwanza",
+   "title": "Dhana ya Historia ya Tanzania na Maadili",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "23"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 16,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 17,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 18,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 19,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 20,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 21,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 22,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 23,
+     "source": 30
+    }
+   ],
+   "words": 3487,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Kwanza: Dhana ya Historia ya Tanzania na Maadili, uk. 1–23. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01.md",
+     "bytes": 31133,
+     "sha256": "d3d5f3f1b78741b765f810bf4a63b2d3b28c4bcab27763bf35bca387d957117c"
+    },
+    "pdf": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01.pdf",
+     "bytes": 3173595,
+     "sha256": "7f17beecdd7d4827c2f4c6433000547752f26bb979f97d6e7e50c0c441107938"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya historia ya Tanzania",
+     "page": "2"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa kujifunza Historia ya Tanzania",
+     "page": "3"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vyanzo vya Historia ya Tanzania",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya maadili",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vitendo vya kimaadili",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kusaidia wazee na watu waliotuzidi umri",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuheshimu watu wazima",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kusalimiana",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vitendo vya maadili katika malezi na ulinzi wa watoto",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vitendo vya maadili katika kazi",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Matendo ya maadili katika kusaidiana",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuhusiana na watu wengine",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kushirikiana",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kukataa vitendo vya rushwa",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 10",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa vitendo vya kimaadili",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 12",
+     "page": "21"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la jumla",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "23"
+    },
+    {
+     "kind": "term",
+     "title": "Akiolojia",
+     "page": "23"
+    },
+    {
+     "kind": "term",
+     "title": "Anthropolojia",
+     "page": "23"
+    },
+    {
+     "kind": "term",
+     "title": "Kushirikiana",
+     "page": "23"
+    },
+    {
+     "kind": "term",
+     "title": "Makumbusho",
+     "page": "23"
+    },
+    {
+     "kind": "term",
+     "title": "Tabia",
+     "page": "23"
+    },
+    {
+     "kind": "term",
+     "title": "Uhusiano",
+     "page": "23"
+    },
+    {
+     "kind": "term",
+     "title": "Vitendo",
+     "page": "23"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Mtoto akimsaidia mzigo mzee",
+     "page": "7",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-01.jpg",
+     "printed_words": [],
+     "description": "Mtoto amebeba kikapu kichwani akitembea na bibi mzee anayetembea kwa mkongojo.",
+     "bytes": 174332,
+     "sha256": "1ac5d5365084036a1a589d926e6cbd1423f2245d26f0d4ff62e1e51497df51c1",
+     "width": 1463,
+     "height": 844
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Kijana akimwandalia mzee chakula",
+     "page": "7",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-02.jpg",
+     "printed_words": [],
+     "description": "Msichana aliyevaa vazi jekundu anamwandalia chakula mzee aliyeketi kwenye kiti mbele ya meza ndogo ya miti.",
+     "bytes": 120530,
+     "sha256": "78f057a4a26712f6aeb26d2e663da876e22f4f89129071584f2caeb7ce4a8c04",
+     "width": 977,
+     "height": 757
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3(a)",
+     "caption": "Vijana wamekaa wakati mtu mzima amesimama",
+     "page": "8",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-03a.jpg",
+     "printed_words": [],
+     "description": "Ndani ya basi, vijana wawili wameketi wakitazama simu huku mtu mzima mwenye suti akiwa amesimama ameshika bomba.",
+     "bytes": 250953,
+     "sha256": "250d957cf8a1d51c5b2dd6d7cf97023cb48d9da73c303dd6bcdc412d9c7ebc26",
+     "width": 1600,
+     "height": 1209
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3(b)",
+     "caption": "Kijana amesimama kumpisha mtu mzima kiti akae",
+     "page": "9",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-03b.jpg",
+     "printed_words": [],
+     "description": "Ndani ya basi, mtu mzima ameketi na kijana mwenye fulana ya njano amesimama kando ya kiti.",
+     "bytes": 217227,
+     "sha256": "b734b056e231f4d37a2f20f5888ae53ca6822617ed239586eb36da92a63caad7",
+     "width": 1511,
+     "height": 1214
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Vitendo vya maadili katika kusalimiana",
+     "page": "10",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-04.jpg",
+     "printed_words": [],
+     "description": "Picha ya juu: wanafunzi wamesimama darasani mwalimu anapoingia. Picha za chini: wanafunzi wawili wakishikana mikono, na kijana akimsalimia mtu mzima.",
+     "bytes": 350262,
+     "sha256": "b0f51bba91b051dfcd93bd0b1b70d5ec69a20087368f1ba7b0693f6775166a4e",
+     "width": 1557,
+     "height": 1894
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Wazazi na watoto wakiongea pamoja",
+     "page": "11",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-05.jpg",
+     "printed_words": [],
+     "description": "Mama, baba na watoto wawili wameketi sebuleni wakiongea.",
+     "bytes": 195609,
+     "sha256": "2d3770638b1fab6649e0b5d50daf74fc0b21c1cd0cae13a46053069862ae5ea8",
+     "width": 1600,
+     "height": 1027
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Watoto wakipelekwa shuleni na mzazi",
+     "page": "12",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-06.jpg",
+     "printed_words": [
+      "SHULE YA MSINGI MKOLOWONYI"
+     ],
+     "description": "Mama anawapeleka watoto wawili waliovaa sare shuleni. Kuna kibao cha shule na bendera ya Tanzania.",
+     "bytes": 226172,
+     "sha256": "2c0972afe5a8a339cb236dc4320516f9ab2973a37f7b4c7b38f1f90a092c7c35",
+     "width": 1600,
+     "height": 946
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Watoto wakifanya kazi mbalimbali nyumbani",
+     "page": "13",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-07.jpg",
+     "printed_words": [],
+     "description": "Mtoto anafua nguo kwenye beseni karibu na bomba, na mtoto mwingine yuko bandani kwa ng’ombe.",
+     "bytes": 144478,
+     "sha256": "7ca9c6f173b3e55f311f795cd23954b25dd2f271d0a78fa688c4ba7e2081760a",
+     "width": 1600,
+     "height": 879
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Wanafunzi wakimsaidia mwanafunzi mwenzao",
+     "page": "13",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-08.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wawili wanamshikilia mwanafunzi mwenzao katikati ili kumsaidia kutembea.",
+     "bytes": 133472,
+     "sha256": "3bbadc203ce11f6728117a8e62d812271ea7242696000218d440cd214326f6b7",
+     "width": 1600,
+     "height": 794
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Matendo ya kuhusiana shuleni",
+     "page": "14",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-09.jpg",
+     "printed_words": [],
+     "description": "Picha mbili: wanafunzi wameketi chini ya mti wakisoma vitabu; na wanafunzi wakifinyanga vyungu na majiko ya udongo.",
+     "bytes": 265892,
+     "sha256": "f81c8808e77fccdb6d4afa3aad9c25aa4f388abb2f67e5156dfff2e28d3fa5c1",
+     "width": 1600,
+     "height": 660
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Wanafunzi wakishirikiana kazi shuleni",
+     "page": "15",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-10.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wanne wanapanga vitabu kwenye rafu na sakafuni.",
+     "bytes": 366616,
+     "sha256": "ca9e30403851081f446f85240b77aa168e9298275797b29edef8e62d61a29252",
+     "width": 1591,
+     "height": 1149
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Watu wakishirikiana katika msiba",
+     "page": "16",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01-fig-11.jpg",
+     "printed_words": [],
+     "description": "Watu wengi wamekusanyika karibu na nyumba ya nyasi. Wengine wanapika, wengine wamebeba mizigo kichwani na wengine wanachimba kaburi.",
+     "bytes": 312004,
+     "sha256": "5c9a4cb8608e94c7a436be79979745beb10218dff40392054e8d65b011ef72ff",
+     "width": 1600,
+     "height": 1087
+    }
+   ],
+   "notes": [
+    {
+     "page": "14",
+     "note": "“Ukurasa wa 14”: Katika faili lililotolewa ukurasa huu umelala upande. Hapa umegeuzwa wima; maandishi na picha hazikubadilishwa."
+    },
+    {
+     "page": "17",
+     "note": "“vinayoashiria”: Imechapwa hivyo katika Kazi ya kufanya namba 10."
+    }
+   ]
+  },
+  {
+   "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Sura ya Pili",
+   "title": "Urithi wa Tanzania",
+   "status": "verified",
+   "printed_pages": [
+    "24",
+    "44"
+   ],
+   "pages": [
+    {
+     "printed": "24",
+     "pdf": 1,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 2,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 3,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 4,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 5,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 6,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 7,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 8,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 9,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 10,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 11,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 12,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 13,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 14,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 15,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 16,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 17,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 18,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 19,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 20,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 21,
+     "source": 51
+    }
+   ],
+   "words": 2740,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Pili: Urithi wa Tanzania, uk. 24–44. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02.md",
+     "bytes": 26670,
+     "sha256": "11764b7f5454a6217c513b9c7816259031d024fd903bc598a7f5a62b81892638"
+    },
+    "pdf": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02.pdf",
+     "bytes": 2928136,
+     "sha256": "27f149fcf9c87d788f26ad12adff6cf3981456c9bca3491fd2d51480bf79bc7d"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "24"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya Urithi",
+     "page": "24"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maeneo yenye urithi unaoshikika",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Urithi unaohusu binadamu wa kale na shughuli zake",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1.",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Urithi wa kihistoria kuhusu wageni kutoka Mashariki ya Mbali na Kati",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Urithi wa Kihistoria unaohusu biashara ya utumwa nchini",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Urithi wa Kihistoria unaohusu wageni kutoka nchi za Ulaya",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Urithi uliopo katika makumbusho",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Urithi wa asili",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Urithi usioshikika",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa urithi katika taifa",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi za kufanya namba 10",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Wajibu wa jamii katika kutunza maeneo ya urithi wa Tanzania",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la jumla",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Husuni",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Kale",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Maadili",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Magofu",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Makumbusho",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Oldupai",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Sultani",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Utumwa",
+     "page": "44"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Michoro ya mapangoni, Kondoa Irangi",
+     "page": "26",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-01.jpg",
+     "printed_words": [],
+     "description": "Ukuta wa mwamba wenye michoro ya wanyama iliyochorwa kwa rangi nyekundu na nyeusi.",
+     "bytes": 166371,
+     "sha256": "eea4874742ad9c99c2efd88a87add7400ed2aa809cf37e3bcfea40acb09743a6",
+     "width": 1600,
+     "height": 908
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Fuvu la binadamu aliyeishi kwa miaka mingi zaidi",
+     "page": "26",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-02.jpg",
+     "printed_words": [],
+     "description": "Fuvu la kale la binadamu lenye rangi ya kahawia.",
+     "bytes": 126242,
+     "sha256": "39b3b2179451607dbc64f04cfd01e88228fc3b3b8c0a5deedc886c885dbebaeb",
+     "width": 1600,
+     "height": 711
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Nyayo za binadamu wa kale, katika eneo la Laetoli",
+     "page": "27",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-03.jpg",
+     "printed_words": [],
+     "description": "Nyayo za kale zilizobaki kwenye mwamba.",
+     "bytes": 294403,
+     "sha256": "0f319756c0c31daf12faeca44ac8a539832d4a9a00d9912e2574c3b5ca374deb",
+     "width": 1600,
+     "height": 727
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Baadhi ya Zana za Mawe katika Makumbusho ya Isimila",
+     "page": "27",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-04.jpg",
+     "printed_words": [
+      "ZANA ZA MAWE"
+     ],
+     "description": "Vipande vya mawe vilivyopangwa kwenye ubao wa maonesho.",
+     "bytes": 108825,
+     "sha256": "15101a9d5f3bc132a5813875c1203c64a2d982ff9a3ee6441e6654a22aba658c",
+     "width": 1506,
+     "height": 756
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Magofu ya mji wa Tongoni, Tanga",
+     "page": "29",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-05.jpg",
+     "printed_words": [],
+     "description": "Nguzo na kuta za mawe zilizobaki, zikiwa zimezungukwa na nyasi na miti.",
+     "bytes": 525410,
+     "sha256": "cd8996cba0af1cd71d8af281d8ac66c38bbebb4bc0bbc9037b1d0c70f6d06db1",
+     "width": 1584,
+     "height": 1090
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Magofu ya mji wa Kunduchi, Dar es salaam",
+     "page": "29",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-06.jpg",
+     "printed_words": [],
+     "description": "Kuta za mawe zilizobomoka na nguzo, zikiwa kati ya miti.",
+     "bytes": 375798,
+     "sha256": "8e4b41a134b25b29f590ec4c982ef5603a0ab03198c23ced7b7c471d009eb712",
+     "width": 1600,
+     "height": 839
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Magofu ya Husuni Kubwa, Kilwa",
+     "page": "30",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-07.jpg",
+     "printed_words": [],
+     "description": "Magofu ya majengo ya mawe yakionekana kutoka juu, kando ya miti na maji.",
+     "bytes": 603705,
+     "sha256": "e670d594edd8d0f6ef66908a08383290b845d6a278191d612fd24ebf38c6f228",
+     "width": 1458,
+     "height": 1147
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Gofu la ngome ya gereza Kilwa, Lindi",
+     "page": "31",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-08.jpg",
+     "printed_words": [],
+     "description": "Ngome ya mawe yenye kuta ndefu na vyumba visivyo na paa, ikionekana kutoka juu.",
+     "bytes": 539625,
+     "sha256": "8c26de89693f5345269cc84a515003620ef3fefc9238412b4be95198581ae3e1",
+     "width": 1587,
+     "height": 974
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Gofu la msikiti mkuu Kilwa Kisiwani, Lindi",
+     "page": "31",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-09.jpg",
+     "printed_words": [],
+     "description": "Gofu la msikiti lenye kuba nyingi kwenye paa, likionekana kutoka juu.",
+     "bytes": 490237,
+     "sha256": "058685abf349b04b76a9d718629e2de4b80a958ada5b4e583184e758407be6f5",
+     "width": 1600,
+     "height": 868
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Magofu yaliyopo Kaole, Bagamoyo",
+     "page": "32",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-10.jpg",
+     "printed_words": [],
+     "description": "Nguzo ndefu ya mawe na kuta za makaburi ya kale.",
+     "bytes": 348385,
+     "sha256": "4ed7ff74d43296b6b27f066ac6d707060a131a145e146f4df2bdb7c82d191ef9",
+     "width": 1600,
+     "height": 1113
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Mitindo ya mavazi iliyoletwa na Waarabu",
+     "page": "33",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-11.jpg",
+     "printed_words": [],
+     "description": "Mwanamke amevaa ushungi, blauzi ya mikono mirefu na sketi ndefu. Mwanamume amevaa kofia, kanzu na koti.",
+     "bytes": 60251,
+     "sha256": "9350997b0c0837d97f1c2af2e4e0c972a744e74949a7c6432252c8d985f08205",
+     "width": 544,
+     "height": 790
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Viungo vya chakula vilivyoletwa na wageni",
+     "page": "33",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-12.jpg",
+     "printed_words": [
+      "Mdalasini",
+      "Iliki",
+      "Karafuu",
+      "Pilipili manga",
+      "Binzari nyembamba"
+     ],
+     "description": "Picha tano za viungo vya chakula, kila moja ikiwa na jina lake.",
+     "bytes": 152068,
+     "sha256": "8cddd6770c5e0c2f9d1862d4f837a0775df41aae7953ed1d50e4442d2cdc5111",
+     "width": 1401,
+     "height": 702
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Jumba la Caravan Serai, Bagamoyo",
+     "page": "34",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-13.jpg",
+     "printed_words": [],
+     "description": "Jengo la kale lenye ukuta mweupe, mlango na madirisha yenye nondo. Mtu amesimama mbele yake.",
+     "bytes": 199750,
+     "sha256": "7c5a596050a657c435e58605082811ffabd595c09466da0b8406f77b494423a8",
+     "width": 1600,
+     "height": 865
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "14",
+     "caption": "Chumba cha chini kilichotumika kuweka watumwa, kilichopo eneo la kanisa la Anglikana Unguja, Zanzibar",
+     "page": "35",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-14.jpg",
+     "printed_words": [],
+     "description": "Chumba cha chini chenye dari fupi, nguzo nene za mawe na minyororo.",
+     "bytes": 331398,
+     "sha256": "92e5e915a8ab1866af75e78d1e14abee55a3638e085da795cd86ab6e02697308",
+     "width": 1584,
+     "height": 1058
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "15",
+     "caption": "Kanisa la Anglikani, Zanzibar lililojengwa eneo la soko la watumwa",
+     "page": "36",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-15.jpg",
+     "printed_words": [],
+     "description": "Kanisa la mawe lenye mnara na madirisha yaliyochongoka.",
+     "bytes": 161565,
+     "sha256": "50a21ace2ac462f44f34b69a675ff8c0e39f403ea2e283ac68a1adbb5afe162f",
+     "width": 1257,
+     "height": 708
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "16",
+     "caption": "Nguzo za asili katika bonde la Isimila, Iringa",
+     "page": "38",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-16.jpg",
+     "printed_words": [],
+     "description": "Nguzo ndefu za udongo na mawe zilizojitengeneza kwa asili, zikiwa na miti chini yake.",
+     "bytes": 170576,
+     "sha256": "d8ca87f685400089c4dbd34ebefbc3ac7c57e851dd69b8c0b47f78dd1d15f635",
+     "width": 1600,
+     "height": 813
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "17",
+     "caption": "Mbuga ya wanyama Ngorongoro, Arusha",
+     "page": "38",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-17.jpg",
+     "printed_words": [],
+     "description": "Tembo wanne wanatembea kwenye nyasi mbele ya mlima mrefu.",
+     "bytes": 172250,
+     "sha256": "129900c12fdf727bbc53ba5c0b7b81a0c4b9272adcbcc2a08f44dd5648e67859",
+     "width": 1592,
+     "height": 860
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "18",
+     "caption": "Mlima Kilimanjaro",
+     "page": "39",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-18.jpg",
+     "printed_words": [],
+     "description": "Mlima wenye theluji kileleni ukiwa juu ya mawingu, na miti mbele yake.",
+     "bytes": 124465,
+     "sha256": "1ddb0c4ab9de6209e9a64aa6d653c3e1b43d191e89a5f03becc030ed2681aeb5",
+     "width": 1600,
+     "height": 663
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "19",
+     "caption": "Uchongaji wa vinyago vyenye tafsiri mbalimbali",
+     "page": "40",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02-fig-19.jpg",
+     "printed_words": [],
+     "description": "Watu wanne wameketi chini wakichonga vinyago vya mbao kwa nyundo na patasi.",
+     "bytes": 245272,
+     "sha256": "10ae3c7f80fdd3db610295f4670e40ccf936e21014be71de20c38931477c43be",
+     "width": 1600,
+     "height": 952
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Sura ya Tatu",
+   "title": "Wajibu na haki za mtoto",
+   "status": "verified",
+   "printed_pages": [
+    "45",
+    "58"
+   ],
+   "pages": [
+    {
+     "printed": "45",
+     "pdf": 1,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 2,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 3,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 4,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 5,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 6,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 7,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 8,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 9,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 10,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 11,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 12,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 13,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 14,
+     "source": 65
+    }
+   ],
+   "words": 1751,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Tatu: Wajibu na haki za mtoto, uk. 45–58. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03.md",
+     "bytes": 17952,
+     "sha256": "affe7af09861066144070af7f4bfa0eafa03bb04c2cdc8e39c8bde0393ebae3f"
+    },
+    "pdf": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03.pdf",
+     "bytes": 1742306,
+     "sha256": "9ef4f2c8a57b7524f166793e4c8055778f084f71dcbf923db34f90371b1b3e7e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Wajibu wa mtoto",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Wajibu wa mtoto shuleni",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Wajibu wa mtoto nyumbani",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa kutimiza wajibu",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Haki za mtoto",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi za kufanya namba 8",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Wajibu katika kusimamia na kulinda haki za mtoto",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la jumla",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "58"
+    },
+    {
+     "kind": "term",
+     "title": "Udhalilishaji",
+     "page": "58"
+    },
+    {
+     "kind": "term",
+     "title": "Ukatili",
+     "page": "58"
+    },
+    {
+     "kind": "term",
+     "title": "Unyanyasaji",
+     "page": "58"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Wajibu wa mtoto",
+     "page": "46",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03-fig-01.jpg",
+     "printed_words": [
+      "Kwenda shule",
+      "Kutii kanuni za nyumbani",
+      "Kusaidia Kazi za nyumbani",
+      "Kuheshimu watu wengine"
+     ],
+     "description": "Wanafunzi watano, mmoja akiwa kwenye kiti cha magurudumu, wamebeba mabango.",
+     "bytes": 140593,
+     "sha256": "9bd8ab587dde76802bc78d396b804eede81524767f52bea806346c94886d0ef8",
+     "width": 1600,
+     "height": 654
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Watoto wakielekea shuleni",
+     "page": "47",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03-fig-02.jpg",
+     "printed_words": [
+      "SHULE"
+     ],
+     "description": "Wanafunzi wawili wenye mabegi mgongoni wanatembea kuelekea shuleni. Kuna kibao kinachoonesha njia ya shule.",
+     "bytes": 92226,
+     "sha256": "06d2c35ceba43ba06ac762d4105aab17def086653d5238791803de2a95687d80",
+     "width": 1600,
+     "height": 794
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Wanafunzi wakifanya usafi maeneo ya shule",
+     "page": "48",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03-fig-03.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wanafagia uwanja wa shule na kuweka takataka kwenye pipa.",
+     "bytes": 264295,
+     "sha256": "e3d1f62c1e50e609ef0239d96081c0f53e44d2e5035b3aa06e008214db0ced1c",
+     "width": 1600,
+     "height": 737
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Watoto wakifanya kazi kwenye bustani",
+     "page": "49",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03-fig-04.jpg",
+     "printed_words": [],
+     "description": "Watu wanne wanalima na kuvuna nyanya kwenye bustani karibu na nyumba.",
+     "bytes": 211498,
+     "sha256": "1d150fa65b58764ee9b2b95e7314db96e568f834fdad9465cd34efcc1ab4f964",
+     "width": 1600,
+     "height": 867
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Kaka akimsaidia mdogo wake kuvaa nguo",
+     "page": "50",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03-fig-05.jpg",
+     "printed_words": [],
+     "description": "Kaka aliyevaa sare anamsaidia mdogo wake kuvaa shati. Kuna begi na viatu sakafuni.",
+     "bytes": 138851,
+     "sha256": "3cdc7ebc9a461d9b3fe001ffa3aeca36887a42be345b25410aceaed1658301ac",
+     "width": 1600,
+     "height": 800
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Mtoto akifanya usafi wa vyombo alivyolia chakula",
+     "page": "50",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03-fig-06.jpg",
+     "printed_words": [],
+     "description": "Mtoto anaosha vyombo kwenye sinki lenye bomba la maji.",
+     "bytes": 98460,
+     "sha256": "dbc7be89c05f8eb48ac6f7dbb4193ce8477a56ab52780a920d76ac78eb52672e",
+     "width": 1361,
+     "height": 652
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Haki za mtoto",
+     "page": "52",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03-fig-07.jpg",
+     "printed_words": [
+      "Haki ya kuishi",
+      "Haki ya kulindwa",
+      "Haki ya kucheza",
+      "Haki ya kupendwa",
+      "Haki ya kupata elimu"
+     ],
+     "description": "Watoto waliovaa sare wamebeba mabango yanayotaja haki za mtoto.",
+     "bytes": 174096,
+     "sha256": "f827be7c56d0fe19cc51f64008a1aa92f7a3e085048e0e742b3dbd811cc143ef",
+     "width": 1600,
+     "height": 881
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Watoto wakiaga wazazi tayari kwenda shuleni",
+     "page": "53",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03-fig-08.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wawili wenye mabegi wanawapungia mkono wazazi waliosimama mlangoni.",
+     "bytes": 203067,
+     "sha256": "1492e1aeda2bb6179a48c8d0a5603d5d61b15653204ab6bbd60dd92d6fe16ed7",
+     "width": 1429,
+     "height": 1074
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Watoto wakicheza michezo mbalimbali",
+     "page": "54",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03-fig-09.jpg",
+     "printed_words": [],
+     "description": "Picha tatu: watoto wakiruka kamba, watoto wakicheza mchezo wa kuruka miraba iliyochorwa chini, na watoto wakirushiana mpira.",
+     "bytes": 346827,
+     "sha256": "c895b62be9866faca9d9250809ea0b23a60e524d5227a055087baafdb650d4fc",
+     "width": 1555,
+     "height": 1291
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Mwalimu akimsikiliza na kumsaidia mwanafunzi",
+     "page": "54",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03-fig-10.jpg",
+     "printed_words": [],
+     "description": "Mwalimu na mwanafunzi wameketi mezani wakiandika. Nyuma yao kuna kabati lenye tufe la dunia.",
+     "bytes": 125191,
+     "sha256": "8f7285d6b9c8b709ed3dbc4fbe92a74c00ba6692bec532f40773eb7f191fe854",
+     "width": 1506,
+     "height": 626
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Mtoto akitoa taarifa kituo cha polisi",
+     "page": "55",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03-fig-11.jpg",
+     "printed_words": [],
+     "description": "Mtoto anazungumza na polisi aliyevaa sare, wakiwa wameketi mezani.",
+     "bytes": 35069,
+     "sha256": "bb5b840887e7632c6aaa16582e3b0f2ed9d81b3751fdb3d81dbbe580efc33125",
+     "width": 598,
+     "height": 315
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Sura ya Nne",
+   "title": "Matendo ya kuthamini maadili",
+   "status": "verified",
+   "printed_pages": [
+    "59",
+    "70"
+   ],
+   "pages": [
+    {
+     "printed": "59",
+     "pdf": 1,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 2,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 3,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 4,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 5,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 6,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 7,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 8,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 9,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 10,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 11,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 12,
+     "source": 77
+    }
+   ],
+   "words": 1588,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Nne: Matendo ya kuthamini maadili, uk. 59–70. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04.md",
+     "bytes": 16130,
+     "sha256": "6ca44ac6dc8eb804a202328e3c9beb7797e5f6fd27f3e81f5aeb8987ea30287b"
+    },
+    "pdf": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04.pdf",
+     "bytes": 1544792,
+     "sha256": "0f5527cb00eda12dad202505f3c8852a4aace7903c53b4f0ba7b7c10971bf0fd"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuheshimu watu wengine",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutii sheria",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuthamini utii wa sheria shuleni",
+     "page": "60"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuthamini utii wa sheria nyumbani",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi za kufanya namba 2",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuthamini utii wa sheria barabarani",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "63"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kujithamini",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuwajali watu wengine",
+     "page": "66"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "66"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kushirikiana na watu wengine",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "69"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la jumla",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Kejeli",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Ufanisi",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Ushindani",
+     "page": "70"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Mwanafunzi akikimbia kuwahi shuleni",
+     "page": "61",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04-fig-01.jpg",
+     "printed_words": [],
+     "description": "Mwanafunzi mwenye begi mgongoni anakimbia kwenye njia inayoelekea shuleni.",
+     "bytes": 174268,
+     "sha256": "e3fe4b2603da5fe78515bcb00adf94f82b5447c89c321fb7a0c31a8d951f119c",
+     "width": 1600,
+     "height": 855
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Wanafunzi wakifanya kazi darasani",
+     "page": "61",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04-fig-02.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wamesimama ubaoni, mmoja anachora wanyama, na wengine wameketi kwenye madawati.",
+     "bytes": 172511,
+     "sha256": "ad9ffc43b9d0d55eac161ee6f6c1762ddec44eedb1cfb0a6e44e30ea6fb2fe72",
+     "width": 1596,
+     "height": 945
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Alama za barabarani kwa wanaovuka kwa miguu",
+     "page": "63",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04-fig-03.jpg",
+     "printed_words": [],
+     "description": "Mwanafunzi anavuka barabara kwenye alama ya pundamilia. Gari limesimama. Kuna alama ya pembetatu yenye picha ya watoto wawili.",
+     "bytes": 197717,
+     "sha256": "5170b88922d95a10e1d3b0c3ad1b4bb9f56c9a80366030dc79fe6f7d44889893",
+     "width": 1600,
+     "height": 712
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Matendo ya kujithamini",
+     "page": "65",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04-fig-04.jpg",
+     "printed_words": [
+      "A.",
+      "B.",
+      "C.",
+      "D."
+     ],
+     "description": "A: mwanafunzi anatembea kwenye mvua akiwa na mwavuli. B: mtu anafua nguo. C: mtoto amevaa koti na kofia ya baridi. D: mtoto aliye kwenye kiti cha magurudumu anachana nywele akijitazama kwenye kioo.",
+     "bytes": 239062,
+     "sha256": "e2c3ca6507525a5311dcf285b38ad921476a0fc5db14ff4ee9e3288f302f8377",
+     "width": 1597,
+     "height": 1476
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Matendo ya kuwajali watu wengine",
+     "page": "66",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04-fig-05.jpg",
+     "printed_words": [],
+     "description": "Picha mbili: mwanafunzi mwenye mikongojo anatembea na mwenzake aliyembebea begi; na mwanafunzi anamhudumia mwenzake aliyeumia.",
+     "bytes": 164706,
+     "sha256": "029a1c7bfaa7886a3346cfbc8ea36b574974ec6a2a0dca8dbb3a3fa3d92b2921",
+     "width": 1591,
+     "height": 640
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "67",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04-pic-067-1.jpg",
+     "printed_words": [
+      "A."
+     ],
+     "description": "Picha A ya Kielelezo namba 6: wanafunzi wanafanya usafi darasani; wengine wanafuta ubao na madawati, wengine wanapiga deki.",
+     "bytes": 231549,
+     "sha256": "ba307e176e332ce701ec873ccd9229b5d2267c6080893a4046627431190ba6cf",
+     "width": 1600,
+     "height": 806
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Matendo ya ushirikiano",
+     "page": "68",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04-fig-06.jpg",
+     "printed_words": [
+      "B.",
+      "C."
+     ],
+     "description": "B: wanafunzi wameketi kwa vikundi darasani wakijadili. C: watu wako kwenye mkutano chini ya mti.",
+     "bytes": 269854,
+     "sha256": "b2eb24e2be4bb52f1cd1e533ccd6164e2301afabf3608c77442cd919a613a9be",
+     "width": 1600,
+     "height": 713
+    }
+   ],
+   "notes": [
+    {
+     "page": "61",
+     "note": "“Ukurasa wa 61”: Katika faili lililotolewa ukurasa huu umegeuka juu chini. Hapa umegeuzwa wima; maandishi na picha hazikubadilishwa."
+    }
+   ]
+  },
+  {
+   "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Sura ya Tano",
+   "title": "Maarifa na ujuzi wa asili wa jamii",
+   "status": "verified",
+   "printed_pages": [
+    "71",
+    "91"
+   ],
+   "pages": [
+    {
+     "printed": "71",
+     "pdf": 1,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 2,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 3,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 4,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 5,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 6,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 7,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 8,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 9,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 10,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 11,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 12,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 13,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 14,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 15,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 16,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 17,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 18,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 19,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 20,
+     "source": 97
+    },
+    {
+     "printed": "91",
+     "pdf": 21,
+     "source": 98
+    }
+   ],
+   "words": 3285,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Tano: Maarifa na ujuzi wa asili wa jamii, uk. 71–91. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05.md",
+     "bytes": 28261,
+     "sha256": "8103a5822c6cce148b846e8a8267c99a7cf47fe93a80b3a3dfdd9c0e11a76322"
+    },
+    "pdf": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05.pdf",
+     "bytes": 2861517,
+     "sha256": "193ed75ba7716bd5195b179c6935a6d63d90dfc58a2a9b4b65c35cf15c32da61"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya maarifa na ujuzi wa asili wa jamii",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maarifa na ujuzi wa asili katika uchumi",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maarifa na ujuzi wa asili katika Kilimo",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maarifa na ujuzi wa asili katika uvuvi",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maarifa na ujuzi wa asili katika ufugaji",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maarifa na ujuzi wa asili katika uwindaji",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi za kufanya namba 2",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Historia ya maarifa na ujuzi wa asili katika jamii",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maadili katika maarifa na ujuzi wa jamii katika uchumi",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maarifa na ujuzi wa asili katika utunzaji wa mazingira",
+     "page": "81"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "82"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maarifa na ujuzi wa asili katika dawa",
+     "page": "83"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maadili katika maarifa na ujuzi wa asili katika dawa",
+     "page": "86"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "87"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5",
+     "page": "87"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maarifa na ujuzi wa jamii katika dini",
+     "page": "87"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maadili katika dini",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la jumla",
+     "page": "89"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Afya",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Asili",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Chambo",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Dawa",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Dini",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Kuchua",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Kufukiza",
+     "page": "90"
+    },
+    {
+     "kind": "term",
+     "title": "Kuoga",
+     "page": "91"
+    },
+    {
+     "kind": "term",
+     "title": "Kupaka",
+     "page": "91"
+    },
+    {
+     "kind": "term",
+     "title": "Kusaga",
+     "page": "91"
+    },
+    {
+     "kind": "term",
+     "title": "Mila",
+     "page": "91"
+    },
+    {
+     "kind": "term",
+     "title": "Ndoano",
+     "page": "91"
+    },
+    {
+     "kind": "term",
+     "title": "Nusa",
+     "page": "91"
+    },
+    {
+     "kind": "term",
+     "title": "Nyavu",
+     "page": "91"
+    },
+    {
+     "kind": "term",
+     "title": "Samadi",
+     "page": "91"
+    },
+    {
+     "kind": "term",
+     "title": "Tiba",
+     "page": "91"
+    },
+    {
+     "kind": "term",
+     "title": "Twanga",
+     "page": "91"
+    },
+    {
+     "kind": "term",
+     "title": "Ufinyanzi",
+     "page": "91"
+    },
+    {
+     "kind": "term",
+     "title": "Ususi",
+     "page": "91"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo Namba",
+     "number": "1",
+     "caption": "Ujuzi na maarifa katika kutenda",
+     "page": "72",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-01.jpg",
+     "printed_words": [],
+     "description": "Watu sita wanalima shamba la mahindi kwa majembe.",
+     "bytes": 391775,
+     "sha256": "dbcb6b639fc22389476eab5daf9ab0d18c25d0b6dd1a5c599e7acc58e853ec4f",
+     "width": 1600,
+     "height": 913
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Kilimo kwa kulima matuta",
+     "page": "73",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-02.jpg",
+     "printed_words": [],
+     "description": "Mwanamke analima kwenye shamba lenye matuta kwenye mteremko.",
+     "bytes": 391843,
+     "sha256": "e0c48f9c40431e1706221080ef717576b53f50c1927a1aa61a497c98bfe14cd6",
+     "width": 1539,
+     "height": 1006
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Mfereji uliojengwa kwa mawe kama matuta ili kukinga maji kwa ajili ya umwagiliaji",
+     "page": "74",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-03.jpg",
+     "printed_words": [],
+     "description": "Kuta za mawe zilizopangwa kama matuta.",
+     "bytes": 268751,
+     "sha256": "a5717a020a6eca00576737e1fd3ad9ba10ea32e6439461bb0a3e2e777c616ab3",
+     "width": 1600,
+     "height": 847
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Baadhi ya mazao ya asili",
+     "page": "75",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-04.jpg",
+     "printed_words": [
+      "Viazi vya kuning’inia",
+      "Magimbi",
+      "Vianzi vitamu",
+      "Viazi vikuu"
+     ],
+     "description": "Picha nne za mazao ya mizizi, kila moja ikiwa na jina lake.",
+     "bytes": 125120,
+     "sha256": "f97e08deb3a7f89a81a4f80a69d96ee14e013a86d198456675a9043a77e87f23",
+     "width": 1284,
+     "height": 782
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Maarifa na ujuzi wa asili wa jamii katika uvuvi",
+     "page": "75",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-05.jpg",
+     "printed_words": [],
+     "description": "Watu wawili wanavua samaki kwa ndoano wakiwa kwenye mtumbwi.",
+     "bytes": 142134,
+     "sha256": "9eb52db66f0f98421891c5b67ccebe3ff8012c90aef80894b3d3fcd5b1cb23f9",
+     "width": 1600,
+     "height": 719
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Zana za asili za uvuvi",
+     "page": "76",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-06.jpg",
+     "printed_words": [
+      "Nyavu ya kuvua samaki",
+      "Ndoano za kutega samaki"
+     ],
+     "description": "Wavu wenye mpini wa mti, na ndoano nne za kuvulia.",
+     "bytes": 110703,
+     "sha256": "b6bda3637f112f707209d284dd616d22ef0ef82e8cb12a97429c9695eeba1cc6",
+     "width": 1467,
+     "height": 652
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Maarifa na ujuzi wa asili katika ufugaji",
+     "page": "76",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-07.jpg",
+     "printed_words": [],
+     "description": "Mchungaji mwenye fimbo anachunga ng’ombe na mbuzi kwenye nyasi.",
+     "bytes": 212423,
+     "sha256": "59dead0b607a701b04eedf602fcf3c70a39a4598a2cbf2856b30ae5d505b3a77",
+     "width": 1600,
+     "height": 738
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Maarifa na ujuzi katika uwindaji",
+     "page": "77",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-08.jpg",
+     "printed_words": [],
+     "description": "Wawindaji wawili wenye mikuki na mbwa wao wanawinda mnyama porini.",
+     "bytes": 207743,
+     "sha256": "3c83c6750ebe9f4e7cb5d75532d7fd6db043ceba1d6082d7abfae5c2526206de",
+     "width": 1292,
+     "height": 886
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Mitego ya asili ya kutegea wanyama na ndege",
+     "page": "78",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-09.jpg",
+     "printed_words": [],
+     "description": "Mitego mitatu ya miti na kamba, na mitego ya kusukwa kwa vijiti ya maumbo mbalimbali.",
+     "bytes": 286956,
+     "sha256": "5ff820f9d78e794b0ed19fe2e732bc9b3e14f990c7d94b8d9fa38ff00e46cce9",
+     "width": 1567,
+     "height": 1476
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Dawa za Kisasa",
+     "page": "84",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-10.jpg",
+     "printed_words": [],
+     "description": "Pakiti za vidonge vya rangi mbalimbali.",
+     "bytes": 236957,
+     "sha256": "8515703e6915be2944039bd79654781839fd0601c1c85ffddbba36c043801330",
+     "width": 1600,
+     "height": 888
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Majani, mizizi na magome ya kutengenezea dawa za asili",
+     "page": "85",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-11.jpg",
+     "printed_words": [],
+     "description": "Picha nne: mmea wa mshubiri, majani na unga wake, magome yaliyofungwa, na mizizi.",
+     "bytes": 70492,
+     "sha256": "fdab0c1b04776876479087eab13dd39591780ccdc836a6ac7328aa7fc7a65634",
+     "width": 1600,
+     "height": 221
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Matumizi ya tiba za asili kwa kujifukiza na kunywa",
+     "page": "86",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-12.jpg",
+     "printed_words": [],
+     "description": "Mtu mmoja amejifunika shuka akijifukiza, na mwingine ameketi akinywa dawa kwenye kibuyu.",
+     "bytes": 96504,
+     "sha256": "da6fb8eec517556a8a62fa303c7171f92f1281c737eeece80dcc8d5a74025b83",
+     "width": 1504,
+     "height": 768
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Watu wakifanya ibada nje ya pango",
+     "page": "88",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05-fig-13.jpg",
+     "printed_words": [],
+     "description": "Watu watatu wamepiga magoti mbele ya pango. Kuna chungu kinachotoa moshi.",
+     "bytes": 320674,
+     "sha256": "8b0f6fc6df948eecd4214d5035f90e63a48acd8889866ffa280c40100796e385",
+     "width": 1600,
+     "height": 1085
+    }
+   ],
+   "notes": [
+    {
+     "page": "75",
+     "note": "“Vianzi vitamu”: Imechapwa hivyo chini ya picha katika Kielelezo namba 4."
+    }
+   ]
+  },
+  {
+   "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Sura ya Sita",
+   "title": "Asili za jamii za Watanzania",
+   "status": "verified",
+   "printed_pages": [
+    "92",
+    "107"
+   ],
+   "pages": [
+    {
+     "printed": "92",
+     "pdf": 1,
+     "source": 99
+    },
+    {
+     "printed": "93",
+     "pdf": 2,
+     "source": 100
+    },
+    {
+     "printed": "94",
+     "pdf": 3,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 4,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 5,
+     "source": 103
+    },
+    {
+     "printed": "97",
+     "pdf": 6,
+     "source": 104
+    },
+    {
+     "printed": "98",
+     "pdf": 7,
+     "source": 105
+    },
+    {
+     "printed": "99",
+     "pdf": 8,
+     "source": 106
+    },
+    {
+     "printed": "100",
+     "pdf": 9,
+     "source": 107
+    },
+    {
+     "printed": "101",
+     "pdf": 10,
+     "source": 108
+    },
+    {
+     "printed": "102",
+     "pdf": 11,
+     "source": 109
+    },
+    {
+     "printed": "103",
+     "pdf": 12,
+     "source": 110
+    },
+    {
+     "printed": "104",
+     "pdf": 13,
+     "source": 111
+    },
+    {
+     "printed": "105",
+     "pdf": 14,
+     "source": 112
+    },
+    {
+     "printed": "106",
+     "pdf": 15,
+     "source": 113
+    },
+    {
+     "printed": "107",
+     "pdf": 16,
+     "source": 114
+    }
+   ],
+   "words": 2323,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Sita: Asili za jamii za Watanzania, uk. 92–107. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06.md",
+     "bytes": 21252,
+     "sha256": "df37202a765d451d4d911ddef1d012b8453ca97067b9fbbe8d064ea418fff7d0"
+    },
+    "pdf": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06.pdf",
+     "bytes": 2093617,
+     "sha256": "0c9b5715a7e4faf9be6b5d9124233b9c478f8dc2748cb87ef94a0ec8911ee240"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "92"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "92"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Asili za jamii",
+     "page": "92"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utamaduni",
+     "page": "93"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuheshimiana",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "95"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "96"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kushirikiana",
+     "page": "96"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kupenda na kuthamini kazi",
+     "page": "97"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Tabia njema",
+     "page": "97"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "97"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mavazi",
+     "page": "98"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "98"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "100"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ngoma za asili",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "102"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "102"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Nyimbo",
+     "page": "102"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 10",
+     "page": "103"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vyakula",
+     "page": "103"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11",
+     "page": "103"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 12",
+     "page": "104"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Michezo",
+     "page": "105"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 13",
+     "page": "105"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la jumla",
+     "page": "106"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "106"
+    },
+    {
+     "kind": "term",
+     "title": "Afya",
+     "page": "106"
+    },
+    {
+     "kind": "term",
+     "title": "Banikwa",
+     "page": "106"
+    },
+    {
+     "kind": "term",
+     "title": "Chemshwa",
+     "page": "106"
+    },
+    {
+     "kind": "term",
+     "title": "Choma",
+     "page": "106"
+    },
+    {
+     "kind": "term",
+     "title": "Desturi",
+     "page": "106"
+    },
+    {
+     "kind": "term",
+     "title": "Dini",
+     "page": "106"
+    },
+    {
+     "kind": "term",
+     "title": "Filimbi",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Hadithi",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Kande",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Mafumbo",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Manyanga",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Mdako",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Methali",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Mila",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Misemo",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Miiko",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Onya",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Rede",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Uzalendo",
+     "page": "107"
+    },
+    {
+     "kind": "term",
+     "title": "Vitendawili",
+     "page": "107"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Matendo ya kusalimiana",
+     "page": "95",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06-fig-01.jpg",
+     "printed_words": [],
+     "description": "Picha nne: wanawake wawili wakishikana mikono; mtoto akimsalimia mwanamke mzee aliyeketi; mtoto akiinamishiwa mkono kichwani na mzee mwenye mkongojo; na vijana wawili wakiinama kusalimiana.",
+     "bytes": 280945,
+     "sha256": "428572703aa6f272a4f2ba8e2df39d7430ceb3af1c5fffa2be9850228f5e15d9",
+     "width": 1529,
+     "height": 1568
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Watoto wakishirikiana kutengeneza maumbo",
+     "page": "96",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06-fig-02.jpg",
+     "printed_words": [],
+     "description": "Watoto watatu wameketi chini wakifinyanga maumbo ya udongo.",
+     "bytes": 191916,
+     "sha256": "36cc4dc3295a0303cc7553a52956133e3cae47463ec5098ee3054446af86a866",
+     "width": 1600,
+     "height": 794
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Baadhi ya Mavazi ya jamii za Watanzania",
+     "page": "99",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06-fig-03.jpg",
+     "printed_words": [
+      "Mavazi ya kike ya Wadatoga",
+      "Mavazi ya kike ya Waha",
+      "Mavazi ya kike ya Wamasai",
+      "Vazi la kike la Wagogo",
+      "Vazi la kiume la Wamasai",
+      "Vazi la kiume la Wasukuma",
+      "Mavazi ya kiume ya Wangoni"
+     ],
+     "description": "Picha saba za watu waliovaa mavazi ya asili ya makabila mbalimbali.",
+     "bytes": 441557,
+     "sha256": "6a83c20f88abb0c7b35aa84491d0976a5b98e1b0bccd6756d54f5ca973e195f2",
+     "width": 1600,
+     "height": 1747
+    },
+    {
+     "label": "Kielezo namba",
+     "number": "4",
+     "caption": "Mitindo ya kucheza ngoma za asili za Kitanzania",
+     "page": "101",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06-fig-04.jpg",
+     "printed_words": [],
+     "description": "Picha nne za watu wakicheza ngoma za asili, wengine wakipiga ngoma.",
+     "bytes": 389232,
+     "sha256": "2be259da847f142f162d9877268b2224b0600306701a7e35e50f1e0ea9e51431",
+     "width": 1600,
+     "height": 1138
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Baadhi ya ala za ngoma za asili za Kitanzania",
+     "page": "101",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06-fig-05.jpg",
+     "printed_words": [
+      "Ngoma",
+      "Marimba ya mbao na vigongeo",
+      "Filimbi",
+      "Manyanga"
+     ],
+     "description": "Picha nne za ala za muziki, kila moja ikiwa na jina lake.",
+     "bytes": 132927,
+     "sha256": "9e5d569558c9e8ba7de3cf610f7f5bfbb809d8b01372e096fc96b9eceb60a980",
+     "width": 1488,
+     "height": 808
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Matendo katika ngoma za asili",
+     "page": "102",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06-fig-06.jpg",
+     "printed_words": [
+      "A.",
+      "B.",
+      "C."
+     ],
+     "description": "A: mtoto anapiga ngoma kwa vijiti. B: mtoto anapiga marimba. C: kikundi cha watu wanacheza ngoma.",
+     "bytes": 137031,
+     "sha256": "cdcaa6ab2e7b72d4a6c8afdeb33d92b7ca5ba51feeb97b56cdda653d82b72f6c",
+     "width": 1563,
+     "height": 463
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Ala ya mziki ijulikanayo kama zeze",
+     "page": "102",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06-fig-07.jpg",
+     "printed_words": [],
+     "description": "Mwanamume anapiga zeze lenye nyuzi na kibuyu.",
+     "bytes": 52960,
+     "sha256": "3e1a812170369c40077ba42719a66c8b86fbd753bb40bda3bb5b81f55a09b924",
+     "width": 600,
+     "height": 626
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Baadhi ya vyakula vya asili vya jamii za Kitanzania",
+     "page": "104",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06-fig-08.jpg",
+     "printed_words": [
+      "A. Ugali wa mtama",
+      "B. Ndizi za kuchoma",
+      "C. Ndizi zilizokorogwa",
+      "D. Kande",
+      "E. Viazi vitamu vilivyochemshwa"
+     ],
+     "description": "Picha tano za vyakula vya asili.",
+     "bytes": 216719,
+     "sha256": "9174de264514c1b6a0b8ec665ea57fcfef6078070d6bb6bd040f402cf11f7880",
+     "width": 1600,
+     "height": 931
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Michezo mbalimali ya asili",
+     "page": "105",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06-fig-09.jpg",
+     "printed_words": [
+      "A. Kuruka kamba",
+      "B. Kucheza bao",
+      "C. Mdako.",
+      "D. Rede"
+     ],
+     "description": "Picha nne za watoto wakicheza michezo ya asili.",
+     "bytes": 328325,
+     "sha256": "2222664bbc69e67afc2e0df454973a2b5109e1d20fd7a78650f813b814599d52",
+     "width": 1600,
+     "height": 1189
+    }
+   ],
+   "notes": [
+    {
+     "page": "105",
+     "note": "“mbalimali”: Imechapwa hivyo katika maelezo ya Kielelezo namba 9."
+    }
+   ]
+  },
+  {
+   "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Sura ya Saba",
+   "title": "Urithi na asili za jamii kwa maendeleo ya sasa",
+   "status": "verified",
+   "printed_pages": [
+    "108",
+    "117"
+   ],
+   "pages": [
+    {
+     "printed": "108",
+     "pdf": 1,
+     "source": 115
+    },
+    {
+     "printed": "109",
+     "pdf": 2,
+     "source": 116
+    },
+    {
+     "printed": "110",
+     "pdf": 3,
+     "source": 117
+    },
+    {
+     "printed": "111",
+     "pdf": 4,
+     "source": 118
+    },
+    {
+     "printed": "112",
+     "pdf": 5,
+     "source": 119
+    },
+    {
+     "printed": "113",
+     "pdf": 6,
+     "source": 120
+    },
+    {
+     "printed": "114",
+     "pdf": 7,
+     "source": 121
+    },
+    {
+     "printed": "115",
+     "pdf": 8,
+     "source": 122
+    },
+    {
+     "printed": "116",
+     "pdf": 9,
+     "source": 123
+    },
+    {
+     "printed": "117",
+     "pdf": 10,
+     "source": 124
+    }
+   ],
+   "words": 1464,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Saba: Urithi na asili za jamii kwa maendeleo ya sasa, uk. 108–117. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07.md",
+     "bytes": 13699,
+     "sha256": "c6e0113c0e341bb5b75fbd132dbe0b33c732309aaf36f8fa5240ce3b59cfc127"
+    },
+    "pdf": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07.pdf",
+     "bytes": 1303778,
+     "sha256": "580a656180ffa4a83595420bad164cfbf206c993046b22fd438fba9956c9a13d"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "108"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "108"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa maarifa na ujuzi wa asili na urithi wa kihistoria",
+     "page": "108"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "108"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kiuchumi",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kijamii",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mbinu za kutumia maarifa na ujuzi wa asili",
+     "page": "110"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi za kufanya namba 2",
+     "page": "110"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kusimulia maarifa na ujuzi wa asili, asili za jamii na urithi katika jamii",
+     "page": "111"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "111"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "112"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "116"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Thamani ya asili na urithi wa kihistoria katika jamii",
+     "page": "116"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "116"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la jumla",
+     "page": "117"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "117"
+    },
+    {
+     "kind": "term",
+     "title": "Thamani",
+     "page": "117"
+    },
+    {
+     "kind": "term",
+     "title": "Kusimulia",
+     "page": "117"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Wanafunzi wakikusanya taarifa za matukio shuleni",
+     "page": "111",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07-fig-01.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi watatu wanakusanya taarifa za mashindano ya mbio: mmoja anapiga picha kwa kamera, mmoja anaandika na mmoja anatumia simu.",
+     "bytes": 274271,
+     "sha256": "e1cc7e8d94ae33877c16d2baa95ac03318071dd33b0fb42ae4f0607766bb346c",
+     "width": 1544,
+     "height": 900
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Watoto wakisikiliza masimulizi",
+     "page": "113",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07-fig-02.jpg",
+     "printed_words": [],
+     "description": "Mzee ameketi kwenye kigoda chini ya mti akiwasimulia watoto walioketi kwenye mkeka.",
+     "bytes": 195534,
+     "sha256": "ae6cfeb28e19d1d867793e548fcb259d4b8cc64231fc09b99d6559103fbf8241",
+     "width": 1600,
+     "height": 902
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Mwanafunzi akisimulia jambo katika paredi",
+     "page": "113",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07-fig-03.jpg",
+     "printed_words": [],
+     "description": "Mwanafunzi amesimama mbele ya wanafunzi wenzake pamoja na walimu wawili.",
+     "bytes": 202332,
+     "sha256": "6f7297ae6a2c8d1e4d1bcc604e3d62e714998731acb7b2edc61a7acf9741a943",
+     "width": 1342,
+     "height": 998
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Mwanafunzi akisimulia katika kikao cha shule",
+     "page": "114",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07-fig-04.jpg",
+     "printed_words": [],
+     "description": "Mwanafunzi aliye kwenye kiti cha magurudumu anazungumza kwa kipaza sauti mbele ya wanafunzi. Watu wazima wameketi mezani.",
+     "bytes": 257791,
+     "sha256": "532c2a9df3f510758fa14aaabac46ba18ffc177cf221d71d6f8a0dd505bc245d",
+     "width": 1600,
+     "height": 961
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Mwanafunzi akisimulia jambo darasani",
+     "page": "114",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07-fig-05.jpg",
+     "printed_words": [],
+     "description": "Mwanafunzi amesimama na mwalimu mbele ya darasa akiwasimulia wenzake.",
+     "bytes": 190457,
+     "sha256": "131e2a61aad66bc127a795f048e683150d981bfe37f0bf1fbeac1298ca903b0c",
+     "width": 1600,
+     "height": 933
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Mwanafunzi akimsimulia mwenzake jambo",
+     "page": "115",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07-fig-06.jpg",
+     "printed_words": [],
+     "description": "Mwanafunzi anamsimulia mwenzake jambo mbele ya jengo.",
+     "bytes": 155212,
+     "sha256": "1e8c4b96f3faac965536845bd7e0585fb18cfd0c19b005fb7a3aeaab64a69158",
+     "width": 1600,
+     "height": 1189
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08",
+   "kind": "chapter",
+   "number": 8,
+   "label": "Sura ya Nane",
+   "title": "Uhusiano na ushirikiano na jamii",
+   "status": "verified",
+   "printed_pages": [
+    "118",
+    "132"
+   ],
+   "pages": [
+    {
+     "printed": "118",
+     "pdf": 1,
+     "source": 125
+    },
+    {
+     "printed": "119",
+     "pdf": 2,
+     "source": 126
+    },
+    {
+     "printed": "120",
+     "pdf": 3,
+     "source": 127
+    },
+    {
+     "printed": "121",
+     "pdf": 4,
+     "source": 128
+    },
+    {
+     "printed": "122",
+     "pdf": 5,
+     "source": 129
+    },
+    {
+     "printed": "123",
+     "pdf": 6,
+     "source": 130
+    },
+    {
+     "printed": "124",
+     "pdf": 7,
+     "source": 131
+    },
+    {
+     "printed": "125",
+     "pdf": 8,
+     "source": 132
+    },
+    {
+     "printed": "126",
+     "pdf": 9,
+     "source": 133
+    },
+    {
+     "printed": "127",
+     "pdf": 10,
+     "source": 134
+    },
+    {
+     "printed": "128",
+     "pdf": 11,
+     "source": 135
+    },
+    {
+     "printed": "129",
+     "pdf": 12,
+     "source": 136
+    },
+    {
+     "printed": "130",
+     "pdf": 13,
+     "source": 137
+    },
+    {
+     "printed": "131",
+     "pdf": 14,
+     "source": 138
+    },
+    {
+     "printed": "132",
+     "pdf": 15,
+     "source": 139
+    }
+   ],
+   "words": 2358,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Nane: Uhusiano na ushirikiano na jamii, uk. 118–132. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08.md",
+     "bytes": 21489,
+     "sha256": "78ab9f5f459cb098f173c51e5f04b54623c542c50753450a03ab5ce3d44bb64c"
+    },
+    "pdf": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08.pdf",
+     "bytes": 2053526,
+     "sha256": "e8c6fa321c14ae2ee3fee161509b6574e039ecc043ea2d3dcd117031d38c7785"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "118"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uhusiano",
+     "page": "118"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uhusiano wa kifamilia",
+     "page": "119"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "120"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "122"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Matendo ya kuhusiana katika familia",
+     "page": "122"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "122"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya Kufanya namba 2",
+     "page": "123"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uhusiano wa kirafiki",
+     "page": "123"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "124"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi za kufanya namba 3",
+     "page": "125"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa uhusiano wa familia na marafiki",
+     "page": "125"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "125"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5",
+     "page": "126"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Matendo ya kijamii ya kujenga ushirikiano na uhusiano na jamii",
+     "page": "126"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "126"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "128"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Matendo ya kiuchumi ya kujenga ushirikiano na uhusiano na jamii",
+     "page": "129"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "130"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "131"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la jumla",
+     "page": "132"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "132"
+    },
+    {
+     "kind": "term",
+     "title": "Jamaa",
+     "page": "132"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Baba, mama na watoto katika familia",
+     "page": "119",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08-fig-01.jpg",
+     "printed_words": [],
+     "description": "Baba, mama na watoto watatu wamesimama pamoja.",
+     "bytes": 144543,
+     "sha256": "027161692cf4784110109360e2ea24638cab8954140aecfc77531545e17d5c0a",
+     "width": 988,
+     "height": 941
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Mti wa familia",
+     "page": "120",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08-fig-02.jpg",
+     "printed_words": [
+      "Familia",
+      "Baba",
+      "Mama",
+      "Kaka",
+      "Mimi",
+      "dada"
+     ],
+     "description": "Mti wa familia: Familia iko juu, Baba na Mama wako chini yake, na Kaka, Mimi na dada wako chini ya Baba na Mama.",
+     "bytes": 49354,
+     "sha256": "ff565039ba655f50072cd905155ea7c8805cceb4e7668ca135f944634b28661d",
+     "width": 1275,
+     "height": 669
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Uhusiano wa wazazi, watoto, babu, bibi mjomba na shangazi",
+     "page": "121",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08-fig-03.jpg",
+     "printed_words": [],
+     "description": "Wazazi, watoto, babu, bibi na ndugu wengine wameketi pamoja sebuleni.",
+     "bytes": 273979,
+     "sha256": "adbfea8dbe222c63615a888d883a1186918229e7d85b4a62432c2eb2c7cf83fa",
+     "width": 1600,
+     "height": 921
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Mti wa ndugu wa karibu na familia",
+     "page": "121",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08-fig-04.jpg",
+     "printed_words": [
+      "Wazazi wa baba (babu & bibi)",
+      "Wazazi wa mama (babu & bibi)",
+      "Kaka zake baba",
+      "Dada zake baba",
+      "Wadogo zake baba",
+      "Kaka zake mama",
+      "Dada zake mama",
+      "Wadogo zake mama",
+      "Watoto wa kaka zake baba",
+      "Watoto wa dada zake baba",
+      "Watoto wa wadogo zake baba",
+      "Watoto wa kaka zake mama",
+      "Watoto wa dada zake mama",
+      "Watoto wa wadogo zake mama"
+     ],
+     "description": "Mti wa ndugu wenye pande mbili: upande wa baba na upande wa mama. Kila upande unaanza na wazazi, kisha kaka, dada na wadogo zake, kisha watoto wao.",
+     "bytes": 134893,
+     "sha256": "d642369767546b88dd4f60ba8ffa0d7982cebaef9f28404667c1baaa73a0adfb",
+     "width": 1600,
+     "height": 726
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Matendo ya uhusiano katika familia",
+     "page": "122",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08-fig-05.jpg",
+     "printed_words": [],
+     "description": "Picha mbili: wazazi wamesimama na watoto wao; na familia imeketi sebuleni ikiongea na kula.",
+     "bytes": 190015,
+     "sha256": "1660b2500fedc6558225f7b8292615403a49ab59c648609911654fcebe71b922",
+     "width": 1569,
+     "height": 684
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Matendo ya uhusiano mzuri na marafiki",
+     "page": "124",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08-fig-06.jpg",
+     "printed_words": [
+      "A.",
+      "B."
+     ],
+     "description": "A: mwanafunzi anamsukuma mwenzake aliye kwenye kiti cha magurudumu. B: wanafunzi watatu wanasoma kitabu pamoja kwenye dawati.",
+     "bytes": 185261,
+     "sha256": "792ca741ddfa3eb3782a04aeeb7d421786bb051e08798bcfde8b6dfa8e26a70c",
+     "width": 1556,
+     "height": 810
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Wanafunzi wakipeana zawadi",
+     "page": "124",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08-fig-07.jpg",
+     "printed_words": [],
+     "description": "Mwanafunzi anampa mwenzake zawadi akiwa mezani.",
+     "bytes": 68816,
+     "sha256": "294b0beca3115af12724f26528f7c919d02693c88446091f6e23a7e91944d1e2",
+     "width": 744,
+     "height": 694
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Kushiriki michezo katika jamii",
+     "page": "128",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08-fig-08.jpg",
+     "printed_words": [],
+     "description": "Vijana wanacheza mpira wa miguu huku watu wengine wakitazama na kushangilia.",
+     "bytes": 365780,
+     "sha256": "3ed17d081d3b9c5b0be551267db45c2f31c9dd8a92e6d4bb925e8f2ddd57ff37",
+     "width": 1600,
+     "height": 1177
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Wanajamii wakishiriki shughuli za ujenzi",
+     "page": "130",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08-fig-09.jpg",
+     "printed_words": [],
+     "description": "Watu wanajenga nyumba kwa matofali; wengine wamebeba maji na wengine wamebeba matofali.",
+     "bytes": 326181,
+     "sha256": "9844fb51ec6253d22b7df77eb7b56cc454c72b45f25787df039d1c16fe78ae86",
+     "width": 1587,
+     "height": 1119
+    }
+   ],
+   "notes": [
+    {
+     "page": "128",
+     "note": "“inavyooneka”: Imechapwa hivyo katika aya ya kwanza."
+    }
+   ]
+  },
+  {
+   "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09",
+   "kind": "chapter",
+   "number": 9,
+   "label": "Sura ya Tisa",
+   "title": "Kukuza na kutunza maadili ya jamii",
+   "status": "verified",
+   "printed_pages": [
+    "133",
+    "146"
+   ],
+   "pages": [
+    {
+     "printed": "133",
+     "pdf": 1,
+     "source": 140
+    },
+    {
+     "printed": "134",
+     "pdf": 2,
+     "source": 141
+    },
+    {
+     "printed": "135",
+     "pdf": 3,
+     "source": 142
+    },
+    {
+     "printed": "136",
+     "pdf": 4,
+     "source": 143
+    },
+    {
+     "printed": "137",
+     "pdf": 5,
+     "source": 144
+    },
+    {
+     "printed": "138",
+     "pdf": 6,
+     "source": 145
+    },
+    {
+     "printed": "139",
+     "pdf": 7,
+     "source": 146
+    },
+    {
+     "printed": "140",
+     "pdf": 8,
+     "source": 147
+    },
+    {
+     "printed": "141",
+     "pdf": 9,
+     "source": 148
+    },
+    {
+     "printed": "142",
+     "pdf": 10,
+     "source": 149
+    },
+    {
+     "printed": "143",
+     "pdf": 11,
+     "source": 150
+    },
+    {
+     "printed": "144",
+     "pdf": 12,
+     "source": 151
+    },
+    {
+     "printed": "145",
+     "pdf": 13,
+     "source": 152
+    },
+    {
+     "printed": "146",
+     "pdf": 14,
+     "source": 153
+    }
+   ],
+   "words": 2361,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Tisa: Kukuza na kutunza maadili ya jamii, uk. 133–146. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09.md",
+     "bytes": 19972,
+     "sha256": "8f93e5edf817c850df8221d8bfda061d21bee787771c8ea0d401ad4f33a570d3"
+    },
+    "pdf": {
+     "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09.pdf",
+     "bytes": 1904827,
+     "sha256": "aa5b3b820c3250b9a094344c6ae8e10a626cdbf0392ba1caeb539590137af675"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "133"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "133"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya kukuza na kutunza maadili",
+     "page": "133"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "133"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "134"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "134"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mfumo wa uongozi katika ukuzaji na utunzaji wa maadili",
+     "page": "134"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "135"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mfumo wa ukuzaji na utunzaji wa maadili katika familia",
+     "page": "135"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi za kufanya namba 4",
+     "page": "135"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mfumo wa uongozi wa ukoo katika ukuzaji na utunzaji wa maadili",
+     "page": "136"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya Kufanya namba 5",
+     "page": "136"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "136"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mbinu za kukuza na kutunza maadili",
+     "page": "137"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "138"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "139"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "140"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mfumo wa uongozi wa shule katika ukuzaji na utunzaji wa maadili",
+     "page": "140"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "141"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "141"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mwalimu mkuu",
+     "page": "141"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Walimu",
+     "page": "142"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi za kufanya namba 10",
+     "page": "142"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Viongozi wa wanafunzi",
+     "page": "142"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kamati ya shule",
+     "page": "142"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11",
+     "page": "143"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Misingi ya ukuzaji na utunzaji wa maadili ya jamii",
+     "page": "143"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 12",
+     "page": "143"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uadilifu",
+     "page": "143"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Haki na usawa",
+     "page": "143"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uwazi",
+     "page": "144"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umoja",
+     "page": "144"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 13",
+     "page": "145"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 14",
+     "page": "145"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Wajibu wa jamii katika kukuza na kutunza maadili",
+     "page": "145"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 15",
+     "page": "145"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la jumla",
+     "page": "146"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "146"
+    },
+    {
+     "kind": "term",
+     "title": "Koo",
+     "page": "146"
+    },
+    {
+     "kind": "term",
+     "title": "Mfumo",
+     "page": "146"
+    },
+    {
+     "kind": "term",
+     "title": "Misingi",
+     "page": "146"
+    },
+    {
+     "kind": "term",
+     "title": "Uongozi",
+     "page": "146"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Watoto wa kiume wakifundishwa maadili jandoni",
+     "page": "137",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09-fig-01.jpg",
+     "printed_words": [],
+     "description": "Mtu mzima mwenye usinga anawafundisha wavulana walioketi chini mstari mmoja.",
+     "bytes": 199094,
+     "sha256": "4ed6ea63146713245bb7a6d8f70a189ba1c79cedd70d0b3e7fc6261f6ed32f64",
+     "width": 1600,
+     "height": 847
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Watoto wa kike wakifundishwa maadili unyagoni",
+     "page": "138",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09-fig-02.jpg",
+     "printed_words": [],
+     "description": "Wanawake wawili wanawafundisha wasichana walioketi chini.",
+     "bytes": 194345,
+     "sha256": "f80fb3848cc551367f14d3db13da9cf8b3e823b354b4e9ea3bdf85b3bfb4c225",
+     "width": 1587,
+     "height": 722
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Mzee akiwafundisha wajukuu zake maadili",
+     "page": "138",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09-fig-03.jpg",
+     "printed_words": [],
+     "description": "Mzee amekaa kati ya wajukuu waliozunguka moto. Wanawake wawili wamesimama kando.",
+     "bytes": 289607,
+     "sha256": "111bd6ae101773e9edcb41a4a3d52d3f71476a045ae49dc7a012bdd910686946",
+     "width": 1600,
+     "height": 847
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Mfumo wa uongozi katika ngazi ya shule",
+     "page": "140",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09-fig-04.jpg",
+     "printed_words": [
+      "Kamati ya Shule",
+      "Mwalimu Mkuu",
+      "Mwalimu Mkuu Msaidizi",
+      "Mwalimu wa Taaluma",
+      "Mwalimu wa nidhamu",
+      "Walimu",
+      "Viranja",
+      "Wanafunzi"
+     ],
+     "description": "Mchoro wa uongozi wa shule wenye ngazi nane kutoka juu hadi chini.",
+     "bytes": 94966,
+     "sha256": "8102caa0a56a26dc705abaa5d443f062305ae07de6d77e88fdde74de80e5f460",
+     "width": 606,
+     "height": 1145
+    },
+    {
+     "label": "Kielezo namba",
+     "number": "5",
+     "caption": "Wazazi na watoto wakizungumza kwa uwazi",
+     "page": "144",
+     "file": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09-fig-05.jpg",
+     "printed_words": [],
+     "description": "Wazazi na watoto wawili wameketi sebuleni wakizungumza.",
+     "bytes": 183950,
+     "sha256": "a0e932b22cbdc222f9d216b75264464c39e4562ef62189675e2124d81b893b4e",
+     "width": 1600,
+     "height": 855
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "quality": {
+  "pages_checked": 154,
+  "figures_checked": 94,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Maelezo ya picha yameandikwa kwa msaada wa AI kwa kuangalia kila kielelezo. Si maandishi ya TET na yamewekewa alama kwenye faili.",
+   "Maneno madogo yaliyo ndani ya picha yameorodheshwa pale tu yanapohitajika ili kuelewa kielelezo.",
+   "Picha za kurasa kwenye PDF ni nakala ndogo za picha za awali, kwa ajili ya kusoma kwenye skrini."
+  ],
+  "machine_agreement": {
+   "words": 22112,
+   "read_alike_by_two_programs": 21872,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-26",
+   "pages": [
+    "2",
+    "4",
+    "29",
+    "40",
+    "52",
+    "68",
+    "80",
+    "88",
+    "96",
+    "114",
+    "121",
+    "138"
+   ],
+   "words": 1476,
+   "word_differences": 1,
+   "identification_pages": [
+    "i",
+    "ii",
+    "back cover"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 59,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "Toleo la kwanza la umma."
+  }
+ ]
+}
