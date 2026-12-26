@@ -134,8 +134,8 @@ def main(argv=None):
     add("add-source", True, pdf=dict(required=True), origin=dict(default=""), url={})
     add("join", True, **{"with": dict(required=True)})
     add("package", name=dict(required=True), summary=dict(required=True), out=dict(required=True))
-    add("save", out=dict(required=True))
-    add("resume", progress=dict(required=True), zip=dict(action="append", required=True))
+    add("save", out=dict(required=True), also=dict(action="append", default=[]), delivered=dict(action="append", default=[]))
+    add("resume", progress=dict(required=True), zip=dict(action="append", required=True), partial=dict(action="store_true"))
     add("new-shelf", name=dict(required=True), out=dict(required=True))
     o = a.parse_args(argv)
     try:
@@ -163,7 +163,7 @@ def go(o):
         return 0
     if o.do == "resume":
         from onboarding import delivery
-        delivery.resume(job, o.progress, o.zip)
+        delivery.resume(job, o.progress, o.zip, o.partial)
         status(job)
         return 0
     job.need()
@@ -172,7 +172,12 @@ def go(o):
         return 0
     if o.do == "save":
         from onboarding import delivery
-        print(f"Saved: {delivery.save(job, o.out)}")
+        r = delivery.save(job, o.out, [Job(x).need() for x in o.also], o.delivered)
+        print(f"Saved: {r['file']} ({r['size'] / 1048576:.1f} MB). Unfinished books: {len(r['unfinished'])}. Left out as published: {len(r['published'])}, as delivered: {len(r['awaiting'])}.")
+        if r["finished_included"]:
+            print(f"Finished but neither published nor delivered, so kept: {', '.join(r['finished_included'])}")
+        if r["size"] > 10 * 1048576:
+            print("Over 10 MB. Report this to the owner with the reason.")
         return 0
     if o.do == "package":
         from onboarding import delivery

@@ -18,7 +18,7 @@ Process the attached textbooks according to the Athanas Inspires Textbook Onboar
 5. Let somebody who has not seen the text do the accuracy check: a separate agent, or give me the folder with the pages and I will do it in another conversation.
 6. If a page is missing or cannot be read, look for an authentic copy with the same ISBN. If there is none, leave that book out of the package and tell me exactly which page I must find.
 7. Do not change books that are already in the library, the website or the tools. Do not push or publish anything.
-8. If the work does not fit into this conversation, finish one book completely, save the state with “onboard.py save”, and give me the progress file and what to write in the next conversation.
+8. If the work does not fit into this conversation, finish one book completely, save a small checkpoint with “onboard.py save” as step 11 of the protocol says, give me that file and the evidence of each batch, and what to write in the next conversation.
 9. Work without asking for routine technical approvals. Ask me only about permission, a missing page, or a medium or edition that cannot be seen in the book.
 
 Deliver:

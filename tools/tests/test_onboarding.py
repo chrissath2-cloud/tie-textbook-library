@@ -640,6 +640,20 @@ class Rehearsal(base.Base):
         subprocess.run(["git", "-C", str(fresh), "checkout", "-q", "--", "."], check=True)
         out = self.run_tool("resume", "--work", self.tmp / "work2", "--progress", self.tmp / "progress.zip", "--zip", self.made.dir / "Mathematics.zip", "--zip", self.tmp / "extra.zip")
         self.assertIn("this book is finished", out)
+        # published books are left out, and going on stops if the library does not hold them
+        subprocess.run(["git", "-C", str(fresh), "add", "-A"], check=True)
+        subprocess.run(["git", "-C", str(fresh), "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-qm", "published"], check=True)
+        out = self.run_tool("save", "--work", self.tmp / "work2", "--out", self.tmp / "small.zip")
+        self.assertIn("Unfinished books: 0", out)
+        with zipfile.ZipFile(self.tmp / "small.zip") as z:
+            self.assertFalse([n for n in z.namelist() if n.startswith(("finished/", "work/books/"))])
+        bare = self.tmp / "not-uploaded"
+        subprocess.run(["git", "clone", "-q", str(old), str(bare)], check=True)
+        self.lib = bare
+        out = self.run_tool("resume", "--work", self.tmp / "work3", "--progress", self.tmp / "small.zip", "--zip", self.made.dir / "Mathematics.zip", ok=False)
+        self.assertIn("Upload it first", out)
+        self.lib = fresh
+        subprocess.run(["git", "-C", str(fresh), "reset", "-q", "HEAD~1"], check=True)
         self.assertIn("Picture:", self.run_tool("show", "--work", self.tmp / "work2", "--book", 1, "--pages", "2"))      # page pictures are made again when needed
         self.assertEqual({b.id: b.fingerprint() for b in library.discover(old)}, {b.id: b.fingerprint() for b in library.discover(fresh)})
         self.run_tool("package", "--work", self.tmp / "work2", "--name", "2031-01-mathematics-5", "--summary", "Adds Mathematics Standard Five", "--out", self.tmp / "out2")

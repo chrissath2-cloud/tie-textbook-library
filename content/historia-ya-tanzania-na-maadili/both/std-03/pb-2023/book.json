@@ -2,7 +2,7 @@
  "schema": "ai-textbook-library/book/1",
  "id": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023",
  "status": "verified",
- "version": "1.0.0",
+ "version": "1.0.1",
  "processed": "2026-12-26",
  "identity": {
   "title": "Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu",
@@ -32,7 +32,7 @@
   "public_hosting": true,
   "ai_readable": true
  },
- "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+ "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1.",
  "source": {
   "files": [
    {
@@ -114,17 +114,17 @@
     }
    ],
    "words": 755,
-   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1.",
    "files": {
     "markdown": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-front.md",
      "bytes": 8268,
-     "sha256": "70b373c04f6e2e84d0cf53aff9a3f9d80dce272793c234cd8aa21cd8e1717557"
+     "sha256": "dc519f4316ccdb9210e15e3d947b456dd54f7578eb7f92a55c655d35f7e484d0"
     },
     "pdf": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-front.pdf",
      "bytes": 729809,
-     "sha256": "29278ce13df418b6329f5098e616399d1c7906f8e0c8770f671b6e14ca7f7fbf"
+     "sha256": "b044367a0348a59bcdc96d0dbe2f51716421924d2e0bca3c5f429e4c20e06bc7"
     }
    },
    "topics": [
@@ -352,17 +352,17 @@
     }
    ],
    "words": 3487,
-   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Kwanza: Dhana ya Historia ya Tanzania na Maadili, uk. 1–23. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Kwanza: Dhana ya Historia ya Tanzania na Maadili, uk. 1–23. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1.",
    "files": {
     "markdown": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01.md",
-     "bytes": 31133,
-     "sha256": "d3d5f3f1b78741b765f810bf4a63b2d3b28c4bcab27763bf35bca387d957117c"
+     "bytes": 31147,
+     "sha256": "d42857f35f31c4279f047646ef2bd90da0ab7fe435ceafd9253841c89b8efa88"
     },
     "pdf": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-01.pdf",
      "bytes": 3173595,
-     "sha256": "7f17beecdd7d4827c2f4c6433000547752f26bb979f97d6e7e50c0c441107938"
+     "sha256": "43c4bc70f644d817bc38476de4b54355c2d382a5690c06dae4201f9e30b7e3c0"
     }
    },
    "topics": [
@@ -566,6 +566,16 @@
     {
      "kind": "term",
      "title": "Anthropolojia",
+     "page": "23"
+    },
+    {
+     "kind": "term",
+     "title": "Isimu historia",
+     "page": "23"
+    },
+    {
+     "kind": "term",
+     "title": "Kuheshimiana",
      "page": "23"
     },
     {
@@ -884,17 +894,17 @@
     }
    ],
    "words": 2740,
-   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Pili: Urithi wa Tanzania, uk. 24–44. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Pili: Urithi wa Tanzania, uk. 24–44. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1.",
    "files": {
     "markdown": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02.md",
      "bytes": 26670,
-     "sha256": "11764b7f5454a6217c513b9c7816259031d024fd903bc598a7f5a62b81892638"
+     "sha256": "b7b87d72ff0cf2320414176d531a5566c72d2d152a12ac3ea2ad9f24e157e46d"
     },
     "pdf": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-02.pdf",
-     "bytes": 2928136,
-     "sha256": "27f149fcf9c87d788f26ad12adff6cf3981456c9bca3491fd2d51480bf79bc7d"
+     "bytes": 2928135,
+     "sha256": "16739f7cafb8630c364ebe6e7203792969a66bfec9ee7bc6393027546ed9c24d"
     }
    },
    "topics": [
@@ -1430,17 +1440,17 @@
     }
    ],
    "words": 1751,
-   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Tatu: Wajibu na haki za mtoto, uk. 45–58. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Tatu: Wajibu na haki za mtoto, uk. 45–58. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1.",
    "files": {
     "markdown": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03.md",
      "bytes": 17952,
-     "sha256": "affe7af09861066144070af7f4bfa0eafa03bb04c2cdc8e39c8bde0393ebae3f"
+     "sha256": "988309d9dfbe264622b984015016fce3c1617db9b824e35f028cebbe0518c8df"
     },
     "pdf": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-03.pdf",
      "bytes": 1742306,
-     "sha256": "9ef4f2c8a57b7524f166793e4c8055778f084f71dcbf923db34f90371b1b3e7e"
+     "sha256": "427859adc0d58c47bf935805d9a715fef33ab1526e2edd7c905ea7ce791ed5b9"
     }
    },
    "topics": [
@@ -1802,17 +1812,17 @@
     }
    ],
    "words": 1588,
-   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Nne: Matendo ya kuthamini maadili, uk. 59–70. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Nne: Matendo ya kuthamini maadili, uk. 59–70. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1.",
    "files": {
     "markdown": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04.md",
      "bytes": 16130,
-     "sha256": "6ca44ac6dc8eb804a202328e3c9beb7797e5f6fd27f3e81f5aeb8987ea30287b"
+     "sha256": "765d63b0a76cb30ac4577641c2a9d8934279e612aecd01eb46d1c00a3d57d4c7"
     },
     "pdf": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-04.pdf",
      "bytes": 1544792,
-     "sha256": "0f5527cb00eda12dad202505f3c8852a4aace7903c53b4f0ba7b7c10971bf0fd"
+     "sha256": "0cd70c4d49ba4303696765df415bf87643a8db711771b6ff0bca7c9ae198abd8"
     }
    },
    "topics": [
@@ -2200,17 +2210,17 @@
     }
    ],
    "words": 3285,
-   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Tano: Maarifa na ujuzi wa asili wa jamii, uk. 71–91. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Tano: Maarifa na ujuzi wa asili wa jamii, uk. 71–91. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1.",
    "files": {
     "markdown": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05.md",
      "bytes": 28261,
-     "sha256": "8103a5822c6cce148b846e8a8267c99a7cf47fe93a80b3a3dfdd9c0e11a76322"
+     "sha256": "22309e7e3d6ff1ce93b3def198f002eec69cb3d693d72228f2fc6e86796edc9f"
     },
     "pdf": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-05.pdf",
      "bytes": 2861517,
-     "sha256": "193ed75ba7716bd5195b179c6935a6d63d90dfc58a2a9b4b65c35cf15c32da61"
+     "sha256": "8ab067e07d0d5ce8ec375a220dae3ad07b876951a859762953939bc54e583904"
     }
    },
    "topics": [
@@ -2760,17 +2770,17 @@
     }
    ],
    "words": 2323,
-   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Sita: Asili za jamii za Watanzania, uk. 92–107. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Sita: Asili za jamii za Watanzania, uk. 92–107. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1.",
    "files": {
     "markdown": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06.md",
      "bytes": 21252,
-     "sha256": "df37202a765d451d4d911ddef1d012b8453ca97067b9fbbe8d064ea418fff7d0"
+     "sha256": "5b4ba6a627a6ecd5d7cf8bac114fa98711418ec7d403cd423df680aa00601994"
     },
     "pdf": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-06.pdf",
-     "bytes": 2093617,
-     "sha256": "0c9b5715a7e4faf9be6b5d9124233b9c478f8dc2748cb87ef94a0ec8911ee240"
+     "bytes": 2093618,
+     "sha256": "9a567bc8fca95b4e4460a5ed23222c6a8dc0326112125a06050501478f241b32"
     }
    },
    "topics": [
@@ -3256,17 +3266,17 @@
     }
    ],
    "words": 1464,
-   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Saba: Urithi na asili za jamii kwa maendeleo ya sasa, uk. 108–117. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Saba: Urithi na asili za jamii kwa maendeleo ya sasa, uk. 108–117. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1.",
    "files": {
     "markdown": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07.md",
      "bytes": 13699,
-     "sha256": "c6e0113c0e341bb5b75fbd132dbe0b33c732309aaf36f8fa5240ce3b59cfc127"
+     "sha256": "47900c8f377144bd38e15c9cc2d67773ac54b28c2eaca37c0947dbd018cb7b43"
     },
     "pdf": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07.pdf",
-     "bytes": 1303778,
-     "sha256": "580a656180ffa4a83595420bad164cfbf206c993046b22fd438fba9956c9a13d"
+     "bytes": 1303777,
+     "sha256": "d805c96e9cd25e84ed15bc7db125ce159dea72dc2c8a2521249086950edd2d69"
     }
    },
    "topics": [
@@ -3540,17 +3550,17 @@
     }
    ],
    "words": 2358,
-   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Nane: Uhusiano na ushirikiano na jamii, uk. 118–132. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Nane: Uhusiano na ushirikiano na jamii, uk. 118–132. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1.",
    "files": {
     "markdown": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08.md",
      "bytes": 21489,
-     "sha256": "78ab9f5f459cb098f173c51e5f04b54623c542c50753450a03ab5ce3d44bb64c"
+     "sha256": "ee3b8d78c1ea66115988c27dc15cffaa5125b898b28d5f69075de57b88177849"
     },
     "pdf": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-08.pdf",
      "bytes": 2053526,
-     "sha256": "e8c6fa321c14ae2ee3fee161509b6574e039ecc043ea2d3dcd117031d38c7785"
+     "sha256": "73adb604d9cb47e99aeff6235261780fa99428f9667d646faa92705b37ba517c"
     }
    },
    "topics": [
@@ -3924,17 +3934,17 @@
     }
    ],
    "words": 2361,
-   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Tisa: Kukuza na kutunza maadili ya jamii, uk. 133–146. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0.",
+   "citation": "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Tisa: Kukuza na kutunza maadili ya jamii, uk. 133–146. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1.",
    "files": {
     "markdown": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09.md",
      "bytes": 19972,
-     "sha256": "8f93e5edf817c850df8221d8bfda061d21bee787771c8ea0d401ad4f33a570d3"
+     "sha256": "56124e465233d40b476007ca81b3108e7f1f2537fec4674cf8483b479e791943"
     },
     "pdf": {
      "name": "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-09.pdf",
-     "bytes": 1904827,
-     "sha256": "aa5b3b820c3250b9a094344c6ae8e10a626cdbf0392ba1caeb539590137af675"
+     "bytes": 1904826,
+     "sha256": "f9ed84eeb08bd374d1d560510b59fcfd047cd1eca68adb56aa5ba1d6f6da135a"
     }
    },
    "topics": [
@@ -4296,6 +4306,11 @@
  "supersedes": null,
  "superseded_by": null,
  "history": [
+  {
+   "version": "1.0.1",
+   "date": "2026-12-26",
+   "summary": "The word list on page 23 now shows Anthropolojia, Isimu historia and Kuheshimiana as separate entries; no word was changed."
+  },
   {
    "version": "1.0.0",
    "date": "2026-12-26",

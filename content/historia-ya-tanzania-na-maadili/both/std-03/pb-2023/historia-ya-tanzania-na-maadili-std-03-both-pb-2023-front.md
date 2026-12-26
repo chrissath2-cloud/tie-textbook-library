@@ -15,10 +15,10 @@ part: "front pages and covers"
 printed_pages: "cover, i, ii, iii, iv, v, vi, back cover"
 pdf_file: "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-front.pdf"
 status: "verified"
-resource_version: "1.0.0"
+resource_version: "1.0.1"
 processed: "2026-12-26"
 rights: "© Taasisi ya Elimu Tanzania 2023"
-citation: "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0."
+citation: "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1."
 ---
 
 # Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu: kurasa za mwanzo

@@ -16,10 +16,10 @@ chapter_title: "Urithi na asili za jamii kwa maendeleo ya sasa"
 printed_pages: "108-117"
 pdf_file: "historia-ya-tanzania-na-maadili-std-03-both-pb-2023-ch-07.pdf"
 status: "verified"
-resource_version: "1.0.0"
+resource_version: "1.0.1"
 processed: "2026-12-26"
 rights: "© Taasisi ya Elimu Tanzania 2023"
-citation: "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Saba: Urithi na asili za jamii kwa maendeleo ya sasa, uk. 108–117. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.0."
+citation: "Taasisi ya Elimu Tanzania (2023). Historia ya Tanzania na Maadili Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la Kwanza 2023. ISBN 978-9987-09-950-4. Sura ya Saba: Urithi na asili za jamii kwa maendeleo ya sasa, uk. 108–117. Athanas Inspires AI Textbook Library, historia-ya-tanzania-na-maadili-std-03-both-pb-2023, toleo 1.0.1."
 ---
 
 # Sura ya Saba: Urithi na asili za jamii kwa maendeleo ya sasa

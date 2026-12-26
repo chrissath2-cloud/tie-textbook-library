@@ -1,0 +1,3789 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "geography-environment-std-04-km-pb-2024",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-26",
+ "identity": {
+  "title": "Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Nne",
+  "subject": "geography-environment",
+  "subject_name": "Jiografia na Mazingira",
+  "medium": "km",
+  "language": "sw",
+  "level": "std-04",
+  "level_name": "Darasa la Nne",
+  "resource_type": "pb",
+  "resource_type_name": "Kitabu cha Mwanafunzi",
+  "publisher": "Taasisi ya Elimu Tanzania",
+  "year": 2024,
+  "publication": "Toleo la kwanza 2024",
+  "edition": "Toleo la kwanza 2024",
+  "isbn": "978-9912-753-83-9",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1603",
+   "date": "11 Septemba 2024",
+   "designation": "Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Nne"
+  }
+ },
+ "rights": {
+  "notice": "© Taasisi ya Elimu Tanzania 2024",
+  "holder": "Taasisi ya Elimu Tanzania",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Taasisi ya Elimu Tanzania (2024). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Nne. Toleo la kwanza 2024. ISBN 978-9912-753-83-9. Athanas Inspires AI Textbook Library, geography-environment-std-04-km-pb-2024, toleo 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Jiografia na Mazingira DRS 4 - WazaElimu.com.pdf",
+    "sha256": "8c34054b5c4c75e5c55385d9d21c559747408aba9a812798e503bab326b12c09",
+    "bytes": 10897873,
+    "pages": 99
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 98,
+ "complete": true,
+ "figures_pack": {
+  "name": "geography-environment-std-04-km-pb-2024-figures.zip",
+  "files": 68,
+  "cover": {
+   "file": "geography-environment-std-04-km-pb-2024-cover.jpg",
+   "bytes": 60500,
+   "sha256": "02654d1517799e125bad8a53e1ce4fb90a3870bd0a4d6eae56fbf0578cbb9c25",
+   "width": 520,
+   "height": 727
+  },
+  "bytes": 3772382,
+  "sha256": "c83799d7ab306587cc38d4bdb56c45a3a65095ba2481f9d67fcc5d2de84a187e"
+ },
+ "parts": [
+  {
+   "id": "geography-environment-std-04-km-pb-2024-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Kurasa za mwanzo",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 99
+    }
+   ],
+   "words": 761,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Nne. Toleo la kwanza 2024. ISBN 978-9912-753-83-9. Athanas Inspires AI Textbook Library, geography-environment-std-04-km-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-km-pb-2024-front.md",
+     "bytes": 8297,
+     "sha256": "1137cbe4f2cfebe9ee3679805d888a027b24b372019e49deb5c1515b0b3bfc7e"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-km-pb-2024-front.pdf",
+     "bytes": 678486,
+     "sha256": "a890c16718f2f1db72337cf2415674339594c91444e53cfc15c9ed92bc5f222d"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shukurani",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "geography-environment-std-04-km-pb-2024-front-pic-cover-1.jpg",
+     "printed_words": [
+      "Jiografia na Mazingira",
+      "Kitabu cha Mwanafunzi",
+      "Darasa la 4",
+      "UGANDA",
+      "RWANDA",
+      "BURUNDI",
+      "KENYA",
+      "ZAMBIA",
+      "MALAWI",
+      "MSUMBIJI",
+      "JAMHURI YA KIDEMOKRASIA YA KONGO",
+      "BAHARI YA HINDI",
+      "Ziwa Viktoria",
+      "Ziwa Natron",
+      "Ziwa Eyasi",
+      "Ziwa Manyara",
+      "Ziwa Tanganyika",
+      "Ziwa Rukwa",
+      "Ziwa Nyasa",
+      "Kas",
+      "Kagera",
+      "Mwanza",
+      "Mara",
+      "Geita",
+      "Simiyu",
+      "Arusha",
+      "Shinyanga",
+      "Kilimanjaro",
+      "Kigoma",
+      "Tabora",
+      "Singida",
+      "Manyara",
+      "Tanga",
+      "Kaskazini Pemba",
+      "Kusini Pemba",
+      "Kaskazini Unguja",
+      "Kusini Unguja",
+      "Dar es salaam",
+      "Pwani",
+      "Dodoma",
+      "Morogoro",
+      "Katavi",
+      "Rukwa",
+      "Songwe",
+      "Mbeya",
+      "Iringa",
+      "Njombe",
+      "Ruvuma",
+      "Lindi",
+      "Mtwara",
+      "Taasisi ya Elimu Tanzania"
+     ],
+     "description": "Jalada la kitabu. Kuna ramani ya Tanzania inayoonesha mikoa kwa rangi mbalimbali, nchi jirani na maziwa.",
+     "bytes": 123298,
+     "sha256": "1ecac5ed51af6241225f00f6e55f5947f3b435bb9780bcd34d5608092ef49eb9",
+     "width": 1080,
+     "height": 1509
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "geography-environment-std-04-km-pb-2024-front-pic-i-1.jpg",
+     "printed_words": [
+      "JAMHURI YA MUUNGANO WA TANZANIA",
+      "WIZARA YA ELIMU, SAYANSI NA TEKNOLOJIA",
+      "Cheti cha Ithibati",
+      "Na. 1603",
+      "Jina la Chapisho: Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Nne",
+      "Mchapishaji: Taasisi ya Elimu Tanzania",
+      "Mwandishi: Taasisi ya Elimu Tanzania",
+      "ISBN: 978-9912-753-83-9",
+      "Kitabu hiki kimeidhinishwa na Wizara ya Elimu, Sayansi na Teknolojia tarehe 11 Septemba 2024 kuwa Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Nne katika ngazi ya Elimu ya Msingi nchini Tanzania kulingana na Muhtasari wa Mwaka 2023.",
+      "Dkt. Lyabwene M. Mtahabwa",
+      "Kamishna wa Elimu"
+     ],
+     "description": "Cheti cha ithibati cha kitabu hiki, kilichosainiwa na Kamishna wa Elimu.",
+     "bytes": 117452,
+     "sha256": "e3f9497399699eb02b0997b6f1d4697d3d756c31ece8ac26e9e9a0519fb55756",
+     "width": 612,
+     "height": 901
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "vi",
+     "file": "geography-environment-std-04-km-pb-2024-front-pic-vi-1.jpg",
+     "printed_words": [],
+     "description": "Msimbo wa QR ulio chini ya anwani ya Maktaba Mtandao.",
+     "bytes": 11245,
+     "sha256": "4306b9617564960587f1845075b531e725ad161472f42c2f4cec609508346519",
+     "width": 183,
+     "height": 174
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "back cover",
+     "file": "geography-environment-std-04-km-pb-2024-front-pic-back-cover-1.jpg",
+     "printed_words": [
+      "Darasa la 4",
+      "Historia ya Tanzania na Maadili",
+      "Kitabu cha Mwanafunzi",
+      "Hisabati",
+      "Kiswahili",
+      "Bonjour les Amis !",
+      "Sayansi",
+      "Sanaa na Michezo",
+      "Kiarabu",
+      "English",
+      "Kichina",
+      "ISBN 978-9912-753-83-9",
+      "9 789912 753839",
+      "Jiografia na Mazingira kitabu cha Mwanafunzi Darasa la nne"
+     ],
+     "description": "Jalada la nyuma. Kuna nembo ya Taasisi ya Elimu Tanzania, picha za majalada ya vitabu tisa vya Darasa la Nne na msimbo wa ISBN.",
+     "bytes": 137865,
+     "sha256": "81e5a5704f939cd11d8eb561b9348b3310206f778a684334047ed0f224eff3e0",
+     "width": 1079,
+     "height": 1522
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-04-km-pb-2024-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Sura ya Kwanza",
+   "title": "Dhana ya ramani",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "18"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 16,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 17,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 18,
+     "source": 25
+    }
+   ],
+   "words": 2782,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Nne. Toleo la kwanza 2024. ISBN 978-9912-753-83-9. Sura ya Kwanza: Dhana ya ramani, uk. 1–18. Athanas Inspires AI Textbook Library, geography-environment-std-04-km-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-km-pb-2024-ch-01.md",
+     "bytes": 24861,
+     "sha256": "78b15fd64cc15b12aaef5154e335f8d0c8a151ebc58db8747cfea2dae8c12ebc"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-km-pb-2024-ch-01.pdf",
+     "bytes": 2004172,
+     "sha256": "0c24fd2dfaf89a3457d178f02939b141b8fc840c31b0346fc5891dc4fb45faf0"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya ramani",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Aina za ramani",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Ramani za jumla",
+     "page": "2"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Ramani za thematiki",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipengele muhimu vya ramani",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sifa za ramani",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa ramani",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nne",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Zoezi la marudio",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sehemu A: Chagua herufi ya jibu sahihi",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sehemu B:",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "C: Maswali ya majibu mafupi:",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Msamiati",
+     "page": "18"
+    },
+    {
+     "kind": "term",
+     "title": "Dharura",
+     "page": "18"
+    },
+    {
+     "kind": "term",
+     "title": "Mandhari",
+     "page": "18"
+    },
+    {
+     "kind": "term",
+     "title": "Mipango miji",
+     "page": "18"
+    },
+    {
+     "kind": "term",
+     "title": "Mtandao wa barabara na reli",
+     "page": "18"
+    },
+    {
+     "kind": "term",
+     "title": "Rasilimali",
+     "page": "18"
+    },
+    {
+     "kind": "term",
+     "title": "Utafiti",
+     "page": "18"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Topografia ya Mkoa wa Tanga",
+     "page": "3",
+     "file": "geography-environment-std-04-km-pb-2024-ch-01-fig-01.jpg",
+     "printed_words": [
+      "Ramani ya Topografia ya Mkoa wa Tanga",
+      "KENYA",
+      "Kas",
+      "Kilimanjaro",
+      "Manyara",
+      "Morogoro",
+      "Pwani",
+      "Kaskazini Unguja",
+      "Mjini Magharibi",
+      "Mto Pangani",
+      "Bahari ya Hindi",
+      "Ufunguo",
+      "Barabara",
+      "Mto",
+      "Kontua",
+      "Msitu",
+      "Bahari",
+      "Mpaka wa Mkoa",
+      "Mpaka wa Kimataifa",
+      "Chanzo: Ofisi ya Takwimu Tanzania (2019), USGS, RCMRD na ESRI",
+      "Mmiliki: Taasisi ya Elimu Tanzania (TET)",
+      "100",
+      "0",
+      "100 km"
+     ],
+     "description": "Ramani ya Mkoa wa Tanga. Barabara zimeoneshwa kwa mistari myekundu, mto na bahari kwa bluu, misitu kwa kijani na kontua kwa mistari ya kahawia.",
+     "bytes": 112361,
+     "sha256": "273f737f4379679015b894bf75386e22d4ec49ebc0b04830affa9bbe4228050a",
+     "width": 902,
+     "height": 680
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Mipaka ya Tawala za mikoa",
+     "page": "4",
+     "file": "geography-environment-std-04-km-pb-2024-ch-01-fig-02.jpg",
+     "printed_words": [
+      "Ramani ya Tanzania ya Mipaka ya Tawala za Mikoa",
+      "Kas",
+      "UGANDA",
+      "RWANDA",
+      "BURUNDI",
+      "KENYA",
+      "ZAMBIA",
+      "MALAWI",
+      "MSUMBIJI",
+      "JAMHURI YA KIDEMOKRASIA YA KONGO",
+      "BAHARI YA HINDI",
+      "Ziwa Viktoria",
+      "Ziwa Natron",
+      "Ziwa Eyasi",
+      "Ziwa Manyara",
+      "Ziwa Tanganyika",
+      "Ziwa Rukwa",
+      "Ziwa Nyasa",
+      "Kagera",
+      "Mwanza",
+      "Mara",
+      "Geita",
+      "Simiyu",
+      "Arusha",
+      "Shinyanga",
+      "Kilimanjaro",
+      "Kigoma",
+      "Tabora",
+      "Singida",
+      "Manyara",
+      "Tanga",
+      "Kaskazini Pemba",
+      "Kusini Pemba",
+      "Kaskazini Unguja",
+      "Kusini Unguja",
+      "Dar es salaam",
+      "Pwani",
+      "Dodoma",
+      "Morogoro",
+      "Katavi",
+      "Rukwa",
+      "Songwe",
+      "Mbeya",
+      "Iringa",
+      "Njombe",
+      "Ruvuma",
+      "Lindi",
+      "Mtwara",
+      "Ufunguo",
+      "Mpaka wa Mkoa",
+      "Maji",
+      "Mpaka wa Kimataifa",
+      "Chanzo: Ofisi ya Takwimu Tanzania (2019)",
+      "Mmiliki: Taasisi ya Elimu Tanzania (TET)",
+      "500",
+      "0",
+      "500 km"
+     ],
+     "description": "Ramani ya Tanzania inayoonesha mikoa kwa rangi mbalimbali, maziwa, bahari na nchi jirani.",
+     "bytes": 127371,
+     "sha256": "dafa619d04114c86d2d8df22f651bb9e138cce866139de3d7b6062b27daa0b62",
+     "width": 854,
+     "height": 1076
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Mtandao wa barabara na reli Tanzania",
+     "page": "5",
+     "file": "geography-environment-std-04-km-pb-2024-ch-01-fig-03.jpg",
+     "printed_words": [
+      "Ramani ya Mtandao wa Barabara na Reli Tanzania",
+      "Kas",
+      "UGANDA",
+      "RWANDA",
+      "BURUNDI",
+      "KENYA",
+      "ZAMBIA",
+      "MALAWI",
+      "MSUMBIJI",
+      "JAMHURI YA KIDEMOKRASIA YA KONGO",
+      "BAHARI YA HINDI",
+      "Ziwa Viktoria",
+      "Ziwa Natron",
+      "Ziwa Eyasi",
+      "Ziwa Manyara",
+      "Ziwa Tanganyika",
+      "Ziwa Rukwa",
+      "Ziwa Nyasa",
+      "Kagera",
+      "Mwanza",
+      "Mara",
+      "Geita",
+      "Simiyu",
+      "Arusha",
+      "Shinyanga",
+      "Kilimanjaro",
+      "Kigoma",
+      "Tabora",
+      "Singida",
+      "Manyara",
+      "Tanga",
+      "Kaskazini Pemba",
+      "Kusini Pemba",
+      "Kaskazini Unguja",
+      "Kusini Unguja",
+      "Dar es salaam",
+      "Pwani",
+      "Dodoma",
+      "Morogoro",
+      "Katavi",
+      "Rukwa",
+      "Songwe",
+      "Mbeya",
+      "Iringa",
+      "Njombe",
+      "Ruvuma",
+      "Lindi",
+      "Mtwara",
+      "Ufunguo",
+      "Mpaka wa Mkoa",
+      "Barabara",
+      "Maji",
+      "Mpaka wa Kimataifa",
+      "Reli",
+      "Chanzo: Ofisi ya Takwimu Tanzania (2019), ICPAC",
+      "Mmiliki: Taasisi ya Elimu Tanzania (TET)",
+      "500",
+      "0",
+      "500 km"
+     ],
+     "description": "Ramani ya Tanzania. Barabara zimeoneshwa kwa mistari myekundu. Reli zimeoneshwa kwa mistari myeusi yenye vikato.",
+     "bytes": 172137,
+     "sha256": "08d607a9e158a7086387bbcb558fc11ea8b61abf9b34a6d7c79553ffd269fe18",
+     "width": 881,
+     "height": 1108
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Mtawanyiko wa watu katika Mkoa wa Tabora",
+     "page": "7",
+     "file": "geography-environment-std-04-km-pb-2024-ch-01-fig-04.jpg",
+     "printed_words": [
+      "Ramani ya Mtawanyiko wa Watu katika Mkoa wa Tabora",
+      "Kas",
+      "Geita",
+      "Shinyanga",
+      "Simiyu",
+      "Kigoma",
+      "Katavi",
+      "Rukwa",
+      "Songwe",
+      "Mbeya",
+      "Singida",
+      "Nzega Mji",
+      "Nzega",
+      "Igunga",
+      "Kaliua",
+      "Urambo",
+      "Tabora Manispaa",
+      "Uyui",
+      "Tabora",
+      "Sikonge",
+      "Ufunguo",
+      "Mpaka wa Wilaya",
+      "Mpaka wa Mkoa",
+      "Maji",
+      "Idadi ya Watu",
+      "Idadi ndogo sana ya watu",
+      "Idadi ndogo ya watu",
+      "Idadi ya wastani ya watu",
+      "Idadi kubwa ya watu",
+      "Idadi kubwa sana ya watu",
+      "Chanzo: Ofisi ya Takwimu Tanzania (2022)",
+      "Mmiliki: Taasisi ya Elimu Tanzania (TET)",
+      "100",
+      "0",
+      "100",
+      "200 km"
+     ],
+     "description": "Ramani ya Mkoa wa Tabora. Jina la ziwa dogo halisomeki vizuri na halikuandikwa hapa. Rangi iliyokolea zaidi inaonesha idadi kubwa zaidi ya watu.",
+     "bytes": 79657,
+     "sha256": "68faf4e22690a50e0ddf89a791e058bb303771adb884435e8978c8fe293d5675",
+     "width": 897,
+     "height": 657
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Mtwanyiko wa mvua Mkoa wa Iringa",
+     "page": "8",
+     "file": "geography-environment-std-04-km-pb-2024-ch-01-fig-05.jpg",
+     "printed_words": [
+      "Mtawanyiko wa Mvua katika Mkoa wa Iringa",
+      "Kas",
+      "Singida",
+      "Dodoma",
+      "Morogoro",
+      "Mbeya",
+      "Njombe",
+      "Iringa",
+      "Iringa Manispaa",
+      "Kilolo",
+      "Mafinga Mji",
+      "Mufindi",
+      "Ufunguo",
+      "Mipaka ya Wilaya",
+      "Mpaka wa Mkoa",
+      "Kiwango cha Mvua",
+      "Mvua chache sana",
+      "Mvua chache",
+      "Mvua za wastani",
+      "Mvua nyingi",
+      "Mvua nyingi sana",
+      "Chanzo: CHIRPS (2023)",
+      "Mmiliki: Taasisi ya Elimu Tanzania (TET)",
+      "100",
+      "0",
+      "100",
+      "200 km"
+     ],
+     "description": "Ramani ya Mkoa wa Iringa. Rangi ya bluu iliyokolea zaidi inaonesha mvua nyingi zaidi.",
+     "bytes": 70492,
+     "sha256": "28075af3593500716e5ea4061eeb0a4dc13675743d8b2aa0ece2dbdb3d1abce4",
+     "width": 901,
+     "height": 676
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Ramani ya mipango miji",
+     "page": "9",
+     "file": "geography-environment-std-04-km-pb-2024-ch-01-fig-06.jpg",
+     "printed_words": [
+      "Ramani ya Mipango Miji",
+      "Kas",
+      "Eneo ‘C’",
+      "Eneo ‘D’",
+      "Eneo ‘B’",
+      "Eneo ‘E’",
+      "Eneo ‘A’",
+      "Soko",
+      "Bustani",
+      "Uwanja wa michezo",
+      "Polisi",
+      "Zahanati",
+      "Zima moto",
+      "Shule ya msingi",
+      "Ufunguo",
+      "Makazi",
+      "Huduma za jamii",
+      "Maeneo ya wazi",
+      "Mmiliki: Taasisi ya Elimu Tanzania (TET)",
+      "150",
+      "0",
+      "150 m"
+     ],
+     "description": "Ramani ya mpangilio wa mji. Makazi yapo pembeni. Katikati kuna soko, bustani, uwanja wa michezo, polisi, zima moto, zahanati na shule ya msingi.",
+     "bytes": 74427,
+     "sha256": "82c7973367c589b23a1705ea83270421ee0a57f6972f45240a880a7f005347f8",
+     "width": 890,
+     "height": 813
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Aina za ramani",
+     "page": "10",
+     "file": "geography-environment-std-04-km-pb-2024-ch-01-fig-07.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "Kas",
+      "Ufunguo",
+      "Kontua",
+      "1280m",
+      "1360m",
+      "1440",
+      "1520m",
+      "1600m",
+      "1680m",
+      "1760m",
+      "Ihowanja",
+      "Ketaketa",
+      "Kilosa kwa Mpepo",
+      "Nambecha",
+      "Likuyuseka Maganga",
+      "Kahawa",
+      "Karanga",
+      "Mpunga",
+      "Pamba",
+      "Ndizi",
+      "Msambao wa Mvua",
+      "909mm - 987mm",
+      "987mm- 1,043mm",
+      "1,043 mm- 1,093mm",
+      "1,093mm - 1,149mm",
+      "1,149mm- 1,235mm",
+      "Barabara",
+      "Eneo la makazi",
+      "Eneo la biashara",
+      "Eneo la shule",
+      "Eneo la uwekezaji",
+      "Eneo la kilimo",
+      "Eneo la viwanda"
+     ],
+     "description": "Ramani nne. A: eneo lenye mistari ya kontua. B: maeneo ya mazao kwa rangi mbalimbali. C: kiwango cha mvua kwa rangi za bluu. D: matumizi ya ardhi na barabara. Baadhi ya maandishi madogo hayasomeki vizuri na hayakuandikwa hapa.",
+     "bytes": 91292,
+     "sha256": "1bb80f715c9b333c870469a0943a375bbdc90fec3a904dea5ea76878863b2159",
+     "width": 879,
+     "height": 621
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Vipengele muhimu vya ramani",
+     "page": "12",
+     "file": "geography-environment-std-04-km-pb-2024-ch-01-fig-08.jpg",
+     "printed_words": [
+      "RAMANI YA TANZANIA",
+      "30",
+      "33",
+      "36",
+      "39",
+      "-3",
+      "-6",
+      "-9",
+      "-12",
+      "Kas",
+      "UGANDA",
+      "RWANDA",
+      "BURUNDI",
+      "KENYA",
+      "ZAMBIA",
+      "MALAWI",
+      "MSUMBIJI",
+      "JAMHURI YA KIDEMOKRASIA YA KONGO",
+      "BAHARI YA HINDI",
+      "Ziwa Viktoria",
+      "Ziwa Natron",
+      "Ziwa Eyasi",
+      "Ziwa Manyara",
+      "Ziwa Tanganyika",
+      "Ziwa Rukwa",
+      "Ziwa Nyasa",
+      "DODOMA",
+      "Ufunguo",
+      "Mpaka wa Kimataifa",
+      "Makao Makuu",
+      "Mpaka wa Mkoa",
+      "Maji",
+      "Chanzo: Ofisi ya Takwimu Tanzania (2019)",
+      "Mmiliki: Taasisi ya Elimu Tanzania (TET)",
+      "500",
+      "0",
+      "500 km"
+     ],
+     "description": "Ramani ya Tanzania yenye fremu, kichwa, alama ya Kaskazini, ufunguo, chanzo, skeli ya mstari na alama za gridi.",
+     "bytes": 96323,
+     "sha256": "1625ad7315962351136c8ead7b7813dd718a61b0452d55060824fcb2850ee192",
+     "width": 681,
+     "height": 859
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Kijiji cha Mwendapole",
+     "page": "13",
+     "file": "geography-environment-std-04-km-pb-2024-ch-01-fig-09.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "Mto Mavuno",
+      "Barabara ya Msikitini",
+      "Barabara ya Kanisani",
+      "Barabara ya Ujamaa",
+      "Barabara ya Mwendapole",
+      "100",
+      "110",
+      "120",
+      "130"
+     ],
+     "description": "Ramani ya kijiji yenye mto, barabara, nyumba, miti, kanisa, msikiti, daraja na mistari ya kontua. Nafasi A, B, C na D zimeachwa wazi pembeni ya ramani.",
+     "bytes": 96446,
+     "sha256": "cc5e92a41a7d92d74e12894e746e644ab77364f22b0a2dc5f9984787d1c130fa",
+     "width": 854,
+     "height": 753
+    }
+   ],
+   "notes": [
+    {
+     "page": "8",
+     "note": "“Mtwanyiko”: Imechapwa hivyo kwa neno Mtawanyiko."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-04-km-pb-2024-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Sura ya Pili",
+   "title": "Pande Kuu za Dunia",
+   "status": "verified",
+   "printed_pages": [
+    "19",
+    "32"
+   ],
+   "pages": [
+    {
+     "printed": "19",
+     "pdf": 1,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 2,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 3,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 4,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 5,
+     "source": 31
+    },
+    {
+     "printed": "24",
+     "pdf": 6,
+     "source": 32
+    },
+    {
+     "printed": "25",
+     "pdf": 7,
+     "source": 33
+    },
+    {
+     "printed": "26",
+     "pdf": 8,
+     "source": 34
+    },
+    {
+     "printed": "27",
+     "pdf": 9,
+     "source": 35
+    },
+    {
+     "printed": "28",
+     "pdf": 10,
+     "source": 36
+    },
+    {
+     "printed": "29",
+     "pdf": 11,
+     "source": 37
+    },
+    {
+     "printed": "30",
+     "pdf": 12,
+     "source": 38
+    },
+    {
+     "printed": "31",
+     "pdf": 13,
+     "source": 39
+    },
+    {
+     "printed": "32",
+     "pdf": 14,
+     "source": 40
+    }
+   ],
+   "words": 2155,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Nne. Toleo la kwanza 2024. ISBN 978-9912-753-83-9. Sura ya Pili: Pande Kuu za Dunia, uk. 19–32. Athanas Inspires AI Textbook Library, geography-environment-std-04-km-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-km-pb-2024-ch-02.md",
+     "bytes": 19626,
+     "sha256": "d1d6a970e3e8a1e6a50e422ec48b2cfce50d639d74a8ab4d28ec799550d69c3d"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-km-pb-2024-ch-02.pdf",
+     "bytes": 1658496,
+     "sha256": "21c9f5f1d2b51022f1aa592ce870374be3565169430fb01c57e4ca0c9f84aca1"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya Pande Kuu za Dunia",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Njia za kubaini Pande Kuu za Dunia",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kubaini Pande Kuu za Dunia kwa kutumia mawio na machweo ya Jua",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kubaini Pande Kuu za Dunia kwa kutumia uelekeo wa kivuli",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kubaini Pande Kuu za Dunia kwa kutumia ramani",
+     "page": "24"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "24"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kubaini Pande Kuu za Dunia kwa kutumia dira",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pande nane za dunia",
+     "page": "26"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa Pande Kuu za Dunia",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Zoezi la marudio",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maswali ya majibu mafupi",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Msamiati",
+     "page": "32"
+    },
+    {
+     "kind": "term",
+     "title": "Analojia",
+     "page": "32"
+    },
+    {
+     "kind": "term",
+     "title": "Dira",
+     "page": "32"
+    },
+    {
+     "kind": "term",
+     "title": "Kidijitali",
+     "page": "32"
+    },
+    {
+     "kind": "term",
+     "title": "Machweo",
+     "page": "32"
+    },
+    {
+     "kind": "term",
+     "title": "Mawio",
+     "page": "32"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Pande Kuu za Dunia",
+     "page": "21",
+     "file": "geography-environment-std-04-km-pb-2024-ch-02-fig-01.jpg",
+     "printed_words": [
+      "Kas",
+      "Mas",
+      "Kus",
+      "Magh"
+     ],
+     "description": "Mishale miwili iliyopishana kama alama ya kujumlisha: Kaskazini juu, Kusini chini, Mashariki kulia na Magharibi kushoto.",
+     "bytes": 17802,
+     "sha256": "c065a903256a326154a67552d086c9dddb9a7e3b7c841b89e3d693999f8c3a91",
+     "width": 661,
+     "height": 541
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Kubaini Pande Kuu za Dunia kwa kutumia uelekeo wa kivuli",
+     "page": "23",
+     "file": "geography-environment-std-04-km-pb-2024-ch-02-fig-02.jpg",
+     "printed_words": [
+      "Asubuhi",
+      "Saa sita mchana",
+      "Jioni"
+     ],
+     "description": "Picha tatu za mwanafunzi aliyesimama nje. Asubuhi Jua lipo upande wa kushoto. Saa sita mchana Jua lipo juu ya kichwa. Jioni Jua lipo upande wa kulia.",
+     "bytes": 50121,
+     "sha256": "d42df28929632c04d0df8d1804f2b37d2437468ec9c5fdba04336a51acfd04c2",
+     "width": 901,
+     "height": 412
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Mtaa wa ziwani",
+     "page": "24",
+     "file": "geography-environment-std-04-km-pb-2024-ch-02-fig-03.jpg",
+     "printed_words": [
+      "Ramani Sahili ya Mtaa wa Ziwani",
+      "Kas",
+      "Ufunguo",
+      "Kituo cha bajaji",
+      "Mti",
+      "Eneo la kambi",
+      "Makazi",
+      "Kanisa",
+      "Msikiti",
+      "Kivukoni",
+      "Barabara",
+      "Viwanja vya michezo",
+      "Ziwa"
+     ],
+     "description": "Ramani ya mtaa yenye ziwa katikati, viwanja vya michezo upande wa kulia, makazi na eneo la kambi juu kushoto, kanisa kushoto, msikiti chini ya viwanja na kivukoni chini.",
+     "bytes": 42973,
+     "sha256": "0acad31e6b3301963802fa8d59c09b6c6a0c91bd94eb996147854d1491634bd4",
+     "width": 653,
+     "height": 540
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Dira ya kidijitali",
+     "page": "25",
+     "file": "geography-environment-std-04-km-pb-2024-ch-02-fig-04.jpg",
+     "printed_words": [
+      "Kas",
+      "Kas Mas",
+      "Mas",
+      "Kus Mas",
+      "Kus",
+      "Kus Magh",
+      "Magh",
+      "Kas Magh"
+     ],
+     "description": "Dira yenye sindano. Ncha nyekundu imeelekea kati ya nyuzi 10 na 20, na ncha ya bluu upande wa pili. Pembeni kuna namba za nyuzi kutoka 0 hadi 350.",
+     "bytes": 46807,
+     "sha256": "bd02cba2007dd0953d7be13457556f13e7853f6a37a48c17ca45e32dff919e61",
+     "width": 464,
+     "height": 478
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Pande nane za dunia",
+     "page": "27",
+     "file": "geography-environment-std-04-km-pb-2024-ch-02-fig-05.jpg",
+     "printed_words": [
+      "Kas",
+      "Kas-mas",
+      "Mas",
+      "Kus-mas",
+      "Kus",
+      "Kus-magh",
+      "Magh",
+      "Kas-magh"
+     ],
+     "description": "Mishale minane inayotoka katikati kwenda kwenye pande nane za dunia.",
+     "bytes": 27890,
+     "sha256": "7e0a49f3fa76830d7d6e975ee4d6ff5034743121801136ff81ef78c72d4d258a",
+     "width": 670,
+     "height": 587
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Kubaini uelekeo",
+     "page": "28",
+     "file": "geography-environment-std-04-km-pb-2024-ch-02-fig-06.jpg",
+     "printed_words": [
+      "Maktaba",
+      "Hoteli",
+      "Zahanati",
+      "Kas",
+      "Viwanja vya michezo",
+      "Bwawa",
+      "Shule",
+      "Nyumbani",
+      "Soko",
+      "MAKTABA",
+      "HOTELI",
+      "ZAHANATI"
+     ],
+     "description": "Sakina amesimama katikati ya mistari ya pande nane. Kumzunguka kuna picha za hoteli (juu), zahanati (juu kulia), bwawa (kulia), soko (chini kulia), nyumbani (chini), shule (chini kushoto), viwanja vya michezo (kushoto) na maktaba (juu kushoto).",
+     "bytes": 107858,
+     "sha256": "209aea5c7d1297a29c19203d8c9d84da7a1e8d28e67ff4a455ebbf11ddfe02f1",
+     "width": 818,
+     "height": 824
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Eneo la mapumziko na michezo",
+     "page": "31",
+     "file": "geography-environment-std-04-km-pb-2024-ch-02-fig-07.jpg",
+     "printed_words": [
+      "Kas",
+      "Bwawa la kuogelea",
+      "Mgahawa",
+      "Shamba la miti",
+      "Lango 2",
+      "Uwanja wa michezo",
+      "Sehemu ya mapumziko",
+      "Uwanja wa mpira wa miguu",
+      "Lango 1"
+     ],
+     "description": "Ramani ya eneo lenye barabara inayozunguka. Bwawa la kuogelea lipo juu kushoto, mgahawa juu, shamba la miti kulia, uwanja wa michezo katikati, sehemu ya mapumziko chini kushoto na uwanja wa mpira wa miguu chini kulia.",
+     "bytes": 72999,
+     "sha256": "42c2712c9ac22680e6d22331c5b04cd6a09f1372f8801137f71aa3a54d251763",
+     "width": 836,
+     "height": 591
+    }
+   ],
+   "notes": [
+    {
+     "page": "21",
+     "note": "“inavyooneka”: Imechapwa hivyo kwa neno inavyoonekana."
+    },
+    {
+     "page": "22",
+     "note": "“kulitaza”: Imechapwa hivyo kwa neno kulitazama."
+    },
+    {
+     "page": "31",
+     "note": "“Magharib”: Imechapwa hivyo kwa neno Magharibi."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-04-km-pb-2024-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Sura ya Tatu",
+   "title": "Uchoraji wa ramani sahili",
+   "status": "verified",
+   "printed_pages": [
+    "33",
+    "52"
+   ],
+   "pages": [
+    {
+     "printed": "33",
+     "pdf": 1,
+     "source": 41
+    },
+    {
+     "printed": "34",
+     "pdf": 2,
+     "source": 42
+    },
+    {
+     "printed": "35",
+     "pdf": 3,
+     "source": 43
+    },
+    {
+     "printed": "36",
+     "pdf": 4,
+     "source": 44
+    },
+    {
+     "printed": "37",
+     "pdf": 5,
+     "source": 45
+    },
+    {
+     "printed": "38",
+     "pdf": 6,
+     "source": 46
+    },
+    {
+     "printed": "39",
+     "pdf": 7,
+     "source": 47
+    },
+    {
+     "printed": "40",
+     "pdf": 8,
+     "source": 48
+    },
+    {
+     "printed": "41",
+     "pdf": 9,
+     "source": 49
+    },
+    {
+     "printed": "42",
+     "pdf": 10,
+     "source": 50
+    },
+    {
+     "printed": "43",
+     "pdf": 11,
+     "source": 51
+    },
+    {
+     "printed": "44",
+     "pdf": 12,
+     "source": 52
+    },
+    {
+     "printed": "45",
+     "pdf": 13,
+     "source": 53
+    },
+    {
+     "printed": "46",
+     "pdf": 14,
+     "source": 54
+    },
+    {
+     "printed": "47",
+     "pdf": 15,
+     "source": 55
+    },
+    {
+     "printed": "48",
+     "pdf": 16,
+     "source": 56
+    },
+    {
+     "printed": "49",
+     "pdf": 17,
+     "source": 57
+    },
+    {
+     "printed": "50",
+     "pdf": 18,
+     "source": 58
+    },
+    {
+     "printed": "51",
+     "pdf": 19,
+     "source": 59
+    },
+    {
+     "printed": "52",
+     "pdf": 20,
+     "source": 60
+    }
+   ],
+   "words": 3243,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Nne. Toleo la kwanza 2024. ISBN 978-9912-753-83-9. Sura ya Tatu: Uchoraji wa ramani sahili, uk. 33–52. Athanas Inspires AI Textbook Library, geography-environment-std-04-km-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-km-pb-2024-ch-03.md",
+     "bytes": 30684,
+     "sha256": "023f0f992db8569bd7e221b9ba9089ea48ff0597c67228c57ef277eee0e8a64b"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-km-pb-2024-ch-03.pdf",
+     "bytes": 2277194,
+     "sha256": "1a89d11391eace816a1af8db252cc0985ba883098a6e1eaebb7d394049d9ede3"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya uchoraji wa ramani",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vitu vinavyoweza kuoneshwa katika ramani",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Alama za ramani",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Skeli ya ramani",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Njia ya maelezo",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Njia ya uwiano au sehemu",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Njia ya mstari",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vifaa vya kuchorea ramani",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuchora ramani sahili",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hatua za uchoraji wa ramani sahili",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuchora ramani sahili ya darasa",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuchora ramani sahili ya shule",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuchora ramani ya kata",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuchora ramani ya wilaya",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuchora ramani ya Tanzania",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "44"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uchoraji wa ramani kidijitali",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mambo ya kuzingatia",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hatua za uchoraji wa ramani kwa kutumia programu ya ‘Google My Maps’",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nne",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Zoezi la marudio",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Msamiati",
+     "page": "52"
+    },
+    {
+     "kind": "term",
+     "title": "Kiolesura",
+     "page": "52"
+    },
+    {
+     "kind": "term",
+     "title": "Kipanya",
+     "page": "52"
+    },
+    {
+     "kind": "term",
+     "title": "Kivinjari",
+     "page": "52"
+    },
+    {
+     "kind": "term",
+     "title": "Wavuti",
+     "page": "52"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba.",
+     "number": "1",
+     "caption": "Alama za ramani",
+     "page": "35",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-01.jpg",
+     "printed_words": [
+      "Mto",
+      "Mlima",
+      "Mti",
+      "Shule",
+      "Sh",
+      "Reli",
+      "Msikiti",
+      "Daraja",
+      "Kanisa",
+      "Jengo",
+      "Hospitali",
+      "H"
+     ],
+     "description": "Jedwali la alama kumi za ramani. Mto: mstari wa bluu uliopinda. Mlima: pembetatu yenye doti. Mti: picha ya mti. Shule: mraba wenye herufi Sh. Reli: mstari wenye vikato. Msikiti: mwezi na nyota. Daraja: mistari miwili iliyopinda. Kanisa: msalaba juu ya boksi. Jengo: maboksi matatu. Hospitali: mraba wenye herufi H.",
+     "bytes": 69705,
+     "sha256": "cc9491914b2ca57f47829a8b2f39e6eeff57fc5ee794a70954ceae947e054ab8",
+     "width": 801,
+     "height": 945
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Shule ya msingi Mbuga",
+     "page": "36",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-02.jpg",
+     "printed_words": [
+      "Ramani Sahili ya Shule ya Msingi Mbuga",
+      "Kas",
+      "Madarasa",
+      "Bustani",
+      "Ofisi",
+      "Vyoo",
+      "Maktaba",
+      "Ufunguo",
+      "____"
+     ],
+     "description": "Ramani ya shule. Majengo yapo kulia ya barabara nyekundu. Kushoto kuna mto, daraja, miti, kanisa na msikiti. Kwenye ufunguo kuna alama sita bila majina: mti, msikiti, kanisa, daraja, mto na bustani.",
+     "bytes": 74104,
+     "sha256": "160df1e7b0f1c40616526056488570f71161bb912b6bfb0ecfc9e4c3249b3087",
+     "width": 812,
+     "height": 722
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Skeli ya mstari",
+     "page": "37",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-03.jpg",
+     "printed_words": [
+      "Meta",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Kilometa"
+     ],
+     "description": "Skeli ya mstari. Kushoto mwa sifuri kuna meta 500 na 1000. Kulia kuna kilometa 1, 2 na 3.",
+     "bytes": 14101,
+     "sha256": "4c51893636375243f61b2843cd138bd9e4c527a891799b7470a68765013c3087",
+     "width": 856,
+     "height": 155
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Baadhi ya vifaa vya uchoraji wa ramani",
+     "page": "38",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-04.jpg",
+     "printed_words": [
+      "Rula",
+      "Penseli",
+      "Bikari",
+      "Kiguni",
+      "Ufutio",
+      "Kalamu ya wino"
+     ],
+     "description": "Picha sita: rula, penseli, bikari, kiguni, ufutio na kalamu ya wino.",
+     "bytes": 58099,
+     "sha256": "cc2d8cbcf0a4405376d30ba4cfa57617f20926eec73d78d502830b5ab809ce0f",
+     "width": 888,
+     "height": 560
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Kata ya Sinza",
+     "page": "41",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-05.jpg",
+     "printed_words": [
+      "Ramani ya Kata ya Sinza",
+      "Kas",
+      "MAKONGO",
+      "KIJITONYAMA",
+      "UBUNGO",
+      "MANZESE",
+      "Barabara ya Sam Nujoma",
+      "Barabara ya Mori",
+      "Barabara ya Shekilango",
+      "Barabara ya Mlandizi",
+      "Mto Ng’ombe",
+      "Ofisi ya kata",
+      "Ufunguo",
+      "Ofisi ya Umma",
+      "H: Hospitali",
+      "Msikiti",
+      "Barabara",
+      "Sh: Shule",
+      "Kanisa",
+      "Mto",
+      "Mpaka wa Kata",
+      "Zh: Zahanati"
+     ],
+     "description": "Ramani ya kata yenye mipaka, barabara nyekundu, mto wa bluu na alama za ofisi, hospitali, shule, zahanati, kanisa na msikiti.",
+     "bytes": 75216,
+     "sha256": "02595e1a2b984d9195835d9c3a99df4bd8c20c293a4dedd64ff057bb3f801d5e",
+     "width": 772,
+     "height": 866
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Mkoa wa Dodoma",
+     "page": "42",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-06.jpg",
+     "printed_words": [
+      "Ramani Sahili ya Mkoa wa Dodoma",
+      "Kas",
+      "Kondoa",
+      "Kondoa Mji",
+      "Chemba",
+      "Dodoma Jiji",
+      "Bahi",
+      "Chamwino",
+      "Kongwa",
+      "Mpwapwa",
+      "Ufunguo",
+      "Makao Makuu ya Wilaya",
+      "H: Hospitali",
+      "Sk: Soko",
+      "Mpaka wa Wilaya",
+      "Mpaka wa Mkoa",
+      "Msitu"
+     ],
+     "description": "Ramani ya Mkoa wa Dodoma yenye wilaya za rangi mbalimbali na alama za makao makuu ya wilaya, hospitali, soko na misitu.",
+     "bytes": 45941,
+     "sha256": "671886dd659ad6f7b6878450dba2ed618d148a50ba994b6516bc982880812cf0",
+     "width": 568,
+     "height": 532
+    },
+    {
+     "label": "Kielelezo namba.",
+     "number": "7",
+     "caption": "Kivinjari cha wavuti",
+     "page": "45",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-07.jpg",
+     "printed_words": [
+      "Google",
+      "google my maps",
+      "All",
+      "Maps",
+      "Images",
+      "Videos",
+      "Shopping",
+      "More",
+      "Tools",
+      "Directions",
+      "Login",
+      "Location",
+      "Coordinates",
+      "Route planner",
+      "Distance",
+      "Online",
+      "App",
+      "GPS",
+      "About 2,520,000,000 results (0.37 seconds)",
+      "Google",
+      "https://www.google.com › mymaps",
+      "Google My Maps",
+      "No information is available for this page.",
+      "Learn why",
+      "My Maps",
+      "Sign in - For my personal use - For work or my business.",
+      "Maps",
+      "Make maps. Easily create custom maps with the places that matter ...",
+      "Sign in",
+      "Not your computer? Use Guest mode to sign in privately. Learn ..."
+     ],
+     "description": "Matokeo ya kutafuta “google my maps” kwenye tovuti ya Google.",
+     "bytes": 26326,
+     "sha256": "1e178b81ad1330f97d3a086efd20e29af4c3bdf6a2d28f5fa999ca41f6f6686f",
+     "width": 796,
+     "height": 443
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Menyu ya kuunda ramani katika programu ya ‘Google My Maps’",
+     "page": "46",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-08.jpg",
+     "printed_words": [
+      "Google My Maps",
+      "CREATE A NEW MAP",
+      "ALL",
+      "OWNED",
+      "NOT OWNED",
+      "SHARED",
+      "RECENT"
+     ],
+     "description": "Menyu ya Google My Maps yenye kitufe chekundu cha kuunda ramani mpya.",
+     "bytes": 8449,
+     "sha256": "d521128d4b81d54fb9ebbf2d86908af1685a063d19b67392402b909207e1614c",
+     "width": 898,
+     "height": 101
+    },
+    {
+     "label": "Kielelzo namba",
+     "number": "9",
+     "caption": "Kiolesura cha programu ya “Google My Maps” kwa ajili ya kutafuta eneo la kijiografia",
+     "page": "46",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-09.jpg",
+     "printed_words": [
+      "swaga swaga game reserve",
+      "Untitled map",
+      "1 view",
+      "Last edit was 19 minutes ago",
+      "Add layer",
+      "Share",
+      "Preview",
+      "Untitled layer",
+      "Import",
+      "Add places to this layer by drawing or importing data. Learn more",
+      "Base map",
+      "Democratic Republic of the Congo",
+      "Rwanda",
+      "Burundi",
+      "Yangambi",
+      "Kisangani",
+      "Kindu",
+      "Isiro",
+      "Bunia",
+      "Beni",
+      "Butembo",
+      "Fort Portal",
+      "Mbarara",
+      "Kikungiri",
+      "Mwenga",
+      "Bandundu"
+     ],
+     "description": "Ramani ya Google My Maps. Sehemu ya kutafuta imezungushiwa boksi jekundu na imeandikwa “swaga swaga game reserve”.",
+     "bytes": 56571,
+     "sha256": "1ae290dcd9e399a0deba914cd56a9d99b41d4971f86e3e07e941d336fa601172",
+     "width": 890,
+     "height": 373
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Ikoni mbalimbali zinazoweza kutumika katika uchoraji ramani",
+     "page": "47",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-10.jpg",
+     "printed_words": [
+      "(1)",
+      "(2)",
+      "Untitled map",
+      "1 view",
+      "Last edit was 57 minutes ago",
+      "Add layer",
+      "Share",
+      "Preview",
+      "Untitled layer",
+      "Individual styles",
+      "Swaga Swaga Game Reserve",
+      "Base map",
+      "Add line or shape",
+      "Add driving route",
+      "Add biking route",
+      "Add walking route",
+      "Majimalolo",
+      "Handa",
+      "Duamaganga",
+      "Mongoroma",
+      "Gisambalang"
+     ],
+     "description": "Kiolesura cha Google My Maps. Alama (1) inaonesha kitufe cha kuchora mstari. Alama (2) inaonesha chaguo la “Add line or shape”.",
+     "bytes": 37594,
+     "sha256": "592ba16141895c7d47bce0c50f5b96b6ba6452aaff64622b020be49714299dce",
+     "width": 857,
+     "height": 385
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Uchoraji wa mpaka wa hifadhi ya Swaga Swaga",
+     "page": "47",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-11.jpg",
+     "printed_words": [
+      "Mahali pa kuanzia",
+      "Majimalolo",
+      "Handa",
+      "Mongoroma",
+      "Swaga Swaga Game Reserve"
+     ],
+     "description": "Ramani ya hifadhi. Mstari mweusi wenye doti nyeupe umeanza kuchorwa kufuata mpaka wa juu wa hifadhi.",
+     "bytes": 28228,
+     "sha256": "ef59e33d90150a4afc61e6beaad868c4b4e983c91690082a5f8aed718443b6cc",
+     "width": 904,
+     "height": 369
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Umbo lililokamilika la ramani ya hifadhi ya Swaga Swaga",
+     "page": "48",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-12.jpg",
+     "printed_words": [
+      "Polygon 1",
+      "Save",
+      "Cancel",
+      "Majimalolo",
+      "Handa",
+      "Mongoroma",
+      "Swaga Swaga Game Reserve"
+     ],
+     "description": "Umbo zima la hifadhi limezungushiwa mstari na kutiwa kivuli. Dirisha dogo lina sehemu ya kuandika jina.",
+     "bytes": 30893,
+     "sha256": "278972cee1f27e2c2724a105dfee75b168e4e10e1f6b504a2ae71ab244b9db27",
+     "width": 867,
+     "height": 397
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Kubadilisha rangi katika ramani",
+     "page": "48",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-13.jpg",
+     "printed_words": [
+      "Swaga swaga",
+      "463 km²",
+      "98.3 km",
+      "Style",
+      "Color",
+      "Polygon transparency",
+      "Border width",
+      "Majimalolo",
+      "Handa",
+      "Mongoroma",
+      "Swaga Swaga Game Reserve"
+     ],
+     "description": "Hifadhi imejazwa rangi ya kijani. Dirisha la “Style” linaonesha rangi za kuchagua.",
+     "bytes": 30069,
+     "sha256": "19568f7715f833f74d7213dd512bb5118b1175d8180f7ce1f119d82861188847",
+     "width": 821,
+     "height": 392
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "14",
+     "caption": "Kuweka ufunguo wa ramani ya eneo ulilolichora",
+     "page": "49",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-14.jpg",
+     "printed_words": [
+      "Swaga swaga map",
+      "2 views",
+      "Last edit was 27 minutes ago",
+      "Add layer",
+      "Share",
+      "Preview",
+      "Key",
+      "(1)",
+      "Rename this layer",
+      "(2)",
+      "Delete this layer",
+      "Open data table",
+      "Import",
+      "Reimport and merge",
+      "Export data",
+      "Edit layer name",
+      "Ufunguo",
+      "(3)",
+      "(4)",
+      "Save",
+      "Cancel"
+     ],
+     "description": "Hatua nne za kuweka ufunguo: (1) vidoti vitatu, (2) “Rename this layer”, (3) kuandika neno Ufunguo, (4) kitufe cha “Save”.",
+     "bytes": 30342,
+     "sha256": "e9e33f06aba8de9a0db1efc35b2dd93babc71d0a87ad58d80a9cabaead93bbb4",
+     "width": 907,
+     "height": 385
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "15",
+     "caption": "Kuchapisha ramani",
+     "page": "49",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-15.jpg",
+     "printed_words": [
+      "Swaga swaga map",
+      "(1)",
+      "New map",
+      "Copy map",
+      "Open a map",
+      "Move to Trash",
+      "Set default view",
+      "Embed on my site",
+      "Export to KML/KMZ",
+      "Print map",
+      "(2)",
+      "View in Google Earth",
+      "Print map",
+      "Paper size",
+      "Letter (8.5” x 11”)",
+      "(3)",
+      "Orientation",
+      "Portrait",
+      "Landscape",
+      "(4)",
+      "Output type",
+      "PDF",
+      "Image",
+      "(5)",
+      "(6)",
+      "Print",
+      "Cancel"
+     ],
+     "description": "Hatua za kuchapisha ramani: (1) vidoti vitatu, (2) “Print map”, (3) ukubwa wa karatasi, (4) uelekeo wa karatasi, (5) aina ya faili, (6) “Print”.",
+     "bytes": 29483,
+     "sha256": "005277fbe01b0a0202b1bc88448745dc8ed8dc155762b0a8b0e8898846cd3076",
+     "width": 845,
+     "height": 400
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "16",
+     "caption": "Ramani ya hifadhi ya Swaga Swaga",
+     "page": "50",
+     "file": "geography-environment-std-04-km-pb-2024-ch-03-fig-16.jpg",
+     "printed_words": [
+      "Ramani ya swaga swaga",
+      "Ufunguo",
+      "Swaga swaga",
+      "Waama",
+      "Sambala",
+      "Waranga",
+      "Gisambalang",
+      "Majimalolo",
+      "Mongoroma",
+      "Handa",
+      "Duamaganga",
+      "Kipungu",
+      "Swaga Swaga Game Reserve"
+     ],
+     "description": "Ramani iliyochapishwa. Hifadhi ya Swaga Swaga imeoneshwa kwa rangi ya kijani.",
+     "bytes": 29749,
+     "sha256": "42201a6a734e15a2a65bde94081132239b56d9b26a31f91f3160bdfced37c865",
+     "width": 784,
+     "height": 454
+    }
+   ],
+   "notes": [
+    {
+     "page": "44",
+     "note": "“1”, “2”: Namba za maswali katika ukurasa huu zimechapwa bila nukta."
+    },
+    {
+     "page": "46",
+     "note": "“Kielelzo”: Imechapwa hivyo kwa neno Kielelezo."
+    },
+    {
+     "page": "52",
+     "note": "“Magaharibi”: Imechapwa hivyo kwa neno Magharibi."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-04-km-pb-2024-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Sura ya Nne",
+   "title": "Matumizi ya ramani",
+   "status": "verified",
+   "printed_pages": [
+    "53",
+    "83"
+   ],
+   "pages": [
+    {
+     "printed": "53",
+     "pdf": 1,
+     "source": 61
+    },
+    {
+     "printed": "54",
+     "pdf": 2,
+     "source": 62
+    },
+    {
+     "printed": "55",
+     "pdf": 3,
+     "source": 63
+    },
+    {
+     "printed": "56",
+     "pdf": 4,
+     "source": 64
+    },
+    {
+     "printed": "57",
+     "pdf": 5,
+     "source": 65
+    },
+    {
+     "printed": "58",
+     "pdf": 6,
+     "source": 66
+    },
+    {
+     "printed": "59",
+     "pdf": 7,
+     "source": 67
+    },
+    {
+     "printed": "60",
+     "pdf": 8,
+     "source": 68
+    },
+    {
+     "printed": "61",
+     "pdf": 9,
+     "source": 69
+    },
+    {
+     "printed": "62",
+     "pdf": 10,
+     "source": 70
+    },
+    {
+     "printed": "63",
+     "pdf": 11,
+     "source": 71
+    },
+    {
+     "printed": "64",
+     "pdf": 12,
+     "source": 72
+    },
+    {
+     "printed": "65",
+     "pdf": 13,
+     "source": 73
+    },
+    {
+     "printed": "66",
+     "pdf": 14,
+     "source": 74
+    },
+    {
+     "printed": "67",
+     "pdf": 15,
+     "source": 75
+    },
+    {
+     "printed": "68",
+     "pdf": 16,
+     "source": 76
+    },
+    {
+     "printed": "69",
+     "pdf": 17,
+     "source": 77
+    },
+    {
+     "printed": "70",
+     "pdf": 18,
+     "source": 78
+    },
+    {
+     "printed": "71",
+     "pdf": 19,
+     "source": 79
+    },
+    {
+     "printed": "72",
+     "pdf": 20,
+     "source": 80
+    },
+    {
+     "printed": "73",
+     "pdf": 21,
+     "source": 81
+    },
+    {
+     "printed": "74",
+     "pdf": 22,
+     "source": 82
+    },
+    {
+     "printed": "75",
+     "pdf": 23,
+     "source": 83
+    },
+    {
+     "printed": "76",
+     "pdf": 24,
+     "source": 84
+    },
+    {
+     "printed": "77",
+     "pdf": 25,
+     "source": 85
+    },
+    {
+     "printed": "78",
+     "pdf": 26,
+     "source": 86
+    },
+    {
+     "printed": "79",
+     "pdf": 27,
+     "source": 87
+    },
+    {
+     "printed": "80",
+     "pdf": 28,
+     "source": 88
+    },
+    {
+     "printed": "81",
+     "pdf": 29,
+     "source": 89
+    },
+    {
+     "printed": "82",
+     "pdf": 30,
+     "source": 90
+    },
+    {
+     "printed": "83",
+     "pdf": 31,
+     "source": 91
+    }
+   ],
+   "words": 4750,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Nne. Toleo la kwanza 2024. ISBN 978-9912-753-83-9. Sura ya Nne: Matumizi ya ramani, uk. 53–83. Athanas Inspires AI Textbook Library, geography-environment-std-04-km-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-km-pb-2024-ch-04.md",
+     "bytes": 45901,
+     "sha256": "a4070c99e8254a934e5658df20b224996019ce97c985c266eb2aa9c3faa85ede"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-km-pb-2024-ch-04.pdf",
+     "bytes": 3385744,
+     "sha256": "0322a45ffa91027b749518767d232e256e5b81da2bbf31635d8e4a9351c4883b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutumia ramani kubaini uelekeo na mahali",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutumia ramani kubaini umbali",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Upimaji wa umbali ulionyooka",
+     "page": "57"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Upimaji wa umbali usionyooka",
+     "page": "65"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "69"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kupima umbali kidijitali",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutumia ramani kubaini mipaka ya kiutawala",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutumia ramani kubaini maumbo ya sura ya nchi",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 10",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutumia ramani kubaini mtawanyiko wa vitu na watu",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 12",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 13",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Zoezi la marudio",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "A: Chagua herufi ya jibu sahihi",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "B. Maswali ya kuoanisha",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maswali ya majibu mafupi",
+     "page": "83"
+    },
+    {
+     "kind": "task",
+     "title": "Msamiati",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Kontua",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "GPS",
+     "page": "83"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Ramani ya shule",
+     "page": "54",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-01.jpg",
+     "printed_words": [
+      "Kas",
+      "VI",
+      "V",
+      "IV",
+      "I",
+      "II",
+      "III",
+      "Ofisi",
+      "Choo",
+      "Ufunguo",
+      "Mti",
+      "Barabara kuu",
+      "Daraja",
+      "Mto",
+      "Uzio"
+     ],
+     "description": "Ramani ya shule yenye uwanja wa mpira juu, madarasa I hadi VI, ofisi na choo. Uzio umezunguka shule. Barabara kuu inapita chini, na mto upo kushoto.",
+     "bytes": 66816,
+     "sha256": "f9c84ce01c96964b5b57caa9c5d3d34224e2e9a7a2d70067c43fa72cfc4f2453",
+     "width": 840,
+     "height": 598
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Mtaa wa Songambele",
+     "page": "55",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-02.jpg",
+     "printed_words": [
+      "Ramani sahili ya Mtaa wa Songambele",
+      "Kas",
+      "Katherin",
+      "David",
+      "Mahakama",
+      "Maktaba",
+      "Juma",
+      "Soko",
+      "Mwajuma",
+      "Hawa",
+      "Jose",
+      "Festo",
+      "Shule ya msingi Songambele",
+      "Barabara ya warioba",
+      "Barabara ya maktaba",
+      "Barabara ya uzunguni",
+      "Barabara ya majengo",
+      "Barabara ya muungano",
+      "Ufunguo",
+      "Bustani",
+      "Nyumba",
+      "Soko",
+      "Barabara",
+      "Taasisi"
+     ],
+     "description": "Ramani ya mtaa. Nyumba za Katherin, Juma, Mwajuma na Hawa zipo kushoto pamoja na mahakama. Katikati kuna nyumba ya David, maktaba, na nyumba za Jose na Festo. Kulia kuna bustani, soko na shule ya msingi.",
+     "bytes": 91917,
+     "sha256": "2283b41321e3f1a8d41f0df1121edfa73a2ffcccb0cabc0ec519c8a8f4f9bd41",
+     "width": 633,
+     "height": 695
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Mtaa wa Makuti",
+     "page": "56",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-03.jpg",
+     "printed_words": [
+      "Shule",
+      "Ofisi",
+      "Ziwa",
+      "Uwanja wa mpira wa miguu",
+      "Nyumba za walimu",
+      "Kanisa",
+      "Zahanati",
+      "Msikiti"
+     ],
+     "description": "Ramani ya mtaa. Ziwa lipo kushoto, kanisa karibu na ziwa, shule na ofisi juu, uwanja wa mpira kulia, nyumba za walimu katikati, zahanati na msikiti chini.",
+     "bytes": 70653,
+     "sha256": "974a76f1088f30eb8c3aa7404cc880ff80003b6c776ee72c795777b7b3fd98d9",
+     "width": 812,
+     "height": 587
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Mstari ulionyooka unaounganisha kituo A na B",
+     "page": "57",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-04.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "Mstari mnyoofu kutoka kituo A hadi kituo B.",
+     "bytes": 3933,
+     "sha256": "2d499bbdd6ccb23443bde8699625948403985034565c2a9a75a0c16ceeb09631",
+     "width": 795,
+     "height": 84
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Kupima umbali kutoka kituo A hadi B kwa kutumia kipande cha karatasi",
+     "page": "58",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-05.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "Karatasi iliyokunjwa"
+     ],
+     "description": "Mstari AB na chini yake karatasi iliyokunjwa yenye alama A na B zinazolingana na mstari.",
+     "bytes": 13074,
+     "sha256": "196da8e03e791201f130de672cb1517241edfcea79b67d651d236f5707953f3e",
+     "width": 644,
+     "height": 156
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Kituo B kimeoana na namba 3 inayowakilisha umbali wa kilometa 3 kutoka kituo A hadi B",
+     "page": "58",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-06.jpg",
+     "printed_words": [
+      "Meta",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Kilometa",
+      "A",
+      "Karatasi iliyokunjwa",
+      "B"
+     ],
+     "description": "Skeli ya mstari juu ya karatasi iliyokunjwa. Kituo A kipo kwenye 0 na kituo B kwenye kilometa 3.",
+     "bytes": 18791,
+     "sha256": "ec86b98d7103161f169d989cbb43e52f968aa15357a91bdc08d65008021fdada",
+     "width": 786,
+     "height": 194
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Kubadilisha umbali wa ramani kuwa umbali halisi kwenye ardhi, kituo B kikiwa katikati ya namba mbili upande wa kulia wa skeli ya mstari",
+     "page": "59",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-07.jpg",
+     "printed_words": [
+      "(1)",
+      "Meta",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Kilometa",
+      "A",
+      "Karatasi iliyokunjwa",
+      "2",
+      "B",
+      "(a)",
+      "500",
+      "(b)"
+     ],
+     "description": "Michoro miwili ya skeli na karatasi iliyokunjwa. (a): kituo A kipo kwenye 0 na kituo B kipo kati ya 2 na 3; alama nyekundu ipo kwenye 2. (b): kituo B kipo kwenye 0 na alama nyekundu ipo kwenye meta 500.",
+     "bytes": 44665,
+     "sha256": "6f78552eee8c0633d1d00000a109e64871c26caae6abafcb4ee7c1588503c7ba",
+     "width": 873,
+     "height": 605
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Barabara za mtaa wa Faidika",
+     "page": "61",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-08.jpg",
+     "printed_words": [
+      "Ramani sahili ya Faidika",
+      "Kas",
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "Barabara ya umoja",
+      "Barabara ya faidika",
+      "Barabara ya bwawani",
+      "Barabara ya majengo",
+      "Ufunguo",
+      "Mti",
+      "Barabara",
+      "Nyumba",
+      "Bwawa",
+      "Meta",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "Kilometa"
+     ],
+     "description": "Ramani yenye barabara ya Faidika kutoka A, kupitia B, C na D, hadi E. Kuna nyumba, miti, bwawa na skeli ya mstari.",
+     "bytes": 67267,
+     "sha256": "d3e1204c064136b034d2d9ca76c0af588a838fbfeaa44028596f68085e02d7ab",
+     "width": 801,
+     "height": 576
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Mstari ulionyooka unaounganisha kituo A na kiuo B",
+     "page": "62",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-09.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "Mstari mnyoofu wenye alama ya mwisho katika A na B.",
+     "bytes": 4153,
+     "sha256": "ebb807836911710a5ad2020a71421f55c0e115a3e8fbc989273b9b9b091a57ee",
+     "width": 826,
+     "height": 108
+    },
+    {
+     "label": "Kielezo namba",
+     "number": "10",
+     "caption": "Kupima umbali ulionyooka kwa kutumia rula",
+     "page": "62",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-10.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "(1)",
+      "(2)",
+      "MM CM",
+      "INCH",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "description": "Rula imelazwa sambamba na mstari AB. Alama (1) ipo kwenye 0, na alama (2) ipo kwenye kituo B.",
+     "bytes": 33756,
+     "sha256": "6edb7d2ce6952aff44f5cc41067c99d60350585b0e46da935c0c1aa859240dfa",
+     "width": 613,
+     "height": 366
+    },
+    {
+     "label": "Kielelzo namba",
+     "number": "11",
+     "caption": "Kubadilisha umbali wa ramani kuwa umbali wa ardhi wakati alama nyekundu ya kulia inayowakilisha kituo B iko kati ya namba mbili kwenye kipimo cha mstari.",
+     "page": "63",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-11.jpg",
+     "printed_words": [
+      "(3)",
+      "(4)",
+      "(5)",
+      "Meta",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Kilometa",
+      "MM CM",
+      "INCH",
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "description": "Michoro miwili ya skeli ya mstari na rula. Juu: alama nyekundu (3) ipo kwenye kilometa 2. Chini: alama (4) ipo kwenye 0, na alama (5) ipo kushoto kati ya meta 500 na 1000.",
+     "bytes": 46033,
+     "sha256": "6767484b8c2859319934c01d4183dad26234233c4b02449a1735b5391c05eb6e",
+     "width": 660,
+     "height": 547
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Ramani ya Gezaulole",
+     "page": "64",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-12.jpg",
+     "printed_words": [
+      "Ngoywa",
+      "Kas",
+      "Ofisi ya kitongoji",
+      "Kapumpa",
+      "Ofisi ya kijiji",
+      "Kitunda misioni",
+      "Skeli 1: 600,000"
+     ],
+     "description": "Ramani yenye barabara kutoka Ngoywa kupitia Kapumpa hadi Kitunda misioni. Njia nyingine inaunganisha ofisi ya kitongoji, ofisi ya kijiji na Kitunda misioni.",
+     "bytes": 38471,
+     "sha256": "c33a348b0579069bb0d9b7040037a60f3855afc1d2d09a084391fdca2cf8f526",
+     "width": 817,
+     "height": 579
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Umbali unaohitajika kupimwa kutoka kituo A hadi kituo B",
+     "page": "65",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-13.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "Mstari uliopinda kutoka A hadi B wenye doti zinazougawa katika vipande.",
+     "bytes": 10294,
+     "sha256": "bf671b16abe4fbb49c510ef106a5a46260b71d9cbb2bf713d6df66818227460e",
+     "width": 779,
+     "height": 86
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "14",
+     "caption": "Kufuatisha mstari kwa uzi kutoka kituo A hadi kituo B",
+     "page": "66",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-14.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "Uzi uliopinda kutoka A hadi B wenye alama za rangi mbalimbali.",
+     "bytes": 11017,
+     "sha256": "d33bc02d1f607ca2683ca3646201b014832c96ad34b77f8c8f2124aa936b9267",
+     "width": 824,
+     "height": 146
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "15",
+     "caption": "Kubadilisha umbali uliopimwa katika ramani kwa kutumia uzi kuwa umbali halisi wa ardhi",
+     "page": "67",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-15.jpg",
+     "printed_words": [
+      "(1)",
+      "(2)",
+      "(3)",
+      "Meta",
+      "1000",
+      "500",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Kilometa"
+     ],
+     "description": "Michoro miwili ya skeli ya mstari na uzi. Juu: alama nyekundu (1) ipo kwenye kilometa 1. Chini: fundo la pili (2) lipo kwenye 0, na alama nyekundu (3) ipo kwenye meta 500.",
+     "bytes": 30260,
+     "sha256": "0747e0fbe1c62764049b47b6057ca04d0a20efb6dd58a0980eb5e041d48eea85",
+     "width": 705,
+     "height": 521
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "16",
+     "caption": "Umbali usionyooka kutoka kituo A hadi B unaohitajika kupimwa",
+     "page": "67",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-16.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "Mstari uliopinda kutoka A hadi B.",
+     "bytes": 10286,
+     "sha256": "545f9b0ed9322df63d46ceab5bf09179579f6ea631d4f6cf77a15df54adfef23",
+     "width": 808,
+     "height": 133
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "17",
+     "caption": "Vipande vilivyo nyooka vinavyohitajika kupimwa kutoka kituo A hadi B",
+     "page": "68",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-17.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "Mstari uliopinda kutoka A hadi B wenye doti zinazougawa katika vipande vifupi.",
+     "bytes": 12300,
+     "sha256": "862c457fa57a817e455a2e8bb34e498c5771a1b556c21735c42d122cf4f21fa2",
+     "width": 777,
+     "height": 131
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "18",
+     "caption": "Umbali usionyooka unaopimwa kwa kutumia bikari",
+     "page": "68",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-18.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "Bikari imewekwa juu ya kipande kimoja cha mstari uliopinda kati ya A na B.",
+     "bytes": 16413,
+     "sha256": "a6e2e907f69ef74f14902fd008f7dd85267ae54043b010d7e3b7ef8b0d4e3f81",
+     "width": 735,
+     "height": 190
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "19",
+     "caption": "Rula na bikari",
+     "page": "68",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-19.jpg",
+     "printed_words": [
+      "cm",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "Helix",
+      "Z82",
+      "TENTHS"
+     ],
+     "description": "Bikari iliyofunguliwa juu ya rula. Miguu yake ipo karibu na 0 na 2 za sentimeta.",
+     "bytes": 21606,
+     "sha256": "6f616753aa0318c767767e50dfe4789fcac72e963685e9baa825312affafb628",
+     "width": 811,
+     "height": 263
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "20",
+     "caption": "Ramani ya Ulole",
+     "page": "69",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-20.jpg",
+     "printed_words": [
+      "Kas",
+      "3870 m",
+      "Mto Bariadi",
+      "Hekima",
+      "Kilimani",
+      "Ziwa Gagadi",
+      "1",
+      "0.5",
+      "0",
+      "1",
+      "2",
+      "3",
+      "Km"
+     ],
+     "description": "Ramani yenye mlima juu kushoto, mto unaotiririka hadi Ziwa Gagadi, barabara, reli, nyumba na miti.",
+     "bytes": 60292,
+     "sha256": "2b51066be2b5e0c5b75535d14fedfce5e39c39e2807a4d9f0d69a30e5418739f",
+     "width": 833,
+     "height": 591
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "21",
+     "caption": "Kufungua programu ya Google My Maps",
+     "page": "70",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-21.jpg",
+     "printed_words": [
+      "Google",
+      "google my maps",
+      "Zote",
+      "Video",
+      "Picha",
+      "Ramani",
+      "Vitabu",
+      "Fedha",
+      "Wavuti",
+      "Zana",
+      "Google",
+      "https://www.google.com › mymaps",
+      "Tafsiri ukurasa huu",
+      "Google My Maps",
+      "Hakuna maelezo yanayopatikana kuhusu ukurasa huu.",
+      "Pata maelezo kwa nini",
+      "My Maps",
+      "Sign in. Use your Google Account.",
+      "Maps",
+      "Create and share custom maps with Google My Maps. Get ..."
+     ],
+     "description": "Matokeo ya kutafuta “google my maps”. Kiungo cha “My Maps” kimezungushiwa boksi jekundu.",
+     "bytes": 30634,
+     "sha256": "5a84d13e74441c9b4b68f39081b1f9518a9e6eae333f288a69601cd1f3f94d44",
+     "width": 752,
+     "height": 400
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "22",
+     "caption": "Kutafuta eneo unalotaka kupima umbali",
+     "page": "71",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-22.jpg",
+     "printed_words": [
+      "Ramani ya swaga swaga",
+      "13 views",
+      "Last edit was 4 days ago",
+      "Add layer",
+      "Share",
+      "Preview",
+      "Ufunguo",
+      "Individual styles",
+      "Swaga swaga",
+      "Base map",
+      "Munguri FDC",
+      "MUNGURI FDC Kondoa",
+      "Munguri FDC Search places near current view"
+     ],
+     "description": "Kiolesura cha Google My Maps. “Munguri FDC” imeandikwa kwenye sehemu ya kutafuta.",
+     "bytes": 30040,
+     "sha256": "063f49e749ecb927c553e447649257c5bf833e9ba62e6939ad42c2ff52db34fd",
+     "width": 902,
+     "height": 339
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "71",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-pic-071-1.jpg",
+     "printed_words": [
+      "Ramani ya swaga swaga",
+      "13 views",
+      "Last edit was 4 days ago",
+      "Add layer",
+      "Share",
+      "Preview",
+      "Munguri FDC",
+      "MUNGURI FDC",
+      "Ufunguo",
+      "Individual styles",
+      "Swaga swaga",
+      "Base map",
+      "Kabla ya kukuza",
+      "(a)"
+     ],
+     "description": "Ramani kabla ya kukuza. Munguri FDC ipo chini kulia.",
+     "bytes": 31291,
+     "sha256": "08f5a0dfecdbfb4f10fc87ceb9485c16cba2843f5f709ace259712714532851e",
+     "width": 862,
+     "height": 555
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "23",
+     "caption": "Kuongeza ukubwa ili kuonesha njia inayounganisha vituo viwili",
+     "page": "72",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-23.jpg",
+     "printed_words": [
+      "Ramani ya swaga swaga",
+      "13 views",
+      "Last edit was 4 days ago",
+      "Add layer",
+      "Share",
+      "Preview",
+      "Munguri FDC",
+      "MUNGURI FDC",
+      "Ufunguo",
+      "Individual styles",
+      "Swaga swaga",
+      "Base map",
+      "Munguri Primary School",
+      "Baada ya kukuza",
+      "(b)"
+     ],
+     "description": "Ramani baada ya kukuza. Shule ya msingi Munguri na Munguri FDC zote zinaonekana.",
+     "bytes": 33584,
+     "sha256": "d8caa343cff5df63807337bb5b29457aae077d87e89e2be1b2fd96682996183c",
+     "width": 883,
+     "height": 502
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "24",
+     "caption": "Kuchagua alama ya rula kwa ajili ya kupima umbali",
+     "page": "72",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-24.jpg",
+     "printed_words": [
+      "Measure distances and areas"
+     ],
+     "description": "Vitufe vya Google My Maps. Alama ya rula imechaguliwa.",
+     "bytes": 18133,
+     "sha256": "b3a23a4aa4f65ff7c0244714bc0333dc5216e23c50c0c734a12561322f21f0b4",
+     "width": 898,
+     "height": 245
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "25",
+     "caption": "Kupima umbali kutoka Munguri FDC hadi shule ya msingi Munguri kidijitali",
+     "page": "73",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-25.jpg",
+     "printed_words": [
+      "MUNGURI FDC",
+      "(1)",
+      "(2)",
+      "559 m",
+      "(3)",
+      "1.46 km",
+      "(4)",
+      "Munguri Primary School"
+     ],
+     "description": "Picha mbili za ramani zilizogeuzwa. Mstari wa nukta unaanza Munguri FDC (1), unapita (2) hadi mita 559 (3), na unaishia shule ya msingi Munguri (4) baada ya kilometa 1.46.",
+     "bytes": 26803,
+     "sha256": "e2a1e5af8a773b59ad0e71ff05fd2f750678329d69340f34d65588338f724295",
+     "width": 716,
+     "height": 504
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "26",
+     "caption": "Wilaya ya Kasulu",
+     "page": "74",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-26.jpg",
+     "printed_words": [
+      "Ramani ya Wilaya ya Kasulu",
+      "Kas",
+      "BURUNDI",
+      "Kibondo",
+      "Buhigwe",
+      "Kigoma",
+      "Uvinza",
+      "Mto Malagarasi",
+      "Mto Makere",
+      "Moyowosi",
+      "Makere",
+      "Mkuti",
+      "Kitanga",
+      "Heru Ushingo",
+      "Nyamidaho",
+      "Makere",
+      "Nyachenda",
+      "Buhoro",
+      "Kitaga",
+      "Nyakitonto",
+      "Muganza",
+      "Msambara",
+      "Heru Juu",
+      "Nyamusi",
+      "Ruhita",
+      "Nyansha",
+      "Kigondo",
+      "Kagera Nkanda",
+      "Muhunga",
+      "Murufiti",
+      "Kurugongo",
+      "Bugaga",
+      "Nyumbigwa",
+      "Titye",
+      "Muzye",
+      "Shunguliba",
+      "Kalela",
+      "Rusesa",
+      "Rungwe Mpya",
+      "Kwaga",
+      "Kigembe",
+      "Asante Nyerere",
+      "Ufunguo",
+      "Kata",
+      "Barabara",
+      "Mto",
+      "Mpaka wa Kimataifa",
+      "Mpaka wa Wilaya",
+      "Mpaka wa Kata",
+      "Msitu",
+      "Hifadhi ya Wanyamapori",
+      "50",
+      "0",
+      "50 km"
+     ],
+     "description": "Ramani ya Wilaya ya Kasulu yenye mipaka ya kata, barabara, mito, misitu ya Makere na Mkuti, na hifadhi ya wanyamapori ya Moyowosi upande wa kulia. Baadhi ya majina ya kata yamefunikwa na mistari ya barabara.",
+     "bytes": 93343,
+     "sha256": "ab281964eabfda41d22758e7250cdbfb6db92fecdd8e875393a73af3bfe0fa65",
+     "width": 781,
+     "height": 800
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "27",
+     "caption": "Mkoa wa Mtwara",
+     "page": "75",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-27.jpg",
+     "printed_words": [
+      "Kas",
+      "Lindi",
+      "Ruvuma",
+      "MSUMBIJI",
+      "BAHARI YA HINDI",
+      "Mtwara mjini",
+      "Mtwara",
+      "Nanyamba mjini",
+      "Tandahimba",
+      "Newala",
+      "Newala mjini",
+      "Masasi",
+      "Masasi mjini",
+      "Nanyumbu",
+      "Ufunguo",
+      "Mpaka wa kimataifa",
+      "Mpaka wa mkoa",
+      "Mpaka wa wilaya",
+      "m 40",
+      "20",
+      "0",
+      "40 Km"
+     ],
+     "description": "Ramani ya Mkoa wa Mtwara yenye mipaka ya kimataifa, ya mkoa na ya wilaya. Bahari ipo upande wa kulia.",
+     "bytes": 64406,
+     "sha256": "3b058ec89921a76cb745b167a09468b9dc103ba4b26e8a024f3a37e927135633",
+     "width": 850,
+     "height": 633
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "28",
+     "caption": "Sura ya nchi katika Wilaya ya Karatu",
+     "page": "77",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-28.jpg",
+     "printed_words": [
+      "Ramani ya Wilaya ya Karatu",
+      "Kas",
+      "Ngorongoro",
+      "Monduli",
+      "SIMIYU",
+      "MANYARA",
+      "SINGIDA",
+      "Ziwa Eyasi",
+      "Ziwa Manyara",
+      "Marang",
+      "25",
+      "0",
+      "25 km",
+      "Ufunguo",
+      "Mwinuko (m)",
+      "2,169",
+      "800",
+      "Barabara kuu",
+      "Mto",
+      "Kontua",
+      "Mpaka wa Wilaya",
+      "Mpaka wa Mkoa",
+      "Hifadhi ya Msitu",
+      "Ziwa"
+     ],
+     "description": "Ramani ya Wilaya ya Karatu yenye Ziwa Eyasi na Ziwa Manyara. Mwinuko umeoneshwa kwa rangi na mistari ya kontua.",
+     "bytes": 83902,
+     "sha256": "2a8f3ce4b43ddfa948f01b00953869261681dbdfa990c2ae9e2265cd96a75ec3",
+     "width": 785,
+     "height": 657
+    },
+    {
+     "label": "Kielelzo namba",
+     "number": "29",
+     "caption": "Mtawanyiko wa watu nchini Tanzania",
+     "page": "79",
+     "file": "geography-environment-std-04-km-pb-2024-ch-04-fig-29.jpg",
+     "printed_words": [
+      "Mtawanyiko wa Watu Tanzania",
+      "Kas",
+      "UGANDA",
+      "RWANDA",
+      "BURUNDI",
+      "KENYA",
+      "ZAMBIA",
+      "MALAWI",
+      "MSUMBIJI",
+      "JAMHURI YA KIDEMOKRASIA YA KONGO",
+      "BAHARI YA HINDI",
+      "Ziwa Victoria",
+      "Ziwa Natron",
+      "Ziwa Eyasi",
+      "Ziwa Manyara",
+      "Ziwa Tanganyika",
+      "Ziwa Rukwa",
+      "Ziwa Nyasa",
+      "Kagera",
+      "Mwanza",
+      "Mara 2372015",
+      "Geita 2977608",
+      "Simiyu 2140497",
+      "Arusha 2356255",
+      "Shinyanga 2241299",
+      "Kilimanjaro 1861934",
+      "Kigoma 2470967",
+      "Tabora 3391679",
+      "Singida 2008058",
+      "Manyara 1892502",
+      "Tanga",
+      "Kaskazini Pemba 272091",
+      "Kusini Pemba 271350",
+      "Kaskazini Unguja 257290",
+      "Mjini Magharibi 893169",
+      "Kusini Unguja 195873",
+      "Dar es salaam",
+      "Pwani",
+      "Dodoma 3085625",
+      "Morogoro 3197104",
+      "Katavi 1152958",
+      "Rukwa",
+      "Songwe 1344687",
+      "Mbeya 2343754",
+      "Iringa 1192728",
+      "Njombe 889946",
+      "Ruvuma 1848794",
+      "Lindi 1194028",
+      "Mtwara 1634947",
+      "Ufunguo",
+      "Idadi ya Watu",
+      "195873 - 250000",
+      "250001 - 500000",
+      "500001 - 750000",
+      "750001 - 1500000",
+      "1500001 - 2500000",
+      "2500001 - 3500000",
+      "3500001 - 5383728",
+      "Chanzo: Ofisi ya Takwimu Tanzania (2022)",
+      "Author: Taasis ya Elimu Tanzania (TET)",
+      "200",
+      "0",
+      "200 km"
+     ],
+     "description": "Ramani ya Tanzania inayoonesha idadi ya watu katika kila mkoa. Rangi iliyokolea zaidi inaonesha watu wengi zaidi. Namba za Kagera, Rukwa, Mwanza, Tanga, Dar es salaam na Pwani zimefunikwa kwa sehemu na mistari ya ramani, hivyo hazikuandikwa hapa.",
+     "bytes": 145823,
+     "sha256": "f0641e990457ae8744aad18abdc2decc1fe9ef09888cc6e38acdbcff61dc7e33",
+     "width": 766,
+     "height": 1049
+    }
+   ],
+   "notes": [
+    {
+     "page": "57",
+     "note": "“Kilelezo”: Imechapwa hivyo kwa neno Kielelezo."
+    },
+    {
+     "page": "62",
+     "note": "“kiuo”: Imechapwa hivyo kwa neno kituo."
+    },
+    {
+     "page": "62",
+     "note": "“Kielezo”: Imechapwa hivyo kwa neno Kielelezo."
+    },
+    {
+     "page": "63",
+     "note": "“Kielelzo”: Imechapwa hivyo kwa neno Kielelezo."
+    },
+    {
+     "page": "70",
+     "note": "“Kilelezo”: Imechapwa hivyo kwa neno Kielelezo."
+    },
+    {
+     "page": "74",
+     "note": "“Kilelezo”: Imechapwa hivyo kwa neno Kielelezo."
+    },
+    {
+     "page": "75",
+     "note": "“1” hadi “5”: Namba za maswali haya zimechapwa bila nukta."
+    },
+    {
+     "page": "75",
+     "note": "“Kilelezo”: Imechapwa hivyo kwa neno Kielelezo."
+    },
+    {
+     "page": "76",
+     "note": "“1” hadi “3”: Namba za maswali haya zimechapwa bila nukta."
+    },
+    {
+     "page": "77",
+     "note": "“Kilelezo”: Imechapwa hivyo kwa neno Kielelezo."
+    },
+    {
+     "page": "79",
+     "note": "“Kielelzo”: Imechapwa hivyo kwa neno Kielelezo."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-04-km-pb-2024-sec-05",
+   "kind": "section",
+   "number": 5,
+   "label": null,
+   "title": "Jaribio",
+   "status": "verified",
+   "printed_pages": [
+    "84",
+    "90"
+   ],
+   "pages": [
+    {
+     "printed": "84",
+     "pdf": 1,
+     "source": 92
+    },
+    {
+     "printed": "85",
+     "pdf": 2,
+     "source": 93
+    },
+    {
+     "printed": "86",
+     "pdf": 3,
+     "source": 94
+    },
+    {
+     "printed": "87",
+     "pdf": 4,
+     "source": 95
+    },
+    {
+     "printed": "88",
+     "pdf": 5,
+     "source": 96
+    },
+    {
+     "printed": "89",
+     "pdf": 6,
+     "source": 97
+    },
+    {
+     "printed": "90",
+     "pdf": 7,
+     "source": 98
+    }
+   ],
+   "words": 836,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Nne. Toleo la kwanza 2024. ISBN 978-9912-753-83-9. Jaribio, uk. 84–90. Athanas Inspires AI Textbook Library, geography-environment-std-04-km-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-04-km-pb-2024-sec-05.md",
+     "bytes": 8081,
+     "sha256": "bfddfb92cc9b30d72317133b9dfafb0d21646937177f0feb8c70bbf233f22a01"
+    },
+    "pdf": {
+     "name": "geography-environment-std-04-km-pb-2024-sec-05.pdf",
+     "bytes": 595085,
+     "sha256": "9d78ae8cd9ec25883814f2bb1eb9cc5db57c82eff1e40bc1dae59942d4786f9a"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sehemu A: Chagua herufi ya jibu sahihi",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sehemu B: Maswali ya majibu mafupi",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sehemu C:",
+     "page": "87"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sehemu D: Kusoma ramani",
+     "page": "89"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "30",
+     "caption": "Ramani ya Tanzania kuonesha mipaka ya kiutawala",
+     "page": "89",
+     "file": "geography-environment-std-04-km-pb-2024-sec-05-fig-30.jpg",
+     "printed_words": [
+      "Ramani ya Tanzania",
+      "Kas",
+      "UGANDA",
+      "RWANDA",
+      "BURUNDI",
+      "KENYA",
+      "ZAMBIA",
+      "MALAWI",
+      "MSUMBIJI",
+      "JAMHURI YA KIDEMOKRASIA YA KONGO",
+      "BAHARI YA HINDI",
+      "Ziwa Victoria",
+      "Ziwa Natron",
+      "Ziwa Eyasi",
+      "Ziwa Manyara",
+      "Ziwa Tanganyika",
+      "Ziwa Rukwa",
+      "Ziwa Nyasa",
+      "Ml Kilimanjaro meta 5895",
+      "Kagera",
+      "Mwanza",
+      "Mara",
+      "Geita",
+      "Simiyu",
+      "Arusha",
+      "Shinyanga",
+      "Kilimanjaro",
+      "Kigoma",
+      "Tabora",
+      "Singida",
+      "Manyara",
+      "Tanga",
+      "Kaskazini Pemba",
+      "Kusini Pemba",
+      "Kaskazini Unguja",
+      "Kusini Unguja",
+      "Dar es salaam",
+      "Pwani",
+      "Dodoma",
+      "Morogoro",
+      "Katavi",
+      "Rukwa",
+      "Songwe",
+      "Mbeya",
+      "Iringa",
+      "Njombe",
+      "Ruvuma",
+      "Lindi",
+      "Mtwara",
+      "Ufunguo",
+      "Mpaka wa Mkoa",
+      "Mpaka wa Kimataifa",
+      "Makao Makuu ya Nchi",
+      "Mlima",
+      "Maji",
+      "Source: Ofisi ya Takwimu Tanzania (2019)",
+      "Author: Taasisi ya Elimu Tanzania (TET)",
+      "200",
+      "0",
+      "200 km"
+     ],
+     "description": "Ramani ya Tanzania yenye mipaka ya mikoa na ya kimataifa, maziwa, Mlima Kilimanjaro na makao makuu ya nchi Dodoma.",
+     "bytes": 147404,
+     "sha256": "b2f92367a4dff75dea8af6c998d0ee05ae490423869e2c549ba7c6fbff410db2",
+     "width": 887,
+     "height": 1131
+    }
+   ],
+   "notes": [
+    {
+     "page": "87",
+     "note": "“progamu”: Imechapwa hivyo kwa neno programu."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 98,
+  "figures_checked": 67,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Maelezo ya picha yameandikwa kwa msaada wa AI kwa kuangalia kila kielelezo. Si maandishi ya TET na yamewekewa alama kwenye faili.",
+   "Maneno madogo yaliyo ndani ya picha yameorodheshwa pale tu yanapohitajika ili kuelewa kielelezo."
+  ],
+  "machine_agreement": {
+   "words": 14527,
+   "read_alike_by_two_programs": 13364,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-26",
+   "pages": [
+    "2",
+    "6",
+    "23",
+    "31",
+    "45",
+    "47",
+    "50",
+    "68",
+    "69",
+    "70",
+    "83",
+    "84"
+   ],
+   "words": 1583,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii",
+    "back cover"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 100,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "Toleo la kwanza la umma."
+  }
+ ]
+}

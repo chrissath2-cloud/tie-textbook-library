@@ -1,5 +1,6 @@
 """The last step: test the whole library with the new books, and make the update package, the private evidence and the report."""
 import datetime
+import json
 import os
 import re
 import shutil
@@ -9,7 +10,7 @@ import tempfile
 import zipfile
 from pathlib import Path
 
-from .base import ROOT, Stop, discover, expected_path, git, read_json, write_json
+from .base import ROOT, Stop, discover, expected_path, git, read_json, sha256, write_json
 
 KEEP = ("identity.json", "sources.json", "pages.json", "text.txt", "draft.txt", "doubts.txt", "accepted.txt", "proof.json", "boxes.json", "boxes-used.json", "figures.json", "check.json", "steps.json", "audit-history.json")
 
@@ -135,28 +136,98 @@ def evidence(job, target, *more):
                         z.write(f, f"books/{b.key}/{f.relative_to(b.dir).as_posix()}")
 
 
-def save(job, target):
-    """Everything that took work, in one small file, for going on in another conversation"""
-    with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as z:
-        for f in sorted(job.dir.rglob("*")):
-            rel = f.relative_to(job.dir).as_posix()
-            if f.is_file() and rel.split("/")[0] not in ("originals", "library-before", "website", "tessdata") and "/look/" not in f"/{rel}" and "/build/" not in f"/{rel}":
-                z.write(f, "work/" + rel)
-        for b in job.books():                               # finished books are saved as they stand in the library folder
-            if b.load("steps.json", {}).get("make"):
-                folder = next(x.folder for x in discover(ROOT) if x.id == b.id)
-                for f in sorted(folder.iterdir()):
-                    z.write(f, f"finished/{f.relative_to(ROOT).as_posix()}")
-    return target
+def published(folder):
+    """True if the finished book stands in the last commit exactly as it is here"""
+    if not (ROOT / ".git").exists():
+        return False
+    rel = folder.relative_to(ROOT).as_posix()
+    return bool(git(ROOT, "ls-tree", "HEAD", rel).strip()) and not git(ROOT, "status", "--porcelain", "--untracked-files=all", "--", rel).strip()
 
 
-def resume(job, progress, zips, say=print):
+def delivered(folder, packages):
+    """The name of the update package that brings this book, or "". Every file is either in it byte for byte or already stands in the last commit."""
+    for p in packages:
+        with zipfile.ZipFile(p) as z:
+            names, carried, missing = z.namelist(), 0, False
+            for f in folder.iterdir():
+                rel = f.relative_to(ROOT).as_posix()
+                n = next((n for n in names if ("/" + n).endswith("/" + rel)), None)
+                if n and z.read(n) == f.read_bytes():
+                    carried += 1
+                elif n or not published(f):
+                    missing = True
+            if carried and not missing:
+                return Path(p).name
+    return ""
+
+
+def wanted(rel, audit_open):
+    """What goes into the checkpoint of one book: everything that cannot be made again from the original, and the readings"""
+    if rel.parts[0] in ("look", "build", "figures"):
+        return False
+    if rel.suffix.lower() in (".pdf", ".png", ".jpg", ".jpeg", ".webp", ".pyc"):
+        return audit_open and rel.parts[0].startswith("audit") and rel.suffix.lower() != ".pdf"
+    return True
+
+
+def save(job, target, also=(), packages=()):
+    """A small checkpoint: only unfinished books, and finished books that are neither published nor in a delivered update package.
+    -> dict: the file, its size and what was left out"""
+    jobs = [job, *also]
+    info, zips, n = {"published": [], "awaiting": [], "unfinished": [], "finished_included": []}, [], 0
+    found = discover(ROOT)
+    with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
+        for j in jobs:
+            zips += [x for x in j.data.get("zips", []) if x not in zips]
+            for b in j.books():
+                made = b.load("steps.json", {}).get("make")
+                lib = next((x for x in found if made and x.id == b.id), None)
+                if made and not lib:
+                    raise Stop(f"Book {b.key} of {j.dir.name} is finished but not in the library folder. Run make again.")
+                if made:
+                    row = {"id": b.id, "version": made}
+                    if published(lib.folder):
+                        info["published"].append(row)
+                        continue
+                    package = delivered(lib.folder, packages)
+                    if package:
+                        info["awaiting"].append({**row, "package": package})
+                        continue
+                n += 1
+                audit_open = not b.path("audit", "result.json").is_file()
+                for f in sorted(b.dir.rglob("*")):
+                    rel = f.relative_to(b.dir)
+                    if f.is_file() and (wanted(rel, audit_open)):
+                        z.write(f, f"work/books/{n}/{rel.as_posix()}")
+                if made:
+                    info["finished_included"].append(b.id)
+                    for f in sorted(lib.folder.iterdir()):
+                        z.write(f, f"finished/{f.relative_to(ROOT).as_posix()}")
+                else:
+                    info["unfinished"].append({"book": n, "id": b.id if b.load("identity.json", {}) else "", "originals": [s["name"] for s in b.sources]})
+        for j in jobs:
+            extra = [j.dir / "CONTINUE.md", *sorted((j.dir / "notes").rglob("*"))]
+            for f in extra:
+                if f.is_file() and f.suffix != ".pyc":
+                    z.write(f, "work/" + f.relative_to(j.dir).as_posix())
+        z.writestr("work/job.json", json.dumps({**job.data, "zips": zips}, ensure_ascii=False, indent=1))
+        z.writestr("CHECKPOINT.json", json.dumps(info, ensure_ascii=False, indent=1))
+    return {"file": target, "size": Path(target).stat().st_size, **info}
+
+
+def resume(job, progress, zips, partial=False, say=print):
     """Go on with a saved state: the progress file, the same ZIP files as at the start, and a fresh copy of the library."""
     from . import intake, records
     if job.data is not None:
         raise Stop(f"{job.dir} is already in use. Choose an empty folder.")
     if not (ROOT / ".git").exists():
         raise Stop("Going on needs a clone of the repository (git clone), so that the old and the new library can be told apart.")
+    with zipfile.ZipFile(progress) as z:
+        info = json.loads(z.read("CHECKPOINT.json")) if "CHECKPOINT.json" in z.namelist() else {}
+    here = {b.id: b.version for b in discover(ROOT)}
+    absent = [f"{x['id']} version {x['version']}" + (f" (in {x['package']})" if x.get("package") else "") for x in info.get("published", []) + info.get("awaiting", []) if here.get(x["id"]) != x["version"]]
+    if absent:
+        raise Stop(f"The library does not hold finished work that the checkpoint left out. Upload it first: {', '.join(absent)}")
     job.dir.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(progress) as z:
         for n in z.namelist():
@@ -172,9 +243,13 @@ def resume(job, progress, zips, say=print):
     job.data = read_json(job.file)
     taken, unused = [], []
     fresh = job.dir / "originals-new"
+    single = {}
     for f in zips:
-        intake.unpack(f, fresh, taken, unused)
-    have = {t["sha256"]: fresh / t["file"] for t in taken}
+        if str(f).lower().endswith(".pdf"):
+            single[sha256(Path(f).read_bytes())] = Path(f)
+        else:
+            intake.unpack(f, fresh, taken, unused)
+    have = {**{t["sha256"]: fresh / t["file"] for t in taken}, **single}
     (job.dir / "originals").mkdir(exist_ok=True)
     missing = []
     for b in job.books():
@@ -184,8 +259,10 @@ def resume(job, progress, zips, say=print):
             else:
                 missing.append(s["name"])
     shutil.rmtree(fresh, ignore_errors=True)
-    if missing:
+    if missing and not partial:
         raise Stop(f"These originals are not in the ZIP files: {', '.join(missing)}. Give the same ZIP files as at the start.")
+    if missing:
+        say(f"Not given, so these books cannot be worked on now: {', '.join(missing)}")
     job.data["commit"] = intake.library_before(job)
     for b in job.books():
         if b.load("steps.json", {}).get("make"):

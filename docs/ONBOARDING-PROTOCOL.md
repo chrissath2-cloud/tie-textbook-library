@@ -182,17 +182,25 @@ Give the owner:
 
 Say plainly what was measured and what was not: how many pages the accuracy check covered, which pages came from another source, what is missing. Do not say that anything is online.
 
-### 11. Stop and go on later
+### 11. Stop and go on later: the checkpoint
+
+This is the only way to keep progress. Never zip whole work folders, and never make one cumulative progress archive.
 
 ```
-python tools/onboard.py save --work ../work --out ../progress.zip
+python tools/onboard.py save --work ../w-one --also ../w-two --delivered ../out/NAME_UPDATE_ONLY.zip --out ../CHECKPOINT.zip
 ```
 
-Give this file to the owner (private). In the next conversation, with a fresh clone and the same ZIP files:
+The checkpoint holds unfinished books only: OCR readings, drafts, corrections, decisions, audit work and `CONTINUE.md` and `notes/` of the work folder. It leaves out originals, pictures that can be made again, caches, published books, and books whose every file is in an update package named with `--delivered`. A finished book that is neither is kept, and the tool says so. Aim for under 10 MB; report the reason if it is larger.
+
+Evidence of finished books is the `NAME_PRIVATE_EVIDENCE.zip` of its batch. The owner keeps every one of them; none is ever merged away or replaced.
+
+In the next conversation, with a fresh clone and the original PDFs or ZIPs (upload delivered update packages first):
 
 ```
-python tools/onboard.py resume --work ../work --progress progress.zip --zip SUBJECT.zip
+python tools/onboard.py resume --work ../work --progress CHECKPOINT.zip --zip SUBJECT.zip
 ```
+
+`--zip` also takes a single PDF. With `--partial`, originals of books that are not worked on now may be left out; those books stay in the checkpoint.
 
 ### 12. After the owner has published
 

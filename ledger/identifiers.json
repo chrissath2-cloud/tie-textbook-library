@@ -1,8 +1,11 @@
 {
   "note": "One line for each identifier ever used. Lines are added and never removed or reused, so an identifier always means the same book and edition.",
   "identifiers": {
+    "arts-sports-std-03-km-pb-2023": {"isbn": "978-9987-09-939-9", "year": 2023, "edition": "Toleo la Kwanza 2023", "added": "2026-12-26"},
+    "arts-sports-std-04-km-pb-2024": {"isbn": "978-9912-756-11-3", "year": 2024, "edition": "Toleo la Kwanza 2024", "added": "2026-12-26"},
     "english-std-03-both-pb-2023": {"isbn": "978-9987-09-913-9", "year": 2023, "edition": "Third Edition 2023", "added": "2026-12-26"},
     "geography-environment-std-03-km-pb-2023": {"isbn": "978-9987-09-966-5", "year": 2023, "edition": "Toleo la kwanza 2023", "added": "2026-12-26"},
+    "geography-environment-std-04-km-pb-2024": {"isbn": "978-9912-753-83-9", "year": 2024, "edition": "Toleo la kwanza 2024", "added": "2026-12-26"},
     "historia-ya-tanzania-na-maadili-std-03-both-pb-2023": {"isbn": "978-9987-09-950-4", "year": 2023, "edition": "Toleo la Kwanza 2023", "added": "2026-12-26"},
     "kiswahili-std-03-both-pb-2023": {"isbn": "978-9987-09-877-4", "year": 2023, "edition": "Toleo la Pili 2023", "added": "2026-12-26"},
     "mathematics-std-03-km-pb-2023": {"isbn": "978-9987-09-996-2", "year": 2023, "edition": "Toleo la Pili 2023", "added": "2026-12-26"},
