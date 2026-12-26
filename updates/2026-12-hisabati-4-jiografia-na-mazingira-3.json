@@ -1,0 +1,220 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "2026-12-hisabati-4-jiografia-na-mazingira-3",
+ "date": "2026-12-26",
+ "summary": "Adds Hisabati for Standard Four and Jiografia na Mazingira for Standard Three",
+ "made_for": {},
+ "adds": [
+  "geography-environment-std-03-km-pb-2023",
+  "mathematics-std-04-km-pb-2024"
+ ],
+ "changes": {},
+ "files": [
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/book.json",
+   "sha256": "8cae34cd2d1c8e23d92d5cf72e05702720e678390be49a1f2f3f20d253eb5c5a",
+   "bytes": 53160
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-ch-01.md",
+   "sha256": "5bd7c99d6d1b8c90a61815764de5fe30e6022727d2561accddd4c366c4d5c22f",
+   "bytes": 16371
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-ch-01.pdf",
+   "sha256": "7205b4f62600bd294f0a51c00ab2e61a7f0bad598f6d64ff98150c9c84f5ee98",
+   "bytes": 1419613
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-ch-02.md",
+   "sha256": "6326f6fdadac7ad8dac8d7e9d881b639605451d2b018bee5da750195cafcd6a0",
+   "bytes": 16497
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-ch-02.pdf",
+   "sha256": "3d05b6db1f76df70385cd64be07c32411cbff34df4785f4775e71e8546c02c98",
+   "bytes": 1529894
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-ch-03.md",
+   "sha256": "5ce44aa535cfaf385499872c80491bb7915c9077296c1bea5fa1e7d227ce0a01",
+   "bytes": 21753
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-ch-03.pdf",
+   "sha256": "1670cb51ab19946279779fae0ecaf5e9c526ffbe4f1a1e8893eb5f43ee067819",
+   "bytes": 2018050
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-ch-04.md",
+   "sha256": "46b8f79c674a1c085e10d7f56f4d3d057bbf4477608646b6449638aa7bac3dc6",
+   "bytes": 41928
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-ch-04.pdf",
+   "sha256": "49ea688a4860c37e7f13091198e892041165610128494be3ed5ad74afc41479b",
+   "bytes": 4366452
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-figures.zip",
+   "sha256": "b60e9515ebc45e6537c67159104e80f7e760c127911ff43a24f8c8ed8ed3588d",
+   "bytes": 3133080
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-front.md",
+   "sha256": "e02a9e147c058dac1527b3ba6682fd2eab71ac84fd52aef7404dec543ed1ebe6",
+   "bytes": 6818
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-front.pdf",
+   "sha256": "1ae16ba6c59bf2d9ccc0253289eb1b7062ed1f181fc0411507f3ceec67aebcc8",
+   "bytes": 533068
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-sec-05.md",
+   "sha256": "6ba511c2177b8b5710ad7b80b450b51fe7106e52284e056b5e3db9f2568d08ca",
+   "bytes": 3821
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-sec-05.pdf",
+   "sha256": "86a07c4a1d649b01a76c7379baf2ae166a846179fcfab4250035bf39f607b291",
+   "bytes": 232340
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-sec-06.md",
+   "sha256": "f3626fe0b6297a75f7698c1279735be5fdb5eb6ae7fcccb6ec383bb29425843b",
+   "bytes": 2601
+  },
+  {
+   "path": "content/geography-environment/km/std-03/pb-2023/geography-environment-std-03-km-pb-2023-sec-06.pdf",
+   "sha256": "cd78090dc44136aebd2a998fd90bb1552a3dd4f35f27fa0b735959cd707e5733",
+   "bytes": 96341
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/book.json",
+   "sha256": "6ca26e25898d5f0502f87fa58729a7eb115d65b0f6f63a34f33f10fa65798499",
+   "bytes": 100597
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-01.md",
+   "sha256": "f51bcae68c158298b1ec8568bb83a8e0418f8d7b2690352df0547bb0f1631dbc",
+   "bytes": 19407
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-01.pdf",
+   "sha256": "9735168dc64ffc4e64d96305dd5dc9c36624971a115bef2c208bf2433ab753b1",
+   "bytes": 1848708
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-02.md",
+   "sha256": "5ffadef557d40aeeea1cb185ca2ed681f4b0b7f7433eaf4db0413c4c1c1791b3",
+   "bytes": 14130
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-02.pdf",
+   "sha256": "361b46b87b7e5a5a39bb78cda4f62b56dbb8aea99fa0d5d059dc93f7d4c13e67",
+   "bytes": 1161222
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-03.md",
+   "sha256": "1e74ec9721de2953c9388c0a45cb1b4689a05d80f8c66d03341a2f4c78d52ac5",
+   "bytes": 12751
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-03.pdf",
+   "sha256": "f66ee59356bbb49798a566d53f4dd9ef29a84626556cd0e0160686e995035352",
+   "bytes": 1148841
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-04.md",
+   "sha256": "6caa97a570bfe063c852ce3219f753082f27ca9f3d33ff2b9adae4561c6a583b",
+   "bytes": 29134
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-04.pdf",
+   "sha256": "e96881992baaa781017b2657793d8a4f1d77bf848b5df5717aacdeb2244eaf39",
+   "bytes": 2449159
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-05.md",
+   "sha256": "075dfc981afd0456c564139f7ec17ba92e0e58f52557529cdadca4dd1b360f42",
+   "bytes": 19252
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-05.pdf",
+   "sha256": "f584d922ad63ab10a5f67ccf8eb0c8a4ca42b9fa974ef4fe9b914e8acbd5ca55",
+   "bytes": 1206738
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-06.md",
+   "sha256": "7390a8ef74f9920f9ac1001327e704c0cb763c864737131f5e449d050dec46e7",
+   "bytes": 17243
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-06.pdf",
+   "sha256": "0416549a11fd059f416da41b1858cb059ee45a04b6e415db2c8b5899ed61ba57",
+   "bytes": 1049634
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-07.md",
+   "sha256": "ccc2adb5a8c494763738c983f4caf60e6f2d614716e511d58666a0b69ba96546",
+   "bytes": 19769
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-07.pdf",
+   "sha256": "8533b61a608ae20284490a55192e5c07d5234a9b4aa7ab8612de5e4314da4c7a",
+   "bytes": 1602467
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-08.md",
+   "sha256": "bd36609f839bbff1a6966fddfe8e2dca2d22f42c6f433a7a3d221460ae7722c4",
+   "bytes": 20647
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-08.pdf",
+   "sha256": "025bc4c00c7a9a515c4851eb68fb8f69116f79c38e95eb8966588c6be33a44f8",
+   "bytes": 1730677
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-09.md",
+   "sha256": "20b7fdfdcaa12d7138be645138102bb7423653dc8acf5c4cd89496764ee2708d",
+   "bytes": 20338
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-09.pdf",
+   "sha256": "cc5c6de04025b3db5ddcdc332dcc89997a3a317dfe759ecba71a04fa48f1d3cd",
+   "bytes": 1573545
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-10.md",
+   "sha256": "660226bc790519646d19dc6f8e10961da180467c45a9caaf2eb98103ca278ca0",
+   "bytes": 16249
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-ch-10.pdf",
+   "sha256": "27d615b82f03342efe7d3dba0d1f22062c103f269b918391e7ee3fae281d4be3",
+   "bytes": 1354990
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-figures.zip",
+   "sha256": "668504c1931ade797ae7c44cbb5e546cb5c5f503abb2f19bf23cfdd1e1b5709e",
+   "bytes": 1224299
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-front.md",
+   "sha256": "21460f89ae2b5b805a824db72c82d6068adc410a37f8156cc3c9b04b52d143ee",
+   "bytes": 7964
+  },
+  {
+   "path": "content/mathematics/km/std-04/pb-2024/mathematics-std-04-km-pb-2024-front.pdf",
+   "sha256": "8c6de05ff726cbf8dc6ed38c09831a2613974bd3b9146a0bf2942640f01a3223",
+   "bytes": 644355
+  },
+  {
+   "path": "ledger/identifiers.json",
+   "sha256": "f22015da2b699fdfcaa2db9284c8822434fccfc0dfdb4009a85d95a9452d4870",
+   "bytes": 1551
+  }
+ ],
+ "delete_by_hand": []
+}

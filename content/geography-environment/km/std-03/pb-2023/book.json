@@ -1,0 +1,2198 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "geography-environment-std-03-km-pb-2023",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-26",
+ "identity": {
+  "title": "Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tatu",
+  "subject": "geography-environment",
+  "subject_name": "Jiografia na Mazingira",
+  "medium": "km",
+  "language": "sw",
+  "level": "std-03",
+  "level_name": "Darasa la Tatu",
+  "resource_type": "pb",
+  "resource_type_name": "Kitabu cha Mwanafunzi",
+  "publisher": "Taasisi ya Elimu Tanzania",
+  "year": 2023,
+  "publication": "Toleo la kwanza 2023",
+  "edition": "Toleo la kwanza 2023",
+  "isbn": "978-9987-09-966-5",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1143",
+   "date": "23 Oktoba, 2023",
+   "designation": "Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tatu"
+  }
+ },
+ "rights": {
+  "notice": "© Taasisi ya Elimu Tanzania 2023",
+  "holder": "Taasisi ya Elimu Tanzania",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Taasisi ya Elimu Tanzania (2023). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la kwanza 2023. ISBN 978-9987-09-966-5. Athanas Inspires AI Textbook Library, geography-environment-std-03-km-pb-2023, toleo 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Jiografia na Mazingira DRS 3 - WazaElimu.com.pdf",
+    "sha256": "c25eb3b2121eb4d7c2f3a4f318322ef75a6fcaf8a273a0b0f5302362cec0acef",
+    "bytes": 10124303,
+    "pages": 89
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 89,
+ "complete": true,
+ "figures_pack": {
+  "name": "geography-environment-std-03-km-pb-2023-figures.zip",
+  "files": 38,
+  "cover": {
+   "file": "geography-environment-std-03-km-pb-2023-cover.jpg",
+   "bytes": 60594,
+   "sha256": "9cf294a5d14c4cc883d4392b42662c915d28caedf55e5b9259f84952715e64a1",
+   "width": 520,
+   "height": 715
+  },
+  "bytes": 3133080,
+  "sha256": "b60e9515ebc45e6537c67159104e80f7e760c127911ff43a24f8c8ed8ed3588d"
+ },
+ "parts": [
+  {
+   "id": "geography-environment-std-03-km-pb-2023-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Kurasa za mwanzo",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "vi"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    }
+   ],
+   "words": 606,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la kwanza 2023. ISBN 978-9987-09-966-5. Athanas Inspires AI Textbook Library, geography-environment-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-km-pb-2023-front.md",
+     "bytes": 6818,
+     "sha256": "e02a9e147c058dac1527b3ba6682fd2eab71ac84fd52aef7404dec543ed1ebe6"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-km-pb-2023-front.pdf",
+     "bytes": 533068,
+     "sha256": "1ae16ba6c59bf2d9ccc0253289eb1b7062ed1f181fc0411507f3ceec67aebcc8"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shukurani",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "geography-environment-std-03-km-pb-2023-front-pic-cover-1.jpg",
+     "printed_words": [
+      "Jiografia na Mazingira",
+      "Kitabu cha Mwanafunzi",
+      "Darasa la 3",
+      "Taasisi ya Elimu Tanzania"
+     ],
+     "description": "Jalada la kitabu. Kuna picha ya mlima Kilimanjaro wenye theluji kileleni, msitu na uwanda wa kijani wenye maua.",
+     "bytes": 120752,
+     "sha256": "0c50fa69865a6ddd4d15e40ea934094e11d433a89d63b2ae8ef9666ff42f3375",
+     "width": 1080,
+     "height": 1484
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "geography-environment-std-03-km-pb-2023-front-pic-i-1.jpg",
+     "printed_words": [
+      "JAMHURI YA MUUNGANO WA TANZANIA",
+      "WIZARA YA ELIMU, SAYANSI NA TEKNOLOJIA",
+      "Cheti cha Ithibati",
+      "Na. 1143",
+      "Jina la Chapisho: Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tatu",
+      "Mchapishaji: Taasisi ya Elimu Tanzania",
+      "Mwandishi: Taasisi ya Elimu Tanzania",
+      "ISBN: 978-9987-09-966-5",
+      "Kitabu hiki kimeidhinishwa na Wizara ya Elimu, Sayansi na Teknolojia tarehe 23 Oktoba, 2023 kuwa Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tatu katika ngazi ya Elimu ya Msingi nchini Tanzania kulingana na Muhtasari wa Mwaka 2023.",
+      "Dkt. Lyabwene M. Mtahabwa",
+      "Kamishna wa Elimu"
+     ],
+     "description": "Cheti cha ithibati cha kitabu hiki, kilichosainiwa na Kamishna wa Elimu.",
+     "bytes": 78291,
+     "sha256": "b91efcec813235a3801e0413b90b46bae2345f6b3bd694f10a9ac13d015b3eee",
+     "width": 569,
+     "height": 843
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "vi",
+     "file": "geography-environment-std-03-km-pb-2023-front-pic-vi-1.jpg",
+     "printed_words": [],
+     "description": "Msimbo wa QR ulio chini ya anwani ya Maktaba Mtandao.",
+     "bytes": 6355,
+     "sha256": "d6c028dc569e3eef9558c67e32d31e2ee258a7a33298013a2e4b43f7500096dc",
+     "width": 123,
+     "height": 124
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-03-km-pb-2023-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Sura ya Kwanza",
+   "title": "Dhana ya Jiografia na Mazingira",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "13"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    }
+   ],
+   "words": 1682,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la kwanza 2023. ISBN 978-9987-09-966-5. Sura ya Kwanza: Dhana ya Jiografia na Mazingira, uk. 1–13. Athanas Inspires AI Textbook Library, geography-environment-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-km-pb-2023-ch-01.md",
+     "bytes": 16371,
+     "sha256": "5bd7c99d6d1b8c90a61815764de5fe30e6022727d2561accddd4c366c4d5c22f"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-km-pb-2023-ch-01.pdf",
+     "bytes": 1419613,
+     "sha256": "7205b4f62600bd294f0a51c00ab2e61a7f0bad598f6d64ff98150c9c84f5ee98"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya Jiografia",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya mazingira",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mazingira ya shule yetu",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mazingira ya nyumbani",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uhusiano wa Jiografia na Mazingira",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa kujifunza Jiografia na Mazingira",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Zoezi la marudio",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Msamiati",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Ardhi",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Bahari",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Bustani",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Hali ya hewa",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Miundombinu",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Rasilimali",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Shughuli za binadamu",
+     "page": "13"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Mandhari ya uso wa dunia",
+     "page": "2",
+     "file": "geography-environment-std-03-km-pb-2023-ch-01-fig-01.jpg",
+     "printed_words": [
+      "Ufunguo",
+      "Mabara",
+      "Bahari"
+     ],
+     "description": "Tufe la dunia. Mabara yameoneshwa kwa rangi ya kijani na bahari kwa rangi ya bluu.",
+     "bytes": 19886,
+     "sha256": "b331b3f063cf1defa45cd9cbc69b25132a88d2414b5ed612fa9807ec1321b146",
+     "width": 360,
+     "height": 412
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Vipengele vya mazingira",
+     "page": "3",
+     "file": "geography-environment-std-03-km-pb-2023-ch-01-fig-02.jpg",
+     "printed_words": [
+      "Mazingira",
+      "Mazingira ya asili",
+      "Vitu vya asili",
+      "Mazingira yaliyotengenezwa na binadamu",
+      "Vitu vilivyotengenezwa na binadamu"
+     ],
+     "description": "Mchoro wa mshale. Mazingira yanagawanyika katika mazingira ya asili yenye vitu vya asili, na mazingira yaliyotengenezwa na binadamu yenye vitu vilivyotengenezwa na binadamu.",
+     "bytes": 26499,
+     "sha256": "c15ef84cf9b45c711ae710627c4020f6b9409a08836a27f2aa841e6d10f1a412",
+     "width": 781,
+     "height": 279
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Baadhi ya vitu vinavyopatikana katika mazingira",
+     "page": "3",
+     "file": "geography-environment-std-03-km-pb-2023-ch-01-fig-03.jpg",
+     "printed_words": [
+      "(i)",
+      "(ii)",
+      "(iii)",
+      "(iv)",
+      "(v)",
+      "(vi)"
+     ],
+     "description": "Picha sita: (i) msitu, (ii) wanyama wakiwemo twiga na tembo karibu na maji, (iii) mto unaopita kati ya misitu, (iv) nyumba yenye miti, (v) kitanda chenye mito, (vi) barabara ya lami yenye miti pembeni.",
+     "bytes": 83744,
+     "sha256": "ba47d94d6832ea8a6e2e92f8f27327253ff435db5ea129a381c96767b0e76a6d",
+     "width": 843,
+     "height": 548
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Mazingira ya shule",
+     "page": "5",
+     "file": "geography-environment-std-03-km-pb-2023-ch-01-fig-04.jpg",
+     "printed_words": [],
+     "description": "Shule yenye majengo manne yenye mapaa mekundu na paneli za jua. Kuna matangi ya maji, miti, bustani, bendera ya Tanzania na wanafunzi wanne uwanjani.",
+     "bytes": 97087,
+     "sha256": "32dfc58b5b1a983dceb891e3eca867e4c2a75a212ee28dc9a48d750ac1d9e8d7",
+     "width": 808,
+     "height": 549
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Mazingira ya nyumbani",
+     "page": "6",
+     "file": "geography-environment-std-03-km-pb-2023-ch-01-fig-05.jpg",
+     "printed_words": [
+      "(i)",
+      "(ii)"
+     ],
+     "description": "Picha mbili: (i) familia ikiwa nje ya nyumba ya nyasi pamoja na mifugo, (ii) nyumba ya kisasa yenye gari la bluu na bustani ya maua.",
+     "bytes": 54022,
+     "sha256": "b94bf337b32bbdeef28369ae07b8c7a3d7c77a1595d2f17b802412edc439245a",
+     "width": 806,
+     "height": 364
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Shughuli mbalimbali katika mazingira",
+     "page": "8",
+     "file": "geography-environment-std-03-km-pb-2023-ch-01-fig-06.jpg",
+     "printed_words": [
+      "(i)",
+      "(ii)",
+      "(iii)",
+      "(iv)",
+      "(v)",
+      "(vi)"
+     ],
+     "description": "Picha sita: (i) mizinga ya nyuki iliyotundikwa mitini, (ii) watu wakilima shamba la mahindi, (iii) watu wenye mabegi wakitembea kuelekea mlima wenye theluji, (iv) mfugaji akiwa na ng’ombe, (v) wavuvi wawili kwenye mtumbwi wakivua samaki kwa wavu, (vi) uchimbaji wa makaa ya mawe kwa mashine.",
+     "bytes": 109206,
+     "sha256": "0fd3ab0cdd6a543aad19e514e00e7096aa959bec570518cae6a6d373cd0e044f",
+     "width": 801,
+     "height": 618
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-03-km-pb-2023-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Sura ya Pili",
+   "title": "Sura ya nchi",
+   "status": "verified",
+   "printed_pages": [
+    "14",
+    "27"
+   ],
+   "pages": [
+    {
+     "printed": "14",
+     "pdf": 1,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 2,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 3,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 4,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 5,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 6,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 7,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 8,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 9,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 10,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 11,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 12,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 13,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 14,
+     "source": 34
+    }
+   ],
+   "words": 1796,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la kwanza 2023. ISBN 978-9987-09-966-5. Sura ya Pili: Sura ya nchi, uk. 14–27. Athanas Inspires AI Textbook Library, geography-environment-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-km-pb-2023-ch-02.md",
+     "bytes": 16497,
+     "sha256": "6326f6fdadac7ad8dac8d7e9d881b639605451d2b018bee5da750195cafcd6a0"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-km-pb-2023-ch-02.pdf",
+     "bytes": 1529894,
+     "sha256": "3d05b6db1f76df70385cd64be07c32411cbff34df4785f4775e71e8546c02c98"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya sura ya nchi",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maumbo makuu ya sura ya nchi",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mtawanyiko na umuhimu wa maumbo makuu ya sura ya nchi ya Tanzania",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mlima",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vilima",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Umuhimu wa milima na vilima",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mabonde",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Umuhimu wa mabonde",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uwanda wa Juu",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Umuhimu wa uwanda wa juu",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Tambarare",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Umuhimu wa maeneo ya tambarare",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Besini",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Zoezi la marudio",
+     "page": "26"
+    },
+    {
+     "kind": "task",
+     "title": "Msamiati",
+     "page": "27"
+    },
+    {
+     "kind": "term",
+     "title": "Makazi",
+     "page": "27"
+    },
+    {
+     "kind": "term",
+     "title": "Mwinuko",
+     "page": "27"
+    },
+    {
+     "kind": "term",
+     "title": "Uso wa dunia",
+     "page": "27"
+    },
+    {
+     "kind": "term",
+     "title": "Utalii",
+     "page": "27"
+    },
+    {
+     "kind": "term",
+     "title": "Ziwa",
+     "page": "27"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Maumbo mbalimbali ya sura ya nchi",
+     "page": "15",
+     "file": "geography-environment-std-03-km-pb-2023-ch-02-fig-01.jpg",
+     "printed_words": [],
+     "description": "Mandhari ya vilima vyenye uoto na ukungu nyuma, na uwanda wenye nyasi na miti mbele.",
+     "bytes": 69091,
+     "sha256": "69237f638f321dc6f99c75a4e7f2dfae507b25baac67d9ee6db1b5026aae3182",
+     "width": 829,
+     "height": 502
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Maumbo makuu ya sura ya nchi",
+     "page": "16",
+     "file": "geography-environment-std-03-km-pb-2023-ch-02-fig-02.jpg",
+     "printed_words": [
+      "Mlima",
+      "Bonde",
+      "Kilima",
+      "Uwanda wa juu",
+      "Tambarare",
+      "Besini"
+     ],
+     "description": "Mchoro wa maumbo ya sura ya nchi kutoka kushoto kwenda kulia: mlima wenye theluji kileleni, bonde, kilima, uwanda wa juu wenye ukingo mkali, tambarare, na besini iliyobonyea.",
+     "bytes": 31289,
+     "sha256": "b332c8796f65e3b97a6509c92f85a1fc28bb8a2d52fcf04a46966536a825a646",
+     "width": 847,
+     "height": 368
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Mlima Kilimanjaro",
+     "page": "17",
+     "file": "geography-environment-std-03-km-pb-2023-ch-02-fig-03.jpg",
+     "printed_words": [],
+     "description": "Mlima Kilimanjaro wenye theluji kileleni. Mbele yake kuna miti na uwanda wa kijani wenye maua.",
+     "bytes": 62105,
+     "sha256": "9b421bfed919eb30ce519606ad6e8b32576f24257ffd073ecf6709755f8ffec3",
+     "width": 858,
+     "height": 423
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Vilima",
+     "page": "18",
+     "file": "geography-environment-std-03-km-pb-2023-ch-02-fig-04.jpg",
+     "printed_words": [],
+     "description": "Vilima viwili vyenye nyasi na vichaka vya kijani.",
+     "bytes": 68330,
+     "sha256": "ccd60dc6c9a4c8a3781accd612c7cfa0907f55e45072f5710dc510a1818b990f",
+     "width": 856,
+     "height": 447
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Maporomoko ya maji",
+     "page": "19",
+     "file": "geography-environment-std-03-km-pb-2023-ch-02-fig-05.jpg",
+     "printed_words": [],
+     "description": "Maji mengi yakiporomoka kutoka juu ya mwamba mrefu hadi kwenye bwawa.",
+     "bytes": 72131,
+     "sha256": "4696ea0e3cc20ad3343d15554905fdf2c68108b8c323b0328aaf69d007bf42a4",
+     "width": 836,
+     "height": 558
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Bonde",
+     "page": "21",
+     "file": "geography-environment-std-03-km-pb-2023-ch-02-fig-06.jpg",
+     "printed_words": [],
+     "description": "Bonde lenye mto mwembamba kati ya miteremko mirefu ya kijani na yenye miamba.",
+     "bytes": 87505,
+     "sha256": "aea04b717e38142facac0f1001986cf2f0ff753e3266c4a78685b56a8cfa5dff",
+     "width": 856,
+     "height": 510
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Uwanda wa juu",
+     "page": "22",
+     "file": "geography-environment-std-03-km-pb-2023-ch-02-fig-07.jpg",
+     "printed_words": [],
+     "description": "Uwanda mpana ulio juu wenye ukingo wa mwamba unaoshuka ghafla, na miti yenye rangi mbalimbali chini yake.",
+     "bytes": 86122,
+     "sha256": "b304fce5ab3cb7ba1c5a4842566c7ac49e35ad387c21110af7e0cbb3cb8b1274",
+     "width": 857,
+     "height": 514
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Tambarare",
+     "page": "24",
+     "file": "geography-environment-std-03-km-pb-2023-ch-02-fig-08.jpg",
+     "printed_words": [],
+     "description": "Uwanda mpana wenye nyasi za kijani na njano. Kwa mbali kuna matrekta, miti na vilima.",
+     "bytes": 94863,
+     "sha256": "167c589a07bfae7f482ff24325567f2df744662fe4957597c5f44c83f926641a",
+     "width": 855,
+     "height": 511
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Kilimo katika eneo tambarare",
+     "page": "24",
+     "file": "geography-environment-std-03-km-pb-2023-ch-02-fig-09.jpg",
+     "printed_words": [],
+     "description": "Shamba kubwa la mazao ya kijani yaliyopandwa kwa mistari kwenye eneo tambarare.",
+     "bytes": 87115,
+     "sha256": "51f8632424ae169519901017314115ae40dcb4ab6e6da631932cad7c3f5b7365",
+     "width": 855,
+     "height": 417
+    }
+   ],
+   "notes": [
+    {
+     "page": "21",
+     "note": "“inavyooekana”: Imechapwa hivyo kwa neno inavyoonekana."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-03-km-pb-2023-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Sura ya Tatu",
+   "title": "Utunzaji wa mazingira",
+   "status": "verified",
+   "printed_pages": [
+    "28",
+    "45"
+   ],
+   "pages": [
+    {
+     "printed": "28",
+     "pdf": 1,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 2,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 3,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 4,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 5,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 6,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 7,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 8,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 9,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 10,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 11,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 12,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 13,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 14,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 15,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 16,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 17,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 18,
+     "source": 52
+    }
+   ],
+   "words": 2546,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la kwanza 2023. ISBN 978-9987-09-966-5. Sura ya Tatu: Utunzaji wa mazingira, uk. 28–45. Athanas Inspires AI Textbook Library, geography-environment-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-km-pb-2023-ch-03.md",
+     "bytes": 21753,
+     "sha256": "5ce44aa535cfaf385499872c80491bb7915c9077296c1bea5fa1e7d227ce0a01"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-km-pb-2023-ch-03.pdf",
+     "bytes": 2018050,
+     "sha256": "1670cb51ab19946279779fae0ecaf5e9c526ffbe4f1a1e8893eb5f43ee067819"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya utunzaji wa mazingira",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa kutunza mazingira",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utunzaji wa mazingira ya shule",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "31"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kufanya usafi wa darasa",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Umuhimu wa kusafisha darasa",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kufanya shughuli za utunzaji wa mazingira ya shule",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutunza mazingira kwa kupanda miti, nyasi na maua",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Upandaji wa miti, nyasi na maua",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutunza vyanzo vya maji katika mazingira yetu",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 10",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutunza hewa safi katika mazingira yetu",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utunzaji wa ardhi katika mazingira yetu",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 12",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Haki na wajibu katika utunzaji wa mazingira",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Zoezi la marudio",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Msamiati",
+     "page": "45"
+    },
+    {
+     "kind": "term",
+     "title": "Dekio",
+     "page": "45"
+    },
+    {
+     "kind": "term",
+     "title": "Maficho",
+     "page": "45"
+    },
+    {
+     "kind": "term",
+     "title": "Mboji",
+     "page": "45"
+    },
+    {
+     "kind": "term",
+     "title": "Tandabui",
+     "page": "45"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Utunzaji wa mazingira ya shule",
+     "page": "31",
+     "file": "geography-environment-std-03-km-pb-2023-ch-03-fig-01.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wanne wakimwagilia maua na nyasi kwa kutumia vyombo vya kumwagilia mbele ya majengo ya shule yenye tangi la maji na paneli ya jua.",
+     "bytes": 106931,
+     "sha256": "5edd5d37e464937579d626ef2001ba48939bd2191d4cc6b5bc298f8755c50999",
+     "width": 857,
+     "height": 449
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Wanafunzi wakifanya usafi wa darasa",
+     "page": "33",
+     "file": "geography-environment-std-03-km-pb-2023-ch-03-fig-02.jpg",
+     "printed_words": [],
+     "description": "Ndani ya darasa, wanafunzi sita wanafanya usafi. Wawili wanafuta ubao, wawili wanafuta meza, mmoja anafagia na mmoja anadeki sakafu karibu na ndoo.",
+     "bytes": 70812,
+     "sha256": "4a6a20512048db76d74d3c0920ea218bbc970cfd6b05edd25da5e57c993c9a44",
+     "width": 832,
+     "height": 432
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Wanafunzi wakifanya shughuli za utunzaji wa mazingira ya shule",
+     "page": "35",
+     "file": "geography-environment-std-03-km-pb-2023-ch-03-fig-03.jpg",
+     "printed_words": [
+      "TAKA ZINAZOOZA",
+      "TAKA ZISIZOOZA"
+     ],
+     "description": "Wanafunzi wakifanya usafi na kutunza mazingira ya shule. Baadhi wanafagia, wanalima, wanabeba mche na wanaweka taka kwenye mapipa mawili yenye maandishi.",
+     "bytes": 82958,
+     "sha256": "8b66c491525b33e8d70a443899a4e09aa929d066df6aa59db485d84f2370b428",
+     "width": 839,
+     "height": 479
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Wanafunzi wakipanda miti katika mazingira ya shule",
+     "page": "37",
+     "file": "geography-environment-std-03-km-pb-2023-ch-03-fig-04.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi watano wakipanda miti mbele ya shule. Mmoja anamwagilia, wawili wanachimba kwa majembe na wengine wanapanda miche.",
+     "bytes": 95127,
+     "sha256": "3ebbb0672dd24be0f102f4a64830067ff73fb0d5c8d0654560fda414d04cb7e7",
+     "width": 857,
+     "height": 595
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Wanafunzi wakipanda miti pembezoni mwa mto",
+     "page": "40",
+     "file": "geography-environment-std-03-km-pb-2023-ch-03-fig-05.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wanne wakipanda miche ya miti kando ya mto kwa kutumia majembe na mikono.",
+     "bytes": 72452,
+     "sha256": "5220c88caed7a5d9ec78716ff2e0678c946a6d991f9ff07cdeed193b4c0b5fc4",
+     "width": 857,
+     "height": 530
+    }
+   ],
+   "notes": [
+    {
+     "page": "34",
+     "note": "“humsadia”: Imechapwa hivyo kwa neno humsaidia."
+    },
+    {
+     "page": "44",
+     "note": "“6” hadi “11”: Namba za maswali haya zimechapwa bila nukta."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-03-km-pb-2023-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Sura ya Nne",
+   "title": "Uharibifu wa mazingira",
+   "status": "verified",
+   "printed_pages": [
+    "46",
+    "78"
+   ],
+   "pages": [
+    {
+     "printed": "46",
+     "pdf": 1,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 2,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 3,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 4,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 5,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 6,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 7,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 8,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 9,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 10,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 11,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 12,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 13,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 14,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 15,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 16,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 17,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 18,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 19,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 20,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 21,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 22,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 23,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 24,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 25,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 26,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 27,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 28,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 29,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 30,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 31,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 32,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 33,
+     "source": 85
+    }
+   ],
+   "words": 4879,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la kwanza 2023. ISBN 978-9987-09-966-5. Sura ya Nne: Uharibifu wa mazingira, uk. 46–78. Athanas Inspires AI Textbook Library, geography-environment-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-km-pb-2023-ch-04.md",
+     "bytes": 41928,
+     "sha256": "46b8f79c674a1c085e10d7f56f4d3d057bbf4477608646b6449638aa7bac3dc6"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-km-pb-2023-ch-04.pdf",
+     "bytes": 4366452,
+     "sha256": "49ea688a4860c37e7f13091198e892041165610128494be3ed5ad74afc41479b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vyanzo vya uharibifu wa mazingira na athari zake",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Utupaji taka ovyo",
+     "page": "47"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Moshi kutoka viwandani, kwenye magari, na nyumbani",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vitendo vya binadamu katika vyanzo vya maji",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Matumizi mabaya na makubwa ya maji",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uharibifu wa misitu",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shughuli za binadamu na uharibifu wa mazingira",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kilimo",
+     "page": "55"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali namba 1: Baadhi ya mikoa inayolima mazao ya chakula na biashara kwa wingi nchini Tanzania",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Faida za Kilimo",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Athari zitokanazo na shughuli za kilimo kisichofaa katika mazingira",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Njia za kukabiliana na athari za shughuli za kilimo katika mazingira",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Ufugaji",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Faida za ufugaji",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Athari zitokanazo na ufugaji usiofaa",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Njia za kukabiliana na athari za ufugaji katika mazingira",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Viwanda",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Faida zitokanazo na shughuli za viwanda",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Athari zitokanazo na shughuli za viwanda katika mazingira",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Njia za kukabiliana na athari zitokanazo na shughuli za viwanda",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uchimbaji madini",
+     "page": "64"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali namba 2: Baadhi ya madini na mahali yanapopatikana nchini Tanzania",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Faida za madini",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Athari zitokanazo na uchimbaji wa madini katika mazingira",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Njia za kukabiliana na athari za uchimbaji wa madini",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uvuvi",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Faida za uvuvi",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Athari zitokanazo na shughuli za uvuvi katika mazingira",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Njia za kudhibiti uvuvi haramu",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Upasuaji wa mbao",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Faida za mbao",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Athari zitokanazo na shughuli ya upasuaji wa mbao usiozingatia taratibu",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Njia za kukabiliana na athari za upasuaji wa mbao usiozingatia taratibu",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uharibifu wa mazingira unavyoathiri tabianchi",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Maswali",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Njia za kukabiliana na mabadiliko ya tabianchi",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuhimili athari za mabadiliko ya tabianchi",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Zoezi la marudio",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Msamiati",
+     "page": "77"
+    },
+    {
+     "kind": "term",
+     "title": "Athari",
+     "page": "77"
+    },
+    {
+     "kind": "term",
+     "title": "Baruti",
+     "page": "77"
+    },
+    {
+     "kind": "term",
+     "title": "Hewaukaa",
+     "page": "77"
+    },
+    {
+     "kind": "term",
+     "title": "Kokoro",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Mazalia",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Taka",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Ustawi",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Zebaki",
+     "page": "78"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Taka za plastiki zilizohifadhiwa kwa ajili ya kurejelezwa",
+     "page": "48",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-01.jpg",
+     "printed_words": [],
+     "description": "Mifuko mikubwa iliyojaa chupa za plastiki zilizotumika, na chupa nyingine zikiwa mbele yake.",
+     "bytes": 75599,
+     "sha256": "a77d64424806488b311295f51f04aee22ac6e55c8e68f0eef8f5fa7791d1d102",
+     "width": 856,
+     "height": 514
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Uchafuzi wa hewa utokanao na moshi wa kiwandani na gari",
+     "page": "49",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-02.jpg",
+     "printed_words": [
+      "Kiwanda"
+     ],
+     "description": "Kiwanda kinachotoa moshi mweusi kwenye mabomba yake, na lori la tangi la njano linalotoa moshi barabarani.",
+     "bytes": 77394,
+     "sha256": "08f4046a29468dbf085c226d29c85dd7fd824bb61ddde853b95f27dca42d86c3",
+     "width": 856,
+     "height": 524
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Vitendo vinavyochafua vyanzo vya maji",
+     "page": "50",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-03.jpg",
+     "printed_words": [],
+     "description": "Mtoni, mwanamke anafua nguo kwenye beseni, ng’ombe wanakunywa maji, mtu anaoga majini na mwanamke mwingine amebeba ndoo kichwani.",
+     "bytes": 92275,
+     "sha256": "5229fd4b1774b48dc01f9a8294dffc01d42eec39b7bd3ab8b05fe4a6c8b8d249",
+     "width": 857,
+     "height": 637
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Bomba lililopasuka likitiririsha maji",
+     "page": "52",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-04.jpg",
+     "printed_words": [],
+     "description": "Bomba lililopasuka linarusha maji mengi yanayosambaa barabarani. Watu wapo dukani na wengine wawili wapo kwenye pikipiki, bila kushughulikia bomba hilo.",
+     "bytes": 109073,
+     "sha256": "6e2c51f692587da582b2ce1dcb35be7e720f9068b559b1c11b25affafba1ba37",
+     "width": 857,
+     "height": 568
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Uharibifu wa msitu kwa kukata miti ovyo",
+     "page": "53",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-05.jpg",
+     "printed_words": [],
+     "description": "Eneo la msitu lenye visiki na magogo yaliyokatwa. Kuna kilima chenye miti kwa mbali.",
+     "bytes": 124949,
+     "sha256": "db15f874143c6c2fc24542e45a90e7d2410d74bc91dcd6567d80e70a65560813",
+     "width": 857,
+     "height": 539
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Uharibifu wa misitu kwa kuchoma moto",
+     "page": "54",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-06.jpg",
+     "printed_words": [],
+     "description": "Moto mkubwa unaunguza miti na nyasi msituni.",
+     "bytes": 112531,
+     "sha256": "44d3cadfbbfd0382d7f23bb0ed3b32ad50bb2835d21c8d2d014ea3faa9911a20",
+     "width": 857,
+     "height": 655
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Mmomonyoko wa udongo kutokana na kulima kwenye mteremko",
+     "page": "57",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-07.jpg",
+     "printed_words": [],
+     "description": "Mteremko wa mlima wenye mahindi yaliyonyauka. Udongo umechimbika na kuacha makorongo.",
+     "bytes": 112204,
+     "sha256": "2ebc9b0574a7e0788103c0a41704067e3531ead2da7ee238d72deff2305ef617",
+     "width": 858,
+     "height": 563
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Ardhi iliyopoteza uoto kwa sababu ya ufugaji holela",
+     "page": "60",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-08.jpg",
+     "printed_words": [],
+     "description": "Mfugaji mwenye fimbo akiangalia kundi kubwa la ng’ombe na mbuzi kwenye ardhi kavu isiyo na nyasi.",
+     "bytes": 92710,
+     "sha256": "76ed0eb07f2feb76fc6ebaa3818930697cf8798789e1eba9877eaf5288c75c1a",
+     "width": 846,
+     "height": 624
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Uchafuzi wa mazingira kutokana na shughuli za viwanda",
+     "page": "63",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-09.jpg",
+     "printed_words": [
+      "Majitaka yasiyotibiwa",
+      "Moshi kutoka kiwandani",
+      "Mto"
+     ],
+     "description": "Kiwanda kinachotoa moshi mweusi. Majitaka yanatoka kwenye bomba la kiwanda na kutiririka hadi mtoni.",
+     "bytes": 88590,
+     "sha256": "f2e6358f96e49f2126b6403d658063d80d862b7b8b36560109b50d614d0fa330",
+     "width": 903,
+     "height": 653
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Ardhi iliyoharibiwa na shughuli za uchimbaji wa madini",
+     "page": "66",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-10.jpg",
+     "printed_words": [],
+     "description": "Watu wakichimba madini kwenye ardhi iliyojaa mashimo na marundo ya udongo. Maji machafu yanatiririka na miti imekauka.",
+     "bytes": 114172,
+     "sha256": "8caf23c28fd280467134d7c61951f2befa219a55a15e9078ba4bb21293800b5a",
+     "width": 849,
+     "height": 592
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Uvuvi wa samaki kwa kutumia kokoro",
+     "page": "69",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-11.jpg",
+     "printed_words": [],
+     "description": "Wavu wa kokoro baharini umezunguka samaki wakubwa na wadogo pamoja na viumbe wengine wa majini.",
+     "bytes": 98661,
+     "sha256": "3321ce38ec58e9b7a18dee5e9b606a00edbc5fa1a454ea41a31491bce5edf9a6",
+     "width": 856,
+     "height": 575
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Uandaaji wa magogo kwa ajili ya upasuaji mbao",
+     "page": "70",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-12.jpg",
+     "printed_words": [],
+     "description": "Mtu anakata gogo kwa msumeno wa mashine. Wengine wawili wanapanga magogo. Kuna visiki vingi vya miti iliyokatwa.",
+     "bytes": 111540,
+     "sha256": "00b5e1221c69b47e65b6386484f1f9901a15bf43c40c5a2df537a21949b658cc",
+     "width": 856,
+     "height": 621
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Mifugo iliyoathiriwa na mabadiliko ya tabianchi",
+     "page": "72",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-13.jpg",
+     "printed_words": [],
+     "description": "Mfugaji amekaa chini ya mti mkavu akiangalia ng’ombe waliokonda. Baadhi ya ng’ombe wameanguka kwenye ardhi kavu.",
+     "bytes": 64451,
+     "sha256": "df1027d89b34f516eb724fc51a8c627fb42de8a23e28a45a4498ca10142e1ad9",
+     "width": 832,
+     "height": 398
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "14",
+     "caption": "Athari ya mafuriko kutokana na mabadiliko ya tabianchi",
+     "page": "74",
+     "file": "geography-environment-std-03-km-pb-2023-ch-04-fig-14.jpg",
+     "printed_words": [],
+     "description": "Mafuriko yamezunguka nyumba mbili zilizobomoka. Ng’ombe, mbwa na paka wapo ndani ya maji, kuku yupo juu ya mbao na mtu ameshikilia mti. Kuna radi angani.",
+     "bytes": 108496,
+     "sha256": "ccab581dd02a923057c2ac3f6a22ebc1814216051ed962a80188587eb2be7a2f",
+     "width": 856,
+     "height": 561
+    }
+   ],
+   "notes": [
+    {
+     "page": "48",
+     "note": "“maaarufu”: Imechapwa hivyo kwa neno maarufu."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-03-km-pb-2023-sec-05",
+   "kind": "section",
+   "number": 5,
+   "label": null,
+   "title": "Jaribio",
+   "status": "verified",
+   "printed_pages": [
+    "79",
+    "81"
+   ],
+   "pages": [
+    {
+     "printed": "79",
+     "pdf": 1,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 2,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 3,
+     "source": 88
+    }
+   ],
+   "words": 322,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la kwanza 2023. ISBN 978-9987-09-966-5. Jaribio, uk. 79–81. Athanas Inspires AI Textbook Library, geography-environment-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-km-pb-2023-sec-05.md",
+     "bytes": 3821,
+     "sha256": "6ba511c2177b8b5710ad7b80b450b51fe7106e52284e056b5e3db9f2568d08ca"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-km-pb-2023-sec-05.pdf",
+     "bytes": 232340,
+     "sha256": "86a07c4a1d649b01a76c7379baf2ae166a846179fcfab4250035bf39f607b291"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sehemu A: Chagua herufi ya jibu sahihi",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sehemu B: Maswali ya majibu mafupi",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sehemu C:",
+     "page": "80"
+    }
+   ],
+   "figures": [],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-03-km-pb-2023-sec-06",
+   "kind": "section",
+   "number": 6,
+   "label": null,
+   "title": "Marejeleo",
+   "status": "verified",
+   "printed_pages": [
+    "82",
+    "82"
+   ],
+   "pages": [
+    {
+     "printed": "82",
+     "pdf": 1,
+     "source": 89
+    }
+   ],
+   "words": 153,
+   "citation": "Taasisi ya Elimu Tanzania (2023). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tatu. Toleo la kwanza 2023. ISBN 978-9987-09-966-5. Marejeleo, uk. 82. Athanas Inspires AI Textbook Library, geography-environment-std-03-km-pb-2023, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-km-pb-2023-sec-06.md",
+     "bytes": 2601,
+     "sha256": "f3626fe0b6297a75f7698c1279735be5fdb5eb6ae7fcccb6ec383bb29425843b"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-km-pb-2023-sec-06.pdf",
+     "bytes": 96341,
+     "sha256": "cd78090dc44136aebd2a998fd90bb1552a3dd4f35f27fa0b735959cd707e5733"
+    }
+   },
+   "topics": [],
+   "figures": [],
+   "notes": []
+  }
+ ],
+ "quality": {
+  "pages_checked": 89,
+  "figures_checked": 37,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Maelezo ya picha yameandikwa kwa msaada wa AI kwa kuangalia kila kielelezo. Si maandishi ya TET na yamewekewa alama kwenye faili.",
+   "Maneno madogo yaliyo ndani ya picha yameorodheshwa pale tu yanapohitajika ili kuelewa kielelezo.",
+   "Jalada la nyuma halimo kwenye faili lililopokelewa."
+  ],
+  "machine_agreement": {
+   "words": 11984,
+   "read_alike_by_two_programs": 11778,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-26",
+   "pages": [
+    "10",
+    "17",
+    "22",
+    "37",
+    "41",
+    "54",
+    "55",
+    "57",
+    "60",
+    "73",
+    "80",
+    "82"
+   ],
+   "words": 1765,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 66,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "Toleo la kwanza la umma."
+  }
+ ]
+}
