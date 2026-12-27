@@ -29,7 +29,13 @@ def mul(a, b):
     return (a[0] * b[0] + a[1] * b[2], a[0] * b[1] + a[1] * b[3], a[2] * b[0] + a[3] * b[2], a[2] * b[1] + a[3] * b[3], a[4] * b[0] + a[5] * b[2] + b[4], a[4] * b[1] + a[5] * b[3] + b[5])
 
 
-def content(obj, resources, ctm=(1, 0, 0, 1, 0, 0), depth=0):
+def fill_alpha(resources, o, now):
+    """The fill opacity after a “gs” operator. Text with opacity 0 cannot be seen (some scanner apps hide their text so)."""
+    g = resources.get("/ExtGState", {}).get(str(o.operands[0]))
+    return now if g is None or g.get("/ca") is None else float(g.ca)
+
+
+def content(obj, resources, ctm=(1, 0, 0, 1, 0, 0), depth=0, alpha=1.0):
     """-> dict(images [(image, place)], shown: visible text, hidden: invisible text, drawn: lines or areas)"""
     import pikepdf
     out = dict(images=[], shown=False, hidden=False, drawn=False)
@@ -37,15 +43,17 @@ def content(obj, resources, ctm=(1, 0, 0, 1, 0, 0), depth=0):
     for o in pikepdf.parse_content_stream(obj):
         op = str(o.operator)
         if op == "q":
-            stack.append((c, mode))
+            stack.append((c, mode, alpha))
         elif op == "Q" and stack:
-            c, mode = stack.pop()
+            c, mode, alpha = stack.pop()
+        elif op == "gs":
+            alpha = fill_alpha(resources, o, alpha)
         elif op == "cm":
             c = mul(tuple(float(x) for x in o.operands), c)
         elif op == "Tr":
             mode = int(o.operands[0])
         elif op in ("Tj", "TJ", "'", '"'):
-            out["hidden" if mode == 3 else "shown"] = True
+            out["hidden" if mode == 3 or (mode == 0 and alpha == 0) else "shown"] = True
         elif op in ("f", "F", "f*", "S", "s", "B", "B*", "b", "b*", "sh", "INLINE IMAGE"):
             out["drawn"] = True
         elif op == "Do":
@@ -54,7 +62,7 @@ def content(obj, resources, ctm=(1, 0, 0, 1, 0, 0), depth=0):
                 out["images"].append((x, c))
             elif x.Subtype == "/Form" and depth < 5:
                 m = tuple(float(v) for v in x.get("/Matrix", [1, 0, 0, 1, 0, 0]))
-                y = content(x, x.get("/Resources", resources), mul(m, c), depth + 1)
+                y = content(x, x.get("/Resources", resources), mul(m, c), depth + 1, alpha)
                 out["images"] += y["images"]
                 for k in ("shown", "hidden", "drawn"):
                     out[k] |= y[k]
@@ -80,6 +88,13 @@ def without_addresses(s):
     return re.sub(r"\S*(?:www\.|https?://)\S*", " ", s)
 
 
+def fill_opacity(o):
+    import ctypes
+    import pypdfium2.raw as c
+    v = [ctypes.c_uint() for _ in range(4)]
+    return v[3].value if c.FPDFPageObj_GetFillColor(o.raw, *[ctypes.byref(q) for q in v]) else 255
+
+
 def visible_text(book, x):
     """The text that a reader sees as real letters on this page, not as part of a picture"""
     import ctypes
@@ -88,7 +103,7 @@ def visible_text(book, x):
     pg = scan.document(book, x["file"])[x["page"] - 1]
     tp, out = pg.get_textpage(), []
     for o in pg.get_objects(max_depth=5):
-        if o.type == c.FPDF_PAGEOBJ_TEXT and c.FPDFTextObj_GetTextRenderMode(o.raw) not in (3, 7):
+        if o.type == c.FPDF_PAGEOBJ_TEXT and c.FPDFTextObj_GetTextRenderMode(o.raw) not in (3, 7) and fill_opacity(o) != 0:
             n = c.FPDFTextObj_GetText(o.raw, tp.raw, None, 0)
             buf = ctypes.create_string_buffer(n)
             c.FPDFTextObj_GetText(o.raw, tp.raw, ctypes.cast(buf, ctypes.POINTER(c.FPDF_WCHAR)), n)
@@ -229,7 +244,7 @@ def hidden(runs, mark, scale, height, left=0.0, bottom=0.0):
     return "\n".join(cs + ["ET Q"]).encode()
 
 
-def without_hidden_text(pdf, page, resources=None, depth=0):
+def without_hidden_text(pdf, page, resources=None, depth=0, alpha=1.0):
     """Remove old invisible text, so that a search finds only the checked text. What is visible stays."""
     import pikepdf
     out, mode, stack = [], 0, []
@@ -237,18 +252,20 @@ def without_hidden_text(pdf, page, resources=None, depth=0):
     for o in pikepdf.parse_content_stream(page):
         op = str(o.operator)
         if op == "q":
-            stack.append(mode)
+            stack.append((mode, alpha))
         elif op == "Q" and stack:
-            mode = stack.pop()
+            mode, alpha = stack.pop()
+        elif op == "gs":
+            alpha = fill_alpha(resources, o, alpha)
         elif op == "Tr":
             mode = int(o.operands[0])
-        elif op in ("Tj", "TJ", "'", '"') and mode == 3:
+        elif op in ("Tj", "TJ", "'", '"') and (mode == 3 or (mode == 0 and alpha == 0)):
             continue
         elif op == "Do" and depth < 5:
             x = resources.XObject[str(o.operands[0])]
             if x.Subtype == "/Form" and "/LibDone" not in x:
                 x.LibDone = True
-                without_hidden_text(pdf, x, x.get("/Resources", resources), depth + 1)
+                without_hidden_text(pdf, x, x.get("/Resources", resources), depth + 1, alpha)
         out.append(o)
     raw = pikepdf.unparse_content_stream(out)
     if depth:

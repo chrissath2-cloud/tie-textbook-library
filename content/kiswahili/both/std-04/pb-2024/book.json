@@ -1,0 +1,2473 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "kiswahili-std-04-both-pb-2024",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-26",
+ "identity": {
+  "title": "Kiswahili Kitabu cha Mwanafunzi Darasa la Nne",
+  "subject": "kiswahili",
+  "subject_name": "Kiswahili",
+  "medium": "both",
+  "language": "sw",
+  "level": "std-04",
+  "level_name": "Darasa la Nne",
+  "resource_type": "pb",
+  "resource_type_name": "Kitabu cha Mwanafunzi",
+  "publisher": "Taasisi ya Elimu Tanzania",
+  "year": 2024,
+  "publication": "Toleo la Kwanza 2018, Toleo la Pili 2024",
+  "edition": "Toleo la Pili 2024",
+  "isbn": "978-9912-753-63-1",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1638",
+   "date": "11 Septemba 2024",
+   "designation": "Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Nne"
+  }
+ },
+ "rights": {
+  "notice": "© Taasisi ya Elimu Tanzania 2024",
+  "holder": "Taasisi ya Elimu Tanzania",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Kiswahili New - Wazaelimu.com.pdf",
+    "sha256": "968bf60fae9ea607f307d7145ead11a87f8757869e56c361ab88c0ed4903d8a3",
+    "bytes": 16552037,
+    "pages": 138
+   }
+  ],
+  "recovered": [
+   {
+    "pages": [
+     "115"
+    ],
+    "origin": "Page 115 typed from the TIE Online Library reader, 26 December 2026; not a page image"
+   }
+  ]
+ },
+ "page_count": 138,
+ "complete": true,
+ "figures_pack": {
+  "name": "kiswahili-std-04-both-pb-2024-figures.zip",
+  "files": 21,
+  "cover": {
+   "file": "kiswahili-std-04-both-pb-2024-cover.jpg",
+   "bytes": 57119,
+   "sha256": "9e533d2fbcca8e554753b17e3bca29f42ee80d462f2e60ec9a52b68da168c9f0",
+   "width": 520,
+   "height": 739
+  },
+  "bytes": 2152354,
+  "sha256": "4da1be1a084a67d5d502dbbcb4b2cac140f2deb1ed479302ecad8f0f8f802dd9"
+ },
+ "parts": [
+  {
+   "id": "kiswahili-std-04-both-pb-2024-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Kurasa za mwanzo",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 138
+    }
+   ],
+   "words": 715,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-front.md",
+     "bytes": 7760,
+     "sha256": "7ac51c258fc06023d72b92fb05207f997a06fa883112db2845863d5d0b52fdd7"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-front.pdf",
+     "bytes": 721141,
+     "sha256": "e3c170a7ef52274622b41c7696ba45b881574e7474c7a5e9b167ab3bbb0d971f"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shukurani",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "kiswahili-std-04-both-pb-2024-front-pic-cover-1.jpg",
+     "printed_words": [
+      "Kiswahili",
+      "Kitabu cha Mwanafunzi",
+      "Darasa la Nne",
+      "Taasisi ya Elimu Tanzania"
+     ],
+     "description": "Jalada la kitabu. Watoto wameketi nje usiku kuzunguka moto na kumsikiliza bibi anayesimulia hadithi mbele ya nyumba, mmoja wao akiwa kwenye kiti cha magurudumu.",
+     "bytes": 280552,
+     "sha256": "24a7bb3c065d09ac3541d842b0acd49312ed33143cad7665bf4ec35cca3f2016",
+     "width": 1576,
+     "height": 2203
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "kiswahili-std-04-both-pb-2024-front-pic-i-1.jpg",
+     "printed_words": [
+      "JAMHURI YA MUUNGANO WA TANZANIA",
+      "WIZARA YA ELIMU, SAYANSI NA TEKNOLOJIA",
+      "Cheti cha Ithibati",
+      "Na. 1638",
+      "Jina la Chapisho: Kiswahili Kitabu cha Mwanafunzi Darasa la Nne",
+      "Mchapishaji: Taasisi ya Elimu Tanzania",
+      "Mwandishi: Taasisi ya Elimu Tanzania",
+      "ISBN: 978-9912-753-63-1",
+      "Kitabu hiki kimeidhinishwa na Wizara ya Elimu, Sayansi na Teknolojia tarehe 11 Septemba 2024 kuwa Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Nne katika ngazi ya Elimu ya Msingi nchini Tanzania kulingana na Muhtasari wa Mwaka 2023.",
+      "Dkt. Lyabwene M. Mtahabwa",
+      "Kamishna wa Elimu"
+     ],
+     "description": "Cheti cha ithibati cha kitabu hiki, kilichosainiwa na Kamishna wa Elimu.",
+     "bytes": 141033,
+     "sha256": "4f4d1bd8686ceebde388927d8bc929a501b570d7e170c0e379250c9e2672f07b",
+     "width": 701,
+     "height": 1027
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "vi",
+     "file": "kiswahili-std-04-both-pb-2024-front-pic-vi-1.jpg",
+     "printed_words": [],
+     "description": "Msimbo wa QR unaoelekeza kwenye maktaba mtandao.",
+     "bytes": 6804,
+     "sha256": "df9a7d291f614d265381c238b1ff95a42008819f40f3c4af8120e96e8f8bb5ac",
+     "width": 138,
+     "height": 139
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "back cover",
+     "file": "kiswahili-std-04-both-pb-2024-front-pic-back-cover-1.jpg",
+     "printed_words": [],
+     "description": "Vitabu vingine vya Taasisi ya Elimu Tanzania vya Darasa la Nne.",
+     "bytes": 112606,
+     "sha256": "2ec4e6318aadb5e7fe8b27f8c396577ede093ca86fb0540cf8fbb6302923895c",
+     "width": 712,
+     "height": 1171
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Sura ya Kwanza",
+   "title": "Kulinganisha vitu",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "8"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    }
+   ],
+   "words": 1130,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Kwanza: Kulinganisha vitu, uk. 1–8. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-01.md",
+     "bytes": 10858,
+     "sha256": "7099acb29c90f48997fda149f1a5aa24ff0448a5ef10763b0e0c5d47ae5de9e9"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-01.pdf",
+     "bytes": 944068,
+     "sha256": "9424bd9dd2a907c550a782370bed05e121ab3968b39a89ee13044bf2643a29e3"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mahafali ya Darasa la Sita",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Kazi ya kufanya",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Utungaji",
+     "page": "8"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "2",
+     "file": "kiswahili-std-04-both-pb-2024-ch-01-pic-002-1.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wanafagia na kuokota takataka katika uwanja wa shule uliopambwa kwa mahema, viti na maputo.",
+     "bytes": 123972,
+     "sha256": "1f0bb299ce2a18c65eb2aff08197f627bc1e4100100f7c040e94321d234b042c",
+     "width": 951,
+     "height": 724
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Sura ya Pili",
+   "title": "Kueleza matukio kwa kutumia nyakati",
+   "status": "verified",
+   "printed_pages": [
+    "9",
+    "21"
+   ],
+   "pages": [
+    {
+     "printed": "9",
+     "pdf": 1,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 2,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 3,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 4,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 5,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 6,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 7,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 8,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 9,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 10,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 11,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 12,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 13,
+     "source": 28
+    }
+   ],
+   "words": 1949,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Pili: Kueleza matukio kwa kutumia nyakati, uk. 9–21. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-02.md",
+     "bytes": 16463,
+     "sha256": "93a579c26ebb2efe34aba241ada9434d9100dbae759ede14cb1c4985474849c8"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-02.pdf",
+     "bytes": 1657050,
+     "sha256": "5ab3689597496c8b603461962cec972587324851d7d02c51c81703d8c8d86f1f"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mafuriko ya Mto Zoazoa",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Nahau na misemo",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Mazoezi ya lugha",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Asiyesikia la mkuu, huvunjika guu",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Ufahamu",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Msamiati, methali na misemo",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 7: Mazoezi ya lugha",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 8: Kazi za kufanya",
+     "page": "21"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 9: Utungaji",
+     "page": "21"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "10",
+     "file": "kiswahili-std-04-both-pb-2024-ch-02-pic-010-1.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wakiwa kando ya mto uliofurika wenye daraja la miti; mtoto anazama na wengine wanakimbia kumsaidia huku wengine wakipiga mayowe.",
+     "bytes": 128519,
+     "sha256": "4687f1b3d94d977e92144618e56f97d6c13ea1013556dca19f62df4774f6adfb",
+     "width": 951,
+     "height": 590
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "18",
+     "file": "kiswahili-std-04-both-pb-2024-ch-02-pic-018-1.jpg",
+     "printed_words": [],
+     "description": "Askari na Shango wakiwa kwenye pikipiki wakiwafuatilia wezi, huku watu wakikimbia kuwazingira wezi.",
+     "bytes": 102459,
+     "sha256": "befb03f371736261dcb949c8f6e501794219f0093ac055bdea78568f3153a33f",
+     "width": 902,
+     "height": 587
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Sura ya Tatu",
+   "title": "Kutumia hali timilifu na mazoea katika mazungumzo",
+   "status": "verified",
+   "printed_pages": [
+    "22",
+    "31"
+   ],
+   "pages": [
+    {
+     "printed": "22",
+     "pdf": 1,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 2,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 3,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 4,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 5,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 6,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 7,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 8,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 9,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 10,
+     "source": 38
+    }
+   ],
+   "words": 1484,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Tatu: Kutumia hali timilifu na mazoea katika mazungumzo, uk. 22–31. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-03.md",
+     "bytes": 13208,
+     "sha256": "a98087187a754e4baded420dbbf3bd65cacb1f3de7b5042f87a329934932f697"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-03.pdf",
+     "bytes": 1260202,
+     "sha256": "5ba4d0183d3b5674f11e8bb1eecc5da25f34ddd1b83840154064035e1d0790d4"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kongonyoa Mwanasayansi Bora",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "26"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "26"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Miundo",
+     "page": "27"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Nahau na misemo",
+     "page": "27"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Mazoezi ya lugha",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Kazi ya Kufanya",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 7: Utungaji",
+     "page": "31"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "kiswahili-std-04-both-pb-2024-ch-03-pic-024-1.jpg",
+     "printed_words": [],
+     "description": "Kongonyoa akiwa nje ya nyumba anaijaribisha helikopta yake ndogo kwa rimoti, nayo inapaa angani.",
+     "bytes": 23114,
+     "sha256": "b97a28aa5f8c954dc1d7326d1ced22bb9880301c0066a6c864df2e2957549916",
+     "width": 375,
+     "height": 484
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "25",
+     "file": "kiswahili-std-04-both-pb-2024-ch-03-pic-025-1.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi na walimu wakiwa nje ya madarasa wanampigia makofi Kongonyoa anayeirusha helikopta yake kwa rimoti.",
+     "bytes": 113753,
+     "sha256": "8ed23ff54a4a10a981f0a7f4acfa147266afc924fec497ff15969ff129230b06",
+     "width": 951,
+     "height": 728
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Sura ya Nne",
+   "title": "Kujieleza kwa kujiamini",
+   "status": "verified",
+   "printed_pages": [
+    "32",
+    "40"
+   ],
+   "pages": [
+    {
+     "printed": "32",
+     "pdf": 1,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 2,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 3,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 4,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 5,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 6,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 7,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 8,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 9,
+     "source": 47
+    }
+   ],
+   "words": 978,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Nne: Kujieleza kwa kujiamini, uk. 32–40. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-04.md",
+     "bytes": 9869,
+     "sha256": "1521b7bee259d50ad0636a93c247e765ede7fc64fdd73c964c5e61f17b58b027"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-04.pdf",
+     "bytes": 917912,
+     "sha256": "ab9dd02758af78af26a8735cf73066eed8fcc3473a5b783c15b93c795ba8b3c7"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Wajibu wa mtoto",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Nahau na misemo",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Miundo",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Methali",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Mazoezi ya lugha",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 7: Ufahamu",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 8: Kazi ya kufanya",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 9: Utungaji",
+     "page": "40"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "37",
+     "file": "kiswahili-std-04-both-pb-2024-ch-04-pic-037-1.jpg",
+     "printed_words": [
+      "(i)",
+      "(ii)",
+      "(iii)",
+      "(iv)",
+      "(v)"
+     ],
+     "description": "Picha tano za kazi: (i) mtu mzima na mtoto wakipanga bidhaa dukani, (ii) watu wakilima na kupalilia shamba la mahindi, (iii) mtoto akiwa amebeba begi kando ya nyumba, (iv) mtoto amebeba ndoo ya maji kichwani kuelekea nyumbani, na (v) watu wakisomba udongo kwa toroli na kujenga nyumba.",
+     "bytes": 183824,
+     "sha256": "fd3eba65893f0ed14b481c938cb5ff5ccad280f112f69e972de1d8dc44d6a49a",
+     "width": 951,
+     "height": 1173
+    }
+   ],
+   "notes": [
+    {
+     "page": "38",
+     "note": "“nyingi zilibomolewa”: Maneno yaliyopigiwa mstari katika sentensi (i) hadi (viii) ni: bomolewa, bingwa, Mbogo, subiri, kwea, mwagilia, hifadhi na kiri."
+    }
+   ]
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Sura ya Tano",
+   "title": "Vitendawili, nahau na methali",
+   "status": "verified",
+   "printed_pages": [
+    "41",
+    "52"
+   ],
+   "pages": [
+    {
+     "printed": "41",
+     "pdf": 1,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 2,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 3,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 4,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 5,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 6,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 7,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 8,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 9,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 10,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 11,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 12,
+     "source": 59
+    }
+   ],
+   "words": 1636,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Tano: Vitendawili, nahau na methali, uk. 41–52. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-05.md",
+     "bytes": 15001,
+     "sha256": "98b44c4ad6c64a853dbfa04108599ee344092ce86c67db687db7ccc138dfa0dc"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-05.pdf",
+     "bytes": 1424114,
+     "sha256": "0f3e3cd466b3b6b34030eca28485e349f68694ab3d85ed04eb5d3796ecc2d322"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Doto aibuka mshindi",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "44"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Vitendawili",
+     "page": "44"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Zoezi la lugha",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Nahau na misemo",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Methali",
+     "page": "47"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Umoja ni nguvu",
+     "page": "47"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Methali",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maelezo",
+     "page": "48"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Mazoezi ya lugha",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 7: Kazi ya kufanya",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 8: Utungaji",
+     "page": "52"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "42",
+     "file": "kiswahili-std-04-both-pb-2024-ch-05-pic-042-1.jpg",
+     "printed_words": [],
+     "description": "Nyumba nzuri yenye paa jekundu, iliyozungukwa na bustani ya maua na miti ya matunda.",
+     "bytes": 83932,
+     "sha256": "0318ca88f1faa98164f75482461474a478c5beb5adfd920f8685c63a89cfd455",
+     "width": 867,
+     "height": 558
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "43",
+     "file": "kiswahili-std-04-both-pb-2024-ch-05-pic-043-1.jpg",
+     "printed_words": [],
+     "description": "Watoto watano wameketi kwenye mkeka nje ya nyumba wakitegeana vitendawili.",
+     "bytes": 61942,
+     "sha256": "b8ccee7b2653fadd1d7275c027d56707de2f31bc890e1f739aa935ae81aecaa3",
+     "width": 867,
+     "height": 476
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "44",
+     "file": "kiswahili-std-04-both-pb-2024-ch-05-pic-044-1.jpg",
+     "printed_words": [],
+     "description": "Picha za kutegulia vitendawili: ndege kwenye tawi, jicho, ubwabwa kwenye sahani, jogoo, mdomo wenye ulimi, jua, parachichi, mlango na kobe.",
+     "bytes": 47825,
+     "sha256": "8b41e9692b1303286412c2df5822887f1fb379ae64f49c391367040fa033788a",
+     "width": 905,
+     "height": 385
+    }
+   ],
+   "notes": [
+    {
+     "page": "50",
+     "note": "“meza, kiti, kalamu”: Katika mfano, maneno yaliyopigiwa mstari ni “kalamu” na “manyoya”."
+    }
+   ]
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Sura ya Sita",
+   "title": "Kutumia alama za uandishi",
+   "status": "verified",
+   "printed_pages": [
+    "53",
+    "60"
+   ],
+   "pages": [
+    {
+     "printed": "53",
+     "pdf": 1,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 2,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 3,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 4,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 5,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 6,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 7,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 8,
+     "source": 67
+    }
+   ],
+   "words": 1252,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Sita: Kutumia alama za uandishi, uk. 53–60. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-06.md",
+     "bytes": 10937,
+     "sha256": "849057a6cd9b353eec8c32cecaf79d4541b4011889d8db1096b5a960671423a8"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-06.pdf",
+     "bytes": 993750,
+     "sha256": "0313aa8c385736c3539b637501bdb40044bf234d0c385bada7e901089dc0e39b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Ndoto yangu",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Nahau na misemo",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Mazoezi ya lugha",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Kazi ya kufanya",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Utungaji",
+     "page": "60"
+    }
+   ],
+   "figures": [],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Sura ya Saba",
+   "title": "Kuandika barua",
+   "status": "verified",
+   "printed_pages": [
+    "61",
+    "66"
+   ],
+   "pages": [
+    {
+     "printed": "61",
+     "pdf": 1,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 2,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 3,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 4,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 5,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 6,
+     "source": 73
+    }
+   ],
+   "words": 888,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Saba: Kuandika barua, uk. 61–66. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-07.md",
+     "bytes": 8237,
+     "sha256": "8e6047ed915ebd123383285a817cc5f766544a8e3f28ff57782b5bd55d58904b"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-07.pdf",
+     "bytes": 707595,
+     "sha256": "6fffcb8faeafcd2dcc937614e8eaec5bc671ce13057c3cc9c3dda491acf9ab45"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Ziara kiwandani Mtibwa",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "63"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "63"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Kazi ya kufanya",
+     "page": "66"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Utungaji",
+     "page": "66"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "64",
+     "file": "kiswahili-std-04-both-pb-2024-ch-07-pic-064-1.jpg",
+     "printed_words": [
+      "1.",
+      "2.",
+      "3.",
+      "4.",
+      "5.",
+      "6.",
+      "7."
+     ],
+     "description": "Mchoro wa muundo wa barua wenye visanduku saba vilivyo na namba: cha 1 na 2 viko juu upande wa kulia, cha 3 hadi 6 upande wa kushoto kwa urefu tofauti, na cha 7 chini karibu na katikati.",
+     "bytes": 23970,
+     "sha256": "dac09fd02baced93617a5a8d4851beb516adb1146e43710972fd98e3007d6ca0",
+     "width": 842,
+     "height": 530
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-08",
+   "kind": "chapter",
+   "number": 8,
+   "label": "Sura ya Nane",
+   "title": "Kusikiliza hadithi",
+   "status": "verified",
+   "printed_pages": [
+    "67",
+    "75"
+   ],
+   "pages": [
+    {
+     "printed": "67",
+     "pdf": 1,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 2,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 3,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 4,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 5,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 6,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 7,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 8,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 9,
+     "source": 82
+    }
+   ],
+   "words": 1408,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Nane: Kusikiliza hadithi, uk. 67–75. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-08.md",
+     "bytes": 12595,
+     "sha256": "58c5092bb1cb4ca3f91475d275ed3618a31e9041230553bc003471f9cdd20f41"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-08.pdf",
+     "bytes": 1131644,
+     "sha256": "af7ab6c699e10fadde35f1b54c62e42c3661550f47e63cf4bf244af5b47acfe9"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Bahati na Ziada",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "69"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "70"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Nahau na misemo",
+     "page": "70"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Mazoezi ya lugha",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Ufahamu",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Kazi ya kufanya",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 7: Utungaji",
+     "page": "75"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "68",
+     "file": "kiswahili-std-04-both-pb-2024-ch-08-pic-068-1.jpg",
+     "printed_words": [],
+     "description": "Bahati anaondoka nyumbani peke yake huku Ziada na mama yake wamesimama mlangoni wakimtazama.",
+     "bytes": 82606,
+     "sha256": "01143e79bf892c097e43bbfc442e009fe156b6f0e633a0ea6d417e35872e6038",
+     "width": 951,
+     "height": 515
+    }
+   ],
+   "notes": [
+    {
+     "page": "72",
+     "note": "“mtii na msikivu”: Katika mfano, maneno yaliyopigiwa mstari ni “mtii”, “msikivu”, “wazuri” na “wema”."
+    }
+   ]
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-09",
+   "kind": "chapter",
+   "number": 9,
+   "label": "Sura ya Tisa",
+   "title": "Kusimulia hadithi",
+   "status": "verified",
+   "printed_pages": [
+    "76",
+    "84"
+   ],
+   "pages": [
+    {
+     "printed": "76",
+     "pdf": 1,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 2,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 3,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 4,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 5,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 6,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 7,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 8,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 9,
+     "source": 91
+    }
+   ],
+   "words": 1377,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Tisa: Kusimulia hadithi, uk. 76–84. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-09.md",
+     "bytes": 12331,
+     "sha256": "540b73025cd9ec36bcb01c849a92c2ebd2e909ae37195b911c25f755417c283e"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-09.pdf",
+     "bytes": 1105237,
+     "sha256": "482505ddc2e03f6dbcbf792758d3bb01013fba3e2235bc2493ed33a09eff914f"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Chandachema hodari",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Methali",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Miundo",
+     "page": "82"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Mazoezi ya lugha",
+     "page": "82"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Kazi ya kufanya",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 7: Utungaji",
+     "page": "84"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "77",
+     "file": "kiswahili-std-04-both-pb-2024-ch-09-pic-077-1.jpg",
+     "printed_words": [],
+     "description": "Watoto wameketi usiku kuzunguka moto wakimsikiliza bibi akisimulia hadithi mbele ya nyumba.",
+     "bytes": 78597,
+     "sha256": "6c236aa9d6ae3a5771f5596176a89dd85eb3afacf5627e98b65880fcd32fda03",
+     "width": 877,
+     "height": 592
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-10",
+   "kind": "chapter",
+   "number": 10,
+   "label": "Sura ya Kumi",
+   "title": "Kuandika hadithi",
+   "status": "verified",
+   "printed_pages": [
+    "85",
+    "93"
+   ],
+   "pages": [
+    {
+     "printed": "85",
+     "pdf": 1,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 2,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 3,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 4,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 5,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 6,
+     "source": 97
+    },
+    {
+     "printed": "91",
+     "pdf": 7,
+     "source": 98
+    },
+    {
+     "printed": "92",
+     "pdf": 8,
+     "source": 99
+    },
+    {
+     "printed": "93",
+     "pdf": 9,
+     "source": 100
+    }
+   ],
+   "words": 1396,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Kumi: Kuandika hadithi, uk. 85–93. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-10.md",
+     "bytes": 12180,
+     "sha256": "8fe456cd0dc681a726766a213684b9c4086f67d1932bc3f64a3d660ab603e0f5"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-10.pdf",
+     "bytes": 1129188,
+     "sha256": "5162021dfcc81eda3e5d763a07f8406edc484520fc451d15f70854d094162ebb"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vunja mbavu",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "88"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Nahau na misemo",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Mazoezi ya lugha",
+     "page": "90"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Kazi ya kufanya",
+     "page": "93"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Utungaji",
+     "page": "93"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "87",
+     "file": "kiswahili-std-04-both-pb-2024-ch-10-pic-087-1.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi watano wakizungumza na kucheka wakiwa wamesimama pamoja nje.",
+     "bytes": 103949,
+     "sha256": "3c15bcc306366a8b91b3377d782701b74796894aebd9203c8689f2f10516e30b",
+     "width": 934,
+     "height": 625
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-11",
+   "kind": "chapter",
+   "number": 11,
+   "label": "Sura ya Kumi na Moja",
+   "title": "Mianzo na miisho ya hadithi",
+   "status": "verified",
+   "printed_pages": [
+    "94",
+    "103"
+   ],
+   "pages": [
+    {
+     "printed": "94",
+     "pdf": 1,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 2,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 3,
+     "source": 103
+    },
+    {
+     "printed": "97",
+     "pdf": 4,
+     "source": 104
+    },
+    {
+     "printed": "98",
+     "pdf": 5,
+     "source": 105
+    },
+    {
+     "printed": "99",
+     "pdf": 6,
+     "source": 106
+    },
+    {
+     "printed": "100",
+     "pdf": 7,
+     "source": 107
+    },
+    {
+     "printed": "101",
+     "pdf": 8,
+     "source": 108
+    },
+    {
+     "printed": "102",
+     "pdf": 9,
+     "source": 109
+    },
+    {
+     "printed": "103",
+     "pdf": 10,
+     "source": 110
+    }
+   ],
+   "words": 1548,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Kumi na Moja: Mianzo na miisho ya hadithi, uk. 94–103. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-11.md",
+     "bytes": 14034,
+     "sha256": "6af97a8ef74b449b836766340692026eb176318baeac2d8ecf22e6a0181ad635"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-11.pdf",
+     "bytes": 1286470,
+     "sha256": "a2bb65555344cbac3ff8f2078186d95a7edf702f82b09634b52b0a0d5dbe00ff"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maisha ni Safari",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "98"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "99"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Miundo",
+     "page": "99"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Mazoezi ya lugha",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Kazi ya kufanya",
+     "page": "103"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Utungaji",
+     "page": "103"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "95",
+     "file": "kiswahili-std-04-both-pb-2024-ch-11-pic-095-1.jpg",
+     "printed_words": [],
+     "description": "Bibi akiwa amesimama na mkongojo anazungumza na wajukuu wake watano chini ya miti.",
+     "bytes": 166246,
+     "sha256": "a56d48c32d77700f09ae43fdcb89f5726f4809f138d48046ec3aaa0bc0ff46d2",
+     "width": 951,
+     "height": 738
+    }
+   ],
+   "notes": [
+    {
+     "page": "100",
+     "note": "“Gari lilikata kulia”: Maneno yaliyopigiwa mstari ni: kulia, kushoto, utaanza, utamalizika; na katika sentensi (i) hadi (v): huzama, Magharibi, iliishia, wasimulie, Umoja, nguvu, walilia."
+    },
+    {
+     "page": "102",
+     "note": "“shati”: Katika mfano, neno “shati” na neno “Kusini” yamepigiwa mstari."
+    }
+   ]
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-12",
+   "kind": "chapter",
+   "number": 12,
+   "label": "Sura ya Kumi na Mbili",
+   "title": "Kusoma kwa ufasaha na ufahamu",
+   "status": "verified",
+   "printed_pages": [
+    "104",
+    "111"
+   ],
+   "pages": [
+    {
+     "printed": "104",
+     "pdf": 1,
+     "source": 111
+    },
+    {
+     "printed": "105",
+     "pdf": 2,
+     "source": 112
+    },
+    {
+     "printed": "106",
+     "pdf": 3,
+     "source": 113
+    },
+    {
+     "printed": "107",
+     "pdf": 4,
+     "source": 114
+    },
+    {
+     "printed": "108",
+     "pdf": 5,
+     "source": 115
+    },
+    {
+     "printed": "109",
+     "pdf": 6,
+     "source": 116
+    },
+    {
+     "printed": "110",
+     "pdf": 7,
+     "source": 117
+    },
+    {
+     "printed": "111",
+     "pdf": 8,
+     "source": 118
+    }
+   ],
+   "words": 989,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Kumi na Mbili: Kusoma kwa ufasaha na ufahamu, uk. 104–111. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-12.md",
+     "bytes": 9223,
+     "sha256": "6fcca84e49122672effe0c368b213f4862b00835261e3bc2ee8b66bc589b579a"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-12.pdf",
+     "bytes": 776149,
+     "sha256": "b46cd0dff9bb4215e8129dee50844dec22eb75b53337203354d2c3a8596e708b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "104"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "104"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "104"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Haki ya elimu kwa mtoto",
+     "page": "104"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "106"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "108"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Miundo",
+     "page": "108"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Methali",
+     "page": "109"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Mazoezi ya lugha",
+     "page": "109"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Vitendawili",
+     "page": "110"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 7: Kazi ya Kufanya",
+     "page": "111"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 8: Utungaji",
+     "page": "111"
+    }
+   ],
+   "figures": [],
+   "notes": [
+    {
+     "page": "108",
+     "note": "“hatimaye”: Katika mfano, maneno “hatimaye” na “mwishowe” yamepigiwa mstari."
+    },
+    {
+     "page": "109",
+     "note": "“ugonjwa”: Katika mfano, neno “ugonjwa” limepigiwa mstari."
+    }
+   ]
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-13",
+   "kind": "chapter",
+   "number": 13,
+   "label": "Sura ya Kumi na Tatu",
+   "title": "Kutumia semi katika mawasiliano",
+   "status": "verified",
+   "printed_pages": [
+    "112",
+    "121"
+   ],
+   "pages": [
+    {
+     "printed": "112",
+     "pdf": 1,
+     "source": 119
+    },
+    {
+     "printed": "113",
+     "pdf": 2,
+     "source": 120
+    },
+    {
+     "printed": "114",
+     "pdf": 3,
+     "source": 121
+    },
+    {
+     "printed": "115",
+     "pdf": 4,
+     "recovered": "Page 115 typed from the TIE Online Library reader, 26 December 2026; not a page image, page 1"
+    },
+    {
+     "printed": "116",
+     "pdf": 5,
+     "source": 123
+    },
+    {
+     "printed": "117",
+     "pdf": 6,
+     "source": 124
+    },
+    {
+     "printed": "118",
+     "pdf": 7,
+     "source": 125
+    },
+    {
+     "printed": "119",
+     "pdf": 8,
+     "source": 126
+    },
+    {
+     "printed": "120",
+     "pdf": 9,
+     "source": 127
+    },
+    {
+     "printed": "121",
+     "pdf": 10,
+     "source": 128
+    }
+   ],
+   "words": 1431,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Kumi na Tatu: Kutumia semi katika mawasiliano, uk. 112–121. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-13.md",
+     "bytes": 13560,
+     "sha256": "2772512624509a835cd6421e46ee635d42fc7e891db5533f5a20c655006254b6"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-13.pdf",
+     "bytes": 1142976,
+     "sha256": "8e2323185d3693de63c5f7d5b4c898e8b4c2a00568402132afbb8f7a6f13c519"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "112"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "112"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "112"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Zahanati yetu",
+     "page": "112"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "115"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la Pili: msamiati",
+     "page": "115"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Mazoezi ya lugha",
+     "page": "116"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Kazi ya Kufanya",
+     "page": "121"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Utungaji",
+     "page": "121"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "114",
+     "file": "kiswahili-std-04-both-pb-2024-ch-13-pic-114-1.jpg",
+     "printed_words": [],
+     "description": "Tabibu aliyevaa koti jeupe anawaonesha wanafunzi vifaa vya zahanati darasani.",
+     "bytes": 120492,
+     "sha256": "b23a9fe4d46df028869875dc397e6ed3dcdcac1b5c9d2f04e3e46a12e0465ab1",
+     "width": 951,
+     "height": 666
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "kiswahili-std-04-both-pb-2024-ch-14",
+   "kind": "chapter",
+   "number": 14,
+   "label": "Sura ya Kumi na Nne",
+   "title": "Kujenga na kuwasilisha hoja",
+   "status": "verified",
+   "printed_pages": [
+    "122",
+    "130"
+   ],
+   "pages": [
+    {
+     "printed": "122",
+     "pdf": 1,
+     "source": 129
+    },
+    {
+     "printed": "123",
+     "pdf": 2,
+     "source": 130
+    },
+    {
+     "printed": "124",
+     "pdf": 3,
+     "source": 131
+    },
+    {
+     "printed": "125",
+     "pdf": 4,
+     "source": 132
+    },
+    {
+     "printed": "126",
+     "pdf": 5,
+     "source": 133
+    },
+    {
+     "printed": "127",
+     "pdf": 6,
+     "source": 134
+    },
+    {
+     "printed": "128",
+     "pdf": 7,
+     "source": 135
+    },
+    {
+     "printed": "129",
+     "pdf": 8,
+     "source": 136
+    },
+    {
+     "printed": "130",
+     "pdf": 9,
+     "source": 137
+    }
+   ],
+   "words": 1355,
+   "citation": "Taasisi ya Elimu Tanzania (2024). Kiswahili Kitabu cha Mwanafunzi Darasa la Nne. Toleo la Pili 2024. ISBN 978-9912-753-63-1. Sura ya Kumi na Nne: Kujenga na kuwasilisha hoja, uk. 122–130. Athanas Inspires AI Textbook Library, kiswahili-std-04-both-pb-2024, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-14.md",
+     "bytes": 12620,
+     "sha256": "596362fddaa5e13945613fb9d87e223ef0890b3cf0ccd1c65f320518ee9bf9a6"
+    },
+    "pdf": {
+     "name": "kiswahili-std-04-both-pb-2024-ch-14.pdf",
+     "bytes": 1153969,
+     "sha256": "a2e4efdc24109f32fa711ef454a7a62f82606e83a20a7e0b762f50b11266f10e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "122"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "122"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ufahamu",
+     "page": "122"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mkutano wa samaki",
+     "page": "122"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza: Ufahamu",
+     "page": "125"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili: Msamiati",
+     "page": "125"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3: Miundo",
+     "page": "126"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4: Mazoezi ya Lugha",
+     "page": "127"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 5: Kazi ya kufanya",
+     "page": "129"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 6: Utungaji",
+     "page": "129"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "124",
+     "file": "kiswahili-std-04-both-pb-2024-ch-14-pic-124-1.jpg",
+     "printed_words": [],
+     "description": "Samaki wa aina mbalimbali, taa na pweza wakiwa wamekusanyika chini ya bahari.",
+     "bytes": 105372,
+     "sha256": "0a6daf091ba4716395b5734fe3ae814bd483afc30ca8a301bb1f947430f10535",
+     "width": 928,
+     "height": 682
+    }
+   ],
+   "notes": [
+    {
+     "page": "128",
+     "note": "“kalamu”: Katika mfano, maneno “kalamu” na “chora” yamepigiwa mstari."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 138,
+  "figures_checked": 20,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Maelezo ya picha yameandikwa kwa msaada wa AI kwa kuangalia kila kielelezo. Si maandishi ya TET na yamewekewa alama kwenye faili.",
+   "Maneno madogo yaliyo ndani ya picha yameorodheshwa pale tu yanapohitajika ili kuelewa kielelezo.",
+   "Kurasa 115 hazikuwepo kwenye faili lililotolewa. Zilichukuliwa kutoka: Page 115 typed from the TIE Online Library reader, 26 December 2026; not a page image."
+  ],
+  "machine_agreement": {
+   "words": 19536,
+   "read_alike_by_two_programs": 19212,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-26",
+   "pages": [
+    "4",
+    "18",
+    "25",
+    "39",
+    "41",
+    "53",
+    "66",
+    "73",
+    "77",
+    "90",
+    "95",
+    "108",
+    "120",
+    "128"
+   ],
+   "words": 2062,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii",
+    "back cover"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 184,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "Toleo la kwanza la umma."
+  }
+ ]
+}

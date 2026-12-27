@@ -1,0 +1,336 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "geography-and-kiswahili-std-04",
+ "date": "2026-12-26",
+ "summary": "Geography III and IV (EM) and Kiswahili Darasa la Nne (page 115 typed from TIE Online Library)",
+ "made_for": {},
+ "adds": [
+  "geography-environment-std-03-em-pb-2023",
+  "geography-environment-std-04-em-pb-2024",
+  "kiswahili-std-04-both-pb-2024"
+ ],
+ "changes": {},
+ "files": [
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/book.json",
+   "sha256": "24bd289d7e6394a20fb0a8d05ac16f438b0a1a98370ac668ecc458c5106f01b7",
+   "bytes": 49474
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-ch-01.md",
+   "sha256": "a26bd0da30997f1a385a15adbc30992ef4b52110bdd014541c07e7a2791d1f13",
+   "bytes": 15699
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-ch-01.pdf",
+   "sha256": "147d13712c416e8de7081516f26e9a8748e00a14d833a7b6c45d4e6ab071ff71",
+   "bytes": 1242635
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-ch-02.md",
+   "sha256": "39081f79437b7a9f982c8ec6603d6b26274a3bf85d0603a563ca3ff00455f914",
+   "bytes": 15237
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-ch-02.pdf",
+   "sha256": "9839b8acf95a089ea0483fba39db16cadbd24e5d72034c2e7fac06a624c704dd",
+   "bytes": 1243977
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-ch-03.md",
+   "sha256": "843367f777981dc661259dde947578ebbfb31eab9351ef61d04ba2e155a224f0",
+   "bytes": 21009
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-ch-03.pdf",
+   "sha256": "9b2efaeaef3f64dfe7320bd33faacb490cd381c823898522c4af2fd9467c3c34",
+   "bytes": 2070247
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-ch-04.md",
+   "sha256": "676e735e322441301f4ae76a15a9f81300c030ea7260c3ac0f679f5fe567d5c2",
+   "bytes": 37817
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-ch-04.pdf",
+   "sha256": "0b3b4d748d3e6627675fa1e8f1aa39a988aab22f6f04d6528d42f7daa15437a9",
+   "bytes": 3077009
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-figures.zip",
+   "sha256": "fc01f4c54ed74daccdfbbdb86b55f29f3f7545d11c0cccf199baf48e8f3ffdbe",
+   "bytes": 6893853
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-front.md",
+   "sha256": "4fe6214332afe44d1d00e4e221c724962780cc30b3e8e081e7e399762e55d853",
+   "bytes": 6270
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-front.pdf",
+   "sha256": "1922c0b0c8618a3dec93dd6cc9d39cb60f624b39768b33168d7f3b92d6fdba5e",
+   "bytes": 544874
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-sec-05.md",
+   "sha256": "6919001858e7c869631a8bf2fdb107576405045be03720362049c9e5d519cec4",
+   "bytes": 3707
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-sec-05.pdf",
+   "sha256": "ea1fa2048d9b84ec7bb42adca200b0a4712217656239997ad1b1a4d01d116ae0",
+   "bytes": 239483
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-sec-06.md",
+   "sha256": "241316e3a9cce8b24b5b4800566f8ccfde186d994ddfc9fd79c6d13fcce795b9",
+   "bytes": 2528
+  },
+  {
+   "path": "content/geography-environment/em/std-03/pb-2023/geography-environment-std-03-em-pb-2023-sec-06.pdf",
+   "sha256": "4b093514753d21358a4df73db89cdc212a4fff6630cca27e92cfc771256ed280",
+   "bytes": 94905
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/book.json",
+   "sha256": "4b536583f84b0dd354b512f3dd657c6c6e8faa0a8da79de59b5145fefcf35792",
+   "bytes": 80318
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-01.md",
+   "sha256": "2373e525225b8690bcc40ec4ea6facc88d6d1b97c35c6340e2f8c4b1f34a6f11",
+   "bytes": 22647
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-01.pdf",
+   "sha256": "98c021a62b99de10e1541929bf7b5b6c1a8363fbbb1c70431d2de34a95e923bf",
+   "bytes": 1878288
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-02.md",
+   "sha256": "f36cde308ef41c1ba5721c5d3f39b7c0d2596e4ad49ae0d7118d73ca3997ece2",
+   "bytes": 18504
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-02.pdf",
+   "sha256": "760f06a99731b81fcbea2a90891cad11ddb4409c401b4cfb40d6010eb2c25026",
+   "bytes": 1574277
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-03.md",
+   "sha256": "8ac478f8ee7680492823dc84bd1672eefbf43abd0f76d275ce4d89d829534f9b",
+   "bytes": 26502
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-03.pdf",
+   "sha256": "6706657029afbf399c4a28b0cd18e01b0f478499fc2f3abc42443796b04589a6",
+   "bytes": 2158528
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-04.md",
+   "sha256": "6fa79c744846ef11e6f90949316d8fa85ae595c6e5667674bcb3b6c7079c07cc",
+   "bytes": 39836
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-ch-04.pdf",
+   "sha256": "882f4c659bd1a8e5c13915565566612028c59fd89a0df50bb133013cc354863f",
+   "bytes": 3009205
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-figures.zip",
+   "sha256": "c73ed8aabb85121a1aa97e12da6c78b66e2252768342fe0bf9f879b7ce560d38",
+   "bytes": 3719791
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-front.md",
+   "sha256": "7d8ba2faff9726cb293ed8f2969b1d541499d730eeb54522fe4b576afb1b4d6e",
+   "bytes": 7309
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-front.pdf",
+   "sha256": "1c10c7c0f7c60056cc0d7225bfe40b1d6597142c1bb4a5ef86af665dc6aa3b7b",
+   "bytes": 715693
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-sec-05.md",
+   "sha256": "78f08b8a0351047ac20a76bc86b9b016acb7317db4312c15ab786e759342446a",
+   "bytes": 7735
+  },
+  {
+   "path": "content/geography-environment/em/std-04/pb-2024/geography-environment-std-04-em-pb-2024-sec-05.pdf",
+   "sha256": "370900a73956e4006641d22414397dc71caa713fbb7d323f4c22f2cea7439437",
+   "bytes": 582059
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/book.json",
+   "sha256": "00c6519d41c926064d417f8e92d8a187e1ddff80e6071bc6d0c6eb72005a9660",
+   "bytes": 54164
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-01.md",
+   "sha256": "7099acb29c90f48997fda149f1a5aa24ff0448a5ef10763b0e0c5d47ae5de9e9",
+   "bytes": 10858
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-01.pdf",
+   "sha256": "9424bd9dd2a907c550a782370bed05e121ab3968b39a89ee13044bf2643a29e3",
+   "bytes": 944068
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-02.md",
+   "sha256": "93a579c26ebb2efe34aba241ada9434d9100dbae759ede14cb1c4985474849c8",
+   "bytes": 16463
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-02.pdf",
+   "sha256": "5ab3689597496c8b603461962cec972587324851d7d02c51c81703d8c8d86f1f",
+   "bytes": 1657050
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-03.md",
+   "sha256": "a98087187a754e4baded420dbbf3bd65cacb1f3de7b5042f87a329934932f697",
+   "bytes": 13208
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-03.pdf",
+   "sha256": "5ba4d0183d3b5674f11e8bb1eecc5da25f34ddd1b83840154064035e1d0790d4",
+   "bytes": 1260202
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-04.md",
+   "sha256": "1521b7bee259d50ad0636a93c247e765ede7fc64fdd73c964c5e61f17b58b027",
+   "bytes": 9869
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-04.pdf",
+   "sha256": "ab9dd02758af78af26a8735cf73066eed8fcc3473a5b783c15b93c795ba8b3c7",
+   "bytes": 917912
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-05.md",
+   "sha256": "98b44c4ad6c64a853dbfa04108599ee344092ce86c67db687db7ccc138dfa0dc",
+   "bytes": 15001
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-05.pdf",
+   "sha256": "0f3e3cd466b3b6b34030eca28485e349f68694ab3d85ed04eb5d3796ecc2d322",
+   "bytes": 1424114
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-06.md",
+   "sha256": "849057a6cd9b353eec8c32cecaf79d4541b4011889d8db1096b5a960671423a8",
+   "bytes": 10937
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-06.pdf",
+   "sha256": "0313aa8c385736c3539b637501bdb40044bf234d0c385bada7e901089dc0e39b",
+   "bytes": 993750
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-07.md",
+   "sha256": "8e6047ed915ebd123383285a817cc5f766544a8e3f28ff57782b5bd55d58904b",
+   "bytes": 8237
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-07.pdf",
+   "sha256": "6fffcb8faeafcd2dcc937614e8eaec5bc671ce13057c3cc9c3dda491acf9ab45",
+   "bytes": 707595
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-08.md",
+   "sha256": "58c5092bb1cb4ca3f91475d275ed3618a31e9041230553bc003471f9cdd20f41",
+   "bytes": 12595
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-08.pdf",
+   "sha256": "af7ab6c699e10fadde35f1b54c62e42c3661550f47e63cf4bf244af5b47acfe9",
+   "bytes": 1131644
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-09.md",
+   "sha256": "540b73025cd9ec36bcb01c849a92c2ebd2e909ae37195b911c25f755417c283e",
+   "bytes": 12331
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-09.pdf",
+   "sha256": "482505ddc2e03f6dbcbf792758d3bb01013fba3e2235bc2493ed33a09eff914f",
+   "bytes": 1105237
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-10.md",
+   "sha256": "8fe456cd0dc681a726766a213684b9c4086f67d1932bc3f64a3d660ab603e0f5",
+   "bytes": 12180
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-10.pdf",
+   "sha256": "5162021dfcc81eda3e5d763a07f8406edc484520fc451d15f70854d094162ebb",
+   "bytes": 1129188
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-11.md",
+   "sha256": "6af97a8ef74b449b836766340692026eb176318baeac2d8ecf22e6a0181ad635",
+   "bytes": 14034
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-11.pdf",
+   "sha256": "a2bb65555344cbac3ff8f2078186d95a7edf702f82b09634b52b0a0d5dbe00ff",
+   "bytes": 1286470
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-12.md",
+   "sha256": "6fcca84e49122672effe0c368b213f4862b00835261e3bc2ee8b66bc589b579a",
+   "bytes": 9223
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-12.pdf",
+   "sha256": "b46cd0dff9bb4215e8129dee50844dec22eb75b53337203354d2c3a8596e708b",
+   "bytes": 776149
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-13.md",
+   "sha256": "2772512624509a835cd6421e46ee635d42fc7e891db5533f5a20c655006254b6",
+   "bytes": 13560
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-13.pdf",
+   "sha256": "8e2323185d3693de63c5f7d5b4c898e8b4c2a00568402132afbb8f7a6f13c519",
+   "bytes": 1142976
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-14.md",
+   "sha256": "596362fddaa5e13945613fb9d87e223ef0890b3cf0ccd1c65f320518ee9bf9a6",
+   "bytes": 12620
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-ch-14.pdf",
+   "sha256": "a2e4efdc24109f32fa711ef454a7a62f82606e83a20a7e0b762f50b11266f10e",
+   "bytes": 1153969
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-figures.zip",
+   "sha256": "4da1be1a084a67d5d502dbbcb4b2cac140f2deb1ed479302ecad8f0f8f802dd9",
+   "bytes": 2152354
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-front.md",
+   "sha256": "7ac51c258fc06023d72b92fb05207f997a06fa883112db2845863d5d0b52fdd7",
+   "bytes": 7760
+  },
+  {
+   "path": "content/kiswahili/both/std-04/pb-2024/kiswahili-std-04-both-pb-2024-front.pdf",
+   "sha256": "e3c170a7ef52274622b41c7696ba45b881574e7474c7a5e9b167ab3bbb0d971f",
+   "bytes": 721141
+  },
+  {
+   "path": "ledger/identifiers.json",
+   "sha256": "5ef288d9d550523a75dff3f3e031d93d4e741204c76e3b6c5251509d9abf8e89",
+   "bytes": 2521
+  },
+  {
+   "path": "tools/onboarding/pdfs.py",
+   "sha256": "b3c9ec42efec66cf8c076736811b9babdf90f5ab26ea8f915739be95339a91d3",
+   "bytes": 22531
+  }
+ ],
+ "delete_by_hand": []
+}

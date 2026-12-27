@@ -1,0 +1,2149 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "geography-environment-std-03-em-pb-2023",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-26",
+ "identity": {
+  "title": "Geography and the Environment Pupil's Book Standard Three",
+  "subject": "geography-environment",
+  "subject_name": "Geography and the Environment",
+  "medium": "em",
+  "language": "en",
+  "level": "std-03",
+  "level_name": "Standard Three",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2023,
+  "publication": "Published 2023",
+  "edition": null,
+  "isbn": "978-9987-09-968-9",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1218",
+   "date": "1st November, 2023",
+   "designation": "Textbook for Standard Three"
+  }
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2023",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2023). Geography and the Environment Pupil's Book Standard Three. ISBN 978-9987-09-968-9. Athanas Inspires AI Textbook Library, geography-environment-std-03-em-pb-2023, version 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Geography and the Environment.pdf",
+    "sha256": "e038fb0a92b813df5dbdcec699eead75e624384ddedbde4f1cd1421e874be0ef",
+    "bytes": 9006071,
+    "pages": 89
+   }
+  ],
+  "recovered": [
+   {
+    "pages": [
+     "46"
+    ],
+    "origin": "Page supplied by the library owner as a CamScanner scan on 26 December 2026"
+   }
+  ]
+ },
+ "page_count": 89,
+ "complete": true,
+ "figures_pack": {
+  "name": "geography-environment-std-03-em-pb-2023-figures.zip",
+  "files": 36,
+  "cover": {
+   "file": "geography-environment-std-03-em-pb-2023-cover.jpg",
+   "bytes": 54556,
+   "sha256": "a6b952854701ce1564805780c1203e722b1eb7727e9c76b004d86dbba02dc874",
+   "width": 520,
+   "height": 736
+  },
+  "bytes": 6893853,
+  "sha256": "fc01f4c54ed74daccdfbbdb86b55f29f3f7545d11c0cccf199baf48e8f3ffdbe"
+ },
+ "parts": [
+  {
+   "id": "geography-environment-std-03-em-pb-2023-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "vi"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    }
+   ],
+   "words": 618,
+   "citation": "Tanzania Institute of Education (2023). Geography and the Environment Pupil's Book Standard Three. ISBN 978-9987-09-968-9. Athanas Inspires AI Textbook Library, geography-environment-std-03-em-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-em-pb-2023-front.md",
+     "bytes": 6270,
+     "sha256": "4fe6214332afe44d1d00e4e221c724962780cc30b3e8e081e7e399762e55d853"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-em-pb-2023-front.pdf",
+     "bytes": 544874,
+     "sha256": "1922c0b0c8618a3dec93dd6cc9d39cb60f624b39768b33168d7f3b92d6fdba5e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Geography and the Environment",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pupil’s Book",
+     "page": "cover"
+    },
+    {
+     "kind": "task",
+     "title": "Standard",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Geography and the Environment",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pupil’s Book",
+     "page": "i"
+    },
+    {
+     "kind": "task",
+     "title": "Standard",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of Contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgements",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "geography-environment-std-03-em-pb-2023-front-pic-i-1.jpg",
+     "printed_words": [
+      "THE UNITED REPUBLIC OF TANZANIA",
+      "MINISTRY OF EDUCATION, SCIENCE AND TECHNOLOGY",
+      "Certificate of Approval",
+      "No. 1218",
+      "Title of Publication: Geography and the Environment Pupil’s Book Standard Three",
+      "Publisher: Tanzania Institute of Education",
+      "Author: Tanzania Institute of Education",
+      "ISBN: 978-9987-09-968-9",
+      "This book was approved by the Ministry of Education, Science and Technology on 1st November, 2023 as a Textbook for Standard Three in Primary Schools in Tanzania as per 2023 Syllabus",
+      "Dr Lyabwene M. Mtahabwa",
+      "Commissioner for Education"
+     ],
+     "description": "A certificate of approval from the Ministry of Education, Science and Technology for this book.",
+     "bytes": 53125,
+     "sha256": "d81ba8dbf4db3b933b740e3b2b472e1593d43fd8d47f65b262f8a01494a68f4f",
+     "width": 1600,
+     "height": 355
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-03-em-pb-2023-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Chapter One",
+   "title": "The concepts of Geography and the Environment",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "14"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    }
+   ],
+   "words": 1823,
+   "citation": "Tanzania Institute of Education (2023). Geography and the Environment Pupil's Book Standard Three. ISBN 978-9987-09-968-9. Chapter 1: The concepts of Geography and the Environment, pp. 1–14. Athanas Inspires AI Textbook Library, geography-environment-std-03-em-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-em-pb-2023-ch-01.md",
+     "bytes": 15699,
+     "sha256": "a26bd0da30997f1a385a15adbc30992ef4b52110bdd014541c07e7a2791d1f13"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-em-pb-2023-ch-01.pdf",
+     "bytes": 1242635,
+     "sha256": "147d13712c416e8de7081516f26e9a8748e00a14d833a7b6c45d4e6ab071ff71"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of Geography",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of the environment",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Our school environment",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Home environment",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Relationship between Geography and the Environment",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Questions",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Importance of learning Geography and the Environment",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision Exercise",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Climate",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Garden",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Hazard",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Human activities",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Infrastructure",
+     "page": "13"
+    },
+    {
+     "kind": "term",
+     "title": "Land",
+     "page": "14"
+    },
+    {
+     "kind": "term",
+     "title": "Ocean",
+     "page": "14"
+    },
+    {
+     "kind": "term",
+     "title": "Resource",
+     "page": "14"
+    },
+    {
+     "kind": "term",
+     "title": "Weather",
+     "page": "14"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Earth’s surface",
+     "page": "2",
+     "file": "geography-environment-std-03-em-pb-2023-ch-01-fig-01.jpg",
+     "printed_words": [
+      "Key",
+      "Continents",
+      "Ocean"
+     ],
+     "description": "A globe showing the continents and the ocean.",
+     "bytes": 103282,
+     "sha256": "18d3ed2fbe82c53139d1531257823005fc59444935e5a85b5e941d5e0f6841c0",
+     "width": 1600,
+     "height": 1116
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Components of the environment",
+     "page": "3",
+     "file": "geography-environment-std-03-em-pb-2023-ch-01-fig-02.jpg",
+     "printed_words": [
+      "Environment",
+      "Natural environment",
+      "Natural things",
+      "Man-made environment",
+      "Man-made things"
+     ],
+     "description": "A chart in which the environment divides into two branches.",
+     "bytes": 49680,
+     "sha256": "3e8d372d0077bba149da6c8d1c863690afa55fae3639c90de21a6d3583f0874c",
+     "width": 1600,
+     "height": 405
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Some of the things that form the environment",
+     "page": "3",
+     "file": "geography-environment-std-03-em-pb-2023-ch-01-fig-03.jpg",
+     "printed_words": [
+      "(i)",
+      "(ii)",
+      "(iii)",
+      "(iv)",
+      "(v)",
+      "(vi)"
+     ],
+     "description": "Six pictures: a forest, wild animals, a river seen from above, a house among trees, a bed and a tarmac road.",
+     "bytes": 214630,
+     "sha256": "07588498e1524b33649ba701d71200733ab6dd9601cf6057f5a21fd0e6b566d0",
+     "width": 1600,
+     "height": 1017
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "School environment",
+     "page": "5",
+     "file": "geography-environment-std-03-em-pb-2023-ch-01-fig-04.jpg",
+     "printed_words": [],
+     "description": "A school seen from above: classroom buildings with solar panels, water tanks, trees, lawns, paths, a flag on a pole and some pupils.",
+     "bytes": 293356,
+     "sha256": "28e4c60fe3982bb568ad6b879933624cb4404119331a353586d3e5b896dd3615",
+     "width": 1600,
+     "height": 1292
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "Home environment",
+     "page": "6",
+     "file": "geography-environment-std-03-em-pb-2023-ch-01-fig-05.jpg",
+     "printed_words": [
+      "(i)",
+      "(ii)"
+     ],
+     "description": "Two homes. In the first, people sit and cook outside a thatched house with cattle and chickens near by. In the second, a blue car is parked beside a modern house.",
+     "bytes": 113848,
+     "sha256": "1ddb20658e6582c57a69f21e3fb1eb5ce30c63226072a8c47021b34af6dc922a",
+     "width": 1600,
+     "height": 597
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "Human activities",
+     "page": "8",
+     "file": "geography-environment-std-03-em-pb-2023-ch-01-fig-06.jpg",
+     "printed_words": [
+      "(i)",
+      "(ii)",
+      "(iii)",
+      "(iv)",
+      "(v)",
+      "(vi)"
+     ],
+     "description": "Six pictures of activities: hives hung in trees, people weeding a field, climbers below a snowy mountain, herding cattle, fishing from a boat with a net, and mining.",
+     "bytes": 244202,
+     "sha256": "b9f47353196e574f617ad34972df8252c0ee847d4d260d56ee70df4da69db9d8",
+     "width": 1600,
+     "height": 1114
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-03-em-pb-2023-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Chapter Two",
+   "title": "Earth’s relief",
+   "status": "verified",
+   "printed_pages": [
+    "15",
+    "28"
+   ],
+   "pages": [
+    {
+     "printed": "15",
+     "pdf": 1,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 2,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 3,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 4,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 5,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 6,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 7,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 8,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 9,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 10,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 11,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 12,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 13,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 14,
+     "source": 35
+    }
+   ],
+   "words": 1749,
+   "citation": "Tanzania Institute of Education (2023). Geography and the Environment Pupil's Book Standard Three. ISBN 978-9987-09-968-9. Chapter 2: Earth’s relief, pp. 15–28. Athanas Inspires AI Textbook Library, geography-environment-std-03-em-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-em-pb-2023-ch-02.md",
+     "bytes": 15237,
+     "sha256": "39081f79437b7a9f982c8ec6603d6b26274a3bf85d0603a563ca3ff00455f914"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-em-pb-2023-ch-02.pdf",
+     "bytes": 1243977,
+     "sha256": "9839b8acf95a089ea0483fba39db16cadbd24e5d72034c2e7fac06a624c704dd"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of the earth’s relief",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Major relief features",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Distribution and importance of the earth’s major relief features in Tanzania",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mountains",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Hills",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Importance of mountains and hills",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Valleys",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The importance of valleys",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Plateaus",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The importance of plateaus",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Plains",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The importance of plains",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Basins",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision exercise",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "28"
+    },
+    {
+     "kind": "term",
+     "title": "Earth’s surface",
+     "page": "28"
+    },
+    {
+     "kind": "term",
+     "title": "Elevation",
+     "page": "28"
+    },
+    {
+     "kind": "term",
+     "title": "Lake",
+     "page": "28"
+    },
+    {
+     "kind": "term",
+     "title": "Tourism",
+     "page": "28"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Various earth’s relief features",
+     "page": "16",
+     "file": "geography-environment-std-03-em-pb-2023-ch-02-fig-01.jpg",
+     "printed_words": [],
+     "description": "A photograph of a landscape with hills in the distance and a plain with scattered pine trees.",
+     "bytes": 158428,
+     "sha256": "84b106b2292f9fd1ad026991fe17de2677295f01990a0e05c870f6f0b1648c7f",
+     "width": 1600,
+     "height": 920
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Major relief features",
+     "page": "17",
+     "file": "geography-environment-std-03-em-pb-2023-ch-02-fig-02.jpg",
+     "printed_words": [
+      "Mountain",
+      "Valley",
+      "Hill",
+      "Plateau",
+      "Plain",
+      "Basin"
+     ],
+     "description": "A cross-section of land with arrows naming each shape from left to right.",
+     "bytes": 74865,
+     "sha256": "d6952cc6fa8cf530b15662e852dc076d06a6c2f772043ed345056025bcf96413",
+     "width": 1600,
+     "height": 727
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Mount Kilimanjaro",
+     "page": "18",
+     "file": "geography-environment-std-03-em-pb-2023-ch-02-fig-03.jpg",
+     "printed_words": [],
+     "description": "A photograph of Mount Kilimanjaro with a snowy top, seen across trees and fields.",
+     "bytes": 104376,
+     "sha256": "793677d14f5fae49fbbb7b44e75ed3ac5ee926c5b3c7cbd0bf299b4be0d536b3",
+     "width": 1600,
+     "height": 636
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Hills",
+     "page": "19",
+     "file": "geography-environment-std-03-em-pb-2023-ch-02-fig-04.jpg",
+     "printed_words": [],
+     "description": "A photograph of green hills with pointed ridges under a cloudy sky.",
+     "bytes": 172066,
+     "sha256": "824ace09f9fc57401b04d505c7d246999b408180df8c0c72c2ba63ef338aa718",
+     "width": 1600,
+     "height": 969
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "A view of a waterfall",
+     "page": "20",
+     "file": "geography-environment-std-03-em-pb-2023-ch-02-fig-05.jpg",
+     "printed_words": [],
+     "description": "A photograph of a wide waterfall dropping from a cliff into a pool.",
+     "bytes": 147304,
+     "sha256": "81d76ecd873607c07920a10961ec78485a415df9da8e629305a0393c38dd5fa5",
+     "width": 1600,
+     "height": 982
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "A valley",
+     "page": "22",
+     "file": "geography-environment-std-03-em-pb-2023-ch-02-fig-06.jpg",
+     "printed_words": [],
+     "description": "A photograph of a river running along a deep, green, steep-sided valley.",
+     "bytes": 262960,
+     "sha256": "11c402701e9564efdc003cc0423d3cdc8908b0e075f3e2dd7d64b84b9d7bcaa0",
+     "width": 1600,
+     "height": 1206
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "A plateau",
+     "page": "23",
+     "file": "geography-environment-std-03-em-pb-2023-ch-02-fig-07.jpg",
+     "printed_words": [],
+     "description": "A photograph of a flat-topped highland ending in a steep cliff above colourful trees.",
+     "bytes": 194169,
+     "sha256": "0d05469d55a5ed9be5436469bf3cd21d4282fde795478595770c149d58cb09bb",
+     "width": 1600,
+     "height": 926
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "A plain",
+     "page": "24",
+     "file": "geography-environment-std-03-em-pb-2023-ch-02-fig-08.jpg",
+     "printed_words": [],
+     "description": "A photograph of wide flat fields with forested hills behind.",
+     "bytes": 141293,
+     "sha256": "bf4944f1f4eff92fd14e49e44347d930aaa544380ebbe85b2a55daaa0c124b1e",
+     "width": 1600,
+     "height": 730
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "Farming on a plain",
+     "page": "25",
+     "file": "geography-environment-std-03-em-pb-2023-ch-02-fig-09.jpg",
+     "printed_words": [],
+     "description": "A photograph of long straight rows of crops on flat land.",
+     "bytes": 299850,
+     "sha256": "60db03e7ae9ef3d37e029b1af26575512742fadc6033eddd4812d0cbf9de90fc",
+     "width": 1600,
+     "height": 1068
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-03-em-pb-2023-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Chapter Three",
+   "title": "Environmental conservation",
+   "status": "verified",
+   "printed_pages": [
+    "29",
+    "47"
+   ],
+   "pages": [
+    {
+     "printed": "29",
+     "pdf": 1,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 2,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 3,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 4,
+     "source": 40
+    },
+    {
+     "printed": "33",
+     "pdf": 5,
+     "source": 41
+    },
+    {
+     "printed": "34",
+     "pdf": 6,
+     "source": 42
+    },
+    {
+     "printed": "35",
+     "pdf": 7,
+     "source": 43
+    },
+    {
+     "printed": "36",
+     "pdf": 8,
+     "source": 44
+    },
+    {
+     "printed": "37",
+     "pdf": 9,
+     "source": 45
+    },
+    {
+     "printed": "38",
+     "pdf": 10,
+     "source": 46
+    },
+    {
+     "printed": "39",
+     "pdf": 11,
+     "source": 47
+    },
+    {
+     "printed": "40",
+     "pdf": 12,
+     "source": 48
+    },
+    {
+     "printed": "41",
+     "pdf": 13,
+     "source": 49
+    },
+    {
+     "printed": "42",
+     "pdf": 14,
+     "source": 50
+    },
+    {
+     "printed": "43",
+     "pdf": 15,
+     "source": 51
+    },
+    {
+     "printed": "44",
+     "pdf": 16,
+     "source": 52
+    },
+    {
+     "printed": "45",
+     "pdf": 17,
+     "source": 53
+    },
+    {
+     "printed": "46",
+     "pdf": 18,
+     "recovered": "Page supplied by the library owner as a CamScanner scan on 26 December 2026, page 1"
+    },
+    {
+     "printed": "47",
+     "pdf": 19,
+     "source": 54
+    }
+   ],
+   "words": 2742,
+   "citation": "Tanzania Institute of Education (2023). Geography and the Environment Pupil's Book Standard Three. ISBN 978-9987-09-968-9. Chapter 3: Environmental conservation, pp. 29–47. Athanas Inspires AI Textbook Library, geography-environment-std-03-em-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-em-pb-2023-ch-03.md",
+     "bytes": 21009,
+     "sha256": "843367f777981dc661259dde947578ebbfb31eab9351ef61d04ba2e155a224f0"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-em-pb-2023-ch-03.pdf",
+     "bytes": 2070247,
+     "sha256": "9b2efaeaef3f64dfe7320bd33faacb490cd381c823898522c4af2fd9467c3c34"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of environmental conservation",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The importance of environmental conservation",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Conservation of the school environment",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Cleaning the classroom",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The importance of cleaning the classroom",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Activities for conserving school environment",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Environmental conservation by planting trees, grass and flowers",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Planting trees, grass and flowers",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Conservation of the water sources in our environment",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 10",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maintaining clean air in our environment",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 11",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Land conservation in our environment",
+     "page": "44"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 12",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Rights and obligations in environmental conservation",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision exercise",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Cobweb",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Compost",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Garden",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Mop",
+     "page": "47"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Conservation activities at school",
+     "page": "33",
+     "file": "geography-environment-std-03-em-pb-2023-ch-03-fig-01.jpg",
+     "printed_words": [],
+     "description": "Pupils in uniform water young plants and lawns beside school buildings.",
+     "bytes": 325305,
+     "sha256": "63a663d4d0612a0fafe9e06ce903c02e0e582d2a8d2932d4e3f720a4483e0151",
+     "width": 1600,
+     "height": 1209
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Cleaning a classroom",
+     "page": "35",
+     "file": "geography-environment-std-03-em-pb-2023-ch-03-fig-02.jpg",
+     "printed_words": [],
+     "description": "Pupils clean a classroom: wiping desks and the chalkboard, mopping with a mop and bucket, and sweeping.",
+     "bytes": 172691,
+     "sha256": "6bfd15238687070f7470c51d9fdf3a2cde0bc3e93f162165448b3fe6c1277c9d",
+     "width": 1600,
+     "height": 888
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Environmental conservation activities",
+     "page": "37",
+     "file": "geography-environment-std-03-em-pb-2023-ch-03-fig-03.jpg",
+     "printed_words": [],
+     "description": "Pupils around school buildings dig, plant, sweep and collect waste into two labelled bins.",
+     "bytes": 243400,
+     "sha256": "f7f45ae868dc3e76254f3af7f28319eb93648d2d57e9ef9da80da0634ff9fc75",
+     "width": 1600,
+     "height": 1101
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Pupils planting trees",
+     "page": "39",
+     "file": "geography-environment-std-03-em-pb-2023-ch-03-fig-04.jpg",
+     "printed_words": [],
+     "description": "Pupils water, dig holes and plant seedlings in front of school buildings.",
+     "bytes": 285303,
+     "sha256": "7ede2dd74bbc35bd42a368b16bb9c87f68b4040d7cc7a5b9714ec07f8534dbb9",
+     "width": 1600,
+     "height": 1256
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "Tree planting along the river bank",
+     "page": "42",
+     "file": "geography-environment-std-03-em-pb-2023-ch-03-fig-05.jpg",
+     "printed_words": [],
+     "description": "Pupils plant seedlings along the bank of a river.",
+     "bytes": 176186,
+     "sha256": "34665db026c6a470ed6af99ce574a6bb1ec73ff388b57e91d1cb4dc6665bfbde",
+     "width": 1600,
+     "height": 1016
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-03-em-pb-2023-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Chapter Four",
+   "title": "Environmental degradation",
+   "status": "verified",
+   "printed_pages": [
+    "48",
+    "78"
+   ],
+   "pages": [
+    {
+     "printed": "48",
+     "pdf": 1,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 2,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 3,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 4,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 5,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 6,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 7,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 8,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 9,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 10,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 11,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 12,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 13,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 14,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 15,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 16,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 17,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 18,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 19,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 20,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 21,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 22,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 23,
+     "source": 78
+    },
+    {
+     "printed": "71",
+     "pdf": 24,
+     "source": 77
+    },
+    {
+     "printed": "72",
+     "pdf": 25,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 26,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 27,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 28,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 29,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 30,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 31,
+     "source": 86
+    }
+   ],
+   "words": 4809,
+   "citation": "Tanzania Institute of Education (2023). Geography and the Environment Pupil's Book Standard Three. ISBN 978-9987-09-968-9. Chapter 4: Environmental degradation, pp. 48–78. Athanas Inspires AI Textbook Library, geography-environment-std-03-em-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-em-pb-2023-ch-04.md",
+     "bytes": 37817,
+     "sha256": "676e735e322441301f4ae76a15a9f81300c030ea7260c3ac0f679f5fe567d5c2"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-em-pb-2023-ch-04.pdf",
+     "bytes": 3077009,
+     "sha256": "0b3b4d748d3e6627675fa1e8f1aa39a988aab22f6f04d6528d42f7daa15437a9"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The source of environmental degradation and its effects",
+     "page": "48"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "48"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Waste disposal",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Smoke from industries, vehicles and homes",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Human practices in water sources",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Overuse and misuse of water",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Deforestation",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Human activities and environmental degradation",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Farming",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Advantages of farming",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Effects of poor farming practices on the environment",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Addressing the effects of poor farming practices",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Livestock keeping",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Advantages of livestock keeping",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The effects of poor livestock keeping on the environment",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ways of controlling the effects of poor livestock keeping on the environment",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Industries",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Advantages of industries",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Effects of industrial activities on the environment",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ways of controlling the effects of industrial activities on the environment",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mining",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Advantages of mining",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The effects of mining on the environment",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ways of addressing the effects of mining",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Fishing",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Advantages of fishing",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Effects of fishing on the environment",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ways of addressing with improper fishing",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Lumbering",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Advantages of lumbering",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Effects of lumbering",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ways of addressing the effects of lumbering",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Effects of environmental degradation on the climate",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Climate change mitigation measures",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Adaptation to the effects of climate change",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision exercise",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Abrasive",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Backfilling",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Breeding area",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Energy",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Greenhouse gases",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Kraal",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Mercury",
+     "page": "78"
+    },
+    {
+     "kind": "term",
+     "title": "Seine net",
+     "page": "78"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Plastic waste for recycling",
+     "page": "50",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-01.jpg",
+     "printed_words": [],
+     "description": "Large bundles of used plastic bottles piled up for recycling.",
+     "bytes": 232202,
+     "sha256": "e24e42ec5383020d105008fcacdefda9ad6a50b5097029845f4eb08950d75026",
+     "width": 1600,
+     "height": 1117
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Air pollution",
+     "page": "51",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-02.jpg",
+     "printed_words": [
+      "Industry"
+     ],
+     "description": "Smoke rising from a factory chimney and from a tanker lorry on the road.",
+     "bytes": 185742,
+     "sha256": "285e986bacd123db2c03660bb8d8e1d6408de99d819e1cdf0c72d05d9a7e624c",
+     "width": 1600,
+     "height": 975
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Practices that pollute water sources",
+     "page": "52",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-03.jpg",
+     "printed_words": [],
+     "description": "At a river a woman carries a basin, another washes clothes, cattle drink and a child bathes.",
+     "bytes": 176661,
+     "sha256": "d03ac61bd73e2706ef397bfbd5b47c69f4f553fc8f3eef9a190554650e99620e",
+     "width": 1600,
+     "height": 1130
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Water loss through a leaking pipe",
+     "page": "54",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-04.jpg",
+     "printed_words": [],
+     "description": "Water sprays from a broken pipe and flows past a shop, motorcycles and washing lines.",
+     "bytes": 312619,
+     "sha256": "231b1c3d62de701f41aeec4369f50a587b2bc86976ff10ca08fc35c35e49c5d4",
+     "width": 1600,
+     "height": 1333
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "Forest destruction",
+     "page": "55",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-05.jpg",
+     "printed_words": [],
+     "description": "A photograph of felled trunks and stumps in a cleared forest below a hill.",
+     "bytes": 274756,
+     "sha256": "9e6a86fb96f74c8fd241601e427eedf2eb1dc27c7bff0b67eed8a062fe308792",
+     "width": 1600,
+     "height": 996
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "Destruction of a forests by fire",
+     "page": "56",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-06.jpg",
+     "printed_words": [],
+     "description": "A photograph of flames burning through a forest.",
+     "bytes": 199903,
+     "sha256": "c2fdbb45d2fd9ed65af6cdbffb7ab9a5d529e9b17f34de045fb2515a50485551",
+     "width": 1600,
+     "height": 985
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "Soil erosion on mountain slopes",
+     "page": "59",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-07.jpg",
+     "printed_words": [],
+     "description": "A sloping field of maize cut by deep gullies.",
+     "bytes": 256196,
+     "sha256": "11047894beed7176098300076710374d771a5c865648bd9bad9ff7f45f407a44",
+     "width": 1600,
+     "height": 1220
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "Bare land as a result improper grazing",
+     "page": "62",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-08.jpg",
+     "printed_words": [],
+     "description": "A herder watches thin cattle and goats on bare dry land.",
+     "bytes": 221721,
+     "sha256": "8b2be9114881a554b6caa7131937b69852de901da76ec3ad4aee05e055d2a9bb",
+     "width": 1600,
+     "height": 1250
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "Environmental pollution",
+     "page": "64",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-09.jpg",
+     "printed_words": [
+      "Untreated sewage from an industry",
+      "Smoke from an industry",
+      "River"
+     ],
+     "description": "Sewage from a factory flows into a river while smoke rises from the factory.",
+     "bytes": 175745,
+     "sha256": "e146a6fe88260d9eab296505c1959dc943853ae36ab4e130738c8d914b60a3b2",
+     "width": 1600,
+     "height": 970
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "Landscape damaged by mining activities",
+     "page": "67",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-10.jpg",
+     "printed_words": [],
+     "description": "People dig and wash soil among pits, channels and dead trees.",
+     "bytes": 172549,
+     "sha256": "1fecf0043c0d3485833acb804db1f02a74c1ed2d5d589f3596bd3365dc89098a",
+     "width": 1600,
+     "height": 793
+    },
+    {
+     "label": "Figure",
+     "number": "11",
+     "caption": "A seine net",
+     "page": "70",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-11.jpg",
+     "printed_words": [],
+     "description": "A drawn net in the water holding fish of many sizes and other sea creatures.",
+     "bytes": 179804,
+     "sha256": "b33fd934b457d9b1d758cb58fe77d633cbfdd22067e7a99c96507f62fb1fe5bc",
+     "width": 1600,
+     "height": 1061
+    },
+    {
+     "label": "Figure",
+     "number": "12",
+     "caption": "Preparation of logs for lumbering",
+     "page": "71",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-12.jpg",
+     "printed_words": [],
+     "description": "A man cuts logs with a power saw while others carry and stack them.",
+     "bytes": 230130,
+     "sha256": "77380201544470b6af37eeef917cd87d09a4d50ced626fb6ab623917a91654ce",
+     "width": 1600,
+     "height": 1080
+    },
+    {
+     "label": "Figure",
+     "number": "13",
+     "caption": "Effects of climate change",
+     "page": "73",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-13.jpg",
+     "printed_words": [],
+     "description": "Thin and dead cattle on dry cracked land near a bare tree, watched by a herder.",
+     "bytes": 143080,
+     "sha256": "17e3c69751856115eec494fa174d678ffc5030a74c4d4e28aa6069d0eb3c088b",
+     "width": 1600,
+     "height": 741
+    },
+    {
+     "label": "Figure",
+     "number": "14",
+     "caption": "Effects of floods",
+     "page": "75",
+     "file": "geography-environment-std-03-em-pb-2023-ch-04-fig-14.jpg",
+     "printed_words": [],
+     "description": "Flood water covers damaged houses while a person clings to a post and animals and objects float past.",
+     "bytes": 241092,
+     "sha256": "7af6bd4a301d9cbde50c0111195341caacce55882a3fbd51b1cc4f10215a55a6",
+     "width": 1600,
+     "height": 999
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-03-em-pb-2023-sec-05",
+   "kind": "section",
+   "number": 5,
+   "label": null,
+   "title": "Test",
+   "status": "verified",
+   "printed_pages": [
+    "79",
+    "81"
+   ],
+   "pages": [
+    {
+     "printed": "79",
+     "pdf": 1,
+     "source": 85
+    },
+    {
+     "printed": "80",
+     "pdf": 2,
+     "source": 88
+    },
+    {
+     "printed": "81",
+     "pdf": 3,
+     "source": 87
+    }
+   ],
+   "words": 332,
+   "citation": "Tanzania Institute of Education (2023). Geography and the Environment Pupil's Book Standard Three. ISBN 978-9987-09-968-9. Test, pp. 79–81. Athanas Inspires AI Textbook Library, geography-environment-std-03-em-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-em-pb-2023-sec-05.md",
+     "bytes": 3707,
+     "sha256": "6919001858e7c869631a8bf2fdb107576405045be03720362049c9e5d519cec4"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-em-pb-2023-sec-05.pdf",
+     "bytes": 239483,
+     "sha256": "ea1fa2048d9b84ec7bb42adca200b0a4712217656239997ad1b1a4d01d116ae0"
+    }
+   },
+   "topics": [],
+   "figures": [],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-03-em-pb-2023-sec-06",
+   "kind": "section",
+   "number": 6,
+   "label": null,
+   "title": "Bibliography",
+   "status": "verified",
+   "printed_pages": [
+    "82",
+    "82"
+   ],
+   "pages": [
+    {
+     "printed": "82",
+     "pdf": 1,
+     "source": 89
+    }
+   ],
+   "words": 152,
+   "citation": "Tanzania Institute of Education (2023). Geography and the Environment Pupil's Book Standard Three. ISBN 978-9987-09-968-9. Bibliography, p. 82. Athanas Inspires AI Textbook Library, geography-environment-std-03-em-pb-2023, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-03-em-pb-2023-sec-06.md",
+     "bytes": 2528,
+     "sha256": "241316e3a9cce8b24b5b4800566f8ccfde186d994ddfc9fd79c6d13fcce795b9"
+    },
+    "pdf": {
+     "name": "geography-environment-std-03-em-pb-2023-sec-06.pdf",
+     "bytes": 94905,
+     "sha256": "4b093514753d21358a4df73db89cdc212a4fff6630cca27e92cfc771256ed280"
+    }
+   },
+   "topics": [],
+   "figures": [],
+   "notes": []
+  }
+ ],
+ "quality": {
+  "pages_checked": 89,
+  "figures_checked": 35,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures are listed only where they matter for understanding the figure.",
+   "Printed pages 46 were missing in the supplied file. They were taken from: Page supplied by the library owner as a CamScanner scan on 26 December 2026."
+  ],
+  "machine_agreement": {
+   "words": 12225,
+   "read_alike_by_two_programs": 12078,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-26",
+   "pages": [
+    "13",
+    "14",
+    "18",
+    "26",
+    "32",
+    "37",
+    "55",
+    "57",
+    "60",
+    "65",
+    "81",
+    "82"
+   ],
+   "words": 1628,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 63,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-26",
+   "summary": "First public version."
+  }
+ ]
+}
