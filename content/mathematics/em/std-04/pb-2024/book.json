@@ -1,0 +1,5266 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "mathematics-std-04-em-pb-2024",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-27",
+ "identity": {
+  "title": "Mathematics Pupil’s Book Standard Four",
+  "subject": "mathematics",
+  "subject_name": "Mathematics",
+  "medium": "em",
+  "language": "en",
+  "level": "std-04",
+  "level_name": "Standard Four",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2024,
+  "publication": "Revised 2024",
+  "edition": null,
+  "isbn": "978-9912-753-75-4",
+  "syllabus": "2023",
+  "approval": {
+   "number": "1620",
+   "date": "11th September 2024",
+   "designation": "Textbook for Standard Four in Primary Schools in Tanzania as per 2023 Syllabus"
+  }
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2024",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Mathematics_STD_IV_EM_2024_Wazaelimu.pdf",
+    "sha256": "5499ff6f0149ab3f42650d2c1634e41146129915be772d39d63140eec397a60b",
+    "bytes": 15304885,
+    "pages": 186
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 186,
+ "complete": true,
+ "figures_pack": {
+  "name": "mathematics-std-04-em-pb-2024-figures.zip",
+  "files": 68,
+  "cover": {
+   "file": "mathematics-std-04-em-pb-2024-cover.jpg",
+   "bytes": 44217,
+   "sha256": "2860b5ff5f93417f8e195ecf4e6baa37d5fef2c010093c08c664fb2c5af066d4",
+   "width": 520,
+   "height": 749
+  },
+  "bytes": 1173872,
+  "sha256": "2227de55bc7bc82a5a7d8558c92f0686859c243fd66aca9f5eea112ef6d2b770"
+ },
+ "parts": [
+  {
+   "id": "mathematics-std-04-em-pb-2024-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "back cover"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    },
+    {
+     "printed": "back cover",
+     "pdf": 8,
+     "source": 186
+    }
+   ],
+   "words": 682,
+   "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-04-em-pb-2024-front.md",
+     "bytes": 7430,
+     "sha256": "da3f802bad1d4c5345fe7a5e2f5ba752264ae4488e19c286a8a54b7579d7acca"
+    },
+    "pdf": {
+     "name": "mathematics-std-04-em-pb-2024-front.pdf",
+     "bytes": 624595,
+     "sha256": "7f9c02f0f2fe5b4573631d0538b90658db5407a11b2ab3bc008be36ea3ccb710"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mathematics",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pupil’s Book",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Standard Four",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mathematics",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pupil’s Book",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Standard Four",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Certificate of Approval",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgements",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Other Books by",
+     "page": "back cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Taasisi ya Elimu Tanzania",
+     "page": "back cover"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Standard Four",
+     "page": "back cover"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "mathematics-std-04-em-pb-2024-front-pic-cover-1.jpg",
+     "printed_words": [
+      "XII",
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI",
+      "VII",
+      "VIII",
+      "IX",
+      "X",
+      "XI",
+      "5 kg",
+      "2 kg",
+      "500 g"
+     ],
+     "description": "A clock with Roman numbers, a circle divided into equal parts with one part pulled out, and a beam balance with weights.",
+     "bytes": 61664,
+     "sha256": "7e68ba83b9ed7ca694908ace922fa0d1a5c0b6118e2094290b8a2fc91f5747e7",
+     "width": 793,
+     "height": 661
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "v",
+     "file": "mathematics-std-04-em-pb-2024-front-pic-v-1.jpg",
+     "printed_words": [],
+     "description": "A QR code with the emblem of the Tanzania Institute of Education in its centre.",
+     "bytes": 12869,
+     "sha256": "d6f45a2fd2a5b35ccc4d7a708763e01f381bca21ad62e455b991de291669656d",
+     "width": 252,
+     "height": 230
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "back cover",
+     "file": "mathematics-std-04-em-pb-2024-front-pic-back-cover-1.jpg",
+     "printed_words": [
+      "Historia ya Tanzania na Maadili",
+      "Science",
+      "Geography and the Environment",
+      "English",
+      "Kiswahili",
+      "Arts and Sports",
+      "Bonjour les Amis!",
+      "Kichina",
+      "اللغة العربية"
+     ],
+     "description": "The front covers of nine Standard Four books, set out in three rows of three under the heading Standard Four.",
+     "bytes": 89999,
+     "sha256": "4a2a95d71b55359fd3a3f792bef8800c8955448ddbf8fe65f0a09c36d456e208",
+     "width": 634,
+     "height": 770
+    }
+   ],
+   "notes": [
+    {
+     "page": "ii",
+     "note": "“may not be reproduced”: Printed like this in the book."
+    },
+    {
+     "page": "ii",
+     "note": "“Dar es Saalam”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-04-em-pb-2024-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Chapter One",
+   "title": "Roman numbers",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "20"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 16,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 17,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 18,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 19,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 20,
+     "source": 27
+    }
+   ],
+   "words": 2633,
+   "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Chapter 1: Roman numbers, pp. 1–20. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-04-em-pb-2024-ch-01.md",
+     "bytes": 19246,
+     "sha256": "69ba3a0485f8bd1d49b4c2c42c69c38e7f45afde6a17964c5db72de9fedd2e95"
+    },
+    "pdf": {
+     "name": "mathematics-std-04-em-pb-2024-ch-01.pdf",
+     "bytes": 1657050,
+     "sha256": "ef324040b0e8e226b8c408f7b57f63d403c1e2f2f2dfdf850582db58388def4d"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Roman numbers from I to X",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Identifying Roman numbers",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Writing Roman numbers from I to X",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "3"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Roman numbers from XI to XX",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Roman numbers from XXI to XXXIII",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Roman numbers from XXXIV to L",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Roman numbers from L to C",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Roman numbers from C to D",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Roman numbers from D to M",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Learning Roman numbers",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 7",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Summary",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Revision Exercise",
+     "page": "19"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "6",
+     "file": "mathematics-std-04-em-pb-2024-ch-01-pic-006-1.jpg",
+     "printed_words": [
+      "XII",
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI",
+      "VII",
+      "VIII",
+      "IX",
+      "X",
+      "XI"
+     ],
+     "description": "A clock face with Roman numbers. The short hand points to X and the long hand points to II.",
+     "bytes": 15917,
+     "sha256": "733aa4b10b3c9195f417009200caf18afa5ad3194cdf09564c8a8f92688f00b3",
+     "width": 265,
+     "height": 255
+    }
+   ],
+   "notes": [
+    {
+     "page": "4",
+     "note": "“6.”: The questions of Exercise 1 go from 4 to 6 in the book."
+    },
+    {
+     "page": "5",
+     "note": "“17 = X + VII = 17”: Printed like this in the book."
+    },
+    {
+     "page": "11",
+     "note": "“eight-five”: Printed like this in the book."
+    },
+    {
+     "page": "15",
+     "note": "“Write these distance”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-04-em-pb-2024-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Chapter Two",
+   "title": "Multiplication of whole numbers",
+   "status": "verified",
+   "printed_pages": [
+    "21",
+    "35"
+   ],
+   "pages": [
+    {
+     "printed": "21",
+     "pdf": 1,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 2,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 3,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 4,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 5,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 6,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 7,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 8,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 9,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 10,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 11,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 12,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 13,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 14,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 15,
+     "source": 42
+    }
+   ],
+   "words": 1775,
+   "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Chapter 2: Multiplication of whole numbers, pp. 21–35. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-04-em-pb-2024-ch-02.md",
+     "bytes": 14743,
+     "sha256": "ae3eee2cc09e79f19be518ca0aaaf6f463cfc1aa637da4576734148d8cea9341"
+    },
+    "pdf": {
+     "name": "mathematics-std-04-em-pb-2024-ch-02.pdf",
+     "bytes": 1130246,
+     "sha256": "a4d95b9cbae88a3a097487496ba3aead163d43e839d160fa7b82c60b51b1e1f2"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "21"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "21"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Developing the concept of multiplication",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Multiplication of two-digit numbers by a one-digit multiplier",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Multiplication of two-digit numbers by a two-digit multiplier",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "24"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Multiplication of three-digit numbers by a multiplier with up to two-digits",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "27"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Multiplication of numbers with up to six digits by a multiplier with up to three digits",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Alternative method",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Alternative method",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "31"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Word problems involving multiplication of whole numbers",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Learning multiplication through online lessons",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Summary",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Revision Exercise",
+     "page": "34"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "29",
+     "file": "mathematics-std-04-em-pb-2024-ch-02-pic-029-1.jpg",
+     "printed_words": [
+      "3",
+      "1",
+      "2",
+      "5",
+      "1",
+      "2",
+      "3",
+      "1",
+      "2",
+      "5",
+      "6",
+      "2",
+      "4",
+      "1",
+      "0",
+      "3",
+      "7",
+      "5",
+      "0",
+      "0"
+     ],
+     "description": "A grid of boxes divided diagonally, with 3, 1, 2, 5 across the top and 1, 2 down the left side. The upper row holds 3, 1, 2, 5 and the lower row 6, 2, 4, 1 and 0; the sums 3, 7, 5, 0, 0 stand at the left and below.",
+     "bytes": 20741,
+     "sha256": "13f13965839b4ea20508ece5d9e47296fd260a3317af9ba7a2296c6362e43237",
+     "width": 951,
+     "height": 205
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "30",
+     "file": "mathematics-std-04-em-pb-2024-ch-02-pic-030-1.jpg",
+     "printed_words": [
+      "2",
+      "7",
+      "6",
+      "1",
+      "2",
+      "3",
+      "2",
+      "7",
+      "6",
+      "4",
+      "1",
+      "4",
+      "1",
+      "2",
+      "6",
+      "2",
+      "1",
+      "1",
+      "8",
+      "3",
+      "3",
+      "9",
+      "4",
+      "8"
+     ],
+     "description": "A grid of boxes divided diagonally, with 2, 7, 6 across the top and 1, 2, 3 down the left side, filled with the products of the digits. The sums 3, 3, 9, 4, 8 stand at the left and below.",
+     "bytes": 23101,
+     "sha256": "c32b7d868c7928511329c5f207ecbae9c09a015c3ce9fac3c6f7d5f8fc11b144",
+     "width": 890,
+     "height": 296
+    }
+   ],
+   "notes": [
+    {
+     "page": "24",
+     "note": "“7 to tens”: Printed like this in the book."
+    },
+    {
+     "page": "27",
+     "note": "“1 tens 1”: Printed like this in the book."
+    },
+    {
+     "page": "33",
+     "note": "“how many pupils in total did the examination?”: Printed like this in the book."
+    },
+    {
+     "page": "33",
+     "note": "“layed”: Printed like this in the book."
+    },
+    {
+     "page": "35",
+     "note": "“had 172 who collected”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-04-em-pb-2024-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Chapter Three",
+   "title": "Division of whole numbers",
+   "status": "verified",
+   "printed_pages": [
+    "36",
+    "48"
+   ],
+   "pages": [
+    {
+     "printed": "36",
+     "pdf": 1,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 2,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 3,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 4,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 5,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 6,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 7,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 8,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 9,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 10,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 11,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 12,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 13,
+     "source": 55
+    }
+   ],
+   "words": 1989,
+   "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Chapter 3: Division of whole numbers, pp. 36–48. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-04-em-pb-2024-ch-03.md",
+     "bytes": 13440,
+     "sha256": "117c16e0a4b60d017a2dcc693b4bff9f969f39af86cf2200dd833936050ca0d0"
+    },
+    "pdf": {
+     "name": "mathematics-std-04-em-pb-2024-ch-03.pdf",
+     "bytes": 1121915,
+     "sha256": "017a00b9c48a41d94f565345dad5f354f4d7d765d1f8b30759ca7f431d8bd134"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Division of whole numbers without remainders",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Division of whole numbers by short method without remainders",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Division of whole numbers by long method without the remainders",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Division of whole numbers with the remainder",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Division of whole numbers by short method with remainders",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Division of whole numbers by long method with a remainder",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "44"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Word problems involving division of whole numbers",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Activity",
+     "page": "47"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Learning more about the division of whole numbers through online resources and programs",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Summary",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Revision Exercise",
+     "page": "47"
+    }
+   ],
+   "figures": [],
+   "notes": [
+    {
+     "page": "36",
+     "note": "“A number that divides another number is known as the dividend”: Printed like this in the book."
+    },
+    {
+     "page": "43",
+     "note": "“Drop 8 one”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-04-em-pb-2024-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Chapter Four",
+   "title": "Measurements of length, mass and volume",
+   "status": "verified",
+   "printed_pages": [
+    "49",
+    "78"
+   ],
+   "pages": [
+    {
+     "printed": "49",
+     "pdf": 1,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 2,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 3,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 4,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 5,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 6,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 7,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 8,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 9,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 10,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 11,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 12,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 13,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 14,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 15,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 16,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 17,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 18,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 19,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 20,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 21,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 22,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 23,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 24,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 25,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 26,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 27,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 28,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 29,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 30,
+     "source": 85
+    }
+   ],
+   "words": 4408,
+   "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Chapter 4: Measurements of length, mass and volume, pp. 49–78. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-04-em-pb-2024-ch-04.md",
+     "bytes": 31642,
+     "sha256": "cb0ce47fc60b48d2e5fd0d6a5b46640161431bbc03bb60ae33fdeee3c1c8e3e3"
+    },
+    "pdf": {
+     "name": "mathematics-std-04-em-pb-2024-ch-04.pdf",
+     "bytes": 2540480,
+     "sha256": "7b57a95e2f41d4a9ad66dbd031e5bfe685ab183f3b3015d561e731d69b42361c"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Conversion of metric units of length",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Conversion of large metric units of length into small units",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Conversion of small units of length into large units",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Addition of measurements of length",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Subtraction of measurements of length",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "57"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Word problems involving measurements of length",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Measurements of mass",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Relationships of metric units of mass",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Conversion of measurements of mass",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Addition of measurements of mass",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "65"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 7",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Subtraction of measurements of mass",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 8",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Word problems involving measurements of mass",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "70"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 9",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Measurements of volume",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Conversion of measurements of volume",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 10",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Addition of measurements of volume",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 11",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Subtraction of measurements of volume",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 10",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Word problems involving measurements of volume",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 13",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Activity",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Learning measurements of length, mass and volume through reliable online materials",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Summary",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Revision Exercise",
+     "page": "77"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "61",
+     "file": "mathematics-std-04-em-pb-2024-ch-04-pic-061-1.jpg",
+     "printed_words": [
+      "5 kg",
+      "2 kg",
+      "500 g"
+     ],
+     "description": "Four hexagonal weights of different sizes beside a beam balance with a flat plate on one side and a scoop on the other.",
+     "bytes": 24081,
+     "sha256": "4e9fd7ea00bd286e9df1a123e2281a028d30edcef136b68261d940f1aa65326c",
+     "width": 951,
+     "height": 268
+    }
+   ],
+   "notes": [
+    {
+     "page": "49",
+     "note": "“(sm)”: Printed like this in the book."
+    },
+    {
+     "page": "52",
+     "note": "“multiplication (÷)”: Printed like this in the book."
+    },
+    {
+     "page": "52",
+     "note": "“m 4500 = m 4000 + m 500”: Printed like this in the book."
+    },
+    {
+     "page": "57",
+     "note": "“km m sm”: Printed like this in the book."
+    },
+    {
+     "page": "72",
+     "note": "“take 1 litre from the litre column”: Printed like this in the book."
+    },
+    {
+     "page": "73",
+     "note": "“2.”: In Exercise 11 the third question is numbered 2 in the book."
+    },
+    {
+     "page": "74",
+     "note": "“Exercise 10”: The book uses this exercise number twice in this chapter."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-04-em-pb-2024-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Chapter Five",
+   "title": "Perimeters of plane figures",
+   "status": "verified",
+   "printed_pages": [
+    "79",
+    "93"
+   ],
+   "pages": [
+    {
+     "printed": "79",
+     "pdf": 1,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 2,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 3,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 4,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 5,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 6,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 7,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 8,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 9,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 10,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 11,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 12,
+     "source": 97
+    },
+    {
+     "printed": "91",
+     "pdf": 13,
+     "source": 98
+    },
+    {
+     "printed": "92",
+     "pdf": 14,
+     "source": 99
+    },
+    {
+     "printed": "93",
+     "pdf": 15,
+     "source": 100
+    }
+   ],
+   "words": 1890,
+   "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Chapter 5: Perimeters of plane figures, pp. 79–93. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-04-em-pb-2024-ch-05.md",
+     "bytes": 18590,
+     "sha256": "f770f57abb7a1e356e289a9f98728690486854740ca1c40fa2c8057bcf5c19b6"
+    },
+    "pdf": {
+     "name": "mathematics-std-04-em-pb-2024-ch-05.pdf",
+     "bytes": 1197828,
+     "sha256": "8dc527d68c315c2a64d8d72bcee2166808f722a758327343c509a8aed149cd29"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Concept of perimeter",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The perimeter of a rectangle",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Measuring the perimeter of a rectangle",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "81"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The perimeter of a square",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Alternative solution",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The perimeter of a triangle",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Word problems involving perimeter",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "87"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "87"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "87"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "87"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "88"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "90"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Recognising perimeters of plane figures using reliable ICT resources",
+     "page": "90"
+    },
+    {
+     "kind": "task",
+     "title": "Summary",
+     "page": "90"
+    },
+    {
+     "kind": "task",
+     "title": "Revision Exercise",
+     "page": "91"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "80",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-080-1.jpg",
+     "printed_words": [
+      "Width",
+      "Length"
+     ],
+     "description": "A rectangle with a double arrow marked Width beside its right side and a double arrow marked Length below it.",
+     "bytes": 11076,
+     "sha256": "42625ccd90ea110ee08b6f4c5f5efe8d48278aa40474a2a97be602df7f657cdc",
+     "width": 845,
+     "height": 256
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "81",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-081-1.jpg",
+     "printed_words": [
+      "40 cm",
+      "100 cm"
+     ],
+     "description": "A rectangle marked 100 cm along its lower side and 40 cm along its right side.",
+     "bytes": 10869,
+     "sha256": "1b9645179c2bcdb2ff4097e0e68d28baf701e862cac09c306dd03d2ec6b4eb00",
+     "width": 918,
+     "height": 236
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "82",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-082-1.jpg",
+     "printed_words": [
+      "4 cm",
+      "10 cm"
+     ],
+     "description": "A rectangle 10 cm long and 4 cm wide.",
+     "bytes": 9883,
+     "sha256": "0aab56aa5e5c6cdfd7407edf3ce26d98d7bf11a66eeafe991e63c6cdb70b438b",
+     "width": 457,
+     "height": 231
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "82",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-082-2.jpg",
+     "printed_words": [
+      "18 cm",
+      "8 cm"
+     ],
+     "description": "A rectangle with a side of 18 cm and a side of 8 cm.",
+     "bytes": 6631,
+     "sha256": "a07bbd568172558eb22931404de468cfaf360c6aaf319d69325dc98ca0ac9dfc",
+     "width": 262,
+     "height": 429
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "82",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-082-3.jpg",
+     "printed_words": [
+      "16 cm",
+      "5 cm"
+     ],
+     "description": "A rectangle with a side of 16 cm and a side of 5 cm.",
+     "bytes": 9354,
+     "sha256": "6b323b737db43e022ceb29ca03b01c4fa3a62486cfb891014ab1454fb42329b4",
+     "width": 281,
+     "height": 406
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "82",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-082-4.jpg",
+     "printed_words": [
+      "7 cm",
+      "15 cm"
+     ],
+     "description": "A rectangle 15 cm long and 7 cm wide.",
+     "bytes": 6882,
+     "sha256": "0c30a2350660d5a9e24d696f4cbef9f644a0ec526308ab56d5afc77d2cc01080",
+     "width": 438,
+     "height": 254
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "83",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-083-1.jpg",
+     "printed_words": [
+      "20 cm"
+     ],
+     "description": "A square with one side marked 20 cm.",
+     "bytes": 10928,
+     "sha256": "e9c3bb787ee372ec2890cfa652cc9809274f2055886d45331cfc06f55004963b",
+     "width": 951,
+     "height": 271
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "84",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-084-1.jpg",
+     "printed_words": [
+      "40 cm"
+     ],
+     "description": "A square with one side marked 40 cm.",
+     "bytes": 8381,
+     "sha256": "f9da9433d937e9bc4431328116e86715990ced8d800fb9ba1681818e6fbf6c8d",
+     "width": 382,
+     "height": 244
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "84",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-084-2.jpg",
+     "printed_words": [
+      "32 m"
+     ],
+     "description": "A square with one side marked 32 m.",
+     "bytes": 4312,
+     "sha256": "050b66c97964efa5baee3c823a9b6c1443f56357edcc91453e34a9634655e16c",
+     "width": 304,
+     "height": 230
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "84",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-084-3.jpg",
+     "printed_words": [
+      "21 m"
+     ],
+     "description": "A square with one side marked 21 m.",
+     "bytes": 4164,
+     "sha256": "859ec1a184b800d3892d7faab31abd1a880d64fd4bdf30e2feaafffc095b5948",
+     "width": 333,
+     "height": 182
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "84",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-084-4.jpg",
+     "printed_words": [
+      "45 cm"
+     ],
+     "description": "A square with one side marked 45 cm.",
+     "bytes": 4434,
+     "sha256": "93dff0900770d188b76375a605797cfd1727e9fa16cea5abf7f2349afa907a3f",
+     "width": 341,
+     "height": 208
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "85",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-085-1.jpg",
+     "printed_words": [
+      "6 cm",
+      "7 cm",
+      "9 cm"
+     ],
+     "description": "A triangle with sides marked 6 cm, 7 cm and 9 cm.",
+     "bytes": 16493,
+     "sha256": "619d6bcc228dbe2bdf2e5d1a1f20dc53b40eb7028b1fa16d7cfb387b5d7872ea",
+     "width": 951,
+     "height": 279
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "86",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-086-1.jpg",
+     "printed_words": [
+      "33 cm",
+      "33 cm",
+      "27 cm"
+     ],
+     "description": "A triangle with two sides of 33 cm and a base of 27 cm.",
+     "bytes": 12732,
+     "sha256": "47d595a3b2b94ed0f74fa43248ad63d31a283357af7f62f654a02073d3b3043d",
+     "width": 409,
+     "height": 331
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "86",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-086-2.jpg",
+     "printed_words": [
+      "3 m",
+      "4 m",
+      "5 m"
+     ],
+     "description": "A right-angled triangle with sides of 3 m, 4 m and 5 m.",
+     "bytes": 13326,
+     "sha256": "7cfe35c87c835334c5dadc6691e5c6c0f8f36121207790359baee73f718f6469",
+     "width": 389,
+     "height": 268
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "86",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-086-3.jpg",
+     "printed_words": [
+      "34 m",
+      "32 m",
+      "34 m"
+     ],
+     "description": "A triangle with sides of 34 m, 32 m and 34 m.",
+     "bytes": 13939,
+     "sha256": "e1bc4719db3e6d73d0421bd1ee48652ad3fbc06433c914edd47bf82c7d07009a",
+     "width": 398,
+     "height": 277
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "86",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-086-4.jpg",
+     "printed_words": [
+      "54 cm",
+      "54 cm",
+      "54 cm"
+     ],
+     "description": "A triangle with all three sides marked 54 cm.",
+     "bytes": 13526,
+     "sha256": "ffd00aacfc13579cd0160a7107f25feda5eb9702786492a5fd71c7305f49d5ba",
+     "width": 394,
+     "height": 319
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "87",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-087-1.jpg",
+     "printed_words": [
+      "25 m",
+      "25 m",
+      "25 m",
+      "25 m"
+     ],
+     "description": "A square with each of its four sides marked 25 m.",
+     "bytes": 18609,
+     "sha256": "2d2b8d9b03623d08e72d30c48b795872de1d6b56175957a212452b14b9cdbb1d",
+     "width": 951,
+     "height": 367
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "88",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-088-1.jpg",
+     "printed_words": [
+      "100 m",
+      "64 m"
+     ],
+     "description": "A rectangle marked 100 m long and 64 m wide.",
+     "bytes": 12271,
+     "sha256": "f088e872dc37af78a832aa3486f89b5e197a2755efb5f6de5819376526f9e11b",
+     "width": 889,
+     "height": 289
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "88",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-088-2.jpg",
+     "printed_words": [
+      "School",
+      "2 km",
+      "Market",
+      "3 km",
+      "1 km",
+      "Home"
+     ],
+     "description": "A triangle joining Home, School and Market: Home to School is 3 km, School to Market 2 km and Market to Home 1 km.",
+     "bytes": 21544,
+     "sha256": "00a7cac8014457811c19914045d45d50747418d006d7181b046de907623479a5",
+     "width": 638,
+     "height": 390
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "89",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-089-1.jpg",
+     "printed_words": [
+      "Home",
+      "1780 m",
+      "School",
+      "922 m",
+      "Hospital",
+      "Market"
+     ],
+     "description": "A rectangle with corners Home, School, Market and Hospital. The side from Home to School is 1780 m and the side from Home to Hospital is 922 m.",
+     "bytes": 11140,
+     "sha256": "f93464949e1f81e21fa7cab009c4bb48d341d23387d5097cace5cf49cc45eb26",
+     "width": 647,
+     "height": 308
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "91",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-091-1.jpg",
+     "printed_words": [
+      "7 m",
+      "19 m"
+     ],
+     "description": "A rectangle 19 m long and 7 m wide.",
+     "bytes": 6879,
+     "sha256": "ea2f2c707799e15c43f6f307defc491d5832498684188b69c3f37b901964e50d",
+     "width": 537,
+     "height": 183
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "91",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-091-2.jpg",
+     "printed_words": [
+      "8 m"
+     ],
+     "description": "A square with one side marked 8 m.",
+     "bytes": 5495,
+     "sha256": "d7bf6a01c7723fe0b87a42d3db22e22345f19d9ea90a7a862fc97a81e3d9fe9f",
+     "width": 364,
+     "height": 204
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "91",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-091-3.jpg",
+     "printed_words": [
+      "21 cm",
+      "17 cm"
+     ],
+     "description": "A rectangle 21 cm long and 17 cm wide.",
+     "bytes": 11740,
+     "sha256": "f1a8f5a83427268bbf4fc03521608d241440760863b42f55a31584c5911daba5",
+     "width": 502,
+     "height": 267
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "91",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-091-4.jpg",
+     "printed_words": [
+      "9 cm",
+      "18 cm",
+      "7 cm"
+     ],
+     "description": "A triangle with sides marked 9 cm, 18 cm and 7 cm.",
+     "bytes": 14190,
+     "sha256": "256ede7a9051ad7f38ed318a876e0872f850fc06e556164f752d55a4c690cdf8",
+     "width": 460,
+     "height": 304
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "92",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-092-1.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "A blue square marked A beside a blue rectangle marked B that is about twice as wide.",
+     "bytes": 11354,
+     "sha256": "0c2cebe83ba739468d3b19a17d0528a2063cff8a5af52fd527ca1218c84d3f5a",
+     "width": 703,
+     "height": 196
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "93",
+     "file": "mathematics-std-04-em-pb-2024-ch-05-pic-093-1.jpg",
+     "printed_words": [
+      "7 m",
+      "5 m"
+     ],
+     "description": "A dark carpet with a patterned border, marked 7 m long and 5 m wide.",
+     "bytes": 38079,
+     "sha256": "0b1ef264f202bb506e0d9acd1b3228c4181d8e061eab26d9229fe3de4b843cdb",
+     "width": 731,
+     "height": 365
+    }
+   ],
+   "notes": [
+    {
+     "page": "83",
+     "note": "“saquare”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-04-em-pb-2024-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Chapter Six",
+   "title": "Area of plane figures",
+   "status": "verified",
+   "printed_pages": [
+    "94",
+    "106"
+   ],
+   "pages": [
+    {
+     "printed": "94",
+     "pdf": 1,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 2,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 3,
+     "source": 103
+    },
+    {
+     "printed": "97",
+     "pdf": 4,
+     "source": 104
+    },
+    {
+     "printed": "98",
+     "pdf": 5,
+     "source": 105
+    },
+    {
+     "printed": "99",
+     "pdf": 6,
+     "source": 106
+    },
+    {
+     "printed": "100",
+     "pdf": 7,
+     "source": 107
+    },
+    {
+     "printed": "101",
+     "pdf": 8,
+     "source": 108
+    },
+    {
+     "printed": "102",
+     "pdf": 9,
+     "source": 109
+    },
+    {
+     "printed": "103",
+     "pdf": 10,
+     "source": 110
+    },
+    {
+     "printed": "104",
+     "pdf": 11,
+     "source": 111
+    },
+    {
+     "printed": "105",
+     "pdf": 12,
+     "source": 112
+    },
+    {
+     "printed": "106",
+     "pdf": 13,
+     "source": 113
+    }
+   ],
+   "words": 1868,
+   "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Chapter 6: Area of plane figures, pp. 94–106. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-04-em-pb-2024-ch-06.md",
+     "bytes": 17087,
+     "sha256": "1e3ee507d869a7e30fdbfd472bfd64ed687f47140b8cc5238cd10ea05cdd976a"
+    },
+    "pdf": {
+     "name": "mathematics-std-04-em-pb-2024-ch-06.pdf",
+     "bytes": 1060977,
+     "sha256": "ab553936fc1547ffec84fe50176cc99589632a91962cf5ca97a8b320e6a2902e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The concept of area",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Area of a rectangle",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Determining the area of a rectangle",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "95"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "95"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "96"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "96"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "96"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "96"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "97"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Area of a square",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "99"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Area of a triangle",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "100"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Determining the area of a triangle",
+     "page": "100"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "102"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "102"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "102"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "102"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "103"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "104"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Using reliable online resources to learn about the area of rectangles, squares, and triangles",
+     "page": "104"
+    },
+    {
+     "kind": "task",
+     "title": "Summary",
+     "page": "104"
+    },
+    {
+     "kind": "task",
+     "title": "Revision Exercise",
+     "page": "105"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "95",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-095-1.jpg",
+     "printed_words": [
+      "9 cm",
+      "5 cm"
+     ],
+     "description": "A rectangle marked 9 cm long and 5 cm wide.",
+     "bytes": 5088,
+     "sha256": "400f34f12a509dd7b2547071383ee2805316cb30f0275b6693fed8f823a25449",
+     "width": 337,
+     "height": 187
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "97",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-097-1.jpg",
+     "printed_words": [
+      "4 m",
+      "20 m"
+     ],
+     "description": "A rectangle marked 20 m long and 4 m wide.",
+     "bytes": 4370,
+     "sha256": "5d87cd3599735746ee3a69357d6b4127583cb58ffb6df2ccb002a0044c2c67b7",
+     "width": 501,
+     "height": 117
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "97",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-097-2.jpg",
+     "printed_words": [
+      "18 cm",
+      "8 cm"
+     ],
+     "description": "A rectangle with a side of 18 cm and a side of 8 cm.",
+     "bytes": 10490,
+     "sha256": "1812f420c6e6f39923d6fcdd5272d8aba020d00cf74991e24af4a7ed3072cf1f",
+     "width": 329,
+     "height": 515
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "97",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-097-3.jpg",
+     "printed_words": [
+      "15 cm",
+      "40 cm"
+     ],
+     "description": "A rectangle marked 40 cm long and 15 cm wide.",
+     "bytes": 9922,
+     "sha256": "e03448be2d2f078bd8b90377fc48403222f2b5d3beaa0d80ba19b60bc4937b81",
+     "width": 477,
+     "height": 197
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "97",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-097-4.jpg",
+     "printed_words": [
+      "39 m",
+      "17 m"
+     ],
+     "description": "A rectangle marked 39 m long and 17 m wide.",
+     "bytes": 6962,
+     "sha256": "22b8f65f9af4621d8908cf74976469d9a8cf0a59d3b9ccc57990203d878d5d24",
+     "width": 422,
+     "height": 192
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "98",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-098-1.jpg",
+     "printed_words": [
+      "9 cm",
+      "9 cm"
+     ],
+     "description": "A square with sides marked 9 cm.",
+     "bytes": 4958,
+     "sha256": "45be312fa2cc7c99a6fb74721c8ba0f3ab83acfec29d0e09bd5590973ffbc4ca",
+     "width": 277,
+     "height": 249
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "99",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-099-1.jpg",
+     "printed_words": [
+      "70 m",
+      "70 m"
+     ],
+     "description": "A square with sides marked 70 m.",
+     "bytes": 4427,
+     "sha256": "52e946339acffbc0d732578cf791970e8986dcac3dfb3313892eeb50cee996c8",
+     "width": 252,
+     "height": 247
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "99",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-099-2.jpg",
+     "printed_words": [
+      "8 cm",
+      "8 cm"
+     ],
+     "description": "A square with sides marked 8 cm.",
+     "bytes": 5580,
+     "sha256": "5935287d35cc0d8557e9a90361a57142f9036b221c14bcff414e2e2ffa3473e9",
+     "width": 329,
+     "height": 227
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "99",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-099-3.jpg",
+     "printed_words": [
+      "10 m",
+      "10 m"
+     ],
+     "description": "A square with sides marked 10 m.",
+     "bytes": 5700,
+     "sha256": "2e9d7ecf7d664056c6b94e3e66664a4c7739d6044d17646fce4c5d9f88f4fe1f",
+     "width": 340,
+     "height": 257
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "101",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-101-1.jpg",
+     "printed_words": [
+      "P",
+      "7 cm",
+      "Q",
+      "10 cm",
+      "R"
+     ],
+     "description": "A right-angled triangle PQR with the right angle at Q. The side PQ is 7 cm and the side QR is 10 cm.",
+     "bytes": 20093,
+     "sha256": "2f52dde6bbfdea185f86721e0e75e2b858acd86dec780e62a448dc9badbbb523",
+     "width": 950,
+     "height": 427
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "102",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-102-1.jpg",
+     "printed_words": [
+      "L",
+      "12 cm",
+      "K",
+      "26 cm",
+      "M"
+     ],
+     "description": "A triangle KLM with base KM of 26 cm and a dashed height of 12 cm from L, meeting the base at a right angle.",
+     "bytes": 12669,
+     "sha256": "cc0db8ee97ac81360a41662e6c4356b9cb42e6535086c5911e11f42ebdfd2a5a",
+     "width": 533,
+     "height": 264
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "103",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-103-1.jpg",
+     "printed_words": [
+      "B",
+      "14 cm",
+      "D",
+      "18 cm",
+      "C"
+     ],
+     "description": "A right-angled triangle BDC with the right angle at D. The side BD is 14 cm and the side DC is 18 cm.",
+     "bytes": 10031,
+     "sha256": "ec2c16b402e71f2b30bce2c2a47430d4867a0f420097e576cae873c33552ef15",
+     "width": 381,
+     "height": 219
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "103",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-103-2.jpg",
+     "printed_words": [
+      "Z",
+      "24 cm",
+      "L",
+      "19 cm",
+      "M"
+     ],
+     "description": "A triangle ZLM with the side ZL of 24 cm and a dashed height of 19 cm down to M.",
+     "bytes": 10755,
+     "sha256": "dab46f90e6dd76051297210a487ae6ab573d71c939878c56a25cad4e9d45d452",
+     "width": 414,
+     "height": 318
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "103",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-103-3.jpg",
+     "printed_words": [
+      "R",
+      "10 m",
+      "S",
+      "10 m",
+      "T"
+     ],
+     "description": "A right-angled triangle RST with the right angle at R. The sides RS and RT are each 10 m.",
+     "bytes": 9356,
+     "sha256": "27b6917d0c001436253dc62fc05f073f9e188a7abac3ae3edf9fad76d35bab47",
+     "width": 355,
+     "height": 301
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "103",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-103-4.jpg",
+     "printed_words": [
+      "M",
+      "5 cm",
+      "20 cm",
+      "L",
+      "N"
+     ],
+     "description": "A triangle MNL with the side ML of 5 cm and a height of 20 cm from that side to N.",
+     "bytes": 9364,
+     "sha256": "3f78557ce6d78e5cf6e1bcbe513d73c52d94fc176122d12a3573498a190c81d9",
+     "width": 485,
+     "height": 289
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "105",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-105-1.jpg",
+     "printed_words": [
+      "23 cm",
+      "23 cm"
+     ],
+     "description": "A square with sides marked 23 cm.",
+     "bytes": 13407,
+     "sha256": "a7ceb0730a78846ff680adc8f8b71003a8beb6de292b9a269f331b24a874e4ec",
+     "width": 810,
+     "height": 298
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "105",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-105-2.jpg",
+     "printed_words": [
+      "E",
+      "8 cm",
+      "F",
+      "3 cm",
+      "I",
+      "H",
+      "4 cm",
+      "G"
+     ],
+     "description": "A shape EFGI made of a rectangle EFHI, 8 cm long and 3 cm high, and a right-angled triangle FHG with HG of 4 cm.",
+     "bytes": 16170,
+     "sha256": "591f86e1146eded92390d86cc481e67148db09bd1092b87c1777391980921ea1",
+     "width": 817,
+     "height": 234
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "105",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-105-3.jpg",
+     "printed_words": [
+      "R",
+      "12 cm",
+      "S",
+      "P",
+      "32 cm",
+      "Q"
+     ],
+     "description": "A triangle PQR with base PQ of 32 cm and height RS of 12 cm meeting the base at a right angle.",
+     "bytes": 14143,
+     "sha256": "87b2b0421eef85147248c8b6e89ae47031ed64094395ce2ab7e0f4f59b06143c",
+     "width": 917,
+     "height": 275
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "106",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-106-1.jpg",
+     "printed_words": [
+      "61 m"
+     ],
+     "description": "A square with one side marked 61 m.",
+     "bytes": 7122,
+     "sha256": "288fc904d8399d5022c15180bcedd84f5dfea8e86657b30db87f34570535a4ad",
+     "width": 526,
+     "height": 257
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "106",
+     "file": "mathematics-std-04-em-pb-2024-ch-06-pic-106-2.jpg",
+     "printed_words": [
+      "A",
+      "3 cm",
+      "E",
+      "7 cm",
+      "F",
+      "3 cm",
+      "B",
+      "14 cm",
+      "4 cm",
+      "D",
+      "C"
+     ],
+     "description": "A shape ABCD with a top side AB and a bottom side DC. Perpendiculars from E and F divide AB into 3 cm, 7 cm and 3 cm; FC is 4 cm and the slanting side AD is marked 14 cm.",
+     "bytes": 19578,
+     "sha256": "aa68294ed748f0732aac3a19f27a3481211fdc1a45ef528d36d8c21fba7346d9",
+     "width": 817,
+     "height": 265
+    }
+   ],
+   "notes": [
+    {
+     "page": "102",
+     "note": "“Height of a rectangle”, “Base of a rectangle” and “Area of a rectangle”: Printed like this in the book, in an example about a triangle."
+    },
+    {
+     "page": "103",
+     "note": "“(a)” and “(c)”: In question 1 of Exercise 3 the four shapes are marked (a), (a), (c) and (c) in the book."
+    },
+    {
+     "page": "104",
+     "note": "“The formula for finding the area of a triangle; Area of a rectangle”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-04-em-pb-2024-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Chapter Seven",
+   "title": "Fractions",
+   "status": "verified",
+   "printed_pages": [
+    "107",
+    "125"
+   ],
+   "pages": [
+    {
+     "printed": "107",
+     "pdf": 1,
+     "source": 114
+    },
+    {
+     "printed": "108",
+     "pdf": 2,
+     "source": 115
+    },
+    {
+     "printed": "109",
+     "pdf": 3,
+     "source": 116
+    },
+    {
+     "printed": "110",
+     "pdf": 4,
+     "source": 117
+    },
+    {
+     "printed": "111",
+     "pdf": 5,
+     "source": 118
+    },
+    {
+     "printed": "112",
+     "pdf": 6,
+     "source": 119
+    },
+    {
+     "printed": "113",
+     "pdf": 7,
+     "source": 120
+    },
+    {
+     "printed": "114",
+     "pdf": 8,
+     "source": 121
+    },
+    {
+     "printed": "115",
+     "pdf": 9,
+     "source": 122
+    },
+    {
+     "printed": "116",
+     "pdf": 10,
+     "source": 123
+    },
+    {
+     "printed": "117",
+     "pdf": 11,
+     "source": 124
+    },
+    {
+     "printed": "118",
+     "pdf": 12,
+     "source": 125
+    },
+    {
+     "printed": "119",
+     "pdf": 13,
+     "source": 126
+    },
+    {
+     "printed": "120",
+     "pdf": 14,
+     "source": 127
+    },
+    {
+     "printed": "121",
+     "pdf": 15,
+     "source": 128
+    },
+    {
+     "printed": "122",
+     "pdf": 16,
+     "source": 129
+    },
+    {
+     "printed": "123",
+     "pdf": 17,
+     "source": 130
+    },
+    {
+     "printed": "124",
+     "pdf": 18,
+     "source": 131
+    },
+    {
+     "printed": "125",
+     "pdf": 19,
+     "source": 132
+    }
+   ],
+   "words": 2660,
+   "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Chapter 7: Fractions, pp. 107–125. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-04-em-pb-2024-ch-07.md",
+     "bytes": 18742,
+     "sha256": "d8db94938c469747246f2ae85093271319159222d7d63f1b31e060762e2319d5"
+    },
+    "pdf": {
+     "name": "mathematics-std-04-em-pb-2024-ch-07.pdf",
+     "bytes": 1513504,
+     "sha256": "f7cd48009c31192f9c3eb6b8222f70b5c59fdd3097bc7aa5b69b6ba8603b2c21"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "107"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "107"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Comparing fractions",
+     "page": "107"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Equivalent fractions",
+     "page": "107"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "108"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "108"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "108"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "108"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "109"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Fractions with different values",
+     "page": "110"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "111"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "111"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "111"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "111"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "111"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Comparing fractions using < and > symbols",
+     "page": "112"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "112"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "112"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "112"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "112"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "113"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Multiplication of fractions with different denominators",
+     "page": "113"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "113"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "113"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "114"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "114"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "115"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "115"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "116"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Multiplication of fractions by whole numbers",
+     "page": "117"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "117"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "117"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Word problems involving multiplication of fractions",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "118"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "119"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Division of fractions by whole numbers",
+     "page": "119"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "120"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "121"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solution",
+     "page": "121"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 7",
+     "page": "121"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Division of fractions with different denominators",
+     "page": "122"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "122"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "122"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 8",
+     "page": "123"
+    },
+    {
+     "kind": "task",
+     "title": "Activity",
+     "page": "124"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Practice on multiplication and division of fractions",
+     "page": "124"
+    },
+    {
+     "kind": "task",
+     "title": "Revision Exercise",
+     "page": "124"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "110",
+     "file": "mathematics-std-04-em-pb-2024-ch-07-pic-110-1.jpg",
+     "printed_words": [
+      "1",
+      "1⁄2",
+      "1⁄3",
+      "1⁄4",
+      "1⁄5",
+      "1⁄6",
+      "1⁄7",
+      "1⁄8",
+      "1⁄9",
+      "1⁄10",
+      "1⁄11",
+      "1⁄12"
+     ],
+     "description": "A fraction chart of twelve rows. The top row is one whole, and each row below is divided into equal parts, from halves down to twelfths; the first part of each row is shaded.",
+     "bytes": 68495,
+     "sha256": "cb78fad7ce9cfda99cfa1a0c7418bd2b33c1af09ae670d5ef6119f1222d50c70",
+     "width": 695,
+     "height": 695
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "114",
+     "file": "mathematics-std-04-em-pb-2024-ch-07-pic-114-1.jpg",
+     "printed_words": [],
+     "description": "A rectangle divided into three rows and four columns, with the top row shaded with horizontal lines and the left column with vertical lines; one small rectangle is shaded twice.",
+     "bytes": 15262,
+     "sha256": "5e143dc2ad70347fbac31442834a2dab8dc9f2a6728d5e832201431a687e011a",
+     "width": 362,
+     "height": 239
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "115",
+     "file": "mathematics-std-04-em-pb-2024-ch-07-pic-115-1.jpg",
+     "printed_words": [],
+     "description": "A rectangle divided into four rows and three columns. Three rows are shaded with horizontal lines and two columns with vertical lines, so that six parts are shaded twice.",
+     "bytes": 21637,
+     "sha256": "bb3d531a19949cf89de570a2c2cb2b221bb2ed00d729525a66d9f8563f0d9969",
+     "width": 237,
+     "height": 326
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "115",
+     "file": "mathematics-std-04-em-pb-2024-ch-07-pic-115-2.jpg",
+     "printed_words": [
+      "5⁄8",
+      "3⁄4"
+     ],
+     "description": "A rectangle divided into four rows and eight columns. Five columns are marked 5⁄8 and three rows 3⁄4; the parts shaded twice are in both.",
+     "bytes": 31948,
+     "sha256": "d78c0a6e67cee4c7822b63bcf85f4b43ae6a6b96de82e655d98cbe6e5552f29d",
+     "width": 508,
+     "height": 333
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "120",
+     "file": "mathematics-std-04-em-pb-2024-ch-07-pic-120-1.jpg",
+     "printed_words": [],
+     "description": "A circle cut into two halves, each divided into three equal pieces; one piece is pulled slightly apart.",
+     "bytes": 11347,
+     "sha256": "7a561b34172e33f9148efbb19445ddf3b7b742298124d37518aa67dd33fd6b2b",
+     "width": 279,
+     "height": 255
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "122",
+     "file": "mathematics-std-04-em-pb-2024-ch-07-pic-122-1.jpg",
+     "printed_words": [
+      "2⁄5"
+     ],
+     "description": "A strip of five equal boxes with the first two shaded, marked 2⁄5.",
+     "bytes": 4986,
+     "sha256": "69542f763880836945f27ef9c24bf7d3bdde35843be952366951f846d5966131",
+     "width": 372,
+     "height": 154
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "123",
+     "file": "mathematics-std-04-em-pb-2024-ch-07-pic-123-1.jpg",
+     "printed_words": [
+      "2⁄5",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10"
+     ],
+     "description": "The strip divided into ten equal parts, each marked 1⁄10, with the first four parts shaded and marked 2⁄5.",
+     "bytes": 16275,
+     "sha256": "d86597fe86f21e820f720edd2a55713084572813ba74a5b94f985908c8e202e8",
+     "width": 693,
+     "height": 196
+    }
+   ],
+   "notes": [
+    {
+     "page": "119",
+     "note": "“He gave.”: Printed like this in the book."
+    },
+    {
+     "page": "125",
+     "note": "“____⁄20”: In question 13 the number above the line of the fraction is not printed in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-04-em-pb-2024-ch-08",
+   "kind": "chapter",
+   "number": 8,
+   "label": "Chapter Eight",
+   "title": "Decimals",
+   "status": "verified",
+   "printed_pages": [
+    "126",
+    "144"
+   ],
+   "pages": [
+    {
+     "printed": "126",
+     "pdf": 1,
+     "source": 133
+    },
+    {
+     "printed": "127",
+     "pdf": 2,
+     "source": 134
+    },
+    {
+     "printed": "128",
+     "pdf": 3,
+     "source": 135
+    },
+    {
+     "printed": "129",
+     "pdf": 4,
+     "source": 136
+    },
+    {
+     "printed": "130",
+     "pdf": 5,
+     "source": 137
+    },
+    {
+     "printed": "131",
+     "pdf": 6,
+     "source": 138
+    },
+    {
+     "printed": "132",
+     "pdf": 7,
+     "source": 139
+    },
+    {
+     "printed": "133",
+     "pdf": 8,
+     "source": 140
+    },
+    {
+     "printed": "134",
+     "pdf": 9,
+     "source": 141
+    },
+    {
+     "printed": "135",
+     "pdf": 10,
+     "source": 142
+    },
+    {
+     "printed": "136",
+     "pdf": 11,
+     "source": 143
+    },
+    {
+     "printed": "137",
+     "pdf": 12,
+     "source": 144
+    },
+    {
+     "printed": "138",
+     "pdf": 13,
+     "source": 145
+    },
+    {
+     "printed": "139",
+     "pdf": 14,
+     "source": 146
+    },
+    {
+     "printed": "140",
+     "pdf": 15,
+     "source": 147
+    },
+    {
+     "printed": "141",
+     "pdf": 16,
+     "source": 148
+    },
+    {
+     "printed": "142",
+     "pdf": 17,
+     "source": 149
+    },
+    {
+     "printed": "143",
+     "pdf": 18,
+     "source": 150
+    },
+    {
+     "printed": "144",
+     "pdf": 19,
+     "source": 151
+    }
+   ],
+   "words": 3036,
+   "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Chapter 8: Decimals, pp. 126–144. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-04-em-pb-2024-ch-08.md",
+     "bytes": 20215,
+     "sha256": "55cca1eabe5881a5ee41dd2039a58a3fd8b95186c6d00380a11775018cc46a58"
+    },
+    "pdf": {
+     "name": "mathematics-std-04-em-pb-2024-ch-08.pdf",
+     "bytes": 1706928,
+     "sha256": "c67ea29a2fda67be8bfc46546e1fdff2200c7d343d67b86c446e80d4e877ad0d"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "126"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "126"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Concept of decimals",
+     "page": "126"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Reading decimals",
+     "page": "127"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "129"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Writing decimals in numerals and in words",
+     "page": "129"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "129"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "130"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "130"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Conversion of fractions into decimals",
+     "page": "131"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "131"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "131"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "132"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "132"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Addition of decimal numbers",
+     "page": "133"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Addition of decimal numbers with one decimal point",
+     "page": "133"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "133"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "134"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "134"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "134"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Addition of decimal numbers with more than one decimal place",
+     "page": "135"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "135"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "135"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "136"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Subtraction of decimal numbers",
+     "page": "136"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Subtraction of decimal numbers with one decimal place",
+     "page": "136"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "136"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "137"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "137"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Subtraction of decimal numbers with more than one decimal place",
+     "page": "138"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "138"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "139"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 7",
+     "page": "139"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Word problems involving decimals",
+     "page": "140"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "140"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "140"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 8",
+     "page": "141"
+    },
+    {
+     "kind": "task",
+     "title": "Activity",
+     "page": "142"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Learn more about how to perform addition and subtraction of decimals using reliable online lessons.",
+     "page": "142"
+    },
+    {
+     "kind": "task",
+     "title": "Summary",
+     "page": "142"
+    },
+    {
+     "kind": "task",
+     "title": "Revision Exercise",
+     "page": "143"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "126",
+     "file": "mathematics-std-04-em-pb-2024-ch-08-pic-126-1.jpg",
+     "printed_words": [
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "1⁄10",
+      "0.1"
+     ],
+     "description": "A shape divided into ten equal parts, each marked 1⁄10. The first part is shaded and marked 0.1.",
+     "bytes": 16126,
+     "sha256": "6ebe0041a619f897e1a5cff7553f9d65f91ddf9ab6024902cffcca841ecbdec9",
+     "width": 541,
+     "height": 262
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "128",
+     "file": "mathematics-std-04-em-pb-2024-ch-08-pic-128-1.jpg",
+     "printed_words": [
+      "1⁄100"
+     ],
+     "description": "A square divided into one hundred small squares. One small square is shaded and marked 1⁄100.",
+     "bytes": 61750,
+     "sha256": "50e0833997ec965d5b7a3d8435d43802993c3c532695f70c9469a78fad4cf583",
+     "width": 637,
+     "height": 642
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "133",
+     "file": "mathematics-std-04-em-pb-2024-ch-08-pic-133-1.jpg",
+     "printed_words": [
+      "0.8",
+      "0.5",
+      "0.3"
+     ],
+     "description": "A strip cut into ten equal parts. Five parts are shaded with slanting lines and labelled 0.5, the next three are shaded with level lines and labelled 0.3, and two are blank. A bracket over the eight shaded parts is labelled 0.8.",
+     "bytes": 24038,
+     "sha256": "9b71088839e9eeb32b6f13e539ec6a8099566733845f5a51e75e85a6844b2eea",
+     "width": 535,
+     "height": 200
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "133",
+     "file": "mathematics-std-04-em-pb-2024-ch-08-pic-133-2.jpg",
+     "printed_words": [
+      "0.5",
+      "0.3",
+      "0",
+      "1",
+      "0.8"
+     ],
+     "description": "A number line from 0 to 1 divided into ten equal steps. A jump of 0.5 goes from 0, a jump of 0.3 follows it, and one long jump below from 0 to the same end is labelled 0.8.",
+     "bytes": 9986,
+     "sha256": "a35af03bf62de3ba112e49de3ba994693316fa1420c7144a19fb45c7a1d95c55",
+     "width": 546,
+     "height": 158
+    }
+   ],
+   "notes": [
+    {
+     "page": "131",
+     "note": "“60 60 = 0”: Printed like this in the book."
+    },
+    {
+     "page": "131",
+     "note": "“1then”: Printed like this in the book."
+    },
+    {
+     "page": "132",
+     "note": "“subtract,:”: Printed like this in the book."
+    },
+    {
+     "page": "132",
+     "note": "“= 0..”: Printed like this in the book."
+    },
+    {
+     "page": "136",
+     "note": "“In subtracting decimals considers”: Printed like this in the book."
+    },
+    {
+     "page": "140",
+     "note": "“in situation where”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-04-em-pb-2024-ch-09",
+   "kind": "chapter",
+   "number": 9,
+   "label": "Chapter Nine",
+   "title": "Measurements of time",
+   "status": "verified",
+   "printed_pages": [
+    "145",
+    "162"
+   ],
+   "pages": [
+    {
+     "printed": "145",
+     "pdf": 1,
+     "source": 152
+    },
+    {
+     "printed": "146",
+     "pdf": 2,
+     "source": 153
+    },
+    {
+     "printed": "147",
+     "pdf": 3,
+     "source": 154
+    },
+    {
+     "printed": "148",
+     "pdf": 4,
+     "source": 155
+    },
+    {
+     "printed": "149",
+     "pdf": 5,
+     "source": 156
+    },
+    {
+     "printed": "150",
+     "pdf": 6,
+     "source": 157
+    },
+    {
+     "printed": "151",
+     "pdf": 7,
+     "source": 158
+    },
+    {
+     "printed": "152",
+     "pdf": 8,
+     "source": 159
+    },
+    {
+     "printed": "153",
+     "pdf": 9,
+     "source": 160
+    },
+    {
+     "printed": "154",
+     "pdf": 10,
+     "source": 161
+    },
+    {
+     "printed": "155",
+     "pdf": 11,
+     "source": 162
+    },
+    {
+     "printed": "156",
+     "pdf": 12,
+     "source": 163
+    },
+    {
+     "printed": "157",
+     "pdf": 13,
+     "source": 164
+    },
+    {
+     "printed": "158",
+     "pdf": 14,
+     "source": 165
+    },
+    {
+     "printed": "159",
+     "pdf": 15,
+     "source": 166
+    },
+    {
+     "printed": "160",
+     "pdf": 16,
+     "source": 167
+    },
+    {
+     "printed": "161",
+     "pdf": 17,
+     "source": 168
+    },
+    {
+     "printed": "162",
+     "pdf": 18,
+     "source": 169
+    }
+   ],
+   "words": 2592,
+   "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Chapter 9: Measurements of time, pp. 145–162. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-04-em-pb-2024-ch-09.md",
+     "bytes": 23035,
+     "sha256": "2890368b0c11218925da117d12d640684f31abed23143b70cc6a1d89ba519c86"
+    },
+    "pdf": {
+     "name": "mathematics-std-04-em-pb-2024-ch-09.pdf",
+     "bytes": 1580303,
+     "sha256": "4b699920af9eeab8fe183e66e37ad69aac57c4a3060ba1b39272f5799e109cac"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "145"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "145"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Conversion of measurements of time",
+     "page": "145"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Measurements of time",
+     "page": "145"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "146"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "146"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "146"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "147"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "147"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Addition of measurements of time without regrouping",
+     "page": "148"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "148"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "148"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "149"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Addition of measurements of time with regrouping",
+     "page": "149"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "150"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "150"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "151"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "151"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Subtraction of measurements of time",
+     "page": "152"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "152"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "153"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "153"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "153"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Subtraction of measurements of time with regrouping",
+     "page": "154"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "154"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "155"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "155"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "156"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Word problems involving measurements of time",
+     "page": "158"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "158"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "158"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "159"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "159"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "161"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Learning time measurements through reliable online resources",
+     "page": "161"
+    },
+    {
+     "kind": "task",
+     "title": "Summary",
+     "page": "161"
+    },
+    {
+     "kind": "task",
+     "title": "Revision Exercise",
+     "page": "161"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "157",
+     "file": "mathematics-std-04-em-pb-2024-ch-09-pic-157-1.jpg",
+     "printed_words": [],
+     "description": "Two clock faces. Starting time: the short hand points just past 11 and the long hand points to 3. Ending time: the short hand points just past 12 and the long hand points to 6.",
+     "bytes": 27018,
+     "sha256": "6b7a6aaded9c1cff231fd097125076c5be53cf8e03c1bf59a2ad799a0cabbc41",
+     "width": 663,
+     "height": 229
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "157",
+     "file": "mathematics-std-04-em-pb-2024-ch-09-pic-157-2.jpg",
+     "printed_words": [],
+     "description": "Two clock faces. Starting time: the short hand points near 8, between 7 and 8, and the long hand points to 9. Ending time: the short hand points close to 9 and the long hand points to 3.",
+     "bytes": 27641,
+     "sha256": "d253cd31a4dbab28dba7bc1bcbe977ef37c74661da81f8a94640c322e397ad5d",
+     "width": 674,
+     "height": 232
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "157",
+     "file": "mathematics-std-04-em-pb-2024-ch-09-pic-157-3.jpg",
+     "printed_words": [],
+     "description": "Two clock faces. Starting time: the short hand points between 11 and 12, near 12, and the long hand points to 9. Ending time: the short hand points between 12 and 1 and the long hand points to 9.",
+     "bytes": 24510,
+     "sha256": "186ffb3e313494f9fe29b6674e51f0b0f3395170f9dc7edd1591fc98426667e2",
+     "width": 660,
+     "height": 232
+    }
+   ],
+   "notes": [
+    {
+     "page": "146",
+     "note": "“1 hour = 60 seconds”: Printed like this in the book."
+    },
+    {
+     "page": "146",
+     "note": "“1 hour = 60 seconds”: Printed like this in the book."
+    },
+    {
+     "page": "154",
+     "note": "“two 2 hours”: Printed like this in the book."
+    },
+    {
+     "page": "155",
+     "note": "“− 3 5”: Printed like this in the book: the minutes taken away show only 5, where the question has 53."
+    },
+    {
+     "page": "160",
+     "note": "“what time would the ring the bell”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-04-em-pb-2024-ch-10",
+   "kind": "chapter",
+   "number": 10,
+   "label": "Chapter Ten",
+   "title": "Tanzanian Currency",
+   "status": "verified",
+   "printed_pages": [
+    "163",
+    "178"
+   ],
+   "pages": [
+    {
+     "printed": "163",
+     "pdf": 1,
+     "source": 170
+    },
+    {
+     "printed": "164",
+     "pdf": 2,
+     "source": 171
+    },
+    {
+     "printed": "165",
+     "pdf": 3,
+     "source": 172
+    },
+    {
+     "printed": "166",
+     "pdf": 4,
+     "source": 173
+    },
+    {
+     "printed": "167",
+     "pdf": 5,
+     "source": 174
+    },
+    {
+     "printed": "168",
+     "pdf": 6,
+     "source": 175
+    },
+    {
+     "printed": "169",
+     "pdf": 7,
+     "source": 176
+    },
+    {
+     "printed": "170",
+     "pdf": 8,
+     "source": 177
+    },
+    {
+     "printed": "171",
+     "pdf": 9,
+     "source": 178
+    },
+    {
+     "printed": "172",
+     "pdf": 10,
+     "source": 179
+    },
+    {
+     "printed": "173",
+     "pdf": 11,
+     "source": 180
+    },
+    {
+     "printed": "174",
+     "pdf": 12,
+     "source": 181
+    },
+    {
+     "printed": "175",
+     "pdf": 13,
+     "source": 182
+    },
+    {
+     "printed": "176",
+     "pdf": 14,
+     "source": 183
+    },
+    {
+     "printed": "177",
+     "pdf": 15,
+     "source": 184
+    },
+    {
+     "printed": "178",
+     "pdf": 16,
+     "source": 185
+    }
+   ],
+   "words": 2192,
+   "citation": "Tanzania Institute of Education (2024). Mathematics Pupil’s Book Standard Four. ISBN 978-9912-753-75-4. Chapter 10: Tanzanian Currency, pp. 163–178. Athanas Inspires AI Textbook Library, mathematics-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-04-em-pb-2024-ch-10.md",
+     "bytes": 16695,
+     "sha256": "36ca1b4dc5227288cbcf95deafb41cbf0930d96156227196f34be9ad872552e0"
+    },
+    "pdf": {
+     "name": "mathematics-std-04-em-pb-2024-ch-10.pdf",
+     "bytes": 1339114,
+     "sha256": "0ebfe0a0518b4fd48ae0cd36892280e3d70ebe21b3dec5b63ae6cc52ce79b177"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "163"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "163"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Multiplication of Tanzanian currency",
+     "page": "163"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Multiplications of Tanzanian currency in shillings",
+     "page": "163"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "163"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "164"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "164"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Multiplication of currency in shillings and cents",
+     "page": "165"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "165"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "166"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "166"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "167"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Word problems involving multiplication of Tanzanian currency",
+     "page": "167"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "167"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "168"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "168"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "169"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Division of Tanzanian currency",
+     "page": "170"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Division of Tanzanian currency in shillings",
+     "page": "170"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "170"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "170"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "170"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "171"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Division of currency in shillings and cents",
+     "page": "171"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "171"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "172"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "172"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "173"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "173"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Word problems involving the division of Tanzanian currency",
+     "page": "174"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "174"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "175"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "175"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "176"
+    },
+    {
+     "kind": "task",
+     "title": "Activity",
+     "page": "177"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Learning about Tanzanian financial transactions through online resources",
+     "page": "177"
+    },
+    {
+     "kind": "task",
+     "title": "Summary",
+     "page": "177"
+    },
+    {
+     "kind": "task",
+     "title": "Revision Exercise",
+     "page": "177"
+    }
+   ],
+   "figures": [],
+   "notes": [
+    {
+     "page": "172",
+     "note": "“205290”: Printed like this in the book; the question has 205312."
+    },
+    {
+     "page": "175",
+     "note": "“Eliakim’s”: Printed like this in the book; the question says Eliakimu."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 186,
+  "figures_checked": 67,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures are listed only where they matter for understanding the figure.",
+   "The source is a copy supplied by the owner of this library. It carries the side text “www.wazaelimu.com” and the stamp “FOR ONLINE READING ONLY”, which are not part of the book and are not in the text."
+  ],
+  "machine_agreement": {
+   "words": 25725,
+   "read_alike_by_two_programs": 22965,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-27",
+   "pages": [
+    "9",
+    "17",
+    "23",
+    "38",
+    "64",
+    "73",
+    "88",
+    "101",
+    "125",
+    "133",
+    "158",
+    "174"
+   ],
+   "words": 1559,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii",
+    "back cover"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 521,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-27",
+   "summary": "First public version."
+  }
+ ]
+}

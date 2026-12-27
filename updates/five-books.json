@@ -1,0 +1,583 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "five-books",
+ "date": "2026-12-27",
+ "summary": "Adds Arts and Sports 3, English 4, Mathematics 3 and Mathematics 4 (English Medium) and Historia ya Tanzania na Maadili IV",
+ "made_for": {},
+ "adds": [
+  "arts-sports-std-03-em-pb-2023",
+  "english-std-04-em-pb-2024",
+  "historia-ya-tanzania-na-maadili-std-04-both-pb-2024",
+  "mathematics-std-03-em-pb-2023-e2",
+  "mathematics-std-04-em-pb-2024"
+ ],
+ "changes": {},
+ "files": [
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-01.md",
+   "sha256": "333ff9ff0c59f55b56a9206c75546df4934c723c5d5c9e7f12c4c7c0f16a0f53",
+   "bytes": 8097
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-01.pdf",
+   "sha256": "3464ac57b1cccf9ae3435e0f79b3f56dc3638ff5a6e4663f6b9de9cc988495e3",
+   "bytes": 1340905
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-02.md",
+   "sha256": "b936d0370275c07630235ebd1a0d4da482ba41072de72d5308e01a048bdc3eda",
+   "bytes": 7842
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-02.pdf",
+   "sha256": "b42b5a84ee81343daa41756a235401d73fff117ed0ab65ae3c16b6c91f63c549",
+   "bytes": 1085292
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-03.md",
+   "sha256": "3694ae9189ec85ef295466ac8a2e65c75872b9396487ab926751291a3c8b5212",
+   "bytes": 10399
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-03.pdf",
+   "sha256": "f038900ccdd3f9bdec5d67b8859f620270d6858df35151b1bc588547988b7e89",
+   "bytes": 1579343
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-04.md",
+   "sha256": "ac34025befc85a47cfbec26628bcc3245fc95f3e194a671f22cacfe4b4b52bbf",
+   "bytes": 6312
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-04.pdf",
+   "sha256": "82ff0e2bcc70fa557c62b10894ca153d8dc183889ca7a9e30cd4f4ecbfcd875d",
+   "bytes": 880519
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-05.md",
+   "sha256": "b3074ed6e07cead0a76e6070509dd1476235bb64c9e625ccc339a2276d1dd280",
+   "bytes": 6773
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-05.pdf",
+   "sha256": "12cb5331d939c8e981e77ec1609c8471db3772a50144b81df25ccd910b8bdc78",
+   "bytes": 895167
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-06.md",
+   "sha256": "eed5e3611bacc0a15379c2e8f51e5be9d5ba14ebb40b60aab57aee3d70d4b215",
+   "bytes": 11290
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-06.pdf",
+   "sha256": "f5afaeddfeb1f261ee71c46d6934f6c45fbec4a841e024f80e79f874a20c9131",
+   "bytes": 1365397
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-07.md",
+   "sha256": "2fdf769199e3d832c4555e69ba9594e799d0137059c2fd798d845f5170cfa360",
+   "bytes": 10020
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-07.pdf",
+   "sha256": "4743d37e49e7c351afdb8af5d48d48a75ede3ec2c44e0643bf84e137e3283580",
+   "bytes": 1409510
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-08.md",
+   "sha256": "f7eb4867ca8806058a8600f661fcafd1c7e60925c6ba624b2dc1aa170a727b91",
+   "bytes": 10360
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-ch-08.pdf",
+   "sha256": "b2dc50c51aa2bdbbfa9e6d3ade6edd77ebc6fef201c3947530652986d764e8b2",
+   "bytes": 1435136
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-figures.zip",
+   "sha256": "b961e14b024e4b88652755a8f9c9e5eb128b8ecc32ad7e5ebe5b13fafab6af18",
+   "bytes": 2082075
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-front.md",
+   "sha256": "8ba318d646ae0e2d92591ec45707473bf694f066318084a341911b6227309353",
+   "bytes": 6273
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-front.pdf",
+   "sha256": "f5bdd21195f1016784550d8a97117a81360dc7c77b3189a35930e16b5647aeb3",
+   "bytes": 836506
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-sec-09.md",
+   "sha256": "73208965bb15c7e1bf40419406a6fc40605cf1d438b3c2d07799637a757e7ecc",
+   "bytes": 3828
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-sec-09.pdf",
+   "sha256": "d385b0b1a10dd70ea0e589274cb84fb0c0ac0be6dd9fb3d426dad16c81b4477a",
+   "bytes": 497245
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-sec-10.md",
+   "sha256": "2d7f7c93d6cc19b7b974c597d0f55f549627f135750ced7a8b8645a3cebba8a8",
+   "bytes": 1883
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/arts-sports-std-03-em-pb-2023-sec-10.pdf",
+   "sha256": "c4e20b7d1cc21513c2dc14e6e2c04e143204e5fe70c755cdcde7ad0415a53aef",
+   "bytes": 112661
+  },
+  {
+   "path": "content/arts-sports/em/std-03/pb-2023/book.json",
+   "sha256": "a95add51b13361cf09783164d703e36fc1af0efad4299f6c67af49a7c0224bce",
+   "bytes": 58393
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/book.json",
+   "sha256": "40b76f9ba8662317d2e71aae2a98f8d68d443f0429ba6dbf33946b9672830e24",
+   "bytes": 59582
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-01.md",
+   "sha256": "9b8df1ca17dda63707d0f1b7557bd9ac5ca537176a9417cc3eb91647971a82e4",
+   "bytes": 14608
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-01.pdf",
+   "sha256": "e0c4f2e489608cb7d135f749a88d6a9c64b10d2ef8e79522f1e7b0d321aebd67",
+   "bytes": 1137797
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-02.md",
+   "sha256": "7450ee274e73c97beeb3ed33b56d95d335182ae36841c1e4e6288995257e5d15",
+   "bytes": 11440
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-02.pdf",
+   "sha256": "8dd1ac972a07a234635ce4c8a01407876ae2cd2f3d4881b6ffafcfd4405dd4fe",
+   "bytes": 851614
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-03.md",
+   "sha256": "9cea8aad6b18c09dfcd9e9b7e915e6e13c2a5dab40094430e7db697241cb1460",
+   "bytes": 12240
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-03.pdf",
+   "sha256": "831243a83119edd6aa34ee7263031d15d6edb15385566d331e5a5d839eff4bd4",
+   "bytes": 826424
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-04.md",
+   "sha256": "611defc48e3a89b92ac6d0bf79b968fb0bb49bbf265d00dbcf73f769afb30e14",
+   "bytes": 15231
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-04.pdf",
+   "sha256": "ddcfa352039cacc8e5a73576b2a7a91fe7e975d06aa885498593a41da2638ff2",
+   "bytes": 1144983
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-05.md",
+   "sha256": "e0510c0d02777f6205fad1476ad2553d3000dbf4ec08ca3880542aed128ffee6",
+   "bytes": 8303
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-05.pdf",
+   "sha256": "7abfbd20e0d530702147e81984b61b7670dead13df3643ec10fc88fdb3c9fc2a",
+   "bytes": 588177
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-06.md",
+   "sha256": "342abcc813f1645d39333246ee58812471e49c7a5d3d8657f2e73798bdc6e4f5",
+   "bytes": 13991
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-06.pdf",
+   "sha256": "d19277d4fe00beec7b62b21d0b82b59afdad10ae3be858b7998e6ef5ac410df9",
+   "bytes": 1095071
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-07.md",
+   "sha256": "db728972aff19dad74639255109f9220122fbed098704ab0d4b7a8bf11156588",
+   "bytes": 18046
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-07.pdf",
+   "sha256": "775f57130108db290993fbbe98bcd817690e22966f81781f32965b29bbd88789",
+   "bytes": 1354450
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-08.md",
+   "sha256": "2a4efe5fee8d7de97aa06e80e0d31df9c16b9ae89317f4210496603577fda129",
+   "bytes": 8905
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-08.pdf",
+   "sha256": "b5112be292e542a10bf8a194eec42f9789e96f1534c5fbe72822a3ed5832428d",
+   "bytes": 542803
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-09.md",
+   "sha256": "b48f3bab72625d97e54ff0acd733f0dd0a0c3b390d16ce49c19ded41d0e57c18",
+   "bytes": 6759
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-09.pdf",
+   "sha256": "3d901f876313964f2ca564f699996ad1c8861c8f9c1f648da0a5b7d4d879472e",
+   "bytes": 472015
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-10.md",
+   "sha256": "ee24fdf1bd1a1614f391cf6ad0e4a0e04a2b4a2f02aa02d74f08c10a3a625e63",
+   "bytes": 7892
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-10.pdf",
+   "sha256": "d3389203136657cb0edb189427ae7ee8a576a7c6c926fb7afce7f682020ff4fc",
+   "bytes": 548448
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-11.md",
+   "sha256": "2940d72ff0b981369e1cb9d8961b2fde67974b7d772cdb329af41d6f59cc0ffe",
+   "bytes": 9574
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-11.pdf",
+   "sha256": "9bc564a5a7c658154db0c1f0699284176bf13759b65f0f736c8b95dc0816639b",
+   "bytes": 688626
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-figures.zip",
+   "sha256": "a33fb582a372c1b185daae098ccf2e7d7286219e85ae4ca5a06b92aaf8f5fadd",
+   "bytes": 1747096
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-front.md",
+   "sha256": "513d7b7aa8d1ebb26d5194c1fe0ed434e14d960673f043f5e7cb01abe9009925",
+   "bytes": 8954
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-front.pdf",
+   "sha256": "6d466d7f7c2e2861b8ac34f2fb1cff99ab29134129e81093c8552b40fe558236",
+   "bytes": 659981
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/book.json",
+   "sha256": "18f5313a717f87e3cd11c490898b392c1b34b1d69a1ccbaab4a7196dbcfe4694",
+   "bytes": 111705
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-01.md",
+   "sha256": "6d13472938d3509614693bfcf43eb4a98d2e49836c7944c0a38e2bd72d8df187",
+   "bytes": 31946
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-01.pdf",
+   "sha256": "83e51907fee0834412f5cd78134c7bd49680e2c0e754aa9dc26f8d5f809e71e7",
+   "bytes": 3296473
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-02.md",
+   "sha256": "107919ea737d1cdc0eca4219d8f1db89e98cc3589629196b4064ae4df79f3ec0",
+   "bytes": 28192
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-02.pdf",
+   "sha256": "ec23fc84a737795b719b56b64f69b357d630ed23eeb2b2c11802b9f6e3e3a706",
+   "bytes": 2960058
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-03.md",
+   "sha256": "00f6df5104f042c8d93c938b56f1f9cd61dae28ecbd1dc883bba748490cf1ec6",
+   "bytes": 57831
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-03.pdf",
+   "sha256": "2b29f8f26f1574a949fcf2890e065f49368f13dc2f5f3ecf5702e25f5db77f4f",
+   "bytes": 5862653
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-04.md",
+   "sha256": "2b6aa9c0fdb025d329f4072c08c718721728e769b869509cbfa9ac063c32a204",
+   "bytes": 32117
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-04.pdf",
+   "sha256": "aafcf9f3861a474ea755d723d3b9cf128974053e17a1db00b449cd9dd2cb8728",
+   "bytes": 3214020
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-05.md",
+   "sha256": "8750ca1d53f64c3703e7724bc7863a486c7d454d322c770a76a3b8ce9a6d09ec",
+   "bytes": 25517
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-05.pdf",
+   "sha256": "2e40eb85bb53627b545b950bdbcc732ba605a9e51c88293ad43efcc932611849",
+   "bytes": 2410861
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-06.md",
+   "sha256": "acd8e6ca9ea8b2eadf826174ead083fb1ddafe5182434a75f15d07517117cb70",
+   "bytes": 38132
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-06.pdf",
+   "sha256": "18f61c684550a4e49eafc03e50925d163606b962ca17ff7c1dd70ae8b2c5338c",
+   "bytes": 3679738
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-07.md",
+   "sha256": "0dafc6d853dfb3a153b95de6f3bd103f3469617ce8a37edcc17ccea2c1ff2746",
+   "bytes": 21439
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-07.pdf",
+   "sha256": "67c871312ba69d7874c2d47fa95ff5250a821109db1493bd2d3a8ddefb4082b3",
+   "bytes": 2113872
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-08.md",
+   "sha256": "78bfe8cef41ac424a9befb51f9967b57b0728ea486a390f474acc051cce8df97",
+   "bytes": 18167
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-ch-08.pdf",
+   "sha256": "e8755251b16a27200f8aaeebb8a4a9b4118ef43b32c5c0a287ed368c78ae9659",
+   "bytes": 1696521
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-figures.zip",
+   "sha256": "89e3c71490ef4f90ad200bf8bf6a9130576c055d2341a9cfaf22c341614d1bc7",
+   "bytes": 9513446
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-front.md",
+   "sha256": "78ccb3910f7d21e877468061b744995bda478e191f8ad61bfbf9ca58f8acf466",
+   "bytes": 8510
+  },
+  {
+   "path": "content/historia-ya-tanzania-na-maadili/both/std-04/pb-2024/historia-ya-tanzania-na-maadili-std-04-both-pb-2024-front.pdf",
+   "sha256": "220399b10543b48f7cafd2287f4852ea6953966eaaca4633573af24ca2bf7bb5",
+   "bytes": 942777
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/book.json",
+   "sha256": "a7c469bae5e040b38de3d150437253b5cac0a051949f439c180af2102df166a0",
+   "bytes": 136350
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-01.md",
+   "sha256": "ab720f4d038f7108e0acafd6c3de5e97e9ca3a9726cbd5f3cd12c5f1ed4676f1",
+   "bytes": 50630
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-01.pdf",
+   "sha256": "327559d6c2ebe193a3647d8c5d449f8f38518ed9f572d09da07c9f9fef7bf40a",
+   "bytes": 5382852
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-02.md",
+   "sha256": "eba98904f010d057fe1949fcaa6874ab8d57d11a084e85a90690fe3a86cba3e5",
+   "bytes": 33790
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-02.pdf",
+   "sha256": "fb5d5a00b57845e222ca939843fabfc85bff83db250a829ded247345822f26fd",
+   "bytes": 3442877
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-03.md",
+   "sha256": "3ae1c384e1581e28fd6fd8e0b4b3c1f5812c076cf94b899a1df1b565bf1a57c5",
+   "bytes": 20415
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-03.pdf",
+   "sha256": "02641577f732bc73b5ffa35592ad9cdc6c185892378fbd843661aa4627f9fe44",
+   "bytes": 2008225
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-04.md",
+   "sha256": "b3b016f1afd00e7e6aa5b45c48be81aad3ab7faa20dc0ca007163a9d331ab78f",
+   "bytes": 23391
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-04.pdf",
+   "sha256": "fd7fa23cb9680510f74e2383123f5f80c7338bc7093f4225955b558487325924",
+   "bytes": 2043586
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-05.md",
+   "sha256": "33aa604ca16ca490fe26336d765aa06fd6f060ac9b013c695adb0f70256a9461",
+   "bytes": 22813
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-05.pdf",
+   "sha256": "3dc61ef959b6d7f97b25b6c9dc2cb2d1de341c31c3b78c8fde08a38b562dcb1b",
+   "bytes": 2706794
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-06.md",
+   "sha256": "331ad8261946c2133b9d44bfa79c33a475cd6ed206d382cef8e8340888a7f59c",
+   "bytes": 25564
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-06.pdf",
+   "sha256": "9229657ff3e9576e58017ffbf7abb5f71cb7f0041d39f309c735119c5410e489",
+   "bytes": 3166711
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-07.md",
+   "sha256": "96ae4b94301cd1cfde227df5006fb6617e851ac8992960d85ea9351ff24e1e5f",
+   "bytes": 27427
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-ch-07.pdf",
+   "sha256": "5b6db2201fd973293e8bccf7ea99d51c08f4322346486c2f858cd986d3ae7bfe",
+   "bytes": 3625619
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-figures.zip",
+   "sha256": "9748dafd07342d45ccf580da07037b69a0b843ba61b636d21a10e02d36bc9e5d",
+   "bytes": 2694830
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-front.md",
+   "sha256": "53c7c9a55c0b63a576efeb795597b089d5cb78fb126fb98a39812ce887fe81f5",
+   "bytes": 6722
+  },
+  {
+   "path": "content/mathematics/em/std-03/pb-2023-e2/mathematics-std-03-em-pb-2023-e2-front.pdf",
+   "sha256": "dfd7aa1c51509e1145434e8f3bf94967253a642278ecbeccc8b00c90066ecc38",
+   "bytes": 652355
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/book.json",
+   "sha256": "5360162406391eb50f7ff3f6741f76b8b90dc63d198c95a78ad4090ac57c9fd8",
+   "bytes": 107923
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-01.md",
+   "sha256": "69ba3a0485f8bd1d49b4c2c42c69c38e7f45afde6a17964c5db72de9fedd2e95",
+   "bytes": 19246
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-01.pdf",
+   "sha256": "ef324040b0e8e226b8c408f7b57f63d403c1e2f2f2dfdf850582db58388def4d",
+   "bytes": 1657050
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-02.md",
+   "sha256": "ae3eee2cc09e79f19be518ca0aaaf6f463cfc1aa637da4576734148d8cea9341",
+   "bytes": 14743
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-02.pdf",
+   "sha256": "a4d95b9cbae88a3a097487496ba3aead163d43e839d160fa7b82c60b51b1e1f2",
+   "bytes": 1130246
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-03.md",
+   "sha256": "117c16e0a4b60d017a2dcc693b4bff9f969f39af86cf2200dd833936050ca0d0",
+   "bytes": 13440
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-03.pdf",
+   "sha256": "017a00b9c48a41d94f565345dad5f354f4d7d765d1f8b30759ca7f431d8bd134",
+   "bytes": 1121915
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-04.md",
+   "sha256": "cb0ce47fc60b48d2e5fd0d6a5b46640161431bbc03bb60ae33fdeee3c1c8e3e3",
+   "bytes": 31642
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-04.pdf",
+   "sha256": "7b57a95e2f41d4a9ad66dbd031e5bfe685ab183f3b3015d561e731d69b42361c",
+   "bytes": 2540480
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-05.md",
+   "sha256": "f770f57abb7a1e356e289a9f98728690486854740ca1c40fa2c8057bcf5c19b6",
+   "bytes": 18590
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-05.pdf",
+   "sha256": "8dc527d68c315c2a64d8d72bcee2166808f722a758327343c509a8aed149cd29",
+   "bytes": 1197828
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-06.md",
+   "sha256": "1e3ee507d869a7e30fdbfd472bfd64ed687f47140b8cc5238cd10ea05cdd976a",
+   "bytes": 17087
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-06.pdf",
+   "sha256": "ab553936fc1547ffec84fe50176cc99589632a91962cf5ca97a8b320e6a2902e",
+   "bytes": 1060977
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-07.md",
+   "sha256": "d8db94938c469747246f2ae85093271319159222d7d63f1b31e060762e2319d5",
+   "bytes": 18742
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-07.pdf",
+   "sha256": "f7cd48009c31192f9c3eb6b8222f70b5c59fdd3097bc7aa5b69b6ba8603b2c21",
+   "bytes": 1513504
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-08.md",
+   "sha256": "55cca1eabe5881a5ee41dd2039a58a3fd8b95186c6d00380a11775018cc46a58",
+   "bytes": 20215
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-08.pdf",
+   "sha256": "c67ea29a2fda67be8bfc46546e1fdff2200c7d343d67b86c446e80d4e877ad0d",
+   "bytes": 1706928
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-09.md",
+   "sha256": "2890368b0c11218925da117d12d640684f31abed23143b70cc6a1d89ba519c86",
+   "bytes": 23035
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-09.pdf",
+   "sha256": "4b699920af9eeab8fe183e66e37ad69aac57c4a3060ba1b39272f5799e109cac",
+   "bytes": 1580303
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-10.md",
+   "sha256": "36ca1b4dc5227288cbcf95deafb41cbf0930d96156227196f34be9ad872552e0",
+   "bytes": 16695
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-ch-10.pdf",
+   "sha256": "0ebfe0a0518b4fd48ae0cd36892280e3d70ebe21b3dec5b63ae6cc52ce79b177",
+   "bytes": 1339114
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-figures.zip",
+   "sha256": "2227de55bc7bc82a5a7d8558c92f0686859c243fd66aca9f5eea112ef6d2b770",
+   "bytes": 1173872
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-front.md",
+   "sha256": "da3f802bad1d4c5345fe7a5e2f5ba752264ae4488e19c286a8a54b7579d7acca",
+   "bytes": 7430
+  },
+  {
+   "path": "content/mathematics/em/std-04/pb-2024/mathematics-std-04-em-pb-2024-front.pdf",
+   "sha256": "7f9c02f0f2fe5b4573631d0538b90658db5407a11b2ab3bc008be36ea3ccb710",
+   "bytes": 624595
+  },
+  {
+   "path": "ledger/identifiers.json",
+   "sha256": "226bd0ff27b5b1a746cbd3aa53fed53ea4a386642217ee637bdf5d59d6319cce",
+   "bytes": 3180
+  }
+ ],
+ "delete_by_hand": []
+}

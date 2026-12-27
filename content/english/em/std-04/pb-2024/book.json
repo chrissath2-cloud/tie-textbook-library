@@ -1,0 +1,2382 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "english-std-04-em-pb-2024",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-27",
+ "identity": {
+  "title": "English Pupil’s Book Standard Four",
+  "subject": "english",
+  "subject_name": "English",
+  "medium": "em",
+  "language": "en",
+  "level": "std-04",
+  "level_name": "Standard Four",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2024,
+  "publication": "Published 2018, Third Edition 2024",
+  "edition": "Third Edition 2024",
+  "isbn": "978-9912-756-09-0",
+  "syllabus": "2023",
+  "approval": null
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2018",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "ENGLISH CLASS 4 New - Wazaelimu.com.pdf",
+    "sha256": "f65634444c4d0c678d56e78f5357db18e987bb328c1fa8ead07c8e3b4371dc76",
+    "bytes": 10095337,
+    "pages": 96
+   }
+  ],
+  "recovered": [
+   {
+    "pages": [
+     "i",
+     "72"
+    ],
+    "origin": "Notice page made by the library for missing printed page(s) i, 72; it holds no textbook content"
+   }
+  ]
+ },
+ "page_count": 97,
+ "complete": true,
+ "figures_pack": {
+  "name": "english-std-04-em-pb-2024-figures.zip",
+  "files": 57,
+  "cover": {
+   "file": "english-std-04-em-pb-2024-cover.jpg",
+   "bytes": 48248,
+   "sha256": "0ffeea2804d8768f3e6d6d47817d35a3d1a4ee639fa15c4d8de1003d347cbf85",
+   "width": 520,
+   "height": 714
+  },
+  "bytes": 1747096,
+  "sha256": "a33fb582a372c1b185daae098ccf2e7d7286219e85ae4ca5a06b92aaf8f5fadd"
+ },
+ "parts": [
+  {
+   "id": "english-std-04-em-pb-2024-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "vi"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "recovered": "Notice page made by the library for missing printed page(s) i, 72; it holds no textbook content, page 1"
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 2
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 3
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 4
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 5
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 6
+    }
+   ],
+   "words": 927,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-front.md",
+     "bytes": 8954,
+     "sha256": "513d7b7aa8d1ebb26d5194c1fe0ed434e14d960673f043f5e7cb01abe9009925"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-front.pdf",
+     "bytes": 659981,
+     "sha256": "6d466d7f7c2e2861b8ac34f2fb1cff99ab29134129e81093c8552b40fe558236"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgements",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "english-std-04-em-pb-2024-front-pic-cover-1.jpg",
+     "printed_words": [
+      "English",
+      "Pupil’s Book",
+      "Standard Four",
+      "Tanzania Institute of Education"
+     ],
+     "description": "The cover of the book. A schoolboy in a white shirt and blue shorts, carrying a school bag, walks along a path lined with stones, next to a tree and a white building.",
+     "bytes": 207346,
+     "sha256": "899c0123cfda1c09f83416845c46a85d51ec8f526cb2f845b1b9cbfa6a27b081",
+     "width": 1600,
+     "height": 2166
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "vi",
+     "file": "english-std-04-em-pb-2024-front-pic-vi-1.jpg",
+     "printed_words": [],
+     "description": "A QR code that leads to the TIE e-Library.",
+     "bytes": 13059,
+     "sha256": "e0ae251ffa474b0eebd17e9e4c4b30c5358e40e23a1a22bdc8c8972f28845fe9",
+     "width": 200,
+     "height": 190
+    }
+   ],
+   "notes": [
+    {
+     "page": "i",
+     "note": "“Page i is not available in this copy.”: This is a notice made by the library, not textbook text; the printed page is missing from the supplied file."
+    }
+   ]
+  },
+  {
+   "id": "english-std-04-em-pb-2024-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Unit One",
+   "title": "Developing vocabulary about everyday environment",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "11"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 7
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 8
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 9
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 10
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 11
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 12
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 13
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 14
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 15
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 16
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 17
+    }
+   ],
+   "words": 1800,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit One: Developing vocabulary about everyday environment, pp. 1–11. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-ch-01.md",
+     "bytes": 14608,
+     "sha256": "9b8df1ca17dda63707d0f1b7557bd9ac5ca537176a9417cc3eb91647971a82e4"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-ch-01.pdf",
+     "bytes": 1137797,
+     "sha256": "e0c4f2e489608cb7d135f749a88d6a9c64b10d2ef8e79522f1e7b0d321aebd67"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1.1: Developing vocabulary from home and school environment",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "A visit to my grandmother’s house",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1.2: Developing vocabulary from the hospital environment",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "A Visit to the Hospital",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1.3: Developing vocabulary from the market environment",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "A Day at Tupendane market",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1.4: Developing vocabulary from the bus station",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Makelo at the bus station",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "10"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "3",
+     "file": "english-std-04-em-pb-2024-ch-01-pic-003-1.jpg",
+     "printed_words": [],
+     "description": "A girl and her grey-haired grandmother sit on a mat outside a mud house with a thatched roof. The grandmother points while they talk, and a hen pecks on the ground nearby.",
+     "bytes": 81301,
+     "sha256": "e7a84e6f7e80bf0ba6647a3f8be353ee33abcb92f6426dfd4d26cebdede0a782",
+     "width": 669,
+     "height": 474
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "7",
+     "file": "english-std-04-em-pb-2024-ch-01-pic-007-1.jpg",
+     "printed_words": [],
+     "description": "A busy open market. Sellers at stalls sell fruits, vegetables, cloth and household items to buyers, and men unload sacks from a truck.",
+     "bytes": 105565,
+     "sha256": "5b9092f8498544e2be823650afefc34009bc85346562816357d6771adb09b921",
+     "width": 674,
+     "height": 621
+    }
+   ],
+   "notes": [
+    {
+     "page": "1",
+     "note": "“refridgerator”: Printed like this in the book."
+    },
+    {
+     "page": "2",
+     "note": "“Number 1 is provide as an example.”: Printed like this in the book."
+    },
+    {
+     "page": "4",
+     "note": "“make sentence for each word”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "english-std-04-em-pb-2024-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Unit Two",
+   "title": "Expressing quantity",
+   "status": "verified",
+   "printed_pages": [
+    "12",
+    "19"
+   ],
+   "pages": [
+    {
+     "printed": "12",
+     "pdf": 1,
+     "source": 18
+    },
+    {
+     "printed": "13",
+     "pdf": 2,
+     "source": 19
+    },
+    {
+     "printed": "14",
+     "pdf": 3,
+     "source": 20
+    },
+    {
+     "printed": "15",
+     "pdf": 4,
+     "source": 21
+    },
+    {
+     "printed": "16",
+     "pdf": 5,
+     "source": 22
+    },
+    {
+     "printed": "17",
+     "pdf": 6,
+     "source": 23
+    },
+    {
+     "printed": "18",
+     "pdf": 7,
+     "source": 24
+    },
+    {
+     "printed": "19",
+     "pdf": 8,
+     "source": 25
+    }
+   ],
+   "words": 1342,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Two: Expressing quantity, pp. 12–19. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-ch-02.md",
+     "bytes": 11440,
+     "sha256": "7450ee274e73c97beeb3ed33b56d95d335182ae36841c1e4e6288995257e5d15"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-ch-02.pdf",
+     "bytes": 851614,
+     "sha256": "8dd1ac972a07a234635ce4c8a01407876ae2cd2f3d4881b6ffafcfd4405dd4fe"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Introduction",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2.1: Expressing quantity using ‘many’ and ‘much’",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Many and Much",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Father and the shopkeeper",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2.2: Expressing quantity using ‘some’ and ‘any’",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ms Mambo and her pupils",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "17"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "17",
+     "file": "english-std-04-em-pb-2024-ch-02-pic-017-1.jpg",
+     "printed_words": [
+      "ENGLISH"
+     ],
+     "description": "A teacher in a pink dress stands in front of a class and points at a blackboard with the word ENGLISH, while pupils sit at their desks.",
+     "bytes": 64992,
+     "sha256": "c03c31a5920d86dee0ab7e239c9edc49c839460a140dc763bbb69739fad431e8",
+     "width": 567,
+     "height": 497
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "18",
+     "file": "english-std-04-em-pb-2024-ch-02-pic-018-1.jpg",
+     "printed_words": [
+      "Would you like some orange juice?",
+      "No, thank you. Can I have some water, please?"
+     ],
+     "description": "In a restaurant, a waitress with a notepad takes an order from a man at a table. Speech bubbles show what they say.",
+     "bytes": 62794,
+     "sha256": "9abaad2cd42916d44aac17d05a34e7bb8208271a36e9190e4d2c750b3abd12f2",
+     "width": 697,
+     "height": 496
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "18",
+     "file": "english-std-04-em-pb-2024-ch-02-pic-018-2.jpg",
+     "printed_words": [
+      "Is there any fried chicken?"
+     ],
+     "description": "A man at a restaurant table asks the waitress a question in a speech bubble.",
+     "bytes": 37112,
+     "sha256": "dde4a64245acd7978cfc2288a2f952728a105b82e11cd0a76b8f1b331a389ce0",
+     "width": 383,
+     "height": 411
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "18",
+     "file": "english-std-04-em-pb-2024-ch-02-pic-018-3.jpg",
+     "printed_words": [
+      "No, we don’t have any fried chicken and we don’t have fried fish either."
+     ],
+     "description": "The waitress answers the man at the table in a speech bubble.",
+     "bytes": 40995,
+     "sha256": "612e7f6bee643a7b6a280a41b57713e0f3071391463cd4943ccf023af3574637",
+     "width": 414,
+     "height": 429
+    }
+   ],
+   "notes": [
+    {
+     "page": "13",
+     "note": "“There is no much”: Printed like this in the book."
+    },
+    {
+     "page": "16",
+     "note": "“paying attention on the word”: Printed like this in the book."
+    },
+    {
+     "page": "16",
+     "note": "“determine the rule applies”: Printed like this in the book."
+    },
+    {
+     "page": "17",
+     "note": "“indefinate”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "english-std-04-em-pb-2024-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Unit Three",
+   "title": "Expressing location",
+   "status": "verified",
+   "printed_pages": [
+    "20",
+    "27"
+   ],
+   "pages": [
+    {
+     "printed": "20",
+     "pdf": 1,
+     "source": 26
+    },
+    {
+     "printed": "21",
+     "pdf": 2,
+     "source": 27
+    },
+    {
+     "printed": "22",
+     "pdf": 3,
+     "source": 28
+    },
+    {
+     "printed": "23",
+     "pdf": 4,
+     "source": 29
+    },
+    {
+     "printed": "24",
+     "pdf": 5,
+     "source": 30
+    },
+    {
+     "printed": "25",
+     "pdf": 6,
+     "source": 31
+    },
+    {
+     "printed": "26",
+     "pdf": 7,
+     "source": 32
+    },
+    {
+     "printed": "27",
+     "pdf": 8,
+     "source": 33
+    }
+   ],
+   "words": 1191,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Three: Expressing location, pp. 20–27. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-ch-03.md",
+     "bytes": 12240,
+     "sha256": "9cea8aad6b18c09dfcd9e9b7e915e6e13c2a5dab40094430e7db697241cb1460"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-ch-03.pdf",
+     "bytes": 826424,
+     "sha256": "831243a83119edd6aa34ee7263031d15d6edb15385566d331e5a5d839eff4bd4"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Introduction",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3.1: Expressing location using ‘in’, ‘on’ and ‘at’",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Nengai and Penny, the Parrot",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3.2: Expressing location using ‘under’, ‘over’ and ‘near’",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Class meeting in Mkulima Hall",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3.3: Expressing location using ‘inside, in front of, beside, and behind’",
+     "page": "26"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "20",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-020-1.jpg",
+     "printed_words": [],
+     "description": "A boy is swimming in a river. On the bank, women wash clothes and carry water, and cattle stand by the water.",
+     "bytes": 19471,
+     "sha256": "0a3c19e9012225e95ef5b21566f69adde37e3af1c4b4fc13c44f1e6c8e26d68b",
+     "width": 288,
+     "height": 290
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "21",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-021-1.jpg",
+     "printed_words": [
+      "CCLA"
+     ],
+     "description": "A bottle of soda stands on a wooden table.",
+     "bytes": 24828,
+     "sha256": "5e4cbceddd522b777c589e134a25a1dd472adc2c70a6a12b16b8b4e26f8baab7",
+     "width": 561,
+     "height": 399
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "21",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-021-2.jpg",
+     "printed_words": [],
+     "description": "A schoolgirl in a white blouse and blue skirt stands at an open door.",
+     "bytes": 19522,
+     "sha256": "8e335538763caed9c74e3ad9ed3d53c9984be0758455efa834c03bbefa1f9aed",
+     "width": 324,
+     "height": 453
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "22",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-022-1.jpg",
+     "printed_words": [],
+     "description": "A wooden table with a glass, a brush and a comb on top of it, and a bucket and a basin under it.",
+     "bytes": 41142,
+     "sha256": "2afffca85dedf57807671ad13f87254340bcf3fab50797fa7d0666cf4ed0a004",
+     "width": 658,
+     "height": 524
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-023-1.jpg",
+     "printed_words": [],
+     "description": "Two children throw a ball to each other over a boy who is playing in the sand between them.",
+     "bytes": 8525,
+     "sha256": "d3ef0bbf79df5b4c96cf0aaaf2b14a8311806ee2569b5179f6d0fb6685efac50",
+     "width": 328,
+     "height": 147
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-023-2.jpg",
+     "printed_words": [],
+     "description": "An eagle flies above a hen and her chicks near a house.",
+     "bytes": 14058,
+     "sha256": "0e2f79b810adbda78fb3c44945f37c2cfbf2633d487d421c142f307e8885b55d",
+     "width": 378,
+     "height": 283
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-024-1.jpg",
+     "printed_words": [],
+     "description": "A girl runs after a boy among trees.",
+     "bytes": 24283,
+     "sha256": "ccf0809d156fd260e0f5027488f25e3bf7faf80f7321ff604aa7e9a63b75b2b6",
+     "width": 373,
+     "height": 281
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-024-2.jpg",
+     "printed_words": [],
+     "description": "A table with a glass, a brush and a comb on top, and a bucket and a basin under it.",
+     "bytes": 18862,
+     "sha256": "81af39608373512c6bec3ad996db2d0be36e0d1418703ed99b24a7bc49decd3d",
+     "width": 390,
+     "height": 285
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-024-3.jpg",
+     "printed_words": [],
+     "description": "A boy sits on a cloth under a tree and reads.",
+     "bytes": 24779,
+     "sha256": "983ae40053894ef1f603508d0a6e6f6e428f161f6e7849c42b8e7baa7405b95c",
+     "width": 371,
+     "height": 335
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-024-4.jpg",
+     "printed_words": [],
+     "description": "A girl in a blue dress stands beside a black dog that sits next to a kennel.",
+     "bytes": 31342,
+     "sha256": "f00dcd79a7faf1532a9435ffa1ac5995591d5ef8cd1202150e16cd166cdcce0a",
+     "width": 312,
+     "height": 335
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-026-1.jpg",
+     "printed_words": [],
+     "description": "An old woman with a walking stick walks behind a girl who carries a basket on her head.",
+     "bytes": 14605,
+     "sha256": "7151dd68350902dc01efad05e5cbdaf8708327f9fb981566278f00c58da9f194",
+     "width": 242,
+     "height": 202
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-026-2.jpg",
+     "printed_words": [],
+     "description": "An old man with a stick walks behind an old woman.",
+     "bytes": 18118,
+     "sha256": "f8974be638e33e2851326d63088dc9a477416f3c2e248dea60ef63a499134df1",
+     "width": 290,
+     "height": 264
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-026-3.jpg",
+     "printed_words": [],
+     "description": "A hen walks ahead of a line of chicks.",
+     "bytes": 14152,
+     "sha256": "5fb5c182f97a2c5e2f13cb5538b26a9b8495d976ce357468cae39699c11c0013",
+     "width": 320,
+     "height": 220
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-026-4.jpg",
+     "printed_words": [],
+     "description": "Pupils sit on the floor inside a classroom and watch three pupils who stand in front of them holding papers.",
+     "bytes": 26769,
+     "sha256": "617676682bf1b0f13ed86118390dfe5d8f910437fe3848d228fbc557953e381f",
+     "width": 354,
+     "height": 270
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-026-5.jpg",
+     "printed_words": [],
+     "description": "A small boy stands next to a tall man and points up.",
+     "bytes": 11653,
+     "sha256": "13b522a869b0b22f308f14f950a6e54e4969a308d593aa602710b12264b89c1d",
+     "width": 187,
+     "height": 281
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "english-std-04-em-pb-2024-ch-03-pic-026-6.jpg",
+     "printed_words": [],
+     "description": "A white cat sits next to a wooden chair.",
+     "bytes": 13287,
+     "sha256": "60855ab4a9bef9e50668983b9291b88016604b793d1f7cf31cc03adf40a356b4",
+     "width": 272,
+     "height": 273
+    }
+   ],
+   "notes": [
+    {
+     "page": "20",
+     "note": "“Tumani”: Printed like this in the book; the instruction above spells the name Tumaini."
+    },
+    {
+     "page": "25",
+     "note": "“There were no enough chairs”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "english-std-04-em-pb-2024-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Unit Four",
+   "title": "Expressing past events",
+   "status": "verified",
+   "printed_pages": [
+    "28",
+    "38"
+   ],
+   "pages": [
+    {
+     "printed": "28",
+     "pdf": 1,
+     "source": 34
+    },
+    {
+     "printed": "29",
+     "pdf": 2,
+     "source": 35
+    },
+    {
+     "printed": "30",
+     "pdf": 3,
+     "source": 36
+    },
+    {
+     "printed": "31",
+     "pdf": 4,
+     "source": 37
+    },
+    {
+     "printed": "32",
+     "pdf": 5,
+     "source": 38
+    },
+    {
+     "printed": "33",
+     "pdf": 6,
+     "source": 39
+    },
+    {
+     "printed": "34",
+     "pdf": 7,
+     "source": 40
+    },
+    {
+     "printed": "35",
+     "pdf": 8,
+     "source": 41
+    },
+    {
+     "printed": "36",
+     "pdf": 9,
+     "source": 42
+    },
+    {
+     "printed": "37",
+     "pdf": 10,
+     "source": 43
+    },
+    {
+     "printed": "38",
+     "pdf": 11,
+     "source": 44
+    }
+   ],
+   "words": 2070,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Four: Expressing past events, pp. 28–38. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-ch-04.md",
+     "bytes": 15231,
+     "sha256": "611defc48e3a89b92ac6d0bf79b968fb0bb49bbf265d00dbcf73f769afb30e14"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-ch-04.pdf",
+     "bytes": 1144983,
+     "sha256": "ddcfa352039cacc8e5a73576b2a7a91fe7e975d06aa885498593a41da2638ff2"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Introduction",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4.1: Expressing past events using simple past",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4.2: Asking and responding to questions in the past- simple past",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "A trip to the village",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4.3: Expressing past events using past continuous tense",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4.4: Asking and responding to questions in the past - continuous",
+     "page": "36"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "33",
+     "file": "english-std-04-em-pb-2024-ch-04-pic-033-1.jpg",
+     "printed_words": [],
+     "description": "A blue bus with passengers drives on a road through a national park with zebras, giraffes, antelopes and a lion.",
+     "bytes": 68108,
+     "sha256": "47bde964fb993ffe152335f45a0bb85686c3c6b559ca57e7c8b6f03ef18d6c52",
+     "width": 808,
+     "height": 514
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "35",
+     "file": "english-std-04-em-pb-2024-ch-04-pic-035-1.jpg",
+     "printed_words": [],
+     "description": "A young man waters flowers in a garden with a watering can.",
+     "bytes": 29361,
+     "sha256": "f143c58de6970ac5d2ecadc2a528b0b9ec7933b4c7c97a51fd38d1e3557c34ae",
+     "width": 323,
+     "height": 338
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "35",
+     "file": "english-std-04-em-pb-2024-ch-04-pic-035-2.jpg",
+     "printed_words": [],
+     "description": "A woman washes clothes in a basin beside a stream and a small waterfall.",
+     "bytes": 28984,
+     "sha256": "2cc9fd9fff79582cdb55203696408eb0709bcb9e9426b0a1e19aba8a6b2c067b",
+     "width": 320,
+     "height": 338
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "english-std-04-em-pb-2024-ch-04-pic-036-1.jpg",
+     "printed_words": [],
+     "description": "A girl sits on the grass and plays a guitar.",
+     "bytes": 20373,
+     "sha256": "dbede01ce4e3d3923ebf537c6bfdb634fbf1ab2360cbb05410b6a20dbd6f0bf8",
+     "width": 320,
+     "height": 308
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "english-std-04-em-pb-2024-ch-04-pic-036-2.jpg",
+     "printed_words": [],
+     "description": "A pupil with closed eyes sits at a desk and reads a braille book with the fingers.",
+     "bytes": 17347,
+     "sha256": "79dbb9a741431dffa544f5d0525579f1004ce8c513e839d71cf0c6f00d5e553c",
+     "width": 336,
+     "height": 292
+    }
+   ],
+   "notes": [
+    {
+     "page": "30",
+     "note": "“I saw antelopes stood”: Printed like this in the book."
+    },
+    {
+     "page": "32",
+     "note": "In the book some squares of the crossword are shaded to show the examples: flew (first column, rows 1 to 4), forgot (the slanting line from the top left corner) and stood (the slanting line from row 8 to row 12)."
+    },
+    {
+     "page": "32",
+     "note": "“Yes, Kemy and Jane did the homework?”: The long answers in row 5 end with question marks in the book."
+    },
+    {
+     "page": "34",
+     "note": "“Mikunguni”: Printed like this in the book; the story spells the village Mkunguni."
+    }
+   ]
+  },
+  {
+   "id": "english-std-04-em-pb-2024-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Unit Five",
+   "title": "Expressing result and reason",
+   "status": "verified",
+   "printed_pages": [
+    "39",
+    "44"
+   ],
+   "pages": [
+    {
+     "printed": "39",
+     "pdf": 1,
+     "source": 45
+    },
+    {
+     "printed": "40",
+     "pdf": 2,
+     "source": 46
+    },
+    {
+     "printed": "41",
+     "pdf": 3,
+     "source": 47
+    },
+    {
+     "printed": "42",
+     "pdf": 4,
+     "source": 48
+    },
+    {
+     "printed": "43",
+     "pdf": 5,
+     "source": 49
+    },
+    {
+     "printed": "44",
+     "pdf": 6,
+     "source": 50
+    }
+   ],
+   "words": 1000,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Five: Expressing result and reason, pp. 39–44. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-ch-05.md",
+     "bytes": 8303,
+     "sha256": "e0510c0d02777f6205fad1476ad2553d3000dbf4ec08ca3880542aed128ffee6"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-ch-05.pdf",
+     "bytes": 588177,
+     "sha256": "7abfbd20e0d530702147e81984b61b7670dead13df3643ec10fc88fdb3c9fc2a"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Introduction",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5.1: Expressing result using ‘so’",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The lost goats",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5.2: Expressing reason using ‘because’",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Naomi and Nyamizi’s hobbies",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "44"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "43",
+     "file": "english-std-04-em-pb-2024-ch-05-pic-043-1.jpg",
+     "printed_words": [],
+     "description": "Two pupils stand side by side: one in school uniform with a school bag, the other in a pink blouse and skirt holding a tennis racket.",
+     "bytes": 35424,
+     "sha256": "10d37bbf6f52f61383d7ce4ff80de4342cde7cf81223f8f40479c6dbd7ab3885",
+     "width": 441,
+     "height": 462
+    }
+   ],
+   "notes": [
+    {
+     "page": "39",
+     "note": "“It was raining, so I brought an umbrella.”: Printed like this in the book; the sentence above it says “bought”."
+    },
+    {
+     "page": "42",
+     "note": "“I brought an umbrella, because it was raining.”: Printed like this in the book; the sentence above it says “bought”."
+    }
+   ]
+  },
+  {
+   "id": "english-std-04-em-pb-2024-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Unit Six",
+   "title": "Taking part in conversations",
+   "status": "verified",
+   "printed_pages": [
+    "45",
+    "53"
+   ],
+   "pages": [
+    {
+     "printed": "45",
+     "pdf": 1,
+     "source": 51
+    },
+    {
+     "printed": "46",
+     "pdf": 2,
+     "source": 52
+    },
+    {
+     "printed": "47",
+     "pdf": 3,
+     "source": 53
+    },
+    {
+     "printed": "48",
+     "pdf": 4,
+     "source": 54
+    },
+    {
+     "printed": "49",
+     "pdf": 5,
+     "source": 55
+    },
+    {
+     "printed": "50",
+     "pdf": 6,
+     "source": 56
+    },
+    {
+     "printed": "51",
+     "pdf": 7,
+     "source": 57
+    },
+    {
+     "printed": "52",
+     "pdf": 8,
+     "source": 58
+    },
+    {
+     "printed": "53",
+     "pdf": 9,
+     "source": 59
+    }
+   ],
+   "words": 1909,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Six: Taking part in conversations, pp. 45–53. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-ch-06.md",
+     "bytes": 13991,
+     "sha256": "342abcc813f1645d39333246ee58812471e49c7a5d3d8657f2e73798bdc6e4f5"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-ch-06.pdf",
+     "bytes": 1095071,
+     "sha256": "d19277d4fe00beec7b62b21d0b82b59afdad10ae3be858b7998e6ef5ac410df9"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Introduction",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6.1: Taking part in conversations at home",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "A hard-working daughter",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6.2: Taking part in an interview at school",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6.3: Taking part in conversations at hospital",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Oddo falls sick",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6.4: Taking part in conversations at a market",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Hellen goes shopping",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6.5: Taking part in conversations at a railway station",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "52"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "50",
+     "file": "english-std-04-em-pb-2024-ch-06-pic-050-1.jpg",
+     "printed_words": [],
+     "description": "At a market stall, a seller puts fruit into the basket of a woman in a green headscarf.",
+     "bytes": 59232,
+     "sha256": "373ceba308170da7889a447ff457374ba6b180ac9bc4048aa481028f79211bb2",
+     "width": 556,
+     "height": 389
+    }
+   ],
+   "notes": [
+    {
+     "page": "49",
+     "note": "“frequently experience breathing difficulties than usual”: Printed like this in the book."
+    },
+    {
+     "page": "51",
+     "note": "“How many kilogram of maize flour”: Printed like this in the book."
+    },
+    {
+     "page": "52",
+     "note": "“aroud”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "english-std-04-em-pb-2024-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Unit Seven",
+   "title": "Reading for comprehension",
+   "status": "verified",
+   "printed_pages": [
+    "54",
+    "64"
+   ],
+   "pages": [
+    {
+     "printed": "54",
+     "pdf": 1,
+     "source": 60
+    },
+    {
+     "printed": "55",
+     "pdf": 2,
+     "source": 61
+    },
+    {
+     "printed": "56",
+     "pdf": 3,
+     "source": 62
+    },
+    {
+     "printed": "57",
+     "pdf": 4,
+     "source": 63
+    },
+    {
+     "printed": "58",
+     "pdf": 5,
+     "source": 64
+    },
+    {
+     "printed": "59",
+     "pdf": 6,
+     "source": 65
+    },
+    {
+     "printed": "60",
+     "pdf": 7,
+     "source": 66
+    },
+    {
+     "printed": "61",
+     "pdf": 8,
+     "source": 67
+    },
+    {
+     "printed": "62",
+     "pdf": 9,
+     "source": 68
+    },
+    {
+     "printed": "63",
+     "pdf": 10,
+     "source": 69
+    },
+    {
+     "printed": "64",
+     "pdf": 11,
+     "source": 70
+    }
+   ],
+   "words": 2605,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Seven: Reading for comprehension, pp. 54–64. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-ch-07.md",
+     "bytes": 18046,
+     "sha256": "db728972aff19dad74639255109f9220122fbed098704ab0d4b7a8bf11156588"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-ch-07.pdf",
+     "bytes": 1354450,
+     "sha256": "775f57130108db290993fbbe98bcd817690e22966f81781f32965b29bbd88789"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Introduction",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7.1: Reading for general information",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kidoti comes late from school",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Thieves break into Mashaka’s shop",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7.2: Reading for specific information",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mrs Babu gets an accident",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "A phone call to Mrs Nyoni",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "63"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "62",
+     "file": "english-std-04-em-pb-2024-ch-07-pic-062-1.jpg",
+     "printed_words": [],
+     "description": "A woman in a pink skirt speaks excitedly into the handset of a telephone that stands on a table.",
+     "bytes": 32039,
+     "sha256": "7cca010884d48c13b4793e2e54b8cc6c40fbe4eddb82ee08a29a5252e7d8ac3c",
+     "width": 453,
+     "height": 424
+    }
+   ],
+   "notes": [
+    {
+     "page": "57",
+     "note": "“go and have a birth”: Printed like this in the book."
+    },
+    {
+     "page": "58",
+     "note": "“thieves broke Mashaka’s shop”: Printed like this in the book."
+    },
+    {
+     "page": "59",
+     "note": "“coversation”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "english-std-04-em-pb-2024-ch-08",
+   "kind": "chapter",
+   "number": 8,
+   "label": "Unit Eight",
+   "title": "The basic features of spoken English",
+   "status": "verified",
+   "printed_pages": [
+    "65",
+    "70"
+   ],
+   "pages": [
+    {
+     "printed": "65",
+     "pdf": 1,
+     "source": 71
+    },
+    {
+     "printed": "66",
+     "pdf": 2,
+     "source": 72
+    },
+    {
+     "printed": "67",
+     "pdf": 3,
+     "source": 73
+    },
+    {
+     "printed": "68",
+     "pdf": 4,
+     "source": 74
+    },
+    {
+     "printed": "69",
+     "pdf": 5,
+     "source": 75
+    },
+    {
+     "printed": "70",
+     "pdf": 6,
+     "source": 76
+    }
+   ],
+   "words": 870,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Eight: The basic features of spoken English, pp. 65–70. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-ch-08.md",
+     "bytes": 8905,
+     "sha256": "2a4efe5fee8d7de97aa06e80e0d31df9c16b9ae89317f4210496603577fda129"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-ch-08.pdf",
+     "bytes": 542803,
+     "sha256": "b5112be292e542a10bf8a194eec42f9789e96f1534c5fbe72822a3ed5832428d"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Introduction",
+     "page": "65"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8.1: Pronouncing words with similar sounds",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Meanings.",
+     "page": "66"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8.2: Conveying simple ideas using words with similar sounds",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8.3: Reading and writing words with opposite meanings",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8.4: Reading with appropriate stress and intonation",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The lost kitten",
+     "page": "70"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "68",
+     "file": "english-std-04-em-pb-2024-ch-08-pic-068-1.jpg",
+     "printed_words": [],
+     "description": "A large grey elephant.",
+     "bytes": 16487,
+     "sha256": "8f8684d1196ce2876fcfc1dbd50bda9a34cec012a60005de03cabab070e2a98b",
+     "width": 337,
+     "height": 263
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "68",
+     "file": "english-std-04-em-pb-2024-ch-08-pic-068-2.jpg",
+     "printed_words": [],
+     "description": "A small grey elephant.",
+     "bytes": 8158,
+     "sha256": "f5491031f78866de52a48c329d97dc8c1fda25316817eccd75b351056ff7e0a9",
+     "width": 196,
+     "height": 169
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "68",
+     "file": "english-std-04-em-pb-2024-ch-08-pic-068-3.jpg",
+     "printed_words": [],
+     "description": "A girl in school uniform carrying a school bag.",
+     "bytes": 9003,
+     "sha256": "aa3fc5fc26f300b9b0d53428e2941b94643eb742da2a518c3ca481e68e80baa9",
+     "width": 118,
+     "height": 285
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "68",
+     "file": "english-std-04-em-pb-2024-ch-08-pic-068-4.jpg",
+     "printed_words": [],
+     "description": "An old woman leaning on a walking stick.",
+     "bytes": 10823,
+     "sha256": "8ea70d273d7f9fff3c0540fd31cde27b25e9f984e4f6ff02bddf3b55ebdb853d",
+     "width": 160,
+     "height": 260
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "68",
+     "file": "english-std-04-em-pb-2024-ch-08-pic-068-5.jpg",
+     "printed_words": [],
+     "description": "A girl dressed in warm clothes, a head cover and a scarf.",
+     "bytes": 7228,
+     "sha256": "12e0477e9cce05993bee76d5d8a1918a2b2a4f8d10a9b67cd17d115ac35e3e98",
+     "width": 183,
+     "height": 245
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "68",
+     "file": "english-std-04-em-pb-2024-ch-08-pic-068-6.jpg",
+     "printed_words": [],
+     "description": "A girl in a light blouse and skirt standing under the sun.",
+     "bytes": 9390,
+     "sha256": "219fe2016b9e237b97245fccdce167c51a86d543a42969edfa56be7b46e58938",
+     "width": 177,
+     "height": 263
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "68",
+     "file": "english-std-04-em-pb-2024-ch-08-pic-068-7.jpg",
+     "printed_words": [],
+     "description": "A tall giraffe.",
+     "bytes": 7680,
+     "sha256": "b7d0b7ce73066a39a24330b25d379c5fc46ee957a709ee687eec585ba0d60054",
+     "width": 152,
+     "height": 260
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "68",
+     "file": "english-std-04-em-pb-2024-ch-08-pic-068-8.jpg",
+     "printed_words": [],
+     "description": "A hippopotamus.",
+     "bytes": 5749,
+     "sha256": "19e781bba76bf373e0ebe20ac270f14f2655c41a7cfb97caf20ce51d71dce974",
+     "width": 252,
+     "height": 151
+    }
+   ],
+   "notes": [
+    {
+     "page": "66",
+     "note": "“when you visit to Dar es Salaam”: Printed like this in the book."
+    },
+    {
+     "page": "66",
+     "note": "“My son baths the sun in the morning.”: Printed like this in the book."
+    },
+    {
+     "page": "67",
+     "note": "“No body sells dry cells.”: Printed like this in the book."
+    },
+    {
+     "page": "69",
+     "note": "“Use Amani’s gentle tone”: Printed like this in the book; the girl in the story is called Pendo."
+    }
+   ]
+  },
+  {
+   "id": "english-std-04-em-pb-2024-ch-09",
+   "kind": "chapter",
+   "number": 9,
+   "label": "Unit Nine",
+   "title": "Writing wishes and short messages",
+   "status": "verified",
+   "printed_pages": [
+    "71",
+    "76"
+   ],
+   "pages": [
+    {
+     "printed": "71",
+     "pdf": 1,
+     "source": 77
+    },
+    {
+     "printed": "72",
+     "pdf": 2,
+     "recovered": "Notice page made by the library for missing printed page(s) i, 72; it holds no textbook content, page 2"
+    },
+    {
+     "printed": "73",
+     "pdf": 3,
+     "source": 79
+    },
+    {
+     "printed": "74",
+     "pdf": 4,
+     "source": 80
+    },
+    {
+     "printed": "75",
+     "pdf": 5,
+     "source": 81
+    },
+    {
+     "printed": "76",
+     "pdf": 6,
+     "source": 82
+    }
+   ],
+   "words": 764,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Nine: Writing wishes and short messages, pp. 71–76. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-ch-09.md",
+     "bytes": 6759,
+     "sha256": "b48f3bab72625d97e54ff0acd733f0dd0a0c3b390d16ce49c19ded41d0e57c18"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-ch-09.pdf",
+     "bytes": 472015,
+     "sha256": "3d901f876313964f2ca564f699996ad1c8861c8f9c1f648da0a5b7d4d879472e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Introduction",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9.1: Writing best wishes",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9.2: Writing birthday wishes",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9.3: Writing congratulatory messages",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9.4: Writing best wishes message for various anniversaries",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9.5: Writing messages of appreciation",
+     "page": "75"
+    }
+   ],
+   "figures": [],
+   "notes": [
+    {
+     "page": "72",
+     "note": "“Page 72 is not available in this copy.”: This is a notice made by the library, not textbook text; the printed page is missing from the supplied file."
+    }
+   ]
+  },
+  {
+   "id": "english-std-04-em-pb-2024-ch-10",
+   "kind": "chapter",
+   "number": 10,
+   "label": "Unit Ten",
+   "title": "My daily routines",
+   "status": "verified",
+   "printed_pages": [
+    "77",
+    "82"
+   ],
+   "pages": [
+    {
+     "printed": "77",
+     "pdf": 1,
+     "source": 83
+    },
+    {
+     "printed": "78",
+     "pdf": 2,
+     "source": 84
+    },
+    {
+     "printed": "79",
+     "pdf": 3,
+     "source": 85
+    },
+    {
+     "printed": "80",
+     "pdf": 4,
+     "source": 86
+    },
+    {
+     "printed": "81",
+     "pdf": 5,
+     "source": 87
+    },
+    {
+     "printed": "82",
+     "pdf": 6,
+     "source": 88
+    }
+   ],
+   "words": 948,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Ten: My daily routines, pp. 77–82. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-ch-10.md",
+     "bytes": 7892,
+     "sha256": "ee24fdf1bd1a1614f391cf6ad0e4a0e04a2b4a2f02aa02d74f08c10a3a625e63"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-ch-10.pdf",
+     "bytes": 548448,
+     "sha256": "d3389203136657cb0edb189427ae7ee8a576a7c6c926fb7afce7f682020ff4fc"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Introduction",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 10.1: Identifying daily activities",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 10.2: Talking about routine activities",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Early morning routine",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "My Saturday routine",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Morning Routine",
+     "page": "82"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "77",
+     "file": "english-std-04-em-pb-2024-ch-10-pic-077-1.jpg",
+     "printed_words": [],
+     "description": "A boy sits on his bed under a mosquito net and stretches as he wakes up.",
+     "bytes": 20961,
+     "sha256": "c47e3a213646482b6c0bc703db63efcdf3d16b4ef19832045daed73456e7dc3d",
+     "width": 315,
+     "height": 325
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "77",
+     "file": "english-std-04-em-pb-2024-ch-10-pic-077-2.jpg",
+     "printed_words": [],
+     "description": "A boy bathes by pouring water over himself from a container.",
+     "bytes": 17145,
+     "sha256": "b4b7ed6f12a9d742a95b2d2fe85a205715b2def57001bea932c8cd6a91e42f5a",
+     "width": 256,
+     "height": 328
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "78",
+     "file": "english-std-04-em-pb-2024-ch-10-pic-078-1.jpg",
+     "printed_words": [],
+     "description": "A boy puts on his white school shirt beside a bed.",
+     "bytes": 14556,
+     "sha256": "49c468df78ad390b41442957c791a8941775c345ca071a600b677918916468f2",
+     "width": 292,
+     "height": 309
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "78",
+     "file": "english-std-04-em-pb-2024-ch-10-pic-078-2.jpg",
+     "printed_words": [],
+     "description": "A boy drinks a hot drink and eats at a table.",
+     "bytes": 18314,
+     "sha256": "0ec9a7dd1cfc0d784af9e408a735bdac9912cdd0685058c74dd716a873f10110",
+     "width": 351,
+     "height": 347
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "78",
+     "file": "english-std-04-em-pb-2024-ch-10-pic-078-3.jpg",
+     "printed_words": [],
+     "description": "A boy with a school bag walks away from a house along a path.",
+     "bytes": 20059,
+     "sha256": "553465dd9db181e3552b013bdeff19f02b606c422f940e467f698f4f3ec5dfbc",
+     "width": 310,
+     "height": 346
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "78",
+     "file": "english-std-04-em-pb-2024-ch-10-pic-078-4.jpg",
+     "printed_words": [],
+     "description": "The boy with his school bag walks back along the path towards the front.",
+     "bytes": 16376,
+     "sha256": "7f72c9b01a69d878385473e2dd391ff91285fe452afdee9b7fbf4fb9436938c5",
+     "width": 271,
+     "height": 346
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "english-std-04-em-pb-2024-ch-11",
+   "kind": "chapter",
+   "number": 11,
+   "label": "Unit Eleven",
+   "title": "Creative writing",
+   "status": "verified",
+   "printed_pages": [
+    "83",
+    "90"
+   ],
+   "pages": [
+    {
+     "printed": "83",
+     "pdf": 1,
+     "source": 89
+    },
+    {
+     "printed": "84",
+     "pdf": 2,
+     "source": 90
+    },
+    {
+     "printed": "85",
+     "pdf": 3,
+     "source": 91
+    },
+    {
+     "printed": "86",
+     "pdf": 4,
+     "source": 92
+    },
+    {
+     "printed": "87",
+     "pdf": 5,
+     "source": 93
+    },
+    {
+     "printed": "88",
+     "pdf": 6,
+     "source": 94
+    },
+    {
+     "printed": "89",
+     "pdf": 7,
+     "source": 95
+    },
+    {
+     "printed": "90",
+     "pdf": 8,
+     "source": 96
+    }
+   ],
+   "words": 864,
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Eleven: Creative writing, pp. 83–90. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-04-em-pb-2024-ch-11.md",
+     "bytes": 9574,
+     "sha256": "2940d72ff0b981369e1cb9d8961b2fde67974b7d772cdb329af41d6f59cc0ffe"
+    },
+    "pdf": {
+     "name": "english-std-04-em-pb-2024-ch-11.pdf",
+     "bytes": 688626,
+     "sha256": "9bc564a5a7c658154db0c1f0699284176bf13759b65f0f736c8b95dc0816639b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Introduction",
+     "page": "83"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 11.1: Writing simple sentences using pictures",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Questions",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 11.2: Using punctuation marks appropriately",
+     "page": "89"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Juma, the Curious Boy",
+     "page": "90"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "83",
+     "file": "english-std-04-em-pb-2024-ch-11-pic-083-1.jpg",
+     "printed_words": [
+      "SCHOOL BUS"
+     ],
+     "description": "Two schoolchildren climb into a yellow school bus with a driver inside, while a woman wearing a head cover stands behind them.",
+     "bytes": 70576,
+     "sha256": "44eb0471bd5543689be6936789e746aca74088b0d3c407c9b266ac5e6236f926",
+     "width": 762,
+     "height": 470
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "84",
+     "file": "english-std-04-em-pb-2024-ch-11-pic-084-1.jpg",
+     "printed_words": [],
+     "description": "A child sits on a branch of a mango tree and another child stands below, pointing up.",
+     "bytes": 33599,
+     "sha256": "715d2bfc3f6ec99c45c7220e20671506f815e67ec1cfcc7100354b9f29564fac",
+     "width": 339,
+     "height": 417
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "85",
+     "file": "english-std-04-em-pb-2024-ch-11-pic-085-1.jpg",
+     "printed_words": [],
+     "description": "A cat leaps after a running rat.",
+     "bytes": 15999,
+     "sha256": "af2e20e466d474d42ef0eac0c6b2441fb4204029d4799945063e083ad61180fe",
+     "width": 392,
+     "height": 327
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "85",
+     "file": "english-std-04-em-pb-2024-ch-11-pic-085-2.jpg",
+     "printed_words": [],
+     "description": "A dog chases a cock near a house.",
+     "bytes": 21672,
+     "sha256": "50c2b844e5eee063fc1a9f7c34645324350f032783f714e67c69c860aa4b76e0",
+     "width": 374,
+     "height": 280
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "86",
+     "file": "english-std-04-em-pb-2024-ch-11-pic-086-1.jpg",
+     "printed_words": [
+      "1"
+     ],
+     "description": "A covered pot stands on a lit charcoal stove.",
+     "bytes": 16617,
+     "sha256": "e0db51cbeb4036895c15ab9e370bde5505fff803f09907d59c7bde5e2aad7c58",
+     "width": 344,
+     "height": 345
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "86",
+     "file": "english-std-04-em-pb-2024-ch-11-pic-086-2.jpg",
+     "printed_words": [
+      "2"
+     ],
+     "description": "A girl rinses rice over a basin.",
+     "bytes": 17381,
+     "sha256": "c2979b5ce9bc17100d5316dc36a519e82b88282fe9675aa0ec4849d29c07eb75",
+     "width": 250,
+     "height": 341
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "86",
+     "file": "english-std-04-em-pb-2024-ch-11-pic-086-3.jpg",
+     "printed_words": [
+      "3"
+     ],
+     "description": "A girl sits and sorts rice on a winnowing tray.",
+     "bytes": 20644,
+     "sha256": "ee41c3c4234f88777c08c1e85192b82a3827875e13806d4c3a945d9b221b81f1",
+     "width": 294,
+     "height": 381
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "86",
+     "file": "english-std-04-em-pb-2024-ch-11-pic-086-4.jpg",
+     "printed_words": [
+      "4"
+     ],
+     "description": "A covered pot stands on a lit charcoal stove.",
+     "bytes": 17485,
+     "sha256": "6d6d353daac134014e4968eadb757174b585689da52038f635e247126e9357a9",
+     "width": 348,
+     "height": 349
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "87",
+     "file": "english-std-04-em-pb-2024-ch-11-pic-087-1.jpg",
+     "printed_words": [
+      "5"
+     ],
+     "description": "A person stirs rice with a wooden spoon in a pot on a stove.",
+     "bytes": 30948,
+     "sha256": "868b686ad15bb8ac9fb80dcc4b1d0543ab24a618d4bf73203955f0af39c239b3",
+     "width": 373,
+     "height": 466
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "87",
+     "file": "english-std-04-em-pb-2024-ch-11-pic-087-2.jpg",
+     "printed_words": [
+      "6"
+     ],
+     "description": "A person pours rice by hand into a pot of water on a stove.",
+     "bytes": 33104,
+     "sha256": "92279808e7d8136cd58736acf9890cad703892f9b370deee33eed3b06ac3ce26",
+     "width": 378,
+     "height": 469
+    }
+   ],
+   "notes": [
+    {
+     "page": "85",
+     "note": "“Once up a time”: Printed like this in the book."
+    },
+    {
+     "page": "87",
+     "note": "“socking of water”: Printed like this in the book."
+    },
+    {
+     "page": "88",
+     "note": "“Chinise”: Printed like this in the book."
+    },
+    {
+     "page": "88",
+     "note": "“Wednsday”: Printed like this in the book."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 97,
+  "figures_checked": 56,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures are listed only where they matter for understanding the figure.",
+   "Page i and page 72 are not available in this copy: a notice made by the library stands in their place, and nothing from the missing pages was filled in. Page 72 belongs to Activity 9.1 in Unit Nine. The file also has no back cover.",
+   "The page pictures come from an online reading copy: they carry a “FOR ONLINE READING ONLY” stamp and the address of another website. Neither is part of the book, and neither is in the text.",
+   "Printed pages i, 72 were missing in the supplied file. They were taken from: Notice page made by the library for missing printed page(s) i, 72; it holds no textbook content."
+  ],
+  "machine_agreement": {
+   "words": 16290,
+   "read_alike_by_two_programs": 16091,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-27",
+   "pages": [
+    "2",
+    "11",
+    "12",
+    "22",
+    "38",
+    "44",
+    "50",
+    "55",
+    "70",
+    "76",
+    "78",
+    "85"
+   ],
+   "words": 1701,
+   "word_differences": 0,
+   "identification_pages": [
+    "ii"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 121,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-27",
+   "summary": "First public version."
+  }
+ ]
+}
