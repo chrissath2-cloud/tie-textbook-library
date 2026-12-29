@@ -1,0 +1,200 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "standard-5-mathematics",
+ "date": "2026-12-29",
+ "summary": "Add Standard V Mathematics and Hisabati - Improved Curriculum 2025",
+ "made_for": {},
+ "adds": [
+  "mathematics-std-05-em-pb-2025",
+  "mathematics-std-05-km-pb-2025"
+ ],
+ "changes": {},
+ "files": [
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/book.json",
+   "sha256": "fdb7f5142ae39c9a37440d3350158ca44965637a4a8327f6ff6c2c5f137f2f98",
+   "bytes": 66218
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-01.md",
+   "sha256": "892fab464126c0301b5ade1dd4c28c67eae6e285e32ba50c96a945a1685ce725",
+   "bytes": 26441
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-01.pdf",
+   "sha256": "a8f39925ca7c620cf0d592a448fd8fc591f73aa3e8337528b22f5f54bf1b2399",
+   "bytes": 3112755
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-02.md",
+   "sha256": "8a95a458aa371f94a4587e2465a8d4722f9d3e57ddcfba3257828f35560ae1fd",
+   "bytes": 19112
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-02.pdf",
+   "sha256": "0085adb329e781edefaa37ca8b259cfc7c16a3e842e2b3f460657a897687274d",
+   "bytes": 2081289
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-03.md",
+   "sha256": "e3831e0cf455cc6af03893756c1ec4f362ee02658d5889cc54246942639eec3d",
+   "bytes": 22945
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-03.pdf",
+   "sha256": "d779abbcc1dabc38611c964c137d4c838a21b19d9eae68e9958b9f48184d7125",
+   "bytes": 3000120
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-04.md",
+   "sha256": "5d49bfcf70b4fcb1fa8e31365d1c7d4e5eb9603cc33b4987a048c4c90888de78",
+   "bytes": 14935
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-04.pdf",
+   "sha256": "ddfd7a6af00cabec685c3e24a07d101dec6292b8d4103b413b97890ed63bd67b",
+   "bytes": 2090733
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-05.md",
+   "sha256": "fd0e431285e8573278b8f9b2ba8d1de8eb52554e204a9f60cb7c3c01d321117f",
+   "bytes": 24560
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-05.pdf",
+   "sha256": "98af645d9f46622f343b425bdae6998d35062c3369129c20690b70bdce19a17e",
+   "bytes": 3301426
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-06.md",
+   "sha256": "b952bb6203534f6fc09266a7de59dba5b52f177b2c01b6a2d15ce91d2d282e4d",
+   "bytes": 24716
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-06.pdf",
+   "sha256": "511eadeabfbc9d49c6fe56679684db32fcb0203788dc64d5552b2b63835adb32",
+   "bytes": 3459777
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-07.md",
+   "sha256": "37174d401c7c2e79de879f18d185b538d62e9281d11bc5dbf757bb7760fc6a77",
+   "bytes": 17517
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-ch-07.pdf",
+   "sha256": "82dc603898833173ff0aab372a9fba9c1a6cc2d6ef9da218ea736bc0cf61fc4a",
+   "bytes": 2350887
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-figures.zip",
+   "sha256": "c16d867126c594009849ecdff778be2d62e29d4d7cd7c8b36b40b2376a107438",
+   "bytes": 596382
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-front.md",
+   "sha256": "82d0a399370e58dd93e0415f8bc41d3f50faed3a27416045258ef97e8d9d1707",
+   "bytes": 7003
+  },
+  {
+   "path": "content/mathematics/em/std-05/pb-2025/mathematics-std-05-em-pb-2025-front.pdf",
+   "sha256": "4b532fbf82e4a4096de0b0955a3ebaaaf96682c0970d94311405d8b2a3924dd3",
+   "bytes": 852035
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/book.json",
+   "sha256": "604cfb0b8dceec985edff1c8da8a82e1f272d4cc5533791e5d2943cb687668ab",
+   "bytes": 67406
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-01.md",
+   "sha256": "27df3d688fa47bf2eb2d303d474417729cf2ebdc0e4f7f3401c0a1de92c4ab1c",
+   "bytes": 26292
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-01.pdf",
+   "sha256": "a7605e27b3dd3fa8d70f74cb9ad8eb83c40671e528bd5ede81dff5fef7e22eb7",
+   "bytes": 3661530
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-02.md",
+   "sha256": "71fbe7288642b6df51223b21e5dd8bf035bbdb3bed8c73a906692f1ed7e7fb86",
+   "bytes": 18067
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-02.pdf",
+   "sha256": "a3c6432b5a4589e12b18f73f82b63036855b764ca30e7700d6514bc5047f61b6",
+   "bytes": 2406956
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-03.md",
+   "sha256": "9fd7be87ac25b5dfb6af3ac10e93ba057cef442b4fa637dd2b4f5fa5acd46008",
+   "bytes": 22839
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-03.pdf",
+   "sha256": "23dfabc2735d5d9c386838c41e299def9259967acf4667545909df7bcf3fce2d",
+   "bytes": 3518556
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-04.md",
+   "sha256": "6c5db6f1a6f3f201bff9b55966af4700e074b21b0ef85c1749ccf98ed2bc524d",
+   "bytes": 14136
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-04.pdf",
+   "sha256": "db4332d97451411f43e9069c0ad18fde6dcbb11e1d97eae92d369a90730023bc",
+   "bytes": 2484227
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-05.md",
+   "sha256": "0e3adf0a70b347ac7469c1b3fb12324f2c81b1756963810489a46d1d2b758771",
+   "bytes": 23867
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-05.pdf",
+   "sha256": "d70e4eaf84a8363efac0b329d8ba4d7b80dd5d804b8c3c8d0febc3167097322e",
+   "bytes": 3867846
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-06.md",
+   "sha256": "06aa976a94c2f016a74b300fea13e079246949e805c5c8cb218e7c566c3dc3f0",
+   "bytes": 24471
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-06.pdf",
+   "sha256": "83288a329a5bd9d5cadea07778e7ebcbe82cc077865b04b9b0b38649544d8153",
+   "bytes": 3673709
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-07.md",
+   "sha256": "2554353cced34703d12528204b5a408a2be20c340db3d2f942b091a8169404aa",
+   "bytes": 17466
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-ch-07.pdf",
+   "sha256": "ab02bb9446865ae0190b5357c85101438ce82b90a151a58848881e79e65ca878",
+   "bytes": 61369
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-figures.zip",
+   "sha256": "118403a0183e56b0023f902bf80e7161eace55e3cad8ab59eb2aade5f179a359",
+   "bytes": 890301
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-front.md",
+   "sha256": "9ce08e495bb7ab15eb8ac54341ae23bd943c8c6dfa3322eb4c5d2f04c7f66a45",
+   "bytes": 7200
+  },
+  {
+   "path": "content/mathematics/km/std-05/pb-2025/mathematics-std-05-km-pb-2025-front.pdf",
+   "sha256": "daf9513f9fa8d64cb61c003ada983697f1d0bfec4a67dba69f65b907602ecf84",
+   "bytes": 995538
+  },
+  {
+   "path": "ledger/identifiers.json",
+   "sha256": "04d6e28f57c1a4dcba1594858d7f4917e299291bd2bb363f1dd562554706216a",
+   "bytes": 3720
+  }
+ ],
+ "delete_by_hand": []
+}

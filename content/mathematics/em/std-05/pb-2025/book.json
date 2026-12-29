@@ -1,0 +1,3237 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "mathematics-std-05-em-pb-2025",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-29",
+ "identity": {
+  "title": "Mathematics Pupil’s Book Standard Five",
+  "subject": "mathematics",
+  "subject_name": "Mathematics",
+  "medium": "em",
+  "language": "en",
+  "level": "std-05",
+  "level_name": "Standard Five",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2025,
+  "publication": "Published 2019",
+  "edition": "Revised 2025",
+  "isbn": "978-9912-765-02-3",
+  "syllabus": "2023",
+  "approval": {
+   "number": "2065",
+   "date": "31 May 2025",
+   "wording": "This book was approved by the Ministry of Education, Science and Technology on 31st May 2025 as a Textbook for Standard Five in Primary Schools in Tanzania as per 2023 Syllabus."
+  }
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2025",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2025). Mathematics Pupil’s Book Standard Five. Revised 2025. ISBN 978-9912-765-02-3. Athanas Inspires AI Textbook Library, mathematics-std-05-em-pb-2025, version 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Std 5 Mathematics - WazaElimu.com.pdf",
+    "sha256": "0a2e054c23ad947bb4f1c50f890d9a19c9df686e2bec442669fbf26308350b97",
+    "bytes": 24635722,
+    "pages": 145
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 145,
+ "complete": true,
+ "figures_pack": {
+  "name": "mathematics-std-05-em-pb-2025-figures.zip",
+  "files": 28,
+  "cover": {
+   "file": "mathematics-std-05-em-pb-2025-cover.jpg",
+   "bytes": 55172,
+   "sha256": "0e050627a29da5961601764f3069a9b5927c7fe14b1fe03bce0885b941d3ebb7",
+   "width": 520,
+   "height": 740
+  },
+  "bytes": 596382,
+  "sha256": "c16d867126c594009849ecdff778be2d62e29d4d7cd7c8b36b40b2376a107438"
+ },
+ "parts": [
+  {
+   "id": "mathematics-std-05-em-pb-2025-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "vi"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    }
+   ],
+   "words": 633,
+   "citation": "Tanzania Institute of Education (2025). Mathematics Pupil’s Book Standard Five. Revised 2025. ISBN 978-9912-765-02-3. Athanas Inspires AI Textbook Library, mathematics-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-em-pb-2025-front.md",
+     "bytes": 7003,
+     "sha256": "82d0a399370e58dd93e0415f8bc41d3f50faed3a27416045258ef97e8d9d1707"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-em-pb-2025-front.pdf",
+     "bytes": 852035,
+     "sha256": "4b532fbf82e4a4096de0b0955a3ebaaaf96682c0970d94311405d8b2a3924dd3"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mathematics",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pupil’s Book",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Standard Five",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mathematics",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pupil’s Book",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Standard Five",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "THE UNITED REPUBLIC OF TANZANIA",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "MINISTRY OF EDUCATION, SCIENCE AND TECHNOLOGY",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Certificate of Approval",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgements",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "v"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "mathematics-std-05-em-pb-2025-front-pic-cover-1.jpg",
+     "printed_words": [
+      "x+",
+      "51",
+      "3",
+      "7 cm",
+      "2.8 cm"
+     ],
+     "description": "The cover picture shows a beam balance with x plus eight oranges on one pan and twelve oranges on the other, a diagram of three joined circles with 51 at the top, 3 at the bottom left and an empty circle at the bottom right, and a compact disc with measurements of 7 cm and 2.8 cm.",
+     "bytes": 65759,
+     "sha256": "ccf0a11609f22884cc429b0e675c57a3a67f0f1b6368339eec5b4699e844796d",
+     "width": 1095,
+     "height": 612
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "v",
+     "file": "mathematics-std-05-em-pb-2025-front-pic-v-1.jpg",
+     "printed_words": [
+      "QR code"
+     ],
+     "description": "A square QR code with a small emblem in the middle, printed below the address of the TIE e-Library.",
+     "bytes": 14745,
+     "sha256": "9b8f56cf5704ca2f2742f95ca88acf6bda549939ad29ff2ea2a937a36d61424b",
+     "width": 260,
+     "height": 204
+    }
+   ],
+   "notes": [
+    {
+     "page": "ii",
+     "note": "“Dar es Saalam”: Printed like this in the book."
+    },
+    {
+     "page": "v",
+     "note": "“interms”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-em-pb-2025-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Chapter One",
+   "title": "Measurements of length, mass and volume",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "22"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 16,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 17,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 18,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 19,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 20,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 21,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 22,
+     "source": 29
+    }
+   ],
+   "words": 3744,
+   "citation": "Tanzania Institute of Education (2025). Mathematics Pupil’s Book Standard Five. Revised 2025. ISBN 978-9912-765-02-3. Chapter 1: Measurements of length, mass and volume, pp. 1–22. Athanas Inspires AI Textbook Library, mathematics-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-em-pb-2025-ch-01.md",
+     "bytes": 26441,
+     "sha256": "892fab464126c0301b5ade1dd4c28c67eae6e285e32ba50c96a945a1685ce725"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-em-pb-2025-ch-01.pdf",
+     "bytes": 3112755,
+     "sha256": "a8f39925ca7c620cf0d592a448fd8fc591f73aa3e8337528b22f5f54bf1b2399"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Multiplication of metric units",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Measurements of length",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Measuring lengths of various things",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Measurements of mass",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Measuring of different objects",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Measurements of volume",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Measuring the volume of water by using bottles",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Division of metric units",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 5",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4: Measurements of length, mass and volume through online lessons",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Summary",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "20"
+    }
+   ],
+   "figures": [],
+   "notes": [
+    {
+     "page": "1",
+     "note": "“milimetres”: Printed like this in the book."
+    },
+    {
+     "page": "19",
+     "note": "“bags of groundnuts weighs”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-em-pb-2025-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Chapter Two",
+   "title": "Circumference and area of a circle",
+   "status": "verified",
+   "printed_pages": [
+    "23",
+    "36"
+   ],
+   "pages": [
+    {
+     "printed": "23",
+     "pdf": 1,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 2,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 3,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 4,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 5,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 6,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 7,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 8,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 9,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 10,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 11,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 12,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 13,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 14,
+     "source": 43
+    }
+   ],
+   "words": 2290,
+   "citation": "Tanzania Institute of Education (2025). Mathematics Pupil’s Book Standard Five. Revised 2025. ISBN 978-9912-765-02-3. Chapter 2: Circumference and area of a circle, pp. 23–36. Athanas Inspires AI Textbook Library, mathematics-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-em-pb-2025-ch-02.md",
+     "bytes": 19112,
+     "sha256": "8a95a458aa371f94a4587e2465a8d4722f9d3e57ddcfba3257828f35560ae1fd"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-em-pb-2025-ch-02.pdf",
+     "bytes": 2081289,
+     "sha256": "0085adb329e781edefaa37ca8b259cfc7c16a3e842e2b3f460657a897687274d"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Concept of Pi",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Finding the approximate value of Pi",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Circumference of a circle",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Using Pi to measure the circumference of a circle",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Area of a circle",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Finding the area of a circle",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4: Learning the area and circumference of a circle through online lessons",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Summary",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "35"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "25",
+     "file": "mathematics-std-05-em-pb-2025-ch-02-pic-025-1.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "O"
+     ],
+     "description": "A bicycle tyre seen from the side, with centre O marked by a red dot. Point A is at the left, B at the top, C at the right and D at the bottom; dashed red lines join A to C and O to B, and red arrows go clockwise around the outside of the tyre.",
+     "bytes": 38192,
+     "sha256": "a98af7deb7e8a03461c1b4b6aba35e24211e7e53c03f69bd63610f5d4ca72bde",
+     "width": 585,
+     "height": 482
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "mathematics-std-05-em-pb-2025-ch-02-pic-026-1.jpg",
+     "printed_words": [
+      "14 cm"
+     ],
+     "description": "A circle with a horizontal line through its centre, marked by a dot. An arrow from the centre to the right edge is labelled 14 cm.",
+     "bytes": 9588,
+     "sha256": "0da37a66ece5bf31389cbd95654175e2f078c5a1bbd84387e790442bb66f59c0",
+     "width": 284,
+     "height": 286
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "mathematics-std-05-em-pb-2025-ch-02-pic-027-1.jpg",
+     "printed_words": [
+      "7 cm"
+     ],
+     "description": "A semi-circle standing on its straight side, with a dot at the middle of that side. A double arrow under the straight side is labelled 7 cm.",
+     "bytes": 15189,
+     "sha256": "435a77e98a7dd04d86373469e3de76b8cef3f66057d4bc9a0ac3ed3a4d10798b",
+     "width": 386,
+     "height": 270
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "28",
+     "file": "mathematics-std-05-em-pb-2025-ch-02-pic-028-1.jpg",
+     "printed_words": [
+      "4.2 dm"
+     ],
+     "description": "A circle with its diameter drawn through the centre, marked by a dot, and a double arrow along the diameter labelled 4.2 dm.",
+     "bytes": 10087,
+     "sha256": "252de0b1bd6ad289f716fa1b1a03a08905459174a839cd4e3e4def328a181107",
+     "width": 303,
+     "height": 303
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "29",
+     "file": "mathematics-std-05-em-pb-2025-ch-02-pic-029-1.jpg",
+     "printed_words": [
+      "20 cm",
+      "20 cm"
+     ],
+     "description": "An S-shaped figure made of two semi-circles joined by one straight line: the left semi-circle lies below the line and the right one above it. A dot marks the centre of each, and each diameter is labelled 20 cm.",
+     "bytes": 12160,
+     "sha256": "8856e949a068ca144f164809471929009e1494568bf79df959ff04b51df7b090",
+     "width": 539,
+     "height": 277
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "30",
+     "file": "mathematics-std-05-em-pb-2025-ch-02-pic-030-1.jpg",
+     "printed_words": [
+      "200 m",
+      "100 m"
+     ],
+     "description": "A playing ground shaped as a rectangle with a semi-circle at each short end, the ends of the rectangle shown by dashed lines. The straight part is labelled 200 m and the width 100 m.",
+     "bytes": 13802,
+     "sha256": "e2536cf5bda729dc953a54b1edb1ae0f01206b965622b8de3c0c605e4ae49ae8",
+     "width": 553,
+     "height": 248
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "30",
+     "file": "mathematics-std-05-em-pb-2025-ch-02-pic-030-2.jpg",
+     "printed_words": [],
+     "description": "A circle divided by straight lines through its centre into 16 equal parts.",
+     "bytes": 14451,
+     "sha256": "9455daec18032718961a5f133676e4e1f7571d055c2124400ec463e6639c3083",
+     "width": 261,
+     "height": 262
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "31",
+     "file": "mathematics-std-05-em-pb-2025-ch-02-pic-031-1.jpg",
+     "printed_words": [
+      "Length",
+      "Width"
+     ],
+     "description": "The 16 parts of the circle placed side by side, pointing up and down in turn, to make a shape like a rectangle. A double arrow above it is labelled Length and one at the right side is labelled Width.",
+     "bytes": 29294,
+     "sha256": "8d633a9fc0290e2bfa82449546dd37a5cb76b4c5f6c276c0d271690a95a29e7e",
+     "width": 617,
+     "height": 277
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "34",
+     "file": "mathematics-std-05-em-pb-2025-ch-02-pic-034-1.jpg",
+     "printed_words": [
+      "7 cm",
+      "2.8 cm"
+     ],
+     "description": "A compact disc with a light circle in the middle. A double arrow across the light circle is labelled 2.8 cm, and a double arrow from the light circle to the outer edge is labelled 7 cm.",
+     "bytes": 16747,
+     "sha256": "e4ab0fa1b85f631a875a25b7bdc63479dad1ba5ed016f72c9fe9d79e28882a09",
+     "width": 322,
+     "height": 320
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "mathematics-std-05-em-pb-2025-ch-02-pic-036-1.jpg",
+     "printed_words": [
+      "20 m",
+      "30 m"
+     ],
+     "description": "A shaded half ring, curved on the left and open on the right. A double arrow across the inner opening is labelled 20 m, and a double arrow across the outer edge is labelled 30 m.",
+     "bytes": 10986,
+     "sha256": "7e50c265704f818d917548d4e28c1ace16b648d4f6c26ece948aa319798f48bc",
+     "width": 251,
+     "height": 315
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "mathematics-std-05-em-pb-2025-ch-02-pic-036-2.jpg",
+     "printed_words": [
+      "14 cm"
+     ],
+     "description": "A square with a light circle inside it that touches all four sides; the corners outside the circle are shaded. An arrow from the centre of the circle to its edge is labelled 14 cm.",
+     "bytes": 8864,
+     "sha256": "4b84c2f47d3e022566f8247898995c0115d187bc0949979259facb02f961b041",
+     "width": 246,
+     "height": 241
+    }
+   ],
+   "notes": [
+    {
+     "page": "24",
+     "note": "“areas of a circles”: Printed like this in the book."
+    },
+    {
+     "page": "25",
+     "note": "“sorounding”: Printed like this in the book."
+    },
+    {
+     "page": "33",
+     "note": "“= 88 × 88 × 22/88” and “= 616 m”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-em-pb-2025-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Chapter Three",
+   "title": "Types, factors and multiples of numbers",
+   "status": "verified",
+   "printed_pages": [
+    "37",
+    "57"
+   ],
+   "pages": [
+    {
+     "printed": "37",
+     "pdf": 1,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 2,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 3,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 4,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 5,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 6,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 7,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 8,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 9,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 10,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 11,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 12,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 13,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 14,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 15,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 16,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 17,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 18,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 19,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 20,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 21,
+     "source": 64
+    }
+   ],
+   "words": 3445,
+   "citation": "Tanzania Institute of Education (2025). Mathematics Pupil’s Book Standard Five. Revised 2025. ISBN 978-9912-765-02-3. Chapter 3: Types, factors and multiples of numbers, pp. 37–57. Athanas Inspires AI Textbook Library, mathematics-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-em-pb-2025-ch-03.md",
+     "bytes": 22945,
+     "sha256": "e3831e0cf455cc6af03893756c1ec4f362ee02658d5889cc54246942639eec3d"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-em-pb-2025-ch-03.pdf",
+     "bytes": 3000120,
+     "sha256": "d779abbcc1dabc38611c964c137d4c838a21b19d9eae68e9958b9f48184d7125"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Types of numbers",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Even numbers",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Identifying even numbers from 1 up to 12 by using counters",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Odd numbers",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Identifying odd numbers from 1 up to 20 by using counters",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Prime numbers",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Identifying all prime numbers between 1 up to 100",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Factor of a number",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Finding factors of a number by using prime numbers",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4: Identifying prime numbers by using factors",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "47"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Greatest Common Factor (GCF)",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Multiples of numbers",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 7",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Lowest Common Multiple (LCM)",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 8",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5: Identifying types of numbers, factors and multiples of numbers through online lessons",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Summary",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "56"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "46",
+     "file": "mathematics-std-05-em-pb-2025-ch-03-pic-046-1.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "8",
+      "4",
+      "8"
+     ],
+     "description": "The number 8 in a circle with four short branches to its factors: 1, 2, 4 and 8.",
+     "bytes": 5700,
+     "sha256": "90a2e9abd45e1994a5bdac4d1bbd8d5614142fcdf96c3d5745e5fa1d25e97467",
+     "width": 176,
+     "height": 199
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "46",
+     "file": "mathematics-std-05-em-pb-2025-ch-03-pic-046-2.jpg",
+     "printed_words": [
+      "36",
+      "2",
+      "18",
+      "2",
+      "9",
+      "3",
+      "3"
+     ],
+     "description": "A factor tree. 36 branches into 2 and 18; 18 into 2 and 9; 9 into 3 and 3.",
+     "bytes": 16771,
+     "sha256": "6d3290ab68157053ebd7e0254ca4c8f2bdc01209c4b1806690d6bc0b7c158c30",
+     "width": 446,
+     "height": 482
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "47",
+     "file": "mathematics-std-05-em-pb-2025-ch-03-pic-047-1.jpg",
+     "printed_words": [
+      "56",
+      "2",
+      "28",
+      "2",
+      "14",
+      "2",
+      "7",
+      "7",
+      "1"
+     ],
+     "description": "A factor tree. 56 branches into 2 and 28; 28 into 2 and 14; 14 into 2 and 7; 7 into 7 and 1.",
+     "bytes": 19926,
+     "sha256": "82a067fd33ac8fb6f2ffc49f2a740ec43ba7439c60f23ea6d3b1f444384360b6",
+     "width": 403,
+     "height": 426
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "47",
+     "file": "mathematics-std-05-em-pb-2025-ch-03-pic-047-2.jpg",
+     "printed_words": [
+      "(a) 30",
+      "2",
+      "3",
+      "(b) 60",
+      "30",
+      "2",
+      "3",
+      "5",
+      "(c) 51",
+      "3"
+     ],
+     "description": "Three factor trees with empty circles to fill. In (a), 30 branches into 2 and an empty circle, which branches into 3 and an empty circle. In (b), 60 branches into an empty circle and 30, 30 into 2 and an empty circle, and that circle into 3 and 5. In (c), 51 branches into 3 and an empty circle.",
+     "bytes": 36659,
+     "sha256": "f7139a2baafc3e6a445012c093f8fb092955b626f119c8832f90aec6cffaf940",
+     "width": 908,
+     "height": 387
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "52",
+     "file": "mathematics-std-05-em-pb-2025-ch-03-pic-052-1.jpg",
+     "printed_words": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "description": "A number line with arrows at both ends, marked from 0 to 10.",
+     "bytes": 8626,
+     "sha256": "04dce9a0ff4fd84b15ff0062b1d10b69b9befddbf8861ec29f958544f98fb97e",
+     "width": 686,
+     "height": 97
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "52",
+     "file": "mathematics-std-05-em-pb-2025-ch-03-pic-052-2.jpg",
+     "printed_words": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "description": "A number line marked from 0 to 10 with three curved arrows that jump from 0 to 3, from 3 to 6 and from 6 to 9.",
+     "bytes": 13265,
+     "sha256": "14519a5cf7bab51434c6ac435f2ffcf83ccc8c8b524a4181b4189ae4fd66fec7",
+     "width": 684,
+     "height": 163
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "52",
+     "file": "mathematics-std-05-em-pb-2025-ch-03-pic-052-3.jpg",
+     "printed_words": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+     ],
+     "description": "A number line with arrows at both ends, marked from 0 to 22.",
+     "bytes": 17095,
+     "sha256": "44904a11901de0c0c71c38fb8dda61f227256a88cf139cd5636053bfb3878a7a",
+     "width": 1047,
+     "height": 81
+    }
+   ],
+   "notes": [
+    {
+     "page": "38",
+     "note": "“patten”: Printed like this in the book."
+    },
+    {
+     "page": "42",
+     "note": "“There is no any number divisible by 5.” (115 is in the list of step 3)”: Printed like this in the book."
+    },
+    {
+     "page": "43",
+     "note": "“substract”: Printed like this in the book."
+    },
+    {
+     "page": "54",
+     "note": "“the product of the prime factors 2, 2, 3 and 5” (the line above it has 2×2×2×3×5)”: Printed like this in the book."
+    },
+    {
+     "page": "56",
+     "note": "“has a exactly”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-em-pb-2025-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Chapter Four",
+   "title": "Fractions",
+   "status": "verified",
+   "printed_pages": [
+    "58",
+    "74"
+   ],
+   "pages": [
+    {
+     "printed": "58",
+     "pdf": 1,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 2,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 3,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 4,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 5,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 6,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 7,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 8,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 9,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 10,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 11,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 12,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 13,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 14,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 15,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 16,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 17,
+     "source": 81
+    }
+   ],
+   "words": 2358,
+   "citation": "Tanzania Institute of Education (2025). Mathematics Pupil’s Book Standard Five. Revised 2025. ISBN 978-9912-765-02-3. Chapter 4: Fractions, pp. 58–74. Athanas Inspires AI Textbook Library, mathematics-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-em-pb-2025-ch-04.md",
+     "bytes": 14935,
+     "sha256": "5d49bfcf70b4fcb1fa8e31365d1c7d4e5eb9603cc33b4987a048c4c90888de78"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-em-pb-2025-ch-04.pdf",
+     "bytes": 2090733,
+     "sha256": "ddfd7a6af00cabec685c3e24a07d101dec6292b8d4103b413b97890ed63bd67b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Types of fractions",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Fractions with different denominators",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Addition of fractions with different denominators",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Addition of fractions with different denominators",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Subtraction of fractions with different denominators",
+     "page": "63"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Subtraction of fractions with different denominators",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Addition of mixed numbers",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Subtraction of mixed numbers",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3: Learning more about fraction with different denominator and mixed numbers through online lessons",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Summary",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "73"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "60",
+     "file": "mathematics-std-05-em-pb-2025-ch-04-pic-060-1.jpg",
+     "printed_words": [
+      "2/4 + 1/4 = 3/4"
+     ],
+     "description": "Three circles, each cut into four equal parts: the first has two parts shaded (2/4), plus the second with one part shaded (1/4), equals the third with three parts shaded (3/4).",
+     "bytes": 28217,
+     "sha256": "0270876712bcf4428f3a6009713f92262a232c25f953412e7d3e7e41af70dcc2",
+     "width": 951,
+     "height": 319
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "64",
+     "file": "mathematics-std-05-em-pb-2025-ch-04-pic-064-1.jpg",
+     "printed_words": [
+      "3/4",
+      "2/4"
+     ],
+     "description": "A bar cut into four equal parts with three parts shaded. A brace above marks three parts as 3/4, and a brace below marks two of them as 2/4.",
+     "bytes": 7199,
+     "sha256": "8b00cc25a47c2d6933e62f087ffa7b6018e0645d356435c6b9cfbf3598f19f86",
+     "width": 281,
+     "height": 225
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "64",
+     "file": "mathematics-std-05-em-pb-2025-ch-04-pic-064-2.jpg",
+     "printed_words": [
+      "1/4"
+     ],
+     "description": "A bar cut into four equal parts with one part shaded, marked 1/4 by a brace below.",
+     "bytes": 5691,
+     "sha256": "59eee079bdcd06ed90a3979c7d54f0a82af3c63395a4e24adc650ad516c16072",
+     "width": 277,
+     "height": 140
+    }
+   ],
+   "notes": [
+    {
+     "page": "59",
+     "note": "“an improper fractions”: Printed like this in the book."
+    },
+    {
+     "page": "59",
+     "note": "“1/3  2/6” is printed without an equals sign.”: Printed like this in the book."
+    },
+    {
+     "page": "60",
+     "note": "“denimonator”: Printed like this in the book."
+    },
+    {
+     "page": "61",
+     "note": "“The Greatest Common Factor of 5 and 9 is 45”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-em-pb-2025-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Chapter Five",
+   "title": "Decimals",
+   "status": "verified",
+   "printed_pages": [
+    "75",
+    "97"
+   ],
+   "pages": [
+    {
+     "printed": "75",
+     "pdf": 1,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 2,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 3,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 4,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 5,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 6,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 7,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 8,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 9,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 10,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 11,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 12,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 13,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 14,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 15,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 16,
+     "source": 97
+    },
+    {
+     "printed": "91",
+     "pdf": 17,
+     "source": 98
+    },
+    {
+     "printed": "92",
+     "pdf": 18,
+     "source": 99
+    },
+    {
+     "printed": "93",
+     "pdf": 19,
+     "source": 100
+    },
+    {
+     "printed": "94",
+     "pdf": 20,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 21,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 22,
+     "source": 103
+    },
+    {
+     "printed": "97",
+     "pdf": 23,
+     "source": 104
+    }
+   ],
+   "words": 3699,
+   "citation": "Tanzania Institute of Education (2025). Mathematics Pupil’s Book Standard Five. Revised 2025. ISBN 978-9912-765-02-3. Chapter 5: Decimals, pp. 75–97. Athanas Inspires AI Textbook Library, mathematics-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-em-pb-2025-ch-05.md",
+     "bytes": 24560,
+     "sha256": "fd0e431285e8573278b8f9b2ba8d1de8eb52554e204a9f60cb7c3c01d321117f"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-em-pb-2025-ch-05.pdf",
+     "bytes": 3301426,
+     "sha256": "98af645d9f46622f343b425bdae6998d35062c3369129c20690b70bdce19a17e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Multiplication of decimals",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Multiplication of decimals by decimals",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Measurements of shirt",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Multiplication of two decimal places with one decimal place",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Multiplying decimals by whole numbers",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Division of decimals",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Division of decimals by whole numbers",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "82"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Division of whole numbers by decimals",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Division of decimals by decimals",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Converting decimals into fractions",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "87"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "88"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Converting fractions into decimals",
+     "page": "89"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "89"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "90"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "91"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "92"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 7",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Changing percentages into fractions",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "93"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 8",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Changing percentages into decimals",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "95"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 9",
+     "page": "95"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Multiplying and dividing decimals through online lessons",
+     "page": "96"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Summary",
+     "page": "96"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "97"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "76",
+     "file": "mathematics-std-05-em-pb-2025-ch-05-pic-076-1.jpg",
+     "printed_words": [
+      "tape measure"
+     ],
+     "description": "A man seen from behind, wearing a green shirt, while another person's hands hold a tape measure across his shoulders.",
+     "bytes": 28376,
+     "sha256": "d0f4bac7d48aae2c9d22efc242de3ee20401a875b9a7eb4bb913b4b58c58173c",
+     "width": 453,
+     "height": 362
+    }
+   ],
+   "notes": [
+    {
+     "page": "77",
+     "note": "“apper”: Printed like this in the book."
+    },
+    {
+     "page": "78",
+     "note": "“327.425 × 7 =” (the steps and the answer use 327.435)”: Printed like this in the book."
+    },
+    {
+     "page": "81",
+     "note": "“by 10 to remove the decimal places” (the solution multiplies by 100)”: Printed like this in the book."
+    },
+    {
+     "page": "83",
+     "note": "“by 100 to remove the decimals” (the solution multiplies by 10)”: Printed like this in the book."
+    },
+    {
+     "page": "85",
+     "note": "“Divide 5232 by 5 to get 1046.5” (the solution gives 1046.4)”: Printed like this in the book."
+    },
+    {
+     "page": "87",
+     "note": "“(a) 0.125 (a) 10.06” (both parts are lettered (a))”: Printed like this in the book."
+    },
+    {
+     "page": "90",
+     "note": "“Subtruct”: Printed like this in the book."
+    },
+    {
+     "page": "94",
+     "note": "“fullfilled”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-em-pb-2025-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Chapter Six",
+   "title": "Algebra",
+   "status": "verified",
+   "printed_pages": [
+    "98",
+    "123"
+   ],
+   "pages": [
+    {
+     "printed": "98",
+     "pdf": 1,
+     "source": 105
+    },
+    {
+     "printed": "99",
+     "pdf": 2,
+     "source": 106
+    },
+    {
+     "printed": "100",
+     "pdf": 3,
+     "source": 107
+    },
+    {
+     "printed": "101",
+     "pdf": 4,
+     "source": 108
+    },
+    {
+     "printed": "102",
+     "pdf": 5,
+     "source": 109
+    },
+    {
+     "printed": "103",
+     "pdf": 6,
+     "source": 110
+    },
+    {
+     "printed": "104",
+     "pdf": 7,
+     "source": 111
+    },
+    {
+     "printed": "105",
+     "pdf": 8,
+     "source": 112
+    },
+    {
+     "printed": "106",
+     "pdf": 9,
+     "source": 113
+    },
+    {
+     "printed": "107",
+     "pdf": 10,
+     "source": 114
+    },
+    {
+     "printed": "108",
+     "pdf": 11,
+     "source": 115
+    },
+    {
+     "printed": "109",
+     "pdf": 12,
+     "source": 116
+    },
+    {
+     "printed": "110",
+     "pdf": 13,
+     "source": 117
+    },
+    {
+     "printed": "111",
+     "pdf": 14,
+     "source": 118
+    },
+    {
+     "printed": "112",
+     "pdf": 15,
+     "source": 119
+    },
+    {
+     "printed": "113",
+     "pdf": 16,
+     "source": 120
+    },
+    {
+     "printed": "114",
+     "pdf": 17,
+     "source": 121
+    },
+    {
+     "printed": "115",
+     "pdf": 18,
+     "source": 122
+    },
+    {
+     "printed": "116",
+     "pdf": 19,
+     "source": 123
+    },
+    {
+     "printed": "117",
+     "pdf": 20,
+     "source": 124
+    },
+    {
+     "printed": "118",
+     "pdf": 21,
+     "source": 125
+    },
+    {
+     "printed": "119",
+     "pdf": 22,
+     "source": 126
+    },
+    {
+     "printed": "120",
+     "pdf": 23,
+     "source": 127
+    },
+    {
+     "printed": "121",
+     "pdf": 24,
+     "source": 128
+    },
+    {
+     "printed": "122",
+     "pdf": 25,
+     "source": 129
+    },
+    {
+     "printed": "123",
+     "pdf": 26,
+     "source": 130
+    }
+   ],
+   "words": 3919,
+   "citation": "Tanzania Institute of Education (2025). Mathematics Pupil’s Book Standard Five. Revised 2025. ISBN 978-9912-765-02-3. Chapter 6: Algebra, pp. 98–123. Athanas Inspires AI Textbook Library, mathematics-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-em-pb-2025-ch-06.md",
+     "bytes": 24716,
+     "sha256": "b952bb6203534f6fc09266a7de59dba5b52f177b2c01b6a2d15ce91d2d282e4d"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-em-pb-2025-ch-06.pdf",
+     "bytes": 3459777,
+     "sha256": "511eadeabfbc9d49c6fe56679684db32fcb0203788dc64d5552b2b63835adb32"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "98"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The concept of algebra",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Algebraic expressions",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "100"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Addition and subtraction of algebraic terms",
+     "page": "100"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "102"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 5",
+     "page": "102"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "103"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Multiplication of algebraic terms",
+     "page": "103"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "103"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "104"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "104"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "104"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Division of algebraic terms",
+     "page": "105"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "105"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "105"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "106"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "106"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Equations",
+     "page": "106"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1: Explaining the concept of equations",
+     "page": "107"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "108"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "108"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solving simple equations",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Addition in simple equations",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "110"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "110"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "111"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "112"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Subtraction in simple equations",
+     "page": "113"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "113"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "114"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "114"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 7",
+     "page": "115"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Multiplication in simple equations",
+     "page": "115"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "116"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "116"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 8",
+     "page": "117"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Division in simple equations",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "119"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 9",
+     "page": "119"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Solving simple equations with a variable on both sides",
+     "page": "120"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "120"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "120"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 10",
+     "page": "121"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2: Algebra through online lessons",
+     "page": "121"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Summary",
+     "page": "122"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "123"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "99",
+     "file": "mathematics-std-05-em-pb-2025-ch-06-pic-099-1.jpg",
+     "printed_words": [
+      "2b",
+      "Coefficient",
+      "Variable"
+     ],
+     "description": "The term 2b inside an oval. An arrow from 2 points to the word Coefficient and an arrow from b points to the word Variable.",
+     "bytes": 17625,
+     "sha256": "f0b76b49d68efd23192488437f1bf2f2c598347ddf4e5f1bed72e7959c474b02",
+     "width": 400,
+     "height": 279
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "107",
+     "file": "mathematics-std-05-em-pb-2025-ch-06-pic-107-1.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C"
+     ],
+     "description": "A flat wooden plank resting on the middle of a wedge-shaped wooden block. The left end of the plank is labelled A, the right end B and the block C.",
+     "bytes": 33869,
+     "sha256": "ea92e267fc8a4408a0a9440fde79dcc70ab4a07565fab2542afca5bc2b43a0ed",
+     "width": 1010,
+     "height": 356
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "108",
+     "file": "mathematics-std-05-em-pb-2025-ch-06-pic-108-1.jpg",
+     "printed_words": [
+      "x+"
+     ],
+     "description": "A beam balance. The left pan, which is lower, holds x plus eight oranges; the right pan, which is higher, holds twelve oranges.",
+     "bytes": 37453,
+     "sha256": "5852b68dd9bb05ad354e3da4a3a54831bea2b41b1bd4e0fd55b0c64e8769f1e1",
+     "width": 1092,
+     "height": 401
+    }
+   ],
+   "notes": [
+    {
+     "page": "100",
+     "note": "“substracted”: Printed like this in the book."
+    },
+    {
+     "page": "121",
+     "note": "“understatnding”: Printed like this in the book."
+    },
+    {
+     "page": "123",
+     "note": "“queation”: Printed like this in the book."
+    },
+    {
+     "page": "123",
+     "note": "“13. 0.5f×0.25”: Printed like this in the book: the number 13 is used twice and there is no number 15."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-em-pb-2025-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Chapter Seven",
+   "title": "Financial mathematics",
+   "status": "verified",
+   "printed_pages": [
+    "124",
+    "138"
+   ],
+   "pages": [
+    {
+     "printed": "124",
+     "pdf": 1,
+     "source": 131
+    },
+    {
+     "printed": "125",
+     "pdf": 2,
+     "source": 132
+    },
+    {
+     "printed": "126",
+     "pdf": 3,
+     "source": 133
+    },
+    {
+     "printed": "127",
+     "pdf": 4,
+     "source": 134
+    },
+    {
+     "printed": "128",
+     "pdf": 5,
+     "source": 135
+    },
+    {
+     "printed": "129",
+     "pdf": 6,
+     "source": 136
+    },
+    {
+     "printed": "130",
+     "pdf": 7,
+     "source": 137
+    },
+    {
+     "printed": "131",
+     "pdf": 8,
+     "source": 138
+    },
+    {
+     "printed": "132",
+     "pdf": 9,
+     "source": 139
+    },
+    {
+     "printed": "133",
+     "pdf": 10,
+     "source": 140
+    },
+    {
+     "printed": "134",
+     "pdf": 11,
+     "source": 141
+    },
+    {
+     "printed": "135",
+     "pdf": 12,
+     "source": 142
+    },
+    {
+     "printed": "136",
+     "pdf": 13,
+     "source": 143
+    },
+    {
+     "printed": "137",
+     "pdf": 14,
+     "source": 144
+    },
+    {
+     "printed": "138",
+     "pdf": 15,
+     "source": 145
+    }
+   ],
+   "words": 2750,
+   "citation": "Tanzania Institute of Education (2025). Mathematics Pupil’s Book Standard Five. Revised 2025. ISBN 978-9912-765-02-3. Chapter 7: Financial mathematics, pp. 124–138. Athanas Inspires AI Textbook Library, mathematics-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-em-pb-2025-ch-07.md",
+     "bytes": 17517,
+     "sha256": "37174d401c7c2e79de879f18d185b538d62e9281d11bc5dbf757bb7760fc6a77"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-em-pb-2025-ch-07.pdf",
+     "bytes": 2350887,
+     "sha256": "82dc603898833173ff0aab372a9fba9c1a6cc2d6ef9da218ea736bc0cf61fc4a"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "124"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "124"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Profit and loss",
+     "page": "124"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Word problems involving sales and purchases",
+     "page": "125"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "125"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "125"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 3",
+     "page": "126"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 4",
+     "page": "127"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 5",
+     "page": "128"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "129"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Invoice",
+     "page": "130"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 1",
+     "page": "131"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example 2",
+     "page": "132"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "133"
+    },
+    {
+     "kind": "task",
+     "title": "Activity: Financial mathematics through online lessons",
+     "page": "136"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Summary",
+     "page": "136"
+    },
+    {
+     "kind": "task",
+     "title": "Revision exercise",
+     "page": "136"
+    }
+   ],
+   "figures": [],
+   "notes": [
+    {
+     "page": "130",
+     "note": "“payed”: Printed like this in the book."
+    },
+    {
+     "page": "133",
+     "note": "“@ sh 1,500”: Printed like this in the book."
+    },
+    {
+     "page": "133",
+     "note": "“from her sister”: Printed like this in the book."
+    },
+    {
+     "page": "136",
+     "note": "“proft”: Printed like this in the book."
+    },
+    {
+     "page": "138",
+     "note": "“shs 1 500”: Printed like this in the book."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 145,
+  "figures_checked": 27,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures are listed only where they matter for understanding the figure.",
+   "The page pictures in the PDFs are smaller copies of the originals, made for reading on a screen."
+  ],
+  "machine_agreement": {
+   "words": 22838,
+   "read_alike_by_two_programs": 22302,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-29",
+   "pages": [
+    "2",
+    "11",
+    "24",
+    "39",
+    "42",
+    "70",
+    "93",
+    "95",
+    "111",
+    "119",
+    "122",
+    "136"
+   ],
+   "words": 1952,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 528,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "summary": "First public version."
+  }
+ ]
+}

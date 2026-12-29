@@ -1,0 +1,3240 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "mathematics-std-05-km-pb-2025",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-29",
+ "identity": {
+  "title": "Hisabati Kitabu cha Mwanafunzi Darasa la Tano",
+  "subject": "mathematics",
+  "subject_name": "Hisabati",
+  "medium": "km",
+  "language": "sw",
+  "level": "std-05",
+  "level_name": "Darasa la Tano",
+  "resource_type": "pb",
+  "resource_type_name": "Kitabu cha Mwanafunzi",
+  "publisher": "Taasisi ya Elimu Tanzania",
+  "year": 2025,
+  "publication": "Toleo la Pili 2025",
+  "edition": "Toleo la Pili 2025",
+  "isbn": "978-9912-765-00-9",
+  "syllabus": "2023",
+  "approval": {
+   "number": "2053",
+   "date": "31 Mei 2025",
+   "designation": "Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tano"
+  }
+ },
+ "rights": {
+  "notice": "© Taasisi ya Elimu Tanzania 2025",
+  "holder": "Taasisi ya Elimu Tanzania",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Taasisi ya Elimu Tanzania (2025). Hisabati Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Pili 2025. ISBN 978-9912-765-00-9. Athanas Inspires AI Textbook Library, mathematics-std-05-km-pb-2025, toleo 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Std 5 Hisabati with chapter 7.pdf",
+    "sha256": "bc48bc886d4dfa68802b1f7b2613702530a8b70cbf8146d3620e6ce24ff54208",
+    "bytes": 20461170,
+    "pages": 145
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 145,
+ "complete": true,
+ "figures_pack": {
+  "name": "mathematics-std-05-km-pb-2025-figures.zip",
+  "files": 34,
+  "cover": {
+   "file": "mathematics-std-05-km-pb-2025-cover.jpg",
+   "bytes": 48765,
+   "sha256": "e6afe6cf7604fb0db7dc8a2fe5e6570345bcb4d762634079f888f9b7e5b44c58",
+   "width": 520,
+   "height": 728
+  },
+  "bytes": 890301,
+  "sha256": "118403a0183e56b0023f902bf80e7161eace55e3cad8ab59eb2aade5f179a359"
+ },
+ "parts": [
+  {
+   "id": "mathematics-std-05-km-pb-2025-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Kurasa za mwanzo",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "vi"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    }
+   ],
+   "words": 682,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Hisabati Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Pili 2025. ISBN 978-9912-765-00-9. Athanas Inspires AI Textbook Library, mathematics-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-km-pb-2025-front.md",
+     "bytes": 7200,
+     "sha256": "9ce08e495bb7ab15eb8ac54341ae23bd943c8c6dfa3322eb4c5d2f04c7f66a45"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-km-pb-2025-front.pdf",
+     "bytes": 995538,
+     "sha256": "daf9513f9fa8d64cb61c003ada983697f1d0bfec4a67dba69f65b907602ecf84"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Hisabati",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kitabu cha Mwanafunzi",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Darasa la Tano",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Hisabati",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kitabu cha Mwanafunzi",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Darasa la Tano",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Cheti cha Ithibati",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shukurani",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "v"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "mathematics-std-05-km-pb-2025-front-pic-cover-1.jpg",
+     "printed_words": [
+      "x+",
+      "51",
+      "3",
+      "sm 7",
+      "sm 2.8",
+      "TAASISI YA ELIMU TANZANIA",
+      "ELIMU NI KAZI"
+     ],
+     "description": "Mizani yenye sahani mbili: upande wa kushoto kuna x+ na machungwa 8, upande wa kulia kuna machungwa 12. Chini kuna mchoro wa miduara mitatu iliyounganishwa (51 juu, 3 chini kushoto na mduara mtupu chini kulia) na picha ya diski yenye vipimo sm 7 na sm 2.8. Chini kuna nembo ya Taasisi ya Elimu Tanzania.",
+     "bytes": 98331,
+     "sha256": "1d343ffdf6ecde63b699a4c0caa8beedc0ae7ceacf9ae27b1033e568248300d2",
+     "width": 1131,
+     "height": 946
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "mathematics-std-05-km-pb-2025-front-pic-i-1.jpg",
+     "printed_words": [
+      "JAMHURI YA MUUNGANO WA TANZANIA",
+      "WIZARA YA ELIMU, SAYANSI NA TEKNOLOJIA",
+      "Cheti cha Ithibati",
+      "Na. 2053"
+     ],
+     "description": "Picha ya Cheti cha Ithibati chenye mpaka wa kijani, saini na jina la Kamishna wa Elimu. Maandishi ya cheti yameandikwa hapa chini.",
+     "bytes": 193402,
+     "sha256": "b1341dbc17be0958e2980a6c25fdc0db7afb40f5b6e1a7b97c984db11b076896",
+     "width": 679,
+     "height": 972
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "v",
+     "file": "mathematics-std-05-km-pb-2025-front-pic-v-1.jpg",
+     "printed_words": [],
+     "description": "Msimbo wa QR wenye nembo ndogo katikati.",
+     "bytes": 11801,
+     "sha256": "6d17790683bba4adce64450832378d19b4aa7adf1598e1d0d2f98539e109858a",
+     "width": 180,
+     "height": 191
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "mathematics-std-05-km-pb-2025-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Sura ya Kwanza",
+   "title": "Vipimo vya urefu, uzani na ujazo",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "22"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 16,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 17,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 18,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 19,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 20,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 21,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 22,
+     "source": 29
+    }
+   ],
+   "words": 3548,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Hisabati Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Pili 2025. ISBN 978-9912-765-00-9. Sura ya Kwanza: Vipimo vya urefu, uzani na ujazo, uk. 1–22. Athanas Inspires AI Textbook Library, mathematics-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-km-pb-2025-ch-01.md",
+     "bytes": 26292,
+     "sha256": "27df3d688fa47bf2eb2d303d474417729cf2ebdc0e4f7f3401c0a1de92c4ab1c"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-km-pb-2025-ch-01.pdf",
+     "bytes": 3661530,
+     "sha256": "a7605e27b3dd3fa8d70f74cb9ad8eb83c40671e528bd5ede81dff5fef7e22eb7"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Fikiri",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuzidisha vipimo vya metriki",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vipimo vya urefu",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya kwanza: Kupima urefu wa vitu mbalimbali",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa nne",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vipimo vya uzani",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya pili: Kupima vitu mbalimbali",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vipimo vya ujazo",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya tatu: Kupima ujazo wa maji kwa kutumia chupa",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kugawanya vipimo vya metriki",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa nne",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tano",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nne",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya nne: Kujifunza zaidi kuhusu vipimo vya urefu, uzani na ujazo kwa njia ya masomo ya mtandaoni",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Jikumbushe",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "20"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "1",
+     "file": "mathematics-std-05-km-pb-2025-ch-01-pic-001-1.jpg",
+     "printed_words": [],
+     "description": "Mchoro wa mvulana anayefikiri, ameweka kidole kwenye kidevu.",
+     "bytes": 9403,
+     "sha256": "2a1374673cf294bcfcd08ceee8756d6f4b6bc508f987ee8f66b6057ecf1c8f2b",
+     "width": 161,
+     "height": 187
+    }
+   ],
+   "notes": [
+    {
+     "page": "3",
+     "note": "“kisha jumlisha sm 36 na m 3”: Imechapwa hivyo katika hatua ya 7 ya Mfano wa kwanza; hesabu inayofuata inatumia m 36."
+    },
+    {
+     "page": "11",
+     "note": "“gm 15”: Imechapwa hivyo katika swali la 12 la Zoezi la pili; sehemu nyingine gramu imeandikwa g."
+    },
+    {
+     "page": "12",
+     "note": "“mL 5580”: Imechapwa hivyo katika hatua ya 3 ya Mfano wa pili; hatua hiyo hiyo inataja mL 5508."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-km-pb-2025-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Sura ya Pili",
+   "title": "Mzingo na eneo la duara",
+   "status": "verified",
+   "printed_pages": [
+    "23",
+    "36"
+   ],
+   "pages": [
+    {
+     "printed": "23",
+     "pdf": 1,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 2,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 3,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 4,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 5,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 6,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 7,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 8,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 9,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 10,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 11,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 12,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 13,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 14,
+     "source": 43
+    }
+   ],
+   "words": 2030,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Hisabati Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Pili 2025. ISBN 978-9912-765-00-9. Sura ya Pili: Mzingo na eneo la duara, uk. 23–36. Athanas Inspires AI Textbook Library, mathematics-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-km-pb-2025-ch-02.md",
+     "bytes": 18067,
+     "sha256": "71fbe7288642b6df51223b21e5dd8bf035bbdb3bed8c73a906692f1ed7e7fb86"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-km-pb-2025-ch-02.pdf",
+     "bytes": 2406956,
+     "sha256": "a3c6432b5a4589e12b18f73f82b63036855b764ca30e7700d6514bc5047f61b6"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Fikiri",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya Pai",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya kwanza: Kutafuta thamani ya Pai",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mzingo wa duara",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya pili: Kutumia Pai kutafuta mzingo wa duara",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa nne",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Eneo la duara",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya tatu: Kutafuta eneo la duara",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya nne: Kujifunza zaidi kuhusu eneo na mzingo wa duara kwa njia ya masomo ya mtandaoni",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Jikumbushe",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "35"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-023-1.jpg",
+     "printed_words": [],
+     "description": "Mchoro wa mvulana anayefikiri, ameweka kidole kwenye kidevu.",
+     "bytes": 9466,
+     "sha256": "ce01da69506c0247f7c89527a75e5674fabd0434132d75bf2ac9174fcddf4e40",
+     "width": 174,
+     "height": 188
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "25",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-025-1.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "O"
+     ],
+     "description": "Tairi la baiskeli lenye kitovu O. Nukta A iko kushoto, B juu, C kulia na D chini. Mistari ya nukta nukta inaunganisha A na C kupitia O, na B na O. Mishale myekundu kulizunguka inaonyesha mwelekeo kutoka A kwenda B, C, D na kurudi A.",
+     "bytes": 41096,
+     "sha256": "ee09ca82026f08d08e60c259a977435cc73af7e18684b58b6a3bd650fc5ae692",
+     "width": 653,
+     "height": 532
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-027-1.jpg",
+     "printed_words": [
+      "sm 14"
+     ],
+     "description": "Duara lenye kitovu na mstari uliopita kwenye kitovu. Nusu kipenyo, kutoka kitovu hadi ukingo wa kulia, kimeandikwa sm 14.",
+     "bytes": 9155,
+     "sha256": "7a7745a9bac2b11f20e08f24f71949ec9b51d36e0498f7f0946efda683bfaeb9",
+     "width": 296,
+     "height": 294
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-027-2.jpg",
+     "printed_words": [
+      "sm 7"
+     ],
+     "description": "Nusu duara lenye kitovu kwenye mstari wa chini. Kipenyo cha mstari huo ni sm 7.",
+     "bytes": 11187,
+     "sha256": "99ce3422ed1ecbc64fb91a0aaa5364e56535e8674f16200d4f4441438771e494",
+     "width": 385,
+     "height": 246
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "28",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-028-1.jpg",
+     "printed_words": [
+      "dm 4.2"
+     ],
+     "description": "Duara lenye kitovu. Kipenyo chake kimeandikwa dm 4.2.",
+     "bytes": 10200,
+     "sha256": "4303090990ed77b7d0c7e24502577865249b35d7fae74b2f400ac7e439bd61d7",
+     "width": 341,
+     "height": 330
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "29",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-029-1.jpg",
+     "printed_words": [
+      "sm 20",
+      "sm 20"
+     ],
+     "description": "Nusu duara mbili kwenye mstari mmoja ulionyooka: ya kushoto imeelekea chini na ya kulia imeelekea juu. Kila moja ina kitovu na kipenyo cha sm 20.",
+     "bytes": 13572,
+     "sha256": "061f3b20aba2c8c9a27038d111d828a9cf613c862e5fffc57fb22866d0243290",
+     "width": 567,
+     "height": 292
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "30",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-030-1.jpg",
+     "printed_words": [
+      "m 100",
+      "m 200"
+     ],
+     "description": "Kiwanja chenye mstatili katikati na nusu duara kila upande wa kushoto na kulia. Urefu wa mstatili ni m 200 na upana (kipenyo cha nusu duara) ni m 100.",
+     "bytes": 14433,
+     "sha256": "dc111272d363e423226e509695b7fb84d9166d7f1f82fbc0d9e587785adf0d7e",
+     "width": 633,
+     "height": 280
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "30",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-030-2.jpg",
+     "printed_words": [],
+     "description": "Duara lililogawanywa katika vipande 16 vilivyo sawa kwa mistari inayopita kwenye kitovu.",
+     "bytes": 15856,
+     "sha256": "6f358de3cae6cce4fd005d7390e402baacb74dc74eebeae520d712331013586a",
+     "width": 258,
+     "height": 261
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "31",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-031-1.jpg",
+     "printed_words": [
+      "Urefu",
+      "Upana"
+     ],
+     "description": "Vipande 16 vya duara vimepangwa vikipishana, nusu vikielekea juu na nusu chini, na kufanya umbo linalofanana na mstatili. Urefu umeonyeshwa juu na upana upande wa kulia.",
+     "bytes": 42931,
+     "sha256": "b49ee404aa750c431195c5712812dc27806b8222ba4552ff352c27ff71382574",
+     "width": 1058,
+     "height": 314
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "34",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-034-1.jpg",
+     "printed_words": [
+      "sm 7",
+      "sm 2.8"
+     ],
+     "description": "Diski nyeusi yenye duara dogo la rangi ya krimu katikati lenye kipenyo cha sm 2.8. Umbali kutoka ukingo wa duara dogo hadi ukingo wa nje ni sm 7.",
+     "bytes": 19721,
+     "sha256": "f93b31a3d52c03d1149b689e4ad9089ed0efc2dbaea7b6b92d14fbbf59b06e07",
+     "width": 396,
+     "height": 364
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-036-1.jpg",
+     "printed_words": [
+      "m 20",
+      "m 30"
+     ],
+     "description": "Umbo lenye rangi kama nusu pete (umbo la C), linalotokana na nusu duara mbili zenye kitovu kimoja. Kipenyo cha ndani ni m 20 na cha nje ni m 30.",
+     "bytes": 11987,
+     "sha256": "4a86ded8a2482ed956a85c92f211c0bf8202656e3a3bf0e9268cced534529631",
+     "width": 281,
+     "height": 352
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "mathematics-std-05-km-pb-2025-ch-02-pic-036-2.jpg",
+     "printed_words": [
+      "sm 14"
+     ],
+     "description": "Duara jeupe ndani ya mraba wa rangi ya mbao; duara linagusa pande za mraba. Nusu kipenyo cha duara ni sm 14.",
+     "bytes": 11071,
+     "sha256": "d2ebc35ae5efdd7078f68ca4ef3f711e67af52f856c1a339f7af6c2a331f4037",
+     "width": 316,
+     "height": 298
+    }
+   ],
+   "notes": [
+    {
+     "page": "25",
+     "note": "“baskeli”: Imechapwa hivyo kwa neno baiskeli katika aya ya mfano wa tairi."
+    },
+    {
+     "page": "25",
+     "note": "“AC, OB, OA, OC”: Katika kitabu herufi hizi zina mstari juu yake, kuonyesha vipande vya mstari."
+    },
+    {
+     "page": "32",
+     "note": "“au π ²”: Imechapwa hivyo mwishoni mwa maelezo; herufi r haionekani kati ya π na kipeo 2."
+    },
+    {
+     "page": "33",
+     "note": "“tafuata”: Imechapwa hivyo kwa neno tafuta."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-km-pb-2025-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Sura ya Tatu",
+   "title": "Aina, vigawo na vigawe vya namba",
+   "status": "verified",
+   "printed_pages": [
+    "37",
+    "57"
+   ],
+   "pages": [
+    {
+     "printed": "37",
+     "pdf": 1,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 2,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 3,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 4,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 5,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 6,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 7,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 8,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 9,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 10,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 11,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 12,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 13,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 14,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 15,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 16,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 17,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 18,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 19,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 20,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 21,
+     "source": 64
+    }
+   ],
+   "words": 3239,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Hisabati Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Pili 2025. ISBN 978-9912-765-00-9. Sura ya Tatu: Aina, vigawo na vigawe vya namba, uk. 37–57. Athanas Inspires AI Textbook Library, mathematics-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-km-pb-2025-ch-03.md",
+     "bytes": 22839,
+     "sha256": "9fd7be87ac25b5dfb6af3ac10e93ba057cef442b4fa637dd2b4f5fa5acd46008"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-km-pb-2025-ch-03.pdf",
+     "bytes": 3518556,
+     "sha256": "23dfabc2735d5d9c386838c41e299def9259967acf4667545909df7bcf3fce2d"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Fikiri",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Aina za namba",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Namba shufwa",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya kwanza: Kubainisha namba shufwa kati ya 1 hadi 12 kwa kutumia vihesabio",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Namba witiri",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya pili: Kubainisha namba witiri kuanzia 1 hadi 20 kwa kutumia vihesabio",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Namba tasa",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya tatu: Kubainisha namba tasa zote zilizopo kati ya namba 1 hadi 100",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kigawo cha namba",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nne",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutafuta vigawo vya namba kwa kutumia namba tasa",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya nne: Kubainisha namba tasa kwa kutumia vigawo",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tano",
+     "page": "47"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kigawo Kikubwa cha Shirika (KKS)",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa nne",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la sita",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kigawe cha namba",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "52"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la saba",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kigawe Kidogo cha Shirika (KDS)",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa nne",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nane",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya tano: Kubainisha aina za namba, vigawe na vigawo kwa njia ya masomo ya mtandaoni",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Jikumbushe",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "56"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "37",
+     "file": "mathematics-std-05-km-pb-2025-ch-03-pic-037-1.jpg",
+     "printed_words": [],
+     "description": "Mchoro wa mvulana anayefikiri, ameweka kidole kwenye kidevu.",
+     "bytes": 9410,
+     "sha256": "e8597cbc5308cb7f36333f1b3eceb72b833308c4b9585ed433bc3d293cb4a801",
+     "width": 174,
+     "height": 187
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "46",
+     "file": "mathematics-std-05-km-pb-2025-ch-03-pic-046-1.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "8",
+      "4",
+      "8"
+     ],
+     "description": "Duara lenye namba 8 katikati na matawi manne yanayoishia kwenye vigawo 1, 2, 4 na 8.",
+     "bytes": 6022,
+     "sha256": "fb60e134287fffdf43392ac27ab0963d8fa75817400ed5fa0d558eae7c8a1182",
+     "width": 176,
+     "height": 207
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "46",
+     "file": "mathematics-std-05-km-pb-2025-ch-03-pic-046-2.jpg",
+     "printed_words": [
+      "36",
+      "2",
+      "18",
+      "2",
+      "9",
+      "3",
+      "3"
+     ],
+     "description": "Ngoe ya 36: 36 inagawanyika kuwa 2 na 18; 18 kuwa 2 na 9; 9 kuwa 3 na 3.",
+     "bytes": 21426,
+     "sha256": "87deb36978d6313ee9550a6f55654c326fbcaa218a8e170f8fd06163cdc8e1c9",
+     "width": 532,
+     "height": 486
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "47",
+     "file": "mathematics-std-05-km-pb-2025-ch-03-pic-047-1.jpg",
+     "printed_words": [
+      "56",
+      "2",
+      "28",
+      "2",
+      "14",
+      "2",
+      "7",
+      "7",
+      "1"
+     ],
+     "description": "Ngoe ya 56: 56 kuwa 2 na 28; 28 kuwa 2 na 14; 14 kuwa 2 na 7; 7 kuwa 7 na 1.",
+     "bytes": 18426,
+     "sha256": "5a3c066a79923c139443de5a9f97a29142cbff4fd266f90ca4c689348eb9612e",
+     "width": 403,
+     "height": 444
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "47",
+     "file": "mathematics-std-05-km-pb-2025-ch-03-pic-047-2.jpg",
+     "printed_words": [
+      "(a) 30",
+      "2",
+      "3",
+      "(b) 60",
+      "30",
+      "2",
+      "3",
+      "5",
+      "(c) 51",
+      "3"
+     ],
+     "description": "Ngoe (a): 30 ina matawi 2 na duara tupu lenye matawi 3 na duara tupu. Ngoe (b): 60 ina matawi ya duara tupu na 30; 30 ina 2 na duara tupu lenye 3 na 5. Ngoe (c): 51 ina 3 na duara tupu.",
+     "bytes": 35405,
+     "sha256": "475663b6fd3806475dacd70dc9afb3d9b6f3063025f896a76b61094f6f9bef79",
+     "width": 905,
+     "height": 387
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "52",
+     "file": "mathematics-std-05-km-pb-2025-ch-03-pic-052-1.jpg",
+     "printed_words": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "description": "Mstari wa namba wenye mishale pande zote mbili, kuanzia 0 hadi 10.",
+     "bytes": 9920,
+     "sha256": "c083c0df64c688b213f743b5aac17ea41ac38122d4ad6fa85c761d00e8211ee0",
+     "width": 692,
+     "height": 98
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "52",
+     "file": "mathematics-std-05-km-pb-2025-ch-03-pic-052-2.jpg",
+     "printed_words": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "description": "Mstari wa namba kuanzia 0 hadi 10 wenye miruko mitatu: kutoka 0 hadi 3, 3 hadi 6 na 6 hadi 9.",
+     "bytes": 14719,
+     "sha256": "5f6ad5a74c746d39f12ff3146a5a9491cc96363308f7f1d5a730df9cdbeaef9c",
+     "width": 715,
+     "height": 168
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "52",
+     "file": "mathematics-std-05-km-pb-2025-ch-03-pic-052-3.jpg",
+     "printed_words": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22"
+     ],
+     "description": "Mstari wa namba wenye mishale pande zote mbili, kuanzia 0 hadi 22.",
+     "bytes": 18481,
+     "sha256": "bb10383b3356b84aa7780a20c7bbcd2cab953f19c9d6403c4ab65d6aeb37a152",
+     "width": 1058,
+     "height": 81
+    }
+   ],
+   "notes": [
+    {
+     "page": "54",
+     "note": "“zao la 2, 2, 3 na 5”: Imechapwa hivyo katika Mfano wa nne; hesabu iliyo juu yake ina 2 mara tatu (2 × 2 × 2 × 3 × 5)."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-km-pb-2025-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Sura ya Nne",
+   "title": "Sehemu",
+   "status": "verified",
+   "printed_pages": [
+    "58",
+    "74"
+   ],
+   "pages": [
+    {
+     "printed": "58",
+     "pdf": 1,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 2,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 3,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 4,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 5,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 6,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 7,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 8,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 9,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 10,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 11,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 12,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 13,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 14,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 15,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 16,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 17,
+     "source": 81
+    }
+   ],
+   "words": 2253,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Hisabati Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Pili 2025. ISBN 978-9912-765-00-9. Sura ya Nne: Sehemu, uk. 58–74. Athanas Inspires AI Textbook Library, mathematics-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-km-pb-2025-ch-04.md",
+     "bytes": 14136,
+     "sha256": "6c5db6f1a6f3f201bff9b55966af4700e074b21b0ef85c1749ccf98ed2bc524d"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-km-pb-2025-ch-04.pdf",
+     "bytes": 2484227,
+     "sha256": "db4332d97451411f43e9069c0ad18fde6dcbb11e1d97eae92d369a90730023bc"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Fikiri",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Aina za sehemu",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sehemu zenye asili tofauti",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya kwanza: Kujumlisha sehemu zenye asili tofauti",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kujumlisha sehemu zenye asili tofauti",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kutoa sehemu zenye asili tofauti",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya pili: Kutoa sehemu zenye asili tofauti",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "65"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kujumlisha namba mchanganyiko",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "69"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kutoa namba mchanganyiko",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nne",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya tatu: Kujifunza zaidi kutafuta sehemu zenye asili tofauti na namba mchanganyiko kwa njia ya masomo ya mtandaoni",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Jikumbushe",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "74"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "58",
+     "file": "mathematics-std-05-km-pb-2025-ch-04-pic-058-1.jpg",
+     "printed_words": [],
+     "description": "Mchoro wa mvulana anayefikiri, ameweka kidole kwenye kidevu.",
+     "bytes": 8419,
+     "sha256": "b356167129e1cbe190db507455a1c8156bc96e27476607f4b22da6bf8758dcbd",
+     "width": 161,
+     "height": 180
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "60",
+     "file": "mathematics-std-05-km-pb-2025-ch-04-pic-060-1.jpg",
+     "printed_words": [
+      "2/4 + 1/4 = 3/4"
+     ],
+     "description": "Miduara mitatu iliyogawanywa katika sehemu nne sawa: wa kwanza una sehemu 2 zenye kivuli (2/4), wa pili sehemu 1 (1/4) na wa tatu sehemu 3 (3/4), ikionyesha 2/4 + 1/4 = 3/4.",
+     "bytes": 34809,
+     "sha256": "7f1c59515a8fc4956ce54a41e34a66b84b731bf01011b12567048f157343ecef",
+     "width": 995,
+     "height": 351
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "63",
+     "file": "mathematics-std-05-km-pb-2025-ch-04-pic-063-1.jpg",
+     "printed_words": [
+      "3/4",
+      "2/4",
+      "sawa na",
+      "1/4"
+     ],
+     "description": "Mstatili wa sehemu nne unaoonyesha 3/4 zenye rangi, kati ya hizo 2/4 zimetengwa, ni sawa na mstatili wenye 1/4 iliyotiwa rangi nyekundu.",
+     "bytes": 20548,
+     "sha256": "4429e120cb41a3656da4c462bd25a0becc9f22ee1aa4e0dfb82d7e53814792ec",
+     "width": 951,
+     "height": 324
+    }
+   ],
+   "notes": [
+    {
+     "page": "74",
+     "note": "“Jagi la maji ilikuwa”: Imechapwa hivyo katika swali la 19."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-km-pb-2025-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Sura ya Tano",
+   "title": "Desimali",
+   "status": "verified",
+   "printed_pages": [
+    "75",
+    "97"
+   ],
+   "pages": [
+    {
+     "printed": "75",
+     "pdf": 1,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 2,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 3,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 4,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 5,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 6,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 7,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 8,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 9,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 10,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 11,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 12,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 13,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 14,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 15,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 16,
+     "source": 97
+    },
+    {
+     "printed": "91",
+     "pdf": 17,
+     "source": 98
+    },
+    {
+     "printed": "92",
+     "pdf": 18,
+     "source": 99
+    },
+    {
+     "printed": "93",
+     "pdf": 19,
+     "source": 100
+    },
+    {
+     "printed": "94",
+     "pdf": 20,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 21,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 22,
+     "source": 103
+    },
+    {
+     "printed": "97",
+     "pdf": 23,
+     "source": 104
+    }
+   ],
+   "words": 3542,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Hisabati Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Pili 2025. ISBN 978-9912-765-00-9. Sura ya Tano: Desimali, uk. 75–97. Athanas Inspires AI Textbook Library, mathematics-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-km-pb-2025-ch-05.md",
+     "bytes": 23867,
+     "sha256": "0e3adf0a70b347ac7469c1b3fb12324f2c81b1756963810489a46d1d2b758771"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-km-pb-2025-ch-05.pdf",
+     "bytes": 3867846,
+     "sha256": "d70e4eaf84a8363efac0b329d8ba4d7b80dd5d804b8c3c8d0febc3167097322e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Fikiri",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuzidisha desimali",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuzidisha namba zenye desimali kwa desimali",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya kwanza: Kupima shati",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuzidisha desimali zenye nafasi mbili kwa desimali zenye nafasi moja",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuzidisha desimali kwa namba nzima",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa nne",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kugawanya desimali",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kugawanya desimali kwa namba nzima",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa nne",
+     "page": "82"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kugawanya namba nzima kwa desimali",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nne",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kugawanya desimali kwa desimali",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tano",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kubadili desimali kuwa sehemu",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "87"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la sita",
+     "page": "88"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kubadili sehemu kuwa desimali",
+     "page": "89"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "89"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "90"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "91"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa nne",
+     "page": "92"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la saba",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kubadili asilimia kuwa sehemu",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "93"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nane",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kubadili asilimia kuwa desimali",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "95"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tisa",
+     "page": "95"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya pili: Kujifunza zaidi kuhusu kuzidisha na kugawanya desimali kwa njia ya masomo ya mtandaoni",
+     "page": "96"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Jikumbushe",
+     "page": "96"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "97"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "75",
+     "file": "mathematics-std-05-km-pb-2025-ch-05-pic-075-1.jpg",
+     "printed_words": [],
+     "description": "Mchoro wa mvulana anayefikiri, ameweka kidole kwenye kidevu.",
+     "bytes": 9335,
+     "sha256": "3d4d47043034c5e7c4843d688bff75c987c433b09b6a94e9296ffee21b02b2c2",
+     "width": 167,
+     "height": 189
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "76",
+     "file": "mathematics-std-05-km-pb-2025-ch-05-pic-076-1.jpg",
+     "printed_words": [],
+     "description": "Mtu aliyevaa shati la kijani, anaonekana kwa nyuma, akipimwa upana wa mabega kwa futikamba iliyoshikwa na mikono miwili.",
+     "bytes": 28579,
+     "sha256": "9db55bcdaf011e0cfe647c282d90c4109277f95f2b33e136b6251591e1cc8cda",
+     "width": 450,
+     "height": 377
+    }
+   ],
+   "notes": [
+    {
+     "page": "78",
+     "note": "“327.425”: Imechapwa hivyo katika swali la Mfano wa pili; hatua na jibu zinatumia 327.435."
+    },
+    {
+     "page": "85",
+     "note": "“1046.5”: Imechapwa hivyo katika hatua ya 3 ya Mfano wa pili; sehemu ya Njia na jibu zina 1046.4."
+    },
+    {
+     "page": "87",
+     "note": "“(a) 10.06”: Imechapwa hivyo katika swali la Mfano wa pili; katika Njia sehemu hiyo ni (b)."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-km-pb-2025-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Sura ya Sita",
+   "title": "Aljebra",
+   "status": "verified",
+   "printed_pages": [
+    "98",
+    "123"
+   ],
+   "pages": [
+    {
+     "printed": "98",
+     "pdf": 1,
+     "source": 105
+    },
+    {
+     "printed": "99",
+     "pdf": 2,
+     "source": 106
+    },
+    {
+     "printed": "100",
+     "pdf": 3,
+     "source": 107
+    },
+    {
+     "printed": "101",
+     "pdf": 4,
+     "source": 108
+    },
+    {
+     "printed": "102",
+     "pdf": 5,
+     "source": 109
+    },
+    {
+     "printed": "103",
+     "pdf": 6,
+     "source": 110
+    },
+    {
+     "printed": "104",
+     "pdf": 7,
+     "source": 111
+    },
+    {
+     "printed": "105",
+     "pdf": 8,
+     "source": 112
+    },
+    {
+     "printed": "106",
+     "pdf": 9,
+     "source": 113
+    },
+    {
+     "printed": "107",
+     "pdf": 10,
+     "source": 114
+    },
+    {
+     "printed": "108",
+     "pdf": 11,
+     "source": 115
+    },
+    {
+     "printed": "109",
+     "pdf": 12,
+     "source": 116
+    },
+    {
+     "printed": "110",
+     "pdf": 13,
+     "source": 117
+    },
+    {
+     "printed": "111",
+     "pdf": 14,
+     "source": 118
+    },
+    {
+     "printed": "112",
+     "pdf": 15,
+     "source": 119
+    },
+    {
+     "printed": "113",
+     "pdf": 16,
+     "source": 120
+    },
+    {
+     "printed": "114",
+     "pdf": 17,
+     "source": 121
+    },
+    {
+     "printed": "115",
+     "pdf": 18,
+     "source": 122
+    },
+    {
+     "printed": "116",
+     "pdf": 19,
+     "source": 123
+    },
+    {
+     "printed": "117",
+     "pdf": 20,
+     "source": 124
+    },
+    {
+     "printed": "118",
+     "pdf": 21,
+     "source": 125
+    },
+    {
+     "printed": "119",
+     "pdf": 22,
+     "source": 126
+    },
+    {
+     "printed": "120",
+     "pdf": 23,
+     "source": 127
+    },
+    {
+     "printed": "121",
+     "pdf": 24,
+     "source": 128
+    },
+    {
+     "printed": "122",
+     "pdf": 25,
+     "source": 129
+    },
+    {
+     "printed": "123",
+     "pdf": 26,
+     "source": 130
+    }
+   ],
+   "words": 3603,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Hisabati Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Pili 2025. ISBN 978-9912-765-00-9. Sura ya Sita: Aljebra, uk. 98–123. Athanas Inspires AI Textbook Library, mathematics-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-km-pb-2025-ch-06.md",
+     "bytes": 24471,
+     "sha256": "06aa976a94c2f016a74b300fea13e079246949e805c5c8cb218e7c566c3dc3f0"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-km-pb-2025-ch-06.pdf",
+     "bytes": 3673709,
+     "sha256": "83288a329a5bd9d5cadea07778e7ebcbe82cc077865b04b9b0b38649544d8153"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Fikiri",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya aljebra",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuunda sentensi za kialjebra",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "100"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kujumlisha na kutoa mitajo",
+     "page": "100"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa nne",
+     "page": "102"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tano",
+     "page": "102"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "103"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuzidisha mitajo",
+     "page": "103"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "103"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "104"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "104"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "104"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kugawanya mitajo",
+     "page": "105"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "105"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "105"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "106"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nne",
+     "page": "106"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Milinganyo",
+     "page": "106"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya kwanza: Kufafanua dhana ya mlinganyo",
+     "page": "107"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "108"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "108"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tano",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kukokotoa milinganyo sahili",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kujumlisha milinganyo sahili",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "110"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "110"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa nne",
+     "page": "111"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la sita",
+     "page": "112"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kutoa milinganyo sahili",
+     "page": "113"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "113"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "114"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "114"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la saba",
+     "page": "115"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuzidisha milinganyo sahili",
+     "page": "115"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "116"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "116"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nane",
+     "page": "117"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kugawanya milinganyo sahili",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "118"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "119"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tisa",
+     "page": "119"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kukokotoa milinganyo sahili yenye mitajo kila upande",
+     "page": "120"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "120"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "120"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kumi",
+     "page": "121"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya ya pili: Kujifunza zaidi kuhusu aljebra kwa njia ya masomo ya mtandaoni",
+     "page": "121"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Jikumbushe",
+     "page": "122"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "123"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "98",
+     "file": "mathematics-std-05-km-pb-2025-ch-06-pic-098-1.jpg",
+     "printed_words": [],
+     "description": "Mchoro wa mvulana anayefikiri, ameweka kidole kwenye kidevu.",
+     "bytes": 8736,
+     "sha256": "2efa86eadb9a72f2e4d986bbc72068cbf1396236e9872abe17070bde031141af",
+     "width": 158,
+     "height": 176
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "99",
+     "file": "mathematics-std-05-km-pb-2025-ch-06-pic-099-1.jpg",
+     "printed_words": [
+      "2 b",
+      "Kizigeu",
+      "Kigeu"
+     ],
+     "description": "Mtajo 2b umezungushiwa duaradufu. Mshale kutoka namba 2 unaelekea neno Kizigeu, na mshale kutoka herufi b unaelekea neno Kigeu.",
+     "bytes": 18348,
+     "sha256": "9e58e840da8b42df8112003a98ab33b6106985c8271f433ea993046d3f64cd95",
+     "width": 411,
+     "height": 288
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "107",
+     "file": "mathematics-std-05-km-pb-2025-ch-06-pic-107-1.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C"
+     ],
+     "description": "Ubao mrefu umelazwa juu ya kigingi cha mbao chenye umbo la pembetatu katikati yake. Ncha za ubao zimeandikwa A na B, na kigingi kimeandikwa C.",
+     "bytes": 25377,
+     "sha256": "d503fe9263794370eda77bc0dd3d1f6b4efd13e1f41fad6105b271f1bce22cdd",
+     "width": 860,
+     "height": 288
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "108",
+     "file": "mathematics-std-05-km-pb-2025-ch-06-pic-108-1.jpg",
+     "printed_words": [
+      "x +"
+     ],
+     "description": "Mizani ya pande mbili. Sahani ya kushoto, iliyoshuka chini, ina alama x + na machungwa 8. Sahani ya kulia, iliyo juu, ina machungwa 12.",
+     "bytes": 24050,
+     "sha256": "420bdda9debe9ead6468dfd5d07deca40d9fc5b1a02810992927b6010bb7cf94",
+     "width": 659,
+     "height": 344
+    }
+   ],
+   "notes": [
+    {
+     "page": "117",
+     "note": "“Upana wake ni meta na urefu wake”: Imechapwa hivyo katika swali la 16; hakuna herufi wala namba ya upana baada ya neno meta."
+    },
+    {
+     "page": "123",
+     "note": "“123”: Kurasa 123 hadi 138 ni nakala ya maandishi kutoka TIE Online Library; mpangilio wa ukurasa na mchoro mmoja mdogo havikunakiliwa."
+    }
+   ]
+  },
+  {
+   "id": "mathematics-std-05-km-pb-2025-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Sura ya Saba",
+   "title": "Hesabu za fedha",
+   "status": "verified",
+   "printed_pages": [
+    "124",
+    "138"
+   ],
+   "pages": [
+    {
+     "printed": "124",
+     "pdf": 1,
+     "source": 131
+    },
+    {
+     "printed": "125",
+     "pdf": 2,
+     "source": 132
+    },
+    {
+     "printed": "126",
+     "pdf": 3,
+     "source": 133
+    },
+    {
+     "printed": "127",
+     "pdf": 4,
+     "source": 134
+    },
+    {
+     "printed": "128",
+     "pdf": 5,
+     "source": 135
+    },
+    {
+     "printed": "129",
+     "pdf": 6,
+     "source": 136
+    },
+    {
+     "printed": "130",
+     "pdf": 7,
+     "source": 137
+    },
+    {
+     "printed": "131",
+     "pdf": 8,
+     "source": 138
+    },
+    {
+     "printed": "132",
+     "pdf": 9,
+     "source": 139
+    },
+    {
+     "printed": "133",
+     "pdf": 10,
+     "source": 140
+    },
+    {
+     "printed": "134",
+     "pdf": 11,
+     "source": 141
+    },
+    {
+     "printed": "135",
+     "pdf": 12,
+     "source": 142
+    },
+    {
+     "printed": "136",
+     "pdf": 13,
+     "source": 143
+    },
+    {
+     "printed": "137",
+     "pdf": 14,
+     "source": 144
+    },
+    {
+     "printed": "138",
+     "pdf": 15,
+     "source": 145
+    }
+   ],
+   "words": 2617,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Hisabati Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Pili 2025. ISBN 978-9912-765-00-9. Sura ya Saba: Hesabu za fedha, uk. 124–138. Athanas Inspires AI Textbook Library, mathematics-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "mathematics-std-05-km-pb-2025-ch-07.md",
+     "bytes": 17466,
+     "sha256": "2554353cced34703d12528204b5a408a2be20c340db3d2f942b091a8169404aa"
+    },
+    "pdf": {
+     "name": "mathematics-std-05-km-pb-2025-ch-07.pdf",
+     "bytes": 61369,
+     "sha256": "ab02bb9446865ae0190b5357c85101438ce82b90a151a58848881e79e65ca878"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "124"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Fikiri",
+     "page": "124"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Faida na hasara",
+     "page": "124"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mafumbo yenye dhana ya mauzo na manunuzi",
+     "page": "125"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "125"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "125"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tatu",
+     "page": "126"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa nne",
+     "page": "127"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa tano",
+     "page": "128"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "129"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ankara",
+     "page": "130"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa kwanza",
+     "page": "131"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfano wa pili",
+     "page": "132"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "133"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya: Kujifunza zaidi kuhusu hesabu za fedha kwa njia ya masomo ya mtandaoni",
+     "page": "136"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Jikumbushe",
+     "page": "136"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "136"
+    }
+   ],
+   "figures": [],
+   "notes": [
+    {
+     "page": "132",
+     "note": "“26 Aprili 2019”: Imechapwa hivyo katika Njia; swali linataja tarehe 26 Aprili 2024."
+    },
+    {
+     "page": "132",
+     "note": "“akanti”: Imechapwa hivyo; neno ni “akaunti”."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 145,
+  "figures_checked": 33,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Maelezo ya picha yameandikwa kwa msaada wa AI kwa kuangalia kila kielelezo. Si maandishi ya TET na yamewekewa alama kwenye faili.",
+   "Maneno madogo yaliyo ndani ya picha yameorodheshwa pale tu yanapohitajika ili kuelewa kielelezo.",
+   "Kurasa zilizochapishwa 123-138 (mwisho wa Sura ya Sita na Sura ya Saba yote) ni nakala ya maandishi kutoka TIE Online Library; mpangilio wa ukurasa na mchoro mmoja mdogo havikunakiliwa.",
+   "Jalada la nyuma halipo."
+  ],
+  "machine_agreement": {
+   "words": 21514,
+   "read_alike_by_two_programs": 19965,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-29",
+   "pages": [
+    "2",
+    "6",
+    "36",
+    "40",
+    "57",
+    "63",
+    "92",
+    "96",
+    "112",
+    "115",
+    "121",
+    "124"
+   ],
+   "words": 1721,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 493,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "summary": "Toleo la kwanza la umma."
+  }
+ ]
+}
