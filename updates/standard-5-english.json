@@ -1,0 +1,271 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "standard-5-english",
+ "date": "2026-12-29",
+ "summary": "Standard V English added; English III-V listed under All schools",
+ "made_for": {
+  "english-std-04-em-pb-2024": "b96f1a9f212d3705d73bca487a074625a28aaf943f392bde9a0795456336121f"
+ },
+ "adds": [
+  "english-std-05-both-pb-2025"
+ ],
+ "changes": {
+  "english-std-04-em-pb-2024": [
+   "1.0.0",
+   "1.0.1"
+  ]
+ },
+ "files": [
+  {
+   "path": "content/english/both/std-05/pb-2025/book.json",
+   "sha256": "44d0deba8ca0aebed252d4153ec72421d640cd9950982767c3f0c785f4802f34",
+   "bytes": 109045
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-01.md",
+   "sha256": "e14208de9baad414ec9d35018109f094ebbca02716384cf6850d32e0ba243167",
+   "bytes": 13659
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-01.pdf",
+   "sha256": "c3e1304d9c220fb89c8b2ceaf945662b6081ef97a1bab9169a783caf19b524f6",
+   "bytes": 1341413
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-02.md",
+   "sha256": "0068d54f6125b6c44a5a5480c8bc03ab2f79dead916cdb26a652ab991805922d",
+   "bytes": 14902
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-02.pdf",
+   "sha256": "dbc027b9bea0e352cbfb11b970063665d0284f036dddbedd1a65b7bb65834c76",
+   "bytes": 1220576
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-03.md",
+   "sha256": "e8d0e35bc5f632e955730c0fef8d78ab1534bde6acb173f840627721a34b21d8",
+   "bytes": 14652
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-03.pdf",
+   "sha256": "2654044c43ebfe9d17ffb24b6ce6e93fb395eb144bd377d3004944324d256288",
+   "bytes": 995987
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-04.md",
+   "sha256": "bdd7398c2e52bcaa0c2660756ed83de300453b72ae45ad5b85f903f34dca6cca",
+   "bytes": 14521
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-04.pdf",
+   "sha256": "650c5469b171d9870264baa9aa385ad1b21d818473641a70c6eb29c97e12a847",
+   "bytes": 1167152
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-05.md",
+   "sha256": "bfd29d1b976e15f71f4c99582a6e60e7bdc7b405544aec7d04663d4ec32bd896",
+   "bytes": 19662
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-05.pdf",
+   "sha256": "8763bdcd090e85b8511171ca59a0221621f3d3950d8e0d972ab49d95291372f4",
+   "bytes": 1681430
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-06.md",
+   "sha256": "8ef950a802782d466115fa7f2b71cd88d13126372b08366195a33c101465e1cb",
+   "bytes": 12953
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-06.pdf",
+   "sha256": "0f4462a6794f8d15a2523e15d34d33e8b09b4c3471eefca1ab2a32cdd1544bac",
+   "bytes": 1177438
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-07.md",
+   "sha256": "833995fe15e3ba77264cd5a2e95986836d4224ecde278699953953f8b0360951",
+   "bytes": 9791
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-07.pdf",
+   "sha256": "91eba769ba84d9c720aa57809a35419a22bb9ff69167782ce0d62836b09de291",
+   "bytes": 815595
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-08.md",
+   "sha256": "4d550b42163c221c4ae8ecbf4fa53979d71440f87593d421d9348c0c7a58d2ba",
+   "bytes": 18361
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-08.pdf",
+   "sha256": "3cfc83b836e059060928b95fdf1383a175a5d1f88b6629c295387598266d56a4",
+   "bytes": 2642369
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-09.md",
+   "sha256": "6fdb306661079a133b553d95fc630b3b92fe5e1f6d29fd4057f49b46b395fcfd",
+   "bytes": 10358
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-09.pdf",
+   "sha256": "247e25a2a397ca94c5fdc073d2a624c8fae8c12a8a8c4020c97cf7e6a992833a",
+   "bytes": 838311
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-10.md",
+   "sha256": "652a042279e727535b8628e9e27171d217678f76e5a2dfba5c15c1488f7af698",
+   "bytes": 6814
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-10.pdf",
+   "sha256": "18e974dbba8a4812b720ab5c51da6af3faf4f1d49cec2395b6b8b13e4b33393c",
+   "bytes": 641672
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-11.md",
+   "sha256": "86e7ae6b28a05254584ab0cca804cbd1504d44c6c29bc532dc3269d68509a803",
+   "bytes": 12999
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-11.pdf",
+   "sha256": "72ed7a041e77a1d0011c1c4b838fd90f5c9b270917e448c1014851f364177425",
+   "bytes": 1137196
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-12.md",
+   "sha256": "0ae01a21c5a2e3880842f39cadcd7354077a639e89559b87c35a32afaca7f676",
+   "bytes": 12018
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-ch-12.pdf",
+   "sha256": "cd80769b8b0e91ba68565d16d4377056010029e9b7ea1d11efb251efbb0a1d0d",
+   "bytes": 1059364
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-figures.zip",
+   "sha256": "ddd3752354ed6ff65316fb4b514c128ae1940a3ca10b6cc893d1c748bb8f3a5a",
+   "bytes": 6081134
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-front.md",
+   "sha256": "2341dbb2434ce69070d90a696eed7a6496950f06de4411bcba2b5ddb264af9fa",
+   "bytes": 7186
+  },
+  {
+   "path": "content/english/both/std-05/pb-2025/english-std-05-both-pb-2025-front.pdf",
+   "sha256": "5b27bd40c91ca8d5a477a9e2c17845ea1ca7eca690a838428544e119ce01a6ff",
+   "bytes": 756260
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/book.json",
+   "sha256": "d95fc6e9c77ba8cc0de2816768a4f7c16deebe8954ff544fcb6d98f60410b1f5",
+   "bytes": 59740
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-01.md",
+   "sha256": "47f3c36dd5d362bb054e4e0c0f90065a4ea52d01cdae435432e598ba1ec2e673",
+   "bytes": 14605
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-02.md",
+   "sha256": "ca10f8231b9c11b43df69b8261a426b7b8ed224384a9dacc50e8670626a40feb",
+   "bytes": 11437
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-03.md",
+   "sha256": "82b311c1c51b2b902cb8b51fe52f992c1f892f7961496e188f003b4d86a21eab",
+   "bytes": 12237
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-04.md",
+   "sha256": "b31a6be1a21a902e1b786c9da0fced6f179f60dc7db6f89b1a1fb7682a96d676",
+   "bytes": 15228
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-05.md",
+   "sha256": "a6511d8c806fd8c2f1e4b4831a5da5a7a36e54008835c48ce2e4d0e14b305838",
+   "bytes": 8300
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-06.md",
+   "sha256": "186bb69b6d85df7a3a1b13da0b3b0c9b5e73d80188658a08052520346ac82dcd",
+   "bytes": 13988
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-07.md",
+   "sha256": "6ecf73aa373b87f4ac6b1db2ccb3b1c120c4b18afb8a74afbffc27f081b15367",
+   "bytes": 18043
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-08.md",
+   "sha256": "375f595a1245b70972c8f86958e17735c8cea8c772a1fc85d9fa62edd2702b82",
+   "bytes": 8902
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-09.md",
+   "sha256": "1f69ef4db54658c897b8f412620716935627029379786df48fa286044b368c0f",
+   "bytes": 6756
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-10.md",
+   "sha256": "4d6750d578f13de4f82d7350ad378f6f79e9a81c074c60c5e1b794d0aff74741",
+   "bytes": 7889
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-ch-11.md",
+   "sha256": "9788439949c3c3c9c7021c0247daa372dd40a6779ddaa7fdc654922770bdcbdf",
+   "bytes": 9571
+  },
+  {
+   "path": "content/english/em/std-04/pb-2024/english-std-04-em-pb-2024-front.md",
+   "sha256": "6dac18fc2ea4e07664b7a42f58296ec9ba78bd23ee471708d4aec3612d7b6204",
+   "bytes": 8951
+  },
+  {
+   "path": "ledger/identifiers.json",
+   "sha256": "7b21f7ad12c06a879e20ecb4b89073668b0ab99b2c594f2857b16c150103d702",
+   "bytes": 4418
+  },
+  {
+   "path": "taxonomy.json",
+   "sha256": "a9459dc5d12e7a43dfafbcfee26311bedfcbfe0d90cb75b55e7d2bfcaf46730d",
+   "bytes": 1843
+  },
+  {
+   "path": "tools/build.py",
+   "sha256": "7842bab825762abbd6147a6c69a72ffaf6a7b5a18dc5647825312bd01f5f1976",
+   "bytes": 78891
+  },
+  {
+   "path": "tools/onboarding/delivery.py",
+   "sha256": "999b817b53f9db5e1139abedea6f52c085317959ea3c5cd4e69e00925d4aa5eb",
+   "bytes": 18351
+  },
+  {
+   "path": "tools/onboarding/intake.py",
+   "sha256": "7e7355b587f25030cca46212142012be619c8011a7a1af3a9106beba1060f836",
+   "bytes": 16927
+  },
+  {
+   "path": "tools/onboarding/records.py",
+   "sha256": "82e26c9c6bbde74e554be6f508f7251e06b22b3fe82a72e1f080714b3d9b2d3a",
+   "bytes": 12366
+  },
+  {
+   "path": "tools/tests/test_growth.py",
+   "sha256": "9fd607719989391a250d24e4535e2df1a94cea34e2fd2b8d475417463d73f8c8",
+   "bytes": 15079
+  },
+  {
+   "path": "tools/tests/test_onboarding.py",
+   "sha256": "90b8e4e9cf28ead2c0115fb68ebf65bb3a5f083954a96ce0ae01151c4ab6fede",
+   "bytes": 43238
+  },
+  {
+   "path": "tools/validate.py",
+   "sha256": "dd59e568170ddcdb75ee239c7941b7409c9fd3de6a36289e719adac3dc3ba21e",
+   "bytes": 33948
+  }
+ ],
+ "delete_by_hand": []
+}

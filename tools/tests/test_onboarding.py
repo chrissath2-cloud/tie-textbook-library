@@ -307,7 +307,7 @@ class Place(Work):
         now = json.loads((self.root / "taxonomy.json").read_text(encoding="utf-8"))
         self.assertEqual(now["subjects"]["vocational-skills"]["sw"], "Stadi za Kazi")
         self.assertEqual((now["resource_types"]["ws"]["en"], now["levels"]["form"]["sw"]), ("Workbook", "Kidato"))
-        self.assertEqual({k: {a: c for a, c in v.items() if a in before[k]} for k, v in now.items()}, before)
+        self.assertEqual({k: v if isinstance(v, list) else {a: c for a, c in v.items() if a in before[k]} for k, v in now.items()}, before)
 
 
 # ---------------------------------------------------------------- the complete rehearsal

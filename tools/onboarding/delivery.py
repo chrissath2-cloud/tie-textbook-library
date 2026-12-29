@@ -42,10 +42,13 @@ def package(job, name, summary, out, repo="", date=None, say=print):
     mine = {b.id for b in done}
     touched = sorted(i for i in old if i not in mine and (i not in new or new[i].fingerprint() != old[i].fingerprint()))
     expected = {b.supersedes for i, b in new.items() if i in mine and b.data.get("supersedes")}
+    moved = {i for i in touched if i in new and i not in expected and only_reclassified(old[i], new[i])}
+    expected |= moved
     if set(touched) - expected:
         raise Stop(f"Books changed that do not belong to this work: {', '.join(sorted(set(touched) - expected))}")
     same = [i for i in old if i not in touched and i not in mine]
-    report.append(f"Books from before that stay unchanged, byte for byte: {len(same)}" + (f"; marked as superseded: {', '.join(touched)}" if touched else ""))
+    report.append(f"Books from before that stay unchanged, byte for byte: {len(same)}" + (f"; marked as superseded: {', '.join(i for i in touched if i not in moved)}" if set(touched) - moved else "")
+                  + (f"; medium category corrected, text and PDFs unchanged: {', '.join(sorted(moved))}" if moved else ""))
 
     say("Running the tests")
     code, text = run("-m", "unittest", "discover", "-s", "tools/tests")
@@ -111,6 +114,16 @@ def package(job, name, summary, out, repo="", date=None, say=print):
     ev = out / f"{name}_PRIVATE_EVIDENCE.zip"
     evidence(job, ev, rep)
     return dict(update=up, evidence=ev, report=rep, lines=report, files=len(man["files"]) + 1)
+
+
+def only_reclassified(a, b):
+    """True when only the medium and the version of a book changed: same identity, same PDFs, same text"""
+    def view(x):
+        d = x.data
+        same = {k: v for k, v in d["identity"].items() if k != "medium"}
+        text = [(x.folder / p["files"]["markdown"]["name"]).read_text(encoding="utf-8").partition("\n---\n")[2] for p in d["parts"]]
+        return (same, d.get("figures_pack"), [(p["id"], p["title"], p["files"]["pdf"]["sha256"]) for p in d["parts"]], text)
+    return a.data["identity"]["medium"] != b.data["identity"]["medium"] and view(a) == view(b)
 
 
 def open_points(book):

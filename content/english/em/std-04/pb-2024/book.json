@@ -2,13 +2,13 @@
  "schema": "ai-textbook-library/book/1",
  "id": "english-std-04-em-pb-2024",
  "status": "verified",
- "version": "1.0.0",
- "processed": "2026-12-27",
+ "version": "1.0.1",
+ "processed": "2026-12-29",
  "identity": {
   "title": "English Pupil’s Book Standard Four",
   "subject": "english",
   "subject_name": "English",
-  "medium": "em",
+  "medium": "both",
   "language": "en",
   "level": "std-04",
   "level_name": "Standard Four",
@@ -28,7 +28,7 @@
   "public_hosting": true,
   "ai_readable": true
  },
- "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+ "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
  "source": {
   "files": [
    {
@@ -113,12 +113,12 @@
     }
    ],
    "words": 927,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-front.md",
-     "bytes": 8954,
-     "sha256": "513d7b7aa8d1ebb26d5194c1fe0ed434e14d960673f043f5e7cb01abe9009925"
+     "bytes": 8951,
+     "sha256": "6dac18fc2ea4e07664b7a42f58296ec9ba78bd23ee471708d4aec3612d7b6204"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-front.pdf",
@@ -253,12 +253,12 @@
     }
    ],
    "words": 1800,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit One: Developing vocabulary about everyday environment, pp. 1–11. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit One: Developing vocabulary about everyday environment, pp. 1–11. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-ch-01.md",
-     "bytes": 14608,
-     "sha256": "9b8df1ca17dda63707d0f1b7557bd9ac5ca537176a9417cc3eb91647971a82e4"
+     "bytes": 14605,
+     "sha256": "47f3c36dd5d362bb054e4e0c0f90065a4ea52d01cdae435432e598ba1ec2e673"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-ch-01.pdf",
@@ -431,12 +431,12 @@
     }
    ],
    "words": 1342,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Two: Expressing quantity, pp. 12–19. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Two: Expressing quantity, pp. 12–19. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-ch-02.md",
-     "bytes": 11440,
-     "sha256": "7450ee274e73c97beeb3ed33b56d95d335182ae36841c1e4e6288995257e5d15"
+     "bytes": 11437,
+     "sha256": "ca10f8231b9c11b43df69b8261a426b7b8ed224384a9dacc50e8670626a40feb"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-ch-02.pdf",
@@ -624,12 +624,12 @@
     }
    ],
    "words": 1191,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Three: Expressing location, pp. 20–27. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Three: Expressing location, pp. 20–27. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-ch-03.md",
-     "bytes": 12240,
-     "sha256": "9cea8aad6b18c09dfcd9e9b7e915e6e13c2a5dab40094430e7db697241cb1460"
+     "bytes": 12237,
+     "sha256": "82b311c1c51b2b902cb8b51fe52f992c1f892f7961496e188f003b4d86a21eab"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-ch-03.pdf",
@@ -954,12 +954,12 @@
     }
    ],
    "words": 2070,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Four: Expressing past events, pp. 28–38. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Four: Expressing past events, pp. 28–38. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-ch-04.md",
-     "bytes": 15231,
-     "sha256": "611defc48e3a89b92ac6d0bf79b968fb0bb49bbf265d00dbcf73f769afb30e14"
+     "bytes": 15228,
+     "sha256": "b31a6be1a21a902e1b786c9da0fced6f179f60dc7db6f89b1a1fb7682a96d676"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-ch-04.pdf",
@@ -1132,12 +1132,12 @@
     }
    ],
    "words": 1000,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Five: Expressing result and reason, pp. 39–44. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Five: Expressing result and reason, pp. 39–44. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-ch-05.md",
-     "bytes": 8303,
-     "sha256": "e0510c0d02777f6205fad1476ad2553d3000dbf4ec08ca3880542aed128ffee6"
+     "bytes": 8300,
+     "sha256": "a6511d8c806fd8c2f1e4b4831a5da5a7a36e54008835c48ce2e4d0e14b305838"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-ch-05.pdf",
@@ -1271,12 +1271,12 @@
     }
    ],
    "words": 1909,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Six: Taking part in conversations, pp. 45–53. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Six: Taking part in conversations, pp. 45–53. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-ch-06.md",
-     "bytes": 13991,
-     "sha256": "342abcc813f1645d39333246ee58812471e49c7a5d3d8657f2e73798bdc6e4f5"
+     "bytes": 13988,
+     "sha256": "186bb69b6d85df7a3a1b13da0b3b0c9b5e73d80188658a08052520346ac82dcd"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-ch-06.pdf",
@@ -1457,12 +1457,12 @@
     }
    ],
    "words": 2605,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Seven: Reading for comprehension, pp. 54–64. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Seven: Reading for comprehension, pp. 54–64. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-ch-07.md",
-     "bytes": 18046,
-     "sha256": "db728972aff19dad74639255109f9220122fbed098704ab0d4b7a8bf11156588"
+     "bytes": 18043,
+     "sha256": "6ecf73aa373b87f4ac6b1db2ccb3b1c120c4b18afb8a74afbffc27f081b15367"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-ch-07.pdf",
@@ -1621,12 +1621,12 @@
     }
    ],
    "words": 870,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Eight: The basic features of spoken English, pp. 65–70. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Eight: The basic features of spoken English, pp. 65–70. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-ch-08.md",
-     "bytes": 8905,
-     "sha256": "2a4efe5fee8d7de97aa06e80e0d31df9c16b9ae89317f4210496603577fda129"
+     "bytes": 8902,
+     "sha256": "375f595a1245b70972c8f86958e17735c8cea8c772a1fc85d9fa62edd2702b82"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-ch-08.pdf",
@@ -1835,12 +1835,12 @@
     }
    ],
    "words": 764,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Nine: Writing wishes and short messages, pp. 71–76. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Nine: Writing wishes and short messages, pp. 71–76. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-ch-09.md",
-     "bytes": 6759,
-     "sha256": "b48f3bab72625d97e54ff0acd733f0dd0a0c3b390d16ce49c19ded41d0e57c18"
+     "bytes": 6756,
+     "sha256": "1f69ef4db54658c897b8f412620716935627029379786df48fa286044b368c0f"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-ch-09.pdf",
@@ -1933,12 +1933,12 @@
     }
    ],
    "words": 948,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Ten: My daily routines, pp. 77–82. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Ten: My daily routines, pp. 77–82. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-ch-10.md",
-     "bytes": 7892,
-     "sha256": "ee24fdf1bd1a1614f391cf6ad0e4a0e04a2b4a2f02aa02d74f08c10a3a625e63"
+     "bytes": 7889,
+     "sha256": "4d6750d578f13de4f82d7350ad378f6f79e9a81c074c60c5e1b794d0aff74741"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-ch-10.pdf",
@@ -2124,12 +2124,12 @@
     }
    ],
    "words": 864,
-   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Eleven: Creative writing, pp. 83–90. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.0.",
+   "citation": "Tanzania Institute of Education (2024). English Pupil’s Book Standard Four. Third Edition 2024. ISBN 978-9912-756-09-0. Unit Eleven: Creative writing, pp. 83–90. Athanas Inspires AI Textbook Library, english-std-04-em-pb-2024, version 1.0.1.",
    "files": {
     "markdown": {
      "name": "english-std-04-em-pb-2024-ch-11.md",
-     "bytes": 9574,
-     "sha256": "2940d72ff0b981369e1cb9d8961b2fde67974b7d772cdb329af41d6f59cc0ffe"
+     "bytes": 9571,
+     "sha256": "9788439949c3c3c9c7021c0247daa372dd40a6779ddaa7fdc654922770bdcbdf"
     },
     "pdf": {
      "name": "english-std-04-em-pb-2024-ch-11.pdf",
@@ -2373,6 +2373,11 @@
  "supersedes": null,
  "superseded_by": null,
  "history": [
+  {
+   "version": "1.0.1",
+   "date": "2026-12-29",
+   "summary": "Listed under All schools: English is common to all schools. The text is unchanged."
+  },
   {
    "version": "1.0.0",
    "date": "2026-12-27",

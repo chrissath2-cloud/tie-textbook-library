@@ -182,6 +182,9 @@ def names_in_taxonomy(book):
         return
     blocks = []
     for k, v in new.items():
+        if isinstance(v, list):                                 # common_subjects and legacy_ids are plain lists
+            blocks.append(f"  {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}")
+            continue
         blocks.append(f"  {json.dumps(k)}: {{\n" + ",\n".join(f"    {json.dumps(a)}: {json.dumps(b, ensure_ascii=False)}" for a, b in v.items()) + "\n  }")
     f.write_text("{\n" + ",\n".join(blocks) + "\n}\n", encoding="utf-8")
 

@@ -2,7 +2,7 @@
   "subjects": {
     "science": {"en": "Science", "sw": "Sayansi"},
     "mathematics": {"en": "Mathematics", "sw": "Hisabati"},
-    "english": {"en": "English", "sw": "Kiingereza"},
+    "english": {"en": "English", "sw": "English"},
     "kiswahili": {"en": "Kiswahili", "sw": "Kiswahili"},
     "geography-environment": {"en": "Geography and the Environment", "sw": "Jiografia na Mazingira"},
     "historia-ya-tanzania-na-maadili": {"en": "Historia ya Tanzania na Maadili", "sw": "Historia ya Tanzania na Maadili"},
@@ -11,6 +11,8 @@
     "chinese": {"en": "Chinese", "sw": "Kichina"},
     "arabic": {"en": "Arabic", "sw": "Kiarabu"}
   },
+  "common_subjects": ["english", "kiswahili", "historia-ya-tanzania-na-maadili"],
+  "legacy_ids": ["english-std-04-em-pb-2024"],
   "levels": {
     "pre-primary": {"en": "Pre-primary", "sw": "Elimu ya awali"},
     "std": {"en": "Standard", "sw": "Darasa"}

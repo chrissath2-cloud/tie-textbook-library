@@ -19,7 +19,7 @@ import zipfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from library import (LIBRARY_VERSION, NOT_PRINTED, PAGE_MARK, PRINTED_PAGE, PUBLIC_STATUSES, ROOT, TIE, discover, expected_path, kind_key, read_json, sha256, site_address,
+from library import (ID_RE, LIBRARY_VERSION, NOT_PRINTED, PAGE_MARK, PRINTED_PAGE, PUBLIC_STATUSES, ROOT, TIE, discover, expected_path, kind_key, read_json, sha256, site_address,
                      split_front_matter, state)
 from withdrawals import NOTICE, Register, book_of, guard, without_parts
 
@@ -759,8 +759,23 @@ class Site:
             body = f"<h1>{E(', '.join(names))}</h1>\n<p class=facts>{self.stats_line(books)}</p>\n{self.level_block(path, ', '.join(names), books)}\n{self.shelf(books)}\n<section><h2>All chapters</h2><ul class=all>{listing}</ul></section>"
             self.page(path, f"{', '.join(names)} | {self.lib['name']}", body, crumbs=crumbs, desc=f"{', '.join(names)}: textbooks and chapters.", head=f'<link rel="alternate" type="application/json" href="{self.url(path + "index.json")}">\n')
             sub = sorted({p for p in seen if p.startswith(path) and p.count("/") == path.count("/") + 1})
-            cur = {kind_key(b.id).split(f"-{b.identity['medium']}-", 1)[1]: b.id for b in books if b.status == "verified"} if len(q) == 3 else None
+            cur = {kind_key(b.id).split(f"-{ID_RE.match(b.id)['medium']}-", 1)[1]: b.id for b in books if b.status == "verified"} if len(q) == 3 else None
             self.write_json(path + "index.json", {"schema": "ai-textbook-library/index/1", "path": path, "names": names, "url": self.url(path), "counts": self.stats(books), "how_to_use": self.how_to_use(books), "sections": [self.url(p + "index.json") for p in sub], **({"current": cur} if cur else {}), "resources": [self.book_record(b) for b in books]})
+
+    def moved_pages(self):
+        """A book of a common subject that was first published under one medium keeps those list addresses too."""
+        old = {}
+        for b in self.books:
+            i, was = b.identity, ID_RE.match(b.id)["medium"]
+            if was != i["medium"]:
+                s, lv = i["subject"], i["level"]
+                for path, new in ((f"{s}/{was}/", f"{s}/{i['medium']}/"), (f"{s}/{was}/{lv}/", f"{s}/{i['medium']}/{lv}/")):
+                    old.setdefault((path, new), []).append(b)
+        for (path, new), books in sorted(old.items()):
+            name = self.name("subjects", books[0].identity["subject"], "en")
+            body = f'<h1>{E(name)}</h1>\n<p>This address is kept for old links. {E(name)} is one subject for all schools: <a href="{self.url(new)}">open the current list</a>.</p>\n{self.shelf(books)}'
+            self.page(path, f"{name} | {self.lib['name']}", body, crumbs=[("Home", self.url())], head=f'<link rel="canonical" href="{self.url(new)}">\n')
+            self.write_json(path + "index.json", {"schema": "ai-textbook-library/index/1", "path": path, "names": [name], "url": self.url(path), "moved_to": self.url(new + "index.json"), "resources": [self.book_record(b) for b in books]})
 
     def latest(self):
         """An address that always leads to the current edition of a resource."""
@@ -931,6 +946,7 @@ class Site:
                 self.chapter_page(b, n)
             self.book_page(b)
         self.level_pages()
+        self.moved_pages()
         self.latest()
         self.notices()
         self.home()

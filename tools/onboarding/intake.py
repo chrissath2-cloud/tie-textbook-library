@@ -227,7 +227,7 @@ def propose(book):
         p.parent.mkdir(parents=True, exist_ok=True)
         scan.render(book, s["file"], n).save(p, quality=88)
     return {"confirmed": False, "notes": notes, "seen_on_pages": {"isbn": seen(lambda t: bool(isbns(t))), "standard": seen(lambda t: bool(level_in(t))), "certificate": seen(lambda t: bool(re.search("certificate|cheti", t, re.I)))},
-            "title": "", "subject": subject, "subject_name": name.get("sw" if language == "sw" else "en", ""), "level": level, "medium": {"en": "em", "sw": "km"}.get(language, "both"), "language": language, "type": kind, "name": None,
+            "title": "", "subject": subject, "subject_name": name.get("sw" if language == "sw" else "en", ""), "level": level, "medium": "both" if subject in tax.get("common_subjects", []) else {"en": "em", "sw": "km"}.get(language, "both"), "language": language, "type": kind, "name": None,
             "year": year, "edition": None, "edition_number": 1, "publication": None, "isbn": num[0] if num else None, "publisher": ("Taasisi ya Elimu Tanzania" if language == "sw" else "Tanzania Institute of Education") if TIE.search(every) else "",
             "copyright": "", "syllabus": None, "approval": {"number": cert[1], "date": "", "designation": ""} if cert else None, "cover_page": 1, "version": "1.0.0", "change": None, "parts": [], "limitations": []}
 
@@ -275,4 +275,6 @@ def check_identity(book):
         out.append(f"“{i['publisher']}” is not the Tanzania Institute of Education. The permission of this library covers TIE only. Ask the owner whether a written permission exists, and write it into “permission” (from whom, date, what it allows). This sentence is shown on the pages of the book")
     if i.get("medium") not in tax["mediums"]:
         out.append("the medium must be em, km or both")
+    if i.get("subject") in tax.get("common_subjects", []) and i.get("medium") != "both":
+        out.append("this subject is common to all schools: the medium must be both")
     return out

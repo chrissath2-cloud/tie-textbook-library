@@ -49,7 +49,7 @@ class Growth(base.Base):
         return f
 
     def test_every_kind_of_resource_and_level(self):
-        for n, i in enumerate(("mathematics-std-01-em-pb-2025", "mathematics-std-07-km-tg-2026", "kiswahili-pre-primary-both-syl-2024", "geography-environment-std-03-07-em-ref-atlas-2024", "geography-environment-std-03-07-em-ref-map-skills-2024", "arts-sports-std-06-km-pb-nd", "historia-ya-tanzania-na-maadili-std-05-em-pb-2025-e2"), 10):
+        for n, i in enumerate(("mathematics-std-01-em-pb-2025", "mathematics-std-07-km-tg-2026", "kiswahili-pre-primary-both-syl-2024", "geography-environment-std-03-07-em-ref-atlas-2024", "geography-environment-std-03-07-em-ref-map-skills-2024", "arts-sports-std-06-km-pb-nd", "historia-ya-tanzania-na-maadili-std-05-both-pb-2025-e2"), 10):
             m = library.ID_RE.match(i)
             self.assertTrue(m, i)
             add_book(self.root, i, n)
@@ -75,12 +75,61 @@ class Growth(base.Base):
             d = json.loads(f.read_text(encoding="utf-8"))
             if name.lower() in d["identity"]["title"].lower():
                 self.assertTrue(d["id"].startswith(key + "-"), d["id"])
-        for n, medium in enumerate(("em", "both"), 12):
-            add_book(self.root, f"{key}-std-05-{medium}-pb-2025", n)
+        for n, level in enumerate(("std-05", "std-06"), 12):
+            add_book(self.root, f"{key}-{level}-both-pb-2025", n)
         self.assertEqual(self.errors(), [])
         out = self.site()
         self.assertIn(name, (out / "index.html").read_text(encoding="utf-8"))
         self.assertIn(f"<h1>{name}</h1>", (out / key / "index.html").read_text(encoding="utf-8"))
+
+    def test_common_subjects_are_for_all_schools(self):
+        """Decision of the owner: English, Kiswahili and Historia have no medium categories."""
+        real = Path(__file__).resolve().parents[2]
+        tax = json.loads((real / "taxonomy.json").read_text(encoding="utf-8"))
+        self.assertEqual(tax["common_subjects"], ["english", "kiswahili", "historia-ya-tanzania-na-maadili"])
+        self.assertEqual(tax["subjects"]["english"], {"en": "English", "sw": "English"})
+        self.assertEqual(tax["legacy_ids"], ["english-std-04-em-pb-2024"])
+        for f in (real / "content").rglob("book.json"):
+            d = json.loads(f.read_text(encoding="utf-8"))
+            if d["identity"]["subject"] in tax["common_subjects"]:
+                self.assertEqual(d["identity"]["medium"], "both", d["id"])
+                for p in d["parts"]:
+                    head = (f.parent / p["files"]["markdown"]["name"]).read_text(encoding="utf-8").partition("\n---\n")[0]
+                    self.assertIn('medium: "both"', head, p["id"])
+
+    def test_a_medium_on_a_new_common_book_is_refused(self):
+        add_book(self.root, "english-std-06-em-pb-2025", 14)
+        self.assertTrue(any("common to all schools" in e for e in self.errors()))
+
+    def test_old_medium_addresses_of_a_common_book_stay(self):
+        f = add_book(self.root, "english-std-04-em-pb-2024", 15)
+        d = json.loads((f / "book.json").read_text(encoding="utf-8"))
+        d["identity"]["medium"] = "both"
+        (f / "book.json").write_text(json.dumps(d), encoding="utf-8")
+        self.assertFalse(any("medium" in e or "common" in e for e in self.errors()))
+        out = self.site()
+        for p in ("english/em", "english/em/std-04", "english/both", "english/both/std-04", "english/em/std-04/pb-2024"):
+            self.assertTrue((out / p / "index.html").is_file(), p)
+        old = json.loads((out / "english/em/std-04/index.json").read_text(encoding="utf-8"))
+        self.assertEqual(old["moved_to"], SITE + "english/both/std-04/index.json")
+        record = json.loads((out / "catalog.json").read_text(encoding="utf-8"))["resources"]
+        mine = next(x for x in record if x["id"] == "english-std-04-em-pb-2024")
+        self.assertEqual((mine["medium"], mine["medium_name"]), ("both", "All schools"))
+
+    def test_only_a_reclassification_may_touch_a_published_book(self):
+        from onboarding.delivery import only_reclassified
+        f = add_book(self.root, "english-std-06-both-pb-2025", 16)
+        kept = self.root.parent / (self.root.name + "-before")        # package() compares two separate folders
+        shutil.copytree(self.root, kept)
+        self.addCleanup(shutil.rmtree, kept)
+        load = lambda root=self.root: next(b for b in library.discover(root) if b.id == "english-std-06-both-pb-2025")
+        before = load(kept)
+        d = json.loads((f / "book.json").read_text(encoding="utf-8"))
+        before.data["identity"]["medium"] = "em"
+        self.assertTrue(only_reclassified(before, load()))
+        md = f / d["parts"][0]["files"]["markdown"]["name"]
+        md.write_text(md.read_text(encoding="utf-8") + "\nOne added line.\n", encoding="utf-8", newline="\n")
+        self.assertFalse(only_reclassified(before, load()))
 
     def test_two_current_editions_are_still_refused(self):
         add_book(self.root, "science-std-05-em-pb-2027", 10)

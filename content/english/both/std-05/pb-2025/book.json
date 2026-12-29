@@ -1,0 +1,4326 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "english-std-05-both-pb-2025",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-29",
+ "identity": {
+  "title": "English Pupil’s Book Standard Five",
+  "subject": "english",
+  "subject_name": "English",
+  "medium": "both",
+  "language": "en",
+  "level": "std-05",
+  "level_name": "Standard Five",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2025,
+  "publication": "Published 2021, Second Revision 2025",
+  "edition": "Second Revision 2025",
+  "isbn": "978-9912-765-22-1",
+  "syllabus": "2023",
+  "approval": {
+   "number": "2068",
+   "date": "31 May 2025",
+   "designation": "Textbook for Standard Five in Primary Schools in Tanzania as per 2023 Syllabus"
+  }
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2025",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Std 5 English.pdf",
+    "sha256": "fedc83ed8719ab43b9c2b1c3f7d82e3d780d68d4011f38444c4e617f86986be0",
+    "bytes": 15291641,
+    "pages": 120
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 120,
+ "complete": true,
+ "figures_pack": {
+  "name": "english-std-05-both-pb-2025-figures.zip",
+  "files": 135,
+  "cover": {
+   "file": "english-std-05-both-pb-2025-cover.jpg",
+   "bytes": 58847,
+   "sha256": "aec301b97475ad3239e5113127b7db49dc95c948d345da5807fb75af78cc4096",
+   "width": 520,
+   "height": 738
+  },
+  "bytes": 6081134,
+  "sha256": "ddd3752354ed6ff65316fb4b514c128ae1940a3ca10b6cc893d1c748bb8f3a5a"
+ },
+ "parts": [
+  {
+   "id": "english-std-05-both-pb-2025-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "vi"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    }
+   ],
+   "words": 639,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-front.md",
+     "bytes": 7186,
+     "sha256": "2341dbb2434ce69070d90a696eed7a6496950f06de4411bcba2b5ddb264af9fa"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-front.pdf",
+     "bytes": 756260,
+     "sha256": "5b27bd40c91ca8d5a477a9e2c17845ea1ca7eca690a838428544e119ce01a6ff"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "English",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pupil’s Book",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Standard Five",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of Contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgements",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "english-std-05-both-pb-2025-front-pic-cover-1.jpg",
+     "printed_words": [
+      "English",
+      "Pupil’s Book",
+      "Standard Five",
+      "Tanzania Institute of Education",
+      "Property of the Government of the United Republic of Tanzania, Not for Sale"
+     ],
+     "description": "The cover of the book. A traffic police officer in a white cap and shirt and a blue skirt holds up a red baton while four pupils with school bags, one of them using a crutch, cross the road on a zebra crossing between a white car and a grey car.",
+     "bytes": 214184,
+     "sha256": "b7461b9446efe5bc623442dfe7cfe8c722cd28de6f55ad1b1cdfbe00782fb930",
+     "width": 1117,
+     "height": 1559
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "english-std-05-both-pb-2025-front-pic-i-1.jpg",
+     "printed_words": [
+      "THE UNITED REPUBLIC OF TANZANIA",
+      "MINISTRY OF EDUCATION, SCIENCE AND TECHNOLOGY",
+      "Certificate of Approval",
+      "No. 2068",
+      "Title of Publication: English Pupil’s Book Standard Five",
+      "Publisher: Tanzania Institute of Education",
+      "Author: Tanzania Institute of Education",
+      "ISBN: 978-9912-765-22-1",
+      "This book was approved by the Ministry of Education, Science and Technology on 31st May 2025 as a Textbook for Standard Five in Primary Schools in Tanzania as per 2023 Syllabus.",
+      "Dr Lyabwene M. Mtahabwa",
+      "Commissioner for Education"
+     ],
+     "description": "A green certificate of approval for this book, signed by the Commissioner for Education.",
+     "bytes": 182414,
+     "sha256": "6073554b4a63f670931fd405b486b348785876313ec52b5080ef631cfca2bdf1",
+     "width": 648,
+     "height": 1006
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "vi",
+     "file": "english-std-05-both-pb-2025-front-pic-vi-1.jpg",
+     "printed_words": [],
+     "description": "A square QR code with the emblem of the Tanzania Institute of Education in its centre.",
+     "bytes": 14555,
+     "sha256": "c7353e5053dac287dbbd40e78e8730742f8dace1e09b99706f7eb631ef468537",
+     "width": 217,
+     "height": 204
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Unit One",
+   "title": "Developing vocabulary",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "12"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    }
+   ],
+   "words": 1646,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit One: Developing vocabulary, pp. 1–12. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-01.md",
+     "bytes": 13659,
+     "sha256": "e14208de9baad414ec9d35018109f094ebbca02716384cf6850d32e0ba243167"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-01.pdf",
+     "bytes": 1341413,
+     "sha256": "c3e1304d9c220fb89c8b2ceaf945662b6081ef97a1bab9169a783caf19b524f6"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Learning words that mean the opposite",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Did you know?",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Examples",
+     "page": "2"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1.1",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Learning words that mean the same",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Did you know?",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Examples",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1.2",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Using antonyms and synonyms",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking practice",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Come and Learn",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Directions to school",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Writing short passages",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Solving word puzzles from various media",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1.3",
+     "page": "12"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "1",
+     "file": "english-std-05-both-pb-2025-ch-01-pic-001-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 9127,
+     "sha256": "c5b5be82489513664c4f4718e6b459efd1b9e1271c417d1afa47707a9c32b572",
+     "width": 178,
+     "height": 189
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "2",
+     "file": "english-std-05-both-pb-2025-ch-01-pic-002-1.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "A large adult elephant with long white tusks, marked A, walks beside a small baby elephant, marked B.",
+     "bytes": 75104,
+     "sha256": "79c4d767332e13d71012464c661eef9a8d3ebe690d671f1c02968345cf895ec1",
+     "width": 929,
+     "height": 634
+    },
+    {
+     "number": "",
+     "caption": "Source: TIC-Tanzania Investiment Guide 2013",
+     "page": "3",
+     "file": "english-std-05-both-pb-2025-ch-01-pic-003-1.jpg",
+     "printed_words": [],
+     "description": "Two very tall green and yellow tower buildings standing side by side against a blue sky, with trees, a road and lower white buildings around them.",
+     "bytes": 137583,
+     "sha256": "4b8e182e82667873870b14e4afebe514f14bc5a0c7878d31916523de143d6c0d",
+     "width": 800,
+     "height": 810
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "7",
+     "file": "english-std-05-both-pb-2025-ch-01-pic-007-1.jpg",
+     "printed_words": [
+      "N",
+      "Matara Shop",
+      "Central Filling Station",
+      "Malindi Road",
+      "Mtandeni Primary School",
+      "Tupendane Hospital",
+      "Hill Road",
+      "Ipenda Primary School Road",
+      "Magogo Police Station",
+      "Bridge",
+      "Ipenda Primary School"
+     ],
+     "description": "A map with arrows showing the way from Ipenda Primary School up Ipenda Primary School Road, along Hill Road past Matara Shop and the Central Filling Station, down Malindi Road past Magogo Police Station, then over the bridge and past Tupendane Hospital towards Mtandeni Primary School. There are three trees near the bridge and a north arrow.",
+     "bytes": 48327,
+     "sha256": "25ef447fcfff9b1485baaaca0ee266d75287fa753cd41e636a071b9d4f90e740",
+     "width": 1003,
+     "height": 503
+    }
+   ],
+   "notes": [
+    {
+     "page": "3",
+     "note": "“Investiment”: Printed like this in the book, in the source line below the picture."
+    },
+    {
+     "page": "10",
+     "note": "Underlined words in (c): 1 “right”, 2 “happy”, 3 “final”, 4 “fact”, 5 “reply”. Underlined words in (d): 1 “short”, 2 “temporary”, 3 “win”, 4 “poor”, 5 “small”, 6 “White”."
+    },
+    {
+     "page": "11",
+     "note": "In the word puzzle the letters D, A, N, C, E in the last column (rows 5 to 9) are highlighted and circled as one word."
+    }
+   ]
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Unit Two",
+   "title": "Comparing things",
+   "status": "verified",
+   "printed_pages": [
+    "13",
+    "21"
+   ],
+   "pages": [
+    {
+     "printed": "13",
+     "pdf": 1,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 2,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 3,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 4,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 5,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 6,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 7,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 8,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 9,
+     "source": 28
+    }
+   ],
+   "words": 1721,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit Two: Comparing things, pp. 13–21. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-02.md",
+     "bytes": 14902,
+     "sha256": "0068d54f6125b6c44a5a5480c8bc03ab2f79dead916cdb26a652ab991805922d"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-02.pdf",
+     "bytes": 1220576,
+     "sha256": "dbc027b9bea0e352cbfb11b970063665d0284f036dddbedd1a65b7bb65834c76"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Comparing size of things or living organisms",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Dialogue",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Did you know?",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking practice",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Dialogue",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Did you also know?",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Reading practice",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Comparisons on a walk",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2.1",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking and writing practice",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Comparing the quantity of things or living organisms",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "18"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "At the market",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2.2",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Comparing things based on quality using ‘more … than’",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(i) Powerful animals",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(ii) Beautiful houses",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2.3",
+     "page": "21"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "13",
+     "file": "english-std-05-both-pb-2025-ch-02-pic-013-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 9394,
+     "sha256": "3a9ce16957c82c8e63f5fe27dc14a2ce03fea4ce6f2c8fd50a4900d97ab5b164",
+     "width": 184,
+     "height": 189
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "13",
+     "file": "english-std-05-both-pb-2025-ch-02-pic-013-2.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C"
+     ],
+     "description": "Three stones in a row: A is small, B is bigger and C is the biggest.",
+     "bytes": 47478,
+     "sha256": "8ea92f4edb68dfc834a0cd07d55fa3d0fb0e6dfdef73132d1982543cc458f00f",
+     "width": 876,
+     "height": 315
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "15",
+     "file": "english-std-05-both-pb-2025-ch-02-pic-015-1.jpg",
+     "printed_words": [
+      "A",
+      "C",
+      "B"
+     ],
+     "description": "Three trees: A is a small round green tree, C is a very tall dark green pointed tree and B is a light green tree of middle height.",
+     "bytes": 27114,
+     "sha256": "e3f74525edfae03dfaa0b82eb4ea650b3f4da4e707e02bef0c13334852429d92",
+     "width": 739,
+     "height": 387
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "17",
+     "file": "english-std-05-both-pb-2025-ch-02-pic-017-1.jpg",
+     "printed_words": [
+      "2",
+      "1",
+      "3"
+     ],
+     "description": "Three trees numbered 2, 1 and 3: tree 1 is the shortest, tree 2 is taller and tree 3, a pointed dark green tree, is the tallest.",
+     "bytes": 12981,
+     "sha256": "5e14f47cb8a1455fa7cdb92e6aaf4123331d3d4b7386a42f163b62fc9683d4f4",
+     "width": 442,
+     "height": 259
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "17",
+     "file": "english-std-05-both-pb-2025-ch-02-pic-017-2.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C"
+     ],
+     "description": "Three yellow pencils of different lengths: A is of middle length, B is the shortest and C is the longest.",
+     "bytes": 18854,
+     "sha256": "aadfc13d0ee3ddc4dcee264be97b9755c37e1fadd8c2431b48f593a455b6fb6c",
+     "width": 461,
+     "height": 263
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "17",
+     "file": "english-std-05-both-pb-2025-ch-02-pic-017-3.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "Two schoolboys in white shirts, blue ties and blue trousers: A is shorter and fatter, B is taller and thinner.",
+     "bytes": 23843,
+     "sha256": "90f55b7e87c9f00374de88987fc0830e195df6febc36236096d65c54c6b0f80f",
+     "width": 407,
+     "height": 333
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "17",
+     "file": "english-std-05-both-pb-2025-ch-02-pic-017-4.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3"
+     ],
+     "description": "Three giraffes numbered 1, 2 and 3, each taller than the one before.",
+     "bytes": 22265,
+     "sha256": "7c3e93ebd12c9c46fd78dd8e635de3aecf98dee4faeb19affdbb2f5d9a8a9db5",
+     "width": 421,
+     "height": 234
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "18",
+     "file": "english-std-05-both-pb-2025-ch-02-pic-018-1.jpg",
+     "printed_words": [
+      "books",
+      "pens",
+      "animals"
+     ],
+     "description": "Three boxes. The first, books, shows two books on a table. The second, pens, shows three pens in a shirt pocket. The third, animals, shows a rabbit, a dog, a giraffe and a cow.",
+     "bytes": 48047,
+     "sha256": "649986abbd87aa298529a9005d1609b41f66e71a80ef5180fc34950c89262894",
+     "width": 1041,
+     "height": 359
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "20",
+     "file": "english-std-05-both-pb-2025-ch-02-pic-020-1.jpg",
+     "printed_words": [
+      "dog",
+      "lion",
+      "elephant"
+     ],
+     "description": "Pictures of a brown dog, a lioness and an elephant, each with its name above it.",
+     "bytes": 32404,
+     "sha256": "1922e5efc11d90fe2e8bd47befe40792de7e44a709f79a35b70f18f8dd9db94f",
+     "width": 844,
+     "height": 274
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "20",
+     "file": "english-std-05-both-pb-2025-ch-02-pic-020-2.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C"
+     ],
+     "description": "Three houses: A is a large house with several red roofs, B is a small yellow house with a green roof and a red door, and C is a brown mud house with a rusty iron-sheet roof.",
+     "bytes": 48888,
+     "sha256": "729468ffb5ffdeb26e4567ec9f492fc6f62a2d2823db0027841cb15f46fa4ba2",
+     "width": 928,
+     "height": 230
+    }
+   ],
+   "notes": [
+    {
+     "page": "14",
+     "note": "“of stone A and B”: Printed like this in the book, in the last answer of the dialogue."
+    },
+    {
+     "page": "15",
+     "note": "“talller”: Printed like this in the book."
+    },
+    {
+     "page": "20",
+     "note": "“betweem”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Unit Three",
+   "title": "Describing locations and giving directions",
+   "status": "verified",
+   "printed_pages": [
+    "22",
+    "30"
+   ],
+   "pages": [
+    {
+     "printed": "22",
+     "pdf": 1,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 2,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 3,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 4,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 5,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 6,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 7,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 8,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 9,
+     "source": 37
+    }
+   ],
+   "words": 960,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit Three: Describing locations and giving directions, pp. 22–30. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-03.md",
+     "bytes": 14652,
+     "sha256": "e8d0e35bc5f632e955730c0fef8d78ab1534bde6acb173f840627721a34b21d8"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-03.pdf",
+     "bytes": 995987,
+     "sha256": "2654044c43ebfe9d17ffb24b6ce6e93fb395eb144bd377d3004944324d256288"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Describing locations of objects using ‘between’ and ‘beside’",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking practice",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "24"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3.1",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Describing positions of objects using ‘into,’ ‘onto,’ and ‘across’",
+     "page": "27"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking practice",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "The cat jumped into the box.",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "The boy climbed onto the roof.",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "The lion walked across the road.",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "The rhino ran towards the car.",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "The boy walked away from the washroom.",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "The cat jumped into the house through the window.",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Reading practice",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "A visit to the village",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3.2",
+     "page": "30"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "22",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-022-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 9387,
+     "sha256": "4c978bc28af90be3c0a9fc1e51eb23d57d91c143034b7aafe9ad488cff33e74a",
+     "width": 184,
+     "height": 189
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "22",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-022-2.jpg",
+     "printed_words": [
+      "1",
+      "2"
+     ],
+     "description": "Picture 1 shows a football lying between two closed cardboard boxes. Picture 2 shows a football beside an open cardboard box.",
+     "bytes": 24665,
+     "sha256": "033a1452550e0bdc2cbeb718995625c1e50036d5f743fac7ce44f5751b60f0cf",
+     "width": 922,
+     "height": 234
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-023-1.jpg",
+     "printed_words": [],
+     "description": "A red apple between two yellow boxes.",
+     "bytes": 10790,
+     "sha256": "bff5db07533c2023af510b8931846dd425fa7c1b0b6a22902c71fd9b911ece5a",
+     "width": 350,
+     "height": 198
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-023-2.jpg",
+     "printed_words": [],
+     "description": "A football on the floor beside a brown table.",
+     "bytes": 13837,
+     "sha256": "9d1b980316a4cf1fba95988d3558b496fc2291bf412f9a1050d6009551adeb4d",
+     "width": 352,
+     "height": 198
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-023-3.jpg",
+     "printed_words": [],
+     "description": "A green plate beside an orange cup with flowers on it.",
+     "bytes": 16450,
+     "sha256": "66e36207ff73b88ec9d3168a956c0ed115a4f4dbb1eee1f07dbb89112bb9536e",
+     "width": 480,
+     "height": 199
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-023-4.jpg",
+     "printed_words": [],
+     "description": "A football under a table.",
+     "bytes": 12421,
+     "sha256": "ccf0083ca389ef31b556b0c6ed0cde858dfb27ee0ee4cd9fac0fe9ec901edb73",
+     "width": 291,
+     "height": 216
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-023-5.jpg",
+     "printed_words": [],
+     "description": "A girl sitting under a tree and reading a book.",
+     "bytes": 17669,
+     "sha256": "00cec43e6bc8abe07b93c8ea1d24233ce511ae15e4e327912032da08a4c776c4",
+     "width": 258,
+     "height": 234
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "23",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-023-6.jpg",
+     "printed_words": [
+      "12",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+     ],
+     "description": "A round wall clock hanging on a brick wall.",
+     "bytes": 14582,
+     "sha256": "6bdc9f6592c98b23c2bd3f2a38ecee7fad36858f15cb98109157f3bfcf149248",
+     "width": 244,
+     "height": 229
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-024-1.jpg",
+     "printed_words": [],
+     "description": "A girl standing beside a cardboard box.",
+     "bytes": 10033,
+     "sha256": "7fdbe04756e69641f6a8e3d10cc8c7cfeb380dbbb3a4cbb682e9045dc737956d",
+     "width": 198,
+     "height": 232
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-024-2.jpg",
+     "printed_words": [],
+     "description": "A football in an open cardboard box.",
+     "bytes": 11006,
+     "sha256": "6cf97c94d6bd2976d3b502a9f2158342dae3d76ed9fa2ca8346f300c0cf5ac2b",
+     "width": 272,
+     "height": 180
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-024-3.jpg",
+     "printed_words": [],
+     "description": "A girl sitting on a bench.",
+     "bytes": 9773,
+     "sha256": "d3fd35f31b3dcb27383284ede39626f9c3e3c221f94bbf69f48ab4c550d2c568",
+     "width": 223,
+     "height": 184
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-024-4.jpg",
+     "printed_words": [],
+     "description": "A girl standing between two cardboard boxes.",
+     "bytes": 15215,
+     "sha256": "4bc8ec950942eedcd605eb604c43f9cbaa95736ebe6e0e184ce47ebb6639f9cb",
+     "width": 372,
+     "height": 240
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-024-5.jpg",
+     "printed_words": [],
+     "description": "A cat lying on a blue chair.",
+     "bytes": 14267,
+     "sha256": "544862e2878996ba9cd220143506dd0aa117514e5c383d19e485a076dc5d916e",
+     "width": 255,
+     "height": 301
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-024-6.jpg",
+     "printed_words": [],
+     "description": "A girl lying under a table with her chin in her hands.",
+     "bytes": 14904,
+     "sha256": "4beab53d3c36218573c49aa90a13a46eb82ceb8c339f879f3c622ac83a0850cd",
+     "width": 266,
+     "height": 216
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "24",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-024-7.jpg",
+     "printed_words": [],
+     "description": "A cat peeping out from inside a cardboard box.",
+     "bytes": 12242,
+     "sha256": "bc9a7f7b5c96bada2db5fae6fcd35bc03899458a1d3883a6b966a2f7dcab6b2c",
+     "width": 284,
+     "height": 203
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "25",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-025-1.jpg",
+     "printed_words": [],
+     "description": "A brown dog lying under a table.",
+     "bytes": 16057,
+     "sha256": "0197dca51a6f87acc07e64d28288117e9851024bd0ffead7d4894c72dea47a13",
+     "width": 335,
+     "height": 197
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "25",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-025-2.jpg",
+     "printed_words": [],
+     "description": "A black and white cow lying under a big tree.",
+     "bytes": 29033,
+     "sha256": "76bc4c778c467a29c55d0387c1aa0cb0d75334229e07e9f5b14c433e0cf349b6",
+     "width": 336,
+     "height": 261
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "25",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-025-3.jpg",
+     "printed_words": [],
+     "description": "A boy standing between two beds.",
+     "bytes": 16545,
+     "sha256": "30223b75bc9dac9105b5f5a0b1519146030573f1e50a8cca29b05fca0fa88c33",
+     "width": 349,
+     "height": 261
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "25",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-025-4.jpg",
+     "printed_words": [],
+     "description": "A blue vase with yellow flowers standing on a table.",
+     "bytes": 10793,
+     "sha256": "8cf3c2ee7b8fe11100218a35ac3e9c2a8319e45ce0146bc3865e273b1ac8ebc7",
+     "width": 291,
+     "height": 326
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "25",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-025-5.jpg",
+     "printed_words": [],
+     "description": "Several pairs of shoes in a row under a bed.",
+     "bytes": 16739,
+     "sha256": "ac3491b5866a7c543a1d2a26148d87c8cc86782b2de07f8254fb28a676056c44",
+     "width": 336,
+     "height": 189
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-026-1.jpg",
+     "printed_words": [],
+     "description": "A black bag with a phone and pens in its front pockets.",
+     "bytes": 16331,
+     "sha256": "d86e0bf72e42d5cea087681673bc2aa67d188fac69344690a08496fa0828e254",
+     "width": 296,
+     "height": 306
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-026-2.jpg",
+     "printed_words": [],
+     "description": "A cat lying on a bed next to a pillow.",
+     "bytes": 15331,
+     "sha256": "bddee68c694482bd1b7a8dad0ba459451ad130623520bb3cec8863a8f665beb3",
+     "width": 316,
+     "height": 234
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-026-3.jpg",
+     "printed_words": [],
+     "description": "A boy standing in front of a bed, at its side.",
+     "bytes": 10470,
+     "sha256": "513d8525e15fb691dde9c8d2112c5687f1f228d0ecff3d7ea7ba7d9a6e085e4c",
+     "width": 247,
+     "height": 180
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "26",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-026-4.jpg",
+     "printed_words": [],
+     "description": "A pen placed between the pages of a closed red book.",
+     "bytes": 8803,
+     "sha256": "1b1d8357c05bca781a506a29a7b39874054707a8c2e33cec87cbf8882850aefe",
+     "width": 289,
+     "height": 117
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-027-1.jpg",
+     "printed_words": [],
+     "description": "A grey cat jumping into an open cardboard box.",
+     "bytes": 19084,
+     "sha256": "c4b42141f96042ad2df36f1a3ff702ab135c58644cc2b9da98975431f10ec2de",
+     "width": 373,
+     "height": 355
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-027-2.jpg",
+     "printed_words": [],
+     "description": "A boy in a red shirt climbing on a red iron-sheet roof.",
+     "bytes": 29674,
+     "sha256": "ada4fad32be81b80360e5bbce8dfd501d665b5603c5d5a050fdb2e98216bb6cc",
+     "width": 356,
+     "height": 360
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "27",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-027-3.jpg",
+     "printed_words": [],
+     "description": "A lion with a mane walking across a road.",
+     "bytes": 19851,
+     "sha256": "6826abbd274bc24b9b911d6c7185feafd592ad2b483c5e9a8a223258ef914545",
+     "width": 406,
+     "height": 225
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "28",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-028-1.jpg",
+     "printed_words": [],
+     "description": "A rhino running towards a white car on a dusty road.",
+     "bytes": 22738,
+     "sha256": "affe8c956d4f6c8b300ed381d016492a1dc1fd2c0ec634240e74ec6522bc1f77",
+     "width": 374,
+     "height": 234
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "28",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-028-2.jpg",
+     "printed_words": [],
+     "description": "A boy in a red shirt walking away from the open door of a small yellow washroom.",
+     "bytes": 26958,
+     "sha256": "80f60cdc93ca6debad9704b7caff8de77a54ecf21caff04dcb4e8cb38ded86a7",
+     "width": 327,
+     "height": 423
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "28",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-028-3.jpg",
+     "printed_words": [],
+     "description": "A cat jumping through an open window in a brick wall.",
+     "bytes": 23116,
+     "sha256": "20226d08ed3d43f04c93d6697fe0cc68033e9020a83128c9b2eb3cee39797d50",
+     "width": 327,
+     "height": 281
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "29",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-029-1.jpg",
+     "printed_words": [],
+     "description": "An arrow curving down into an open cardboard box.",
+     "bytes": 10332,
+     "sha256": "2bff2e4c2ea07451c03af2f0944718b02d20b0233acb7d3578026b63a0c4434c",
+     "width": 212,
+     "height": 208
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "29",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-029-2.jpg",
+     "printed_words": [],
+     "description": "An arrow going up and over onto the top of a table.",
+     "bytes": 5505,
+     "sha256": "48510daec8d0d631e121bf8cd24593ecec373b035fe9697a4573e67b31515149",
+     "width": 229,
+     "height": 198
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "29",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-029-3.jpg",
+     "printed_words": [],
+     "description": "Pupils crossing a road on a zebra crossing while a traffic police officer stops the cars.",
+     "bytes": 20132,
+     "sha256": "0e36fbf12284fbb9de3dde5e16b55409c58b9470b3ca3865241b8ce9a8f30987",
+     "width": 288,
+     "height": 219
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "29",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-029-4.jpg",
+     "printed_words": [],
+     "description": "A ball with an arrow pointing from it towards a box.",
+     "bytes": 7052,
+     "sha256": "a2e490b5fb284df05ff3fd6e6cee072beb361e8be46484560aa5c2d9a030ca58",
+     "width": 219,
+     "height": 207
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "29",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-029-5.jpg",
+     "printed_words": [],
+     "description": "Two people jumping from a small aeroplane in the air.",
+     "bytes": 14024,
+     "sha256": "f14b8adf7ae6f990536c068c53be68a4fa8fa4c839dbc16a721ceb45d5324609",
+     "width": 267,
+     "height": 198
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "29",
+     "file": "english-std-05-both-pb-2025-ch-03-pic-029-6.jpg",
+     "printed_words": [],
+     "description": "An arrow passing through a ring, with a ball at the end of it.",
+     "bytes": 9278,
+     "sha256": "de98239059d40bc7a08d3092dd8aa9dc74f5f25791fbc3e1d3bf98586c4bf47c",
+     "width": 196,
+     "height": 219
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Unit Four",
+   "title": "Expressing possession",
+   "status": "verified",
+   "printed_pages": [
+    "31",
+    "39"
+   ],
+   "pages": [
+    {
+     "printed": "31",
+     "pdf": 1,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 2,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 3,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 4,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 5,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 6,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 7,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 8,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 9,
+     "source": 46
+    }
+   ],
+   "words": 1326,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit Four: Expressing possession, pp. 31–39. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-04.md",
+     "bytes": 14521,
+     "sha256": "bdd7398c2e52bcaa0c2660756ed83de300453b72ae45ad5b85f903f34dca6cca"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-04.pdf",
+     "bytes": 1167152,
+     "sha256": "650c5469b171d9870264baa9aa385ad1b21d818473641a70c6eb29c97e12a847"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "31"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Expressing possession using possessive adjectives",
+     "page": "31"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Did you know?",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4.1",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Reading and speaking practice",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "My friend and I",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Expressing possession using possessive pronouns",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Did you know?",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4.2",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Reading and writing practice",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example:",
+     "page": "37"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "31",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-031-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 9198,
+     "sha256": "bc07b779d05f67c108a485259020319478cbc764ab4f4beaf5d146223aee0142",
+     "width": 184,
+     "height": 185
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "31",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-031-2.jpg",
+     "printed_words": [],
+     "description": "A dog holding a bone in its mouth, with a pointing hand below it.",
+     "bytes": 10389,
+     "sha256": "97b14e85a9dc65111649261b47c505948c7f01fd9dae0f315cb1bc2fca9cf2f7",
+     "width": 166,
+     "height": 278
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "31",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-031-3.jpg",
+     "printed_words": [],
+     "description": "A woman holding a radio, with a pointing hand below her.",
+     "bytes": 7041,
+     "sha256": "475575d09873028753081d60c4e14f01fe6bdf6a9bdbed016b18d1141c362429",
+     "width": 123,
+     "height": 288
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "31",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-031-4.jpg",
+     "printed_words": [],
+     "description": "A child holding a book.",
+     "bytes": 10480,
+     "sha256": "93e54b8e1ddd590648c357da53261609ffcc04567e7e04d37b401e337b0f1377",
+     "width": 191,
+     "height": 225
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "31",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-031-5.jpg",
+     "printed_words": [],
+     "description": "Two pupils using a tablet together at a desk.",
+     "bytes": 11585,
+     "sha256": "bf3922702ba4c4862457b3ec73066845cb77c168cfa5f66e629c6a24bad1ece6",
+     "width": 260,
+     "height": 205
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "32",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-032-1.jpg",
+     "printed_words": [],
+     "description": "A boy smelling a red flower, with a pointing hand below him.",
+     "bytes": 11414,
+     "sha256": "45a69980c872a8bfbad5c21aa89340fabf98b049ea30edcc4a0ff097b401987e",
+     "width": 168,
+     "height": 314
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "32",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-032-2.jpg",
+     "printed_words": [],
+     "description": "A girl and a boy with a brown dog on a lead, with a pointing hand below them.",
+     "bytes": 15914,
+     "sha256": "ef15cb0c1448d813185a5272e2fbdfaf6d692178c039df6814a7a174ed019a6a",
+     "width": 227,
+     "height": 314
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "32",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-032-3.jpg",
+     "printed_words": [],
+     "description": "A boy lying on his stomach and using a tablet, with a pointing hand below him.",
+     "bytes": 13971,
+     "sha256": "b0ecf1273ea7bdfa274f57ca9d160b94667e948d7ee520aeb51f608358438449",
+     "width": 233,
+     "height": 304
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "32",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-032-4.jpg",
+     "printed_words": [],
+     "description": "A boy turning the pages of a book at a desk, with a pointing hand below him.",
+     "bytes": 15023,
+     "sha256": "d7f4ba7ada9fc420b2e6cf2fe815f76ba81e119a5239f80fc758719a14dd0597",
+     "width": 223,
+     "height": 314
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "34",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-034-1.jpg",
+     "printed_words": [],
+     "description": "A modern single-storey house with a dark red roof, large windows, flower beds and a paved yard.",
+     "bytes": 45764,
+     "sha256": "3e4c89c7fd6b71cb6aa455964548b863327185fb0c6cb4ec24a38d8eb7cd0fae",
+     "width": 857,
+     "height": 340
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-036-1.jpg",
+     "printed_words": [],
+     "description": "A boy riding a bicycle.",
+     "bytes": 12900,
+     "sha256": "060832c19eb958d10379f4c78e0db3906e236cf7d114505ab9c6662ff98afeea",
+     "width": 209,
+     "height": 302
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-036-2.jpg",
+     "printed_words": [],
+     "description": "A girl holding a football under her arm.",
+     "bytes": 18468,
+     "sha256": "9f58ffcadbf7d771278996220928a32530171eec42ec8c021279978499f21b47",
+     "width": 330,
+     "height": 314
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-036-3.jpg",
+     "printed_words": [],
+     "description": "Pupils in school uniform watering young fruit trees with watering cans and buckets.",
+     "bytes": 45622,
+     "sha256": "7fee056f562ae8f627ca393fa8da25e0d78d32c48d5ced7db26bbf4bc59e0b67",
+     "width": 476,
+     "height": 333
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "36",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-036-4.jpg",
+     "printed_words": [],
+     "description": "An old woman standing with a walking stick.",
+     "bytes": 14559,
+     "sha256": "e754785bb8bce01ef4357bef92755b0fc78283ca2d6c09eb20d88b7c85a1948f",
+     "width": 191,
+     "height": 358
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "37",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-037-1.jpg",
+     "printed_words": [],
+     "description": "An old man sitting in a wheelchair.",
+     "bytes": 21765,
+     "sha256": "6898976b1edf8afc53aa335ee39ea11cf4a8301f3bfc5479945c070cd3b545ab",
+     "width": 290,
+     "height": 301
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "37",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-037-2.jpg",
+     "printed_words": [],
+     "description": "A smiling girl carrying a black school bag on her back.",
+     "bytes": 19946,
+     "sha256": "c70d720d3f3d49c55a364721452c0cb38c00938e76b6f64a9c7143f821fe6333",
+     "width": 275,
+     "height": 306
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "38",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-038-1.jpg",
+     "printed_words": [],
+     "description": "A child in a red flowered dress holding a book.",
+     "bytes": 32706,
+     "sha256": "ebc3203cbe07cb1025e0061cc3afd3528f1dd6d01ac7f1b9c2920714afb24215",
+     "width": 368,
+     "height": 487
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "38",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-038-2.jpg",
+     "printed_words": [],
+     "description": "The same child holding a book, while a boy points towards the child.",
+     "bytes": 31650,
+     "sha256": "b3c8e8883df988a1e6faf693bf4bfd1e6e0535a9685bc2227a69ac5274686662",
+     "width": 447,
+     "height": 391
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "39",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-039-1.jpg",
+     "printed_words": [],
+     "description": "The child in the flowered dress holding a book, beside a boy reading a book at a desk.",
+     "bytes": 24761,
+     "sha256": "d5326b6253ea5be9f6bd6be9a3c838cc27c0f845fbbbf7c4f2c543a19324cf81",
+     "width": 412,
+     "height": 279
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "39",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-039-2.jpg",
+     "printed_words": [],
+     "description": "The child in the flowered dress holding a book, while a boy points at the child.",
+     "bytes": 30275,
+     "sha256": "7f892be9ddbeac71050e8b2d17adcf35420c3c75c7c1a102d8fe718c8021c0f9",
+     "width": 444,
+     "height": 378
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "39",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-039-3.jpg",
+     "printed_words": [],
+     "description": "A boy reading a book at a desk, while another boy points at him.",
+     "bytes": 21969,
+     "sha256": "71301ca5ed62a723164d14574de30a8bd82764f81aa0b841f54ed2a86691f691",
+     "width": 429,
+     "height": 280
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "39",
+     "file": "english-std-05-both-pb-2025-ch-04-pic-039-4.jpg",
+     "printed_words": [],
+     "description": "The child holding a book and the boy reading a book at a desk, with a pointing hand below them.",
+     "bytes": 29295,
+     "sha256": "0bc8e7b94934eef5afdba85c746b5d6051a2e1cf17353457b366b01c2fb84ee0",
+     "width": 463,
+     "height": 288
+    }
+   ],
+   "notes": [
+    {
+     "page": "31",
+     "note": "“you”: Printed like this in the book, in the list of possessive adjectives."
+    },
+    {
+     "page": "37",
+     "note": "“posses”: Printed like this in the book."
+    },
+    {
+     "page": "37",
+     "note": "“a possessive pronouns”: Printed like this in the book."
+    },
+    {
+     "page": "37",
+     "note": "The words “It is mine” in the example are underlined."
+    }
+   ]
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Unit Five",
+   "title": "Expressing completed and unfinished actions",
+   "status": "verified",
+   "printed_pages": [
+    "40",
+    "51"
+   ],
+   "pages": [
+    {
+     "printed": "40",
+     "pdf": 1,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 2,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 3,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 4,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 5,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 6,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 7,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 8,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 9,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 10,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 11,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 12,
+     "source": 58
+    }
+   ],
+   "words": 2247,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit Five: Expressing completed and unfinished actions, pp. 40–51. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-05.md",
+     "bytes": 19662,
+     "sha256": "bfd29d1b976e15f71f4c99582a6e60e7bdc7b405544aec7d04663d4ec32bd896"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-05.pdf",
+     "bytes": 1681430,
+     "sha256": "8763bdcd090e85b8511171ca59a0221621f3d3950d8e0d972ab49d95291372f4"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Expressing completed actions at present",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Speaking practice",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Reading practice",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Expressing completed past events",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Reading practice",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking and writing practice",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example:",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Expressing unfinished actions started in the past",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Reading and writing practice",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "51"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "40",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-040-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 9205,
+     "sha256": "a7a0edaa1fe092bb9a03ef57f7e3d0e86ede64bb4162a726670da6f63aa09aac",
+     "width": 184,
+     "height": 189
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "40",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-040-2.jpg",
+     "printed_words": [
+      "A"
+     ],
+     "description": "A boy who has just kicked a football into the air.",
+     "bytes": 12423,
+     "sha256": "8a77784c0545e3565a90528b5c7b1e8f5af487121304b5438fb628aee0d4531a",
+     "width": 305,
+     "height": 251
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "40",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-040-3.jpg",
+     "printed_words": [
+      "B"
+     ],
+     "description": "A girl with raised arms breaking the tape at the end of a race.",
+     "bytes": 11955,
+     "sha256": "9958be2a90d49d6024836146a5a0287d12ca5f3dc424e6f7df40984a25d451e7",
+     "width": 177,
+     "height": 288
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "41",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-041-1.jpg",
+     "printed_words": [
+      "A"
+     ],
+     "description": "A smiling man sitting at a table with an empty plate in front of him, the fork and knife placed across it.",
+     "bytes": 26513,
+     "sha256": "5f9cce02e9dd2997689b30c37afcdea0073e6262d41c0a823e3cb8debe31177c",
+     "width": 419,
+     "height": 405
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "41",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-041-2.jpg",
+     "printed_words": [
+      "B"
+     ],
+     "description": "Three women runners at the finishing line, the first one breaking the tape with her arms raised.",
+     "bytes": 35993,
+     "sha256": "9b0c51bc67059b65403d1303e5a7634b8c2935209f61ab29f24e8c52ff0a134a",
+     "width": 330,
+     "height": 432
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "46",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-046-1.jpg",
+     "printed_words": [],
+     "description": "A boy wiping a blackboard with a duster.",
+     "bytes": 13974,
+     "sha256": "27fd34da01f7a66cf1fe115c143f86ea3eb6e3a25fff4f13d3ca979b70fbb7a9",
+     "width": 373,
+     "height": 304
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "46",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-046-2.jpg",
+     "printed_words": [
+      "ENGLISH"
+     ],
+     "description": "A teacher writing the word ENGLISH on the blackboard in front of a class of pupils.",
+     "bytes": 30708,
+     "sha256": "f70a3a7782c9f4a36864d1a32ab4a8f93f1ab1b24743bc222f534125b563ce73",
+     "width": 394,
+     "height": 252
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "46",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-046-3.jpg",
+     "printed_words": [
+      "12",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+     ],
+     "description": "A clock showing six o’clock, and below it a boy sitting on a stool and milking a black and white cow in a shed.",
+     "bytes": 39960,
+     "sha256": "7e9a4249a533d19268a1665d3aee13406adc1951abe9e7f8bda87b6b1a71e432",
+     "width": 346,
+     "height": 486
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "46",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-046-4.jpg",
+     "printed_words": [
+      "12",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "SCHOOL"
+     ],
+     "description": "A clock showing about half past seven, and below it a boy with a pink school bag walking past a sign that says SCHOOL.",
+     "bytes": 29291,
+     "sha256": "88b6ef6c9ebc45ca0ffee5dbd2180fec68dbead4f4030929d63c11bd66a67e82",
+     "width": 247,
+     "height": 522
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "49",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-049-1.jpg",
+     "printed_words": [],
+     "description": "Juma watering vegetables in a garden with a watering can.",
+     "bytes": 24526,
+     "sha256": "80f15f2ee7a1c294f10e53643df3ce17516933ba3b3716d69bc0d39103c19f55",
+     "width": 278,
+     "height": 306
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "49",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-049-2.jpg",
+     "printed_words": [],
+     "description": "Juma still watering the vegetables with the watering can.",
+     "bytes": 25657,
+     "sha256": "b5d08ac5635b894859b2435dde222292a8774fa7e61fa9097379d550f538ae41",
+     "width": 276,
+     "height": 306
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "49",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-049-3.jpg",
+     "printed_words": [],
+     "description": "Neema in a yellow dress sitting at a table and writing a letter.",
+     "bytes": 33588,
+     "sha256": "ec87087b1ac93a1808aa3f95725bedca5532897100f29e3e3dced248f59fdc9d",
+     "width": 381,
+     "height": 387
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "49",
+     "file": "english-std-05-both-pb-2025-ch-05-pic-049-4.jpg",
+     "printed_words": [],
+     "description": "Neema still sitting at the table and writing the letter.",
+     "bytes": 32641,
+     "sha256": "03275f2810a69587a8d8aab79827c4610a52b03ec087fa5c668fe1cc23df0d9b",
+     "width": 381,
+     "height": 373
+    }
+   ],
+   "notes": [
+    {
+     "page": "40",
+     "note": "“writting”: Printed like this in the book."
+    },
+    {
+     "page": "42",
+     "note": "“thing”: Printed like this in the book, in question 4 about Picture A."
+    },
+    {
+     "page": "42",
+     "note": "“picrure”: Printed like this in the book."
+    },
+    {
+     "page": "42",
+     "note": "“stollen”: Printed like this in the book."
+    },
+    {
+     "page": "42",
+     "note": "Underlined in the dialogue: “what has happened here”, “have you stolen the clothes”, “you’ve been caught with the evidence”, “Other witnesses have also seen you”, “You’ve put yourself in trouble” and “We’ve brought you here to write a statement of offence”."
+    },
+    {
+     "page": "43",
+     "note": "Underlined: “We’ve heard enough”."
+    },
+    {
+     "page": "45",
+     "note": "In the example the word “gone” is underlined."
+    },
+    {
+     "page": "45",
+     "note": "The second clock shows its hands at 12 and 2, but the time printed beside it is 12:10 pm."
+    },
+    {
+     "page": "48",
+     "note": "“Mwakaluko”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Unit Six",
+   "title": "Using conjunctions",
+   "status": "verified",
+   "printed_pages": [
+    "52",
+    "60"
+   ],
+   "pages": [
+    {
+     "printed": "52",
+     "pdf": 1,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 2,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 3,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 4,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 5,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 6,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 7,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 8,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 9,
+     "source": 67
+    }
+   ],
+   "words": 1254,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit Six: Using conjunctions, pp. 52–60. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-06.md",
+     "bytes": 12953,
+     "sha256": "8ef950a802782d466115fa7f2b71cd88d13126372b08366195a33c101465e1cb"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-06.pdf",
+     "bytes": 1177438,
+     "sha256": "0f4462a6794f8d15a2523e15d34d33e8b09b4c3471eefca1ab2a32cdd1544bac"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Using ‘either … or’",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Did you know?",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Reading practice",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking practice",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Examples",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6.1",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Using ‘neither … nor’",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Did you know?",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Reading practice",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Practising using ‘either…or’ and ‘neither … nor’ conjunctions",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Examples:",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6.2:",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Using ‘too…to’",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking practice",
+     "page": "60"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example:",
+     "page": "60"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "52",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-052-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 9295,
+     "sha256": "ed5d478facd27e5494aae58a93035ef24754552e12cf1cc032c28f199fa81b46",
+     "width": 184,
+     "height": 189
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "52",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-052-2.jpg",
+     "printed_words": [],
+     "description": "A boy with folded arms beside a bunch of bananas and a red apple.",
+     "bytes": 40106,
+     "sha256": "1ee81d868e0a9c1d8da6650f60267e35f0a9eb50cf1e8075381a910727cbd0ae",
+     "width": 812,
+     "height": 423
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "53",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-053-1.jpg",
+     "printed_words": [],
+     "description": "A smiling girl in a pink top beside a red blouse and a blue blouse.",
+     "bytes": 60904,
+     "sha256": "f60168c84cff8022edcda95ace202b89313d37189cb13068c6e49295f6910496",
+     "width": 871,
+     "height": 556
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "54",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-054-1.jpg",
+     "printed_words": [
+      "zoo",
+      "museum",
+      "NATIONAL MUSEUM"
+     ],
+     "description": "Two pictures: at the zoo a family looks at a lion behind a green fence, and the museum is a white building with an arched doorway and the words NATIONAL MUSEUM above it.",
+     "bytes": 83788,
+     "sha256": "d779b7ab9b6ca4b016108ba49a3b3e4c86069ac1be8c760db31aff8635f5c7be",
+     "width": 889,
+     "height": 333
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "54",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-054-2.jpg",
+     "printed_words": [],
+     "description": "A blue ball-point pen with its cap, and a yellow pencil with a rubber.",
+     "bytes": 10687,
+     "sha256": "49897f5b8dd569799d9919b694a282d57a1769646d98c9302df08dee4b9d5954",
+     "width": 711,
+     "height": 135
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "54",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-054-3.jpg",
+     "printed_words": [
+      "a pair of sandals",
+      "a pair of shoes"
+     ],
+     "description": "A pair of orange and brown sandals and a pair of black shoes with white laces and soles.",
+     "bytes": 30991,
+     "sha256": "36ad87f7935b47a37cf4230ebb59d558a867c6a55c02678fd97164f4bcefb124",
+     "width": 822,
+     "height": 249
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "55",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-055-1.jpg",
+     "printed_words": [
+      "Either jump or crouch down.",
+      "Either turn to your friend and say 'hi' or turn to your friend and say 'bye'.",
+      "Either put yor hands on your head or put your head on the table.",
+      "Either stick out your tongue or touch your nose.",
+      "Either sit under the table or sit next to the door.",
+      "Either hop around the table or tip toe around the table."
+     ],
+     "description": "Six instruction cards for the game, placed at different angles on a green patterned background.",
+     "bytes": 134640,
+     "sha256": "932a3da9bbdc85a05998ce8d0488cc6aaccae73b6332f7bcc8abaf2e12102d7a",
+     "width": 1065,
+     "height": 622
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "55",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-055-2.jpg",
+     "printed_words": [],
+     "description": "A boy's face beside a bunch of rotten black bananas and two rotten, wrinkled apples.",
+     "bytes": 75894,
+     "sha256": "33441911cda79aaeaf257ac878d67a33eabf04bf679a7b7572b8cefbbd9a03ef",
+     "width": 1117,
+     "height": 504
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "56",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-056-1.jpg",
+     "printed_words": [],
+     "description": "A dog sleeping and a ginger cat lying down with its eyes closed.",
+     "bytes": 50550,
+     "sha256": "9a6a349a50711ce45b028f7cb9e7c18663e17d16828e3600769a9f75c908c6da",
+     "width": 801,
+     "height": 329
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "56",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-056-2.jpg",
+     "printed_words": [],
+     "description": "Two open umbrellas, one green and one blue.",
+     "bytes": 17140,
+     "sha256": "9fe7441c014ef0696b36a17448473005689d7fd91d1dd0c1594e6b04a2bc3b27",
+     "width": 416,
+     "height": 223
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "56",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-056-3.jpg",
+     "printed_words": [],
+     "description": "Two blue raincoats with hoods.",
+     "bytes": 19046,
+     "sha256": "df82959e60f25b2d47e8351533c20a6cf37a65506a7340bb7b941ff8c057839d",
+     "width": 404,
+     "height": 247
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "59",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-059-1.jpg",
+     "printed_words": [
+      "It’s too heavy."
+     ],
+     "description": "A girl in school uniform struggling to lift a wooden desk up the steps; a thought bubble above her holds her words.",
+     "bytes": 55318,
+     "sha256": "57955615cab75b87f468bea1c7f9d4b6135eaf272947f13f32e0973c42d58f00",
+     "width": 436,
+     "height": 576
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "59",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-059-2.jpg",
+     "printed_words": [],
+     "description": "A boy jumping to reach mangoes on a tree.",
+     "bytes": 29545,
+     "sha256": "360bcf934bbec7106f3385cdde2af9d3dcda1bb0034f8299bd96508ec59f3b41",
+     "width": 387,
+     "height": 331
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "60",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-060-1.jpg",
+     "printed_words": [],
+     "description": "A boy sitting at a table with a glass of water, next to a refrigerator.",
+     "bytes": 28247,
+     "sha256": "1ef7391827f87675104af4e69f02508ee0971fc9eb7c8a6cf277dc0c59a60666",
+     "width": 406,
+     "height": 374
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "60",
+     "file": "english-std-05-both-pb-2025-ch-06-pic-060-2.jpg",
+     "printed_words": [],
+     "description": "A boy and a girl sitting at a dining table with plates of food and glasses of juice.",
+     "bytes": 32439,
+     "sha256": "c63d1664969d666adf2564ff5ad314ba06a8f3a3c1058ff1270ed46b1fe8b8a6",
+     "width": 381,
+     "height": 373
+    }
+   ],
+   "notes": [
+    {
+     "page": "55",
+     "note": "“yor”: Printed like this in the book, on one of the game cards."
+    },
+    {
+     "page": "60",
+     "note": "“Making one sentence”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Unit Seven",
+   "title": "Using active and passive voices",
+   "status": "verified",
+   "printed_pages": [
+    "61",
+    "66"
+   ],
+   "pages": [
+    {
+     "printed": "61",
+     "pdf": 1,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 2,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 3,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 4,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 5,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 6,
+     "source": 73
+    }
+   ],
+   "words": 1135,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit Seven: Using active and passive voices, pp. 61–66. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-07.md",
+     "bytes": 9791,
+     "sha256": "833995fe15e3ba77264cd5a2e95986836d4224ecde278699953953f8b0360951"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-07.pdf",
+     "bytes": 815595,
+     "sha256": "91eba769ba84d9c720aa57809a35419a22bb9ff69167782ce0d62836b09de291"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Using the active and passive voices to communicate in different contexts",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Did you know?",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Reading and writing practice",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Active voice",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Passive voice",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mr Fungo and the community",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "66"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "61",
+     "file": "english-std-05-both-pb-2025-ch-07-pic-061-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 9293,
+     "sha256": "3ab58443126f3f5912e5d0957e6653a799f72d08e7898fc4f6e6834e5eea2b42",
+     "width": 184,
+     "height": 187
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "61",
+     "file": "english-std-05-both-pb-2025-ch-07-pic-061-2.jpg",
+     "printed_words": [
+      "the ball",
+      "the boy"
+     ],
+     "description": "A boy kicking a football into the air.",
+     "bytes": 20526,
+     "sha256": "ec29e49450c7ba6018a6d875d94c050a2a0e3b0630fdf47c128146bcd7c64cf1",
+     "width": 457,
+     "height": 375
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "62",
+     "file": "english-std-05-both-pb-2025-ch-07-pic-062-1.jpg",
+     "printed_words": [],
+     "description": "A girl kicking a football.",
+     "bytes": 19200,
+     "sha256": "c0a264160281a6f9aff100f8d0ebdf91374e63feeed4716ba67273b9f2164adf",
+     "width": 423,
+     "height": 338
+    }
+   ],
+   "notes": [
+    {
+     "page": "61",
+     "note": "“enable you communicate”: Printed like this in the book."
+    },
+    {
+     "page": "66",
+     "note": "The name is printed “Mhando” in the first paragraph and “Muhando” in the second."
+    },
+    {
+     "page": "66",
+     "note": "In the interview text the words “hereditary condition”, “attacks and killings” and “75 people with albinism were murdered” are printed in red."
+    },
+    {
+     "page": "66",
+     "note": "Underlined sentences: “He doesn’t always listen to his parents’ instructions”, “He doesn’t help the parents with washing the dishes or doing any chores at home” and “The parents don’t buy him gifts”."
+    }
+   ]
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-08",
+   "kind": "chapter",
+   "number": 8,
+   "label": "Unit Eight",
+   "title": "Listening for comprehension",
+   "status": "verified",
+   "printed_pages": [
+    "67",
+    "84"
+   ],
+   "pages": [
+    {
+     "printed": "67",
+     "pdf": 1,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 2,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 3,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 4,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 5,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 6,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 7,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 8,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 9,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 10,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 11,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 12,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 13,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 14,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 15,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 16,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 17,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 18,
+     "source": 91
+    }
+   ],
+   "words": 1837,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit Eight: Listening for comprehension, pp. 67–84. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-08.md",
+     "bytes": 18361,
+     "sha256": "4d550b42163c221c4ae8ecbf4fa53979d71440f87593d421d9348c0c7a58d2ba"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-08.pdf",
+     "bytes": 2642369,
+     "sha256": "3cfc83b836e059060928b95fdf1383a175a5d1f88b6629c295387598266d56a4"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Listening and following spoken instructions to accomplish a task",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(i) Operating electronic devices",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Listening and speaking practices",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picture 1",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picture 2",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(ii) Making objects",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Listening and speaking practice",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picture 1",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picture 2",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picture 3",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picture 1",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picture 2",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picture 3",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picture 4",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking practice",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8.1",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Identifying the main and supporting ideas in a story",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Reading practice",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Road accident",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Grandmother’s pumpkin",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking practice",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Summarising issues in the story listened to",
+     "page": "81"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking and listening practices",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Summarising issues in the poem listened to",
+     "page": "82"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking and listening practices",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "82"
+    },
+    {
+     "kind": "task",
+     "title": "Retelling oral texts",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "84"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "67",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-067-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 9014,
+     "sha256": "edbbec77606f050f198b78cb874ddd678f03f62467a04e2b1e36ee21514413f1",
+     "width": 177,
+     "height": 189
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "67",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-067-2.jpg",
+     "printed_words": [],
+     "description": "A small black portable radio with an aerial, a speaker, a screen, four buttons and a wrist strap.",
+     "bytes": 21504,
+     "sha256": "19b24fd71aa9321f83eb3f2a67c9f64343325bcd448b66e8d858f5441c07768d",
+     "width": 533,
+     "height": 324
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "68",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-068-1.jpg",
+     "printed_words": [],
+     "description": "A large hand torch with a handle.",
+     "bytes": 24396,
+     "sha256": "2ad52a17feb3399e959a96862b34661acf8370fa2b602e03c0d370b56685157c",
+     "width": 356,
+     "height": 297
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "68",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-068-2.jpg",
+     "printed_words": [],
+     "description": "A mobile phone with rows of application icons on its screen.",
+     "bytes": 14768,
+     "sha256": "b76e5a72b477b01b9cdbda3e2266f2ba804e406b14288208fea6d29ad038f857",
+     "width": 161,
+     "height": 288
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "69",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-069-1.jpg",
+     "printed_words": [],
+     "description": "A classroom where a teacher stands beside a desk with a computer, while pupils sit at desks using tablets and a laptop.",
+     "bytes": 115573,
+     "sha256": "b918bf2df009aa11ba1c081c714e050f0298ca25ae2dbb33d4ddc105ada961c9",
+     "width": 902,
+     "height": 645
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "69",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-069-2.jpg",
+     "printed_words": [],
+     "description": "Three pupils looking at a tablet on a desk; one of them touches the screen with a finger.",
+     "bytes": 98306,
+     "sha256": "a02e7d50c6f2df7902c525628563854d31bf0a5b7ef370dd0c2104a6d7822351",
+     "width": 918,
+     "height": 640
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "70",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-070-1.jpg",
+     "printed_words": [],
+     "description": "A smiling male teacher stands behind three pupils who are holding a camera and phones up to take pictures in a full classroom.",
+     "bytes": 141694,
+     "sha256": "25af62ed9f0266ab68ca1976910668b69755b459e2c881c571f28a590a8696d5",
+     "width": 966,
+     "height": 808
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "71",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-071-1.jpg",
+     "printed_words": [],
+     "description": "A teacher watches three pupils at a table as they fold pieces of white paper; the pupil in the middle is building a paper box.",
+     "bytes": 177007,
+     "sha256": "c9922b1a03c9556061689540a35f9e4b3b26e9ae7e1182d0f5da073a0a1a0324",
+     "width": 979,
+     "height": 862
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "72",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-072-1.jpg",
+     "printed_words": [],
+     "description": "Pupils sitting on the grass outside school buildings, making hats and other objects from cardboard with scissors nearby, while a teacher stands beside them.",
+     "bytes": 150956,
+     "sha256": "2f0d1628fdbae769b8644012264948afbe52b73a4ddbaf02708c742ef88378a7",
+     "width": 953,
+     "height": 725
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "72",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-072-2.jpg",
+     "printed_words": [],
+     "description": "A woman in a pink headscarf shows something with her hands to four pupils sitting around desks with folded white paper.",
+     "bytes": 133647,
+     "sha256": "e7d521bc46d992e29bd01de5f0bbd2cb0798daaa78353209b92d7d7fc54323ee",
+     "width": 1117,
+     "height": 740
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "73",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-073-1.jpg",
+     "printed_words": [],
+     "description": "Smooth stones of many colours arranged in wavy rows to form a circle on sand.",
+     "bytes": 214137,
+     "sha256": "e32908e8765bd1c00c14e792319dc645eea392a7705f2f91cb312d562dd5a390",
+     "width": 1041,
+     "height": 856
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "74",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-074-1.jpg",
+     "printed_words": [],
+     "description": "Large pale stones and small blue and purple stones arranged in a spiral on sand.",
+     "bytes": 197548,
+     "sha256": "35e9e3ce46c95ba9cc12ce8d40febbe7a77f69c8cfde9b8d567b3edb18a6cbfd",
+     "width": 979,
+     "height": 722
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "74",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-074-2.jpg",
+     "printed_words": [],
+     "description": "Flat stones of many colours arranged in a spiral with rays of small stones on sand.",
+     "bytes": 175597,
+     "sha256": "0b37eefea760dd6f81a501b3efdac7ae0b28c4935ec5620d23fd78e8d248f618",
+     "width": 1117,
+     "height": 689
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "75",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-075-1.jpg",
+     "printed_words": [],
+     "description": "A ring of grey and cream stones on sand marked with circles.",
+     "bytes": 92844,
+     "sha256": "58a916cca3e2772c86b7d6b96f0b6171aa1cec958cc70fec6a4e02ede7605f21",
+     "width": 910,
+     "height": 716
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "75",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-075-2.jpg",
+     "printed_words": [],
+     "description": "Two small gardens: one with shaped shrubs, a brick path and a wooden bench, and one with lettuces growing in wooden boxes.",
+     "bytes": 116297,
+     "sha256": "16f3c3fd88edc0af66e0af834a6214d30b7547bede80849d82e6838e1585879e",
+     "width": 1117,
+     "height": 470
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "76",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-076-1.jpg",
+     "printed_words": [
+      "1",
+      "2"
+     ],
+     "description": "Picture 1 shows a bat in an apron stirring a pot on a wood fire. Picture 2 shows the bat and a mouse sitting on stools at a small table with bowls of food.",
+     "bytes": 69230,
+     "sha256": "51d830d8efb7e80674ad5c93944decb5ae457edd6847ef6ef24f485891e40573",
+     "width": 979,
+     "height": 420
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "77",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-077-1.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Four pictures: 1 a girl walks beside a pond holding a green fruit; 2 she holds the fruit out to a frog in the water; 3 she looks worried as the fruit floats in the pond; 4 the frog holds the fruit in the water.",
+     "bytes": 276404,
+     "sha256": "92d20cb255665011cf772091dc0954531f9d71d6c8658acb98de8504dfd22a62",
+     "width": 1015,
+     "height": 942
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "80",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-080-1.jpg",
+     "printed_words": [],
+     "description": "A woman lies sick in bed with her hand on her forehead, while a girl with a bowl of food sits on the bed and a boy sits on a stool beside her.",
+     "bytes": 134901,
+     "sha256": "021e1f00a06f143ff521ac7514540c3cd1271b2ce0fe6a8fb9a69c7d12637ccd",
+     "width": 1027,
+     "height": 697
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "81",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-081-1.jpg",
+     "printed_words": [],
+     "description": "A boy sitting up in bed and a woman look in fright at a figure in a white robe with a skull face standing at the door.",
+     "bytes": 129678,
+     "sha256": "c1a8f18459b88926dcddc7d4b12a37cca7d3b98944b6c4f47704e4651b32ddac",
+     "width": 957,
+     "height": 790
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "82",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-082-1.jpg",
+     "printed_words": [],
+     "description": "A river winding between green banks with trees under a cloudy sky.",
+     "bytes": 117065,
+     "sha256": "0a8e87d955ed0c90829960b4cf338a9f5e21870db149641bdb84c1f94f264db8",
+     "width": 1009,
+     "height": 774
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "83",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-083-1.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "description": "Three pupils, one of them in a wheelchair, sit around a round table with books. Numbers beside them show who says each of the five speeches below.",
+     "bytes": 121801,
+     "sha256": "a9c74fb4951846a44dcdcc1f772572ccf37017238db1ea09763fef51a85369ab",
+     "width": 851,
+     "height": 720
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "84",
+     "file": "english-std-05-both-pb-2025-ch-08-pic-084-1.jpg",
+     "printed_words": [],
+     "description": "At night, a woman carrying a baby tells a story to three children sitting by a fire; an owl sits in a tree above them and there are thatched huts behind.",
+     "bytes": 140625,
+     "sha256": "1ffc0b4cb038110ebb0978ddb2963599d9f3bc9edd98df9919cd5ae2816a1903",
+     "width": 950,
+     "height": 599
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-09",
+   "kind": "chapter",
+   "number": 9,
+   "label": "Unit Nine",
+   "title": "Speaking English clearly and naturally",
+   "status": "verified",
+   "printed_pages": [
+    "85",
+    "90"
+   ],
+   "pages": [
+    {
+     "printed": "85",
+     "pdf": 1,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 2,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 3,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 4,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 5,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 6,
+     "source": 97
+    }
+   ],
+   "words": 1202,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit Nine: Speaking English clearly and naturally, pp. 85–90. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-09.md",
+     "bytes": 10358,
+     "sha256": "6fdb306661079a133b553d95fc630b3b92fe5e1f6d29fd4057f49b46b395fcfd"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-09.pdf",
+     "bytes": 838311,
+     "sha256": "247e25a2a397ca94c5fdc073d2a624c8fae8c12a8a8c4020c97cf7e6a992833a"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Practising connecting words in speaking",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Did you know?",
+     "page": "86"
+    },
+    {
+     "kind": "task",
+     "title": "Reading and speaking practice",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Practise connected speech by inserting a new sound.",
+     "page": "87"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Practise connected speech by dropping some sounds in pronunciation.",
+     "page": "87"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Using question tags",
+     "page": "88"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Dialogue 1: At School",
+     "page": "88"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking practice",
+     "page": "89"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Dialogue 2: At Home",
+     "page": "89"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "85",
+     "file": "english-std-05-both-pb-2025-ch-09-pic-085-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 9101,
+     "sha256": "d05e42d31327a238601bac6a04297cbbb6ff91c820d0f4fda110388295c9a25b",
+     "width": 184,
+     "height": 185
+    }
+   ],
+   "notes": [
+    {
+     "page": "85",
+     "note": "“Let see”: Printed like this in the book."
+    },
+    {
+     "page": "88",
+     "note": "Sentence 7 reads “best known” in the list on the page before and “most known” here."
+    },
+    {
+     "page": "88",
+     "note": "The teacher asks Amina a question and the answer is given by Bahati."
+    }
+   ]
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-10",
+   "kind": "chapter",
+   "number": 10,
+   "label": "Unit Ten",
+   "title": "Expressing simple messages",
+   "status": "verified",
+   "printed_pages": [
+    "91",
+    "96"
+   ],
+   "pages": [
+    {
+     "printed": "91",
+     "pdf": 1,
+     "source": 98
+    },
+    {
+     "printed": "92",
+     "pdf": 2,
+     "source": 99
+    },
+    {
+     "printed": "93",
+     "pdf": 3,
+     "source": 100
+    },
+    {
+     "printed": "94",
+     "pdf": 4,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 5,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 6,
+     "source": 103
+    }
+   ],
+   "words": 772,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit Ten: Expressing simple messages, pp. 91–96. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-10.md",
+     "bytes": 6814,
+     "sha256": "652a042279e727535b8628e9e27171d217678f76e5a2dfba5c15c1488f7af698"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-10.pdf",
+     "bytes": 641672,
+     "sha256": "18e974dbba8a4812b720ab5c51da6af3faf4f1d49cec2395b6b8b13e4b33393c"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "91"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Making statements about objects and ideas that can be judged as true or false",
+     "page": "91"
+    },
+    {
+     "kind": "task",
+     "title": "Reading practice",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Presenting simple speeches about self and family members on familiar topics",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Self-introduction",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "95"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Thank-you speech",
+     "page": "95"
+    },
+    {
+     "kind": "task",
+     "title": "Speaking practice",
+     "page": "95"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "My sister’s wedding speech",
+     "page": "96"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "91",
+     "file": "english-std-05-both-pb-2025-ch-10-pic-091-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 8914,
+     "sha256": "6de7281c283c195056de8824eead5dbc2f73c5668c6d41ad54af5fb2f03ba2ec",
+     "width": 181,
+     "height": 184
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-11",
+   "kind": "chapter",
+   "number": 11,
+   "label": "Unit Eleven",
+   "title": "Writing clear and concise messages",
+   "status": "verified",
+   "printed_pages": [
+    "97",
+    "105"
+   ],
+   "pages": [
+    {
+     "printed": "97",
+     "pdf": 1,
+     "source": 104
+    },
+    {
+     "printed": "98",
+     "pdf": 2,
+     "source": 105
+    },
+    {
+     "printed": "99",
+     "pdf": 3,
+     "source": 106
+    },
+    {
+     "printed": "100",
+     "pdf": 4,
+     "source": 107
+    },
+    {
+     "printed": "101",
+     "pdf": 5,
+     "source": 108
+    },
+    {
+     "printed": "102",
+     "pdf": 6,
+     "source": 109
+    },
+    {
+     "printed": "103",
+     "pdf": 7,
+     "source": 110
+    },
+    {
+     "printed": "104",
+     "pdf": 8,
+     "source": 111
+    },
+    {
+     "printed": "105",
+     "pdf": 9,
+     "source": 112
+    }
+   ],
+   "words": 1745,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit Eleven: Writing clear and concise messages, pp. 97–105. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-11.md",
+     "bytes": 12999,
+     "sha256": "86e7ae6b28a05254584ab0cca804cbd1504d44c6c29bc532dc3269d68509a803"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-11.pdf",
+     "bytes": 1137196,
+     "sha256": "72ed7a041e77a1d0011c1c4b838fd90f5c9b270917e448c1014851f364177425"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "97"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Identifying the form and content of appreciation, thank-you and apology notes written to teachers, friends and parents",
+     "page": "97"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(i) Appreciation messages",
+     "page": "97"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Appreciation message 1",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Appreciation message 2",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "99"
+    },
+    {
+     "kind": "task",
+     "title": "Reading practice",
+     "page": "99"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(ii) Thank-you note",
+     "page": "100"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "101"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example format",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(iii) Apology notes",
+     "page": "102"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "103"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "104"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example",
+     "page": "104"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "97",
+     "file": "english-std-05-both-pb-2025-ch-11-pic-097-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 8576,
+     "sha256": "ddbdbff25d36715d3bf70851d1f82563affb32eadb59932fc0aef9b307813fec",
+     "width": 181,
+     "height": 183
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "100",
+     "file": "english-std-05-both-pb-2025-ch-11-pic-100-1.jpg",
+     "printed_words": [
+      "1. Start with a greeting",
+      "2. Share your gratitude with specific examples",
+      "3. Include any details you would like the recipient to know",
+      "4. Close with any additional thoughts or information",
+      "5. End with a polite closing"
+     ],
+     "description": "A thank-you note with five labelled boxes on the left, each joined by an arrow to the part of the note it describes. The note is written out below.",
+     "bytes": 128634,
+     "sha256": "58306b66337de8450b4b4b5f84b3922acdaadac0c8ce2fd8438efaa322ff0844",
+     "width": 976,
+     "height": 736
+    }
+   ],
+   "notes": [
+    {
+     "page": "97",
+     "note": "“It acknowledges person's effort”: Printed like this in the book."
+    },
+    {
+     "page": "105",
+     "note": "“It was wrong of me to, and”: Printed like this in the book, with no words and no blank after “to”."
+    }
+   ]
+  },
+  {
+   "id": "english-std-05-both-pb-2025-ch-12",
+   "kind": "chapter",
+   "number": 12,
+   "label": "Unit Twelve",
+   "title": "Writing creatively",
+   "status": "verified",
+   "printed_pages": [
+    "106",
+    "113"
+   ],
+   "pages": [
+    {
+     "printed": "106",
+     "pdf": 1,
+     "source": 113
+    },
+    {
+     "printed": "107",
+     "pdf": 2,
+     "source": 114
+    },
+    {
+     "printed": "108",
+     "pdf": 3,
+     "source": 115
+    },
+    {
+     "printed": "109",
+     "pdf": 4,
+     "source": 116
+    },
+    {
+     "printed": "110",
+     "pdf": 5,
+     "source": 117
+    },
+    {
+     "printed": "111",
+     "pdf": 6,
+     "source": 118
+    },
+    {
+     "printed": "112",
+     "pdf": 7,
+     "source": 119
+    },
+    {
+     "printed": "113",
+     "pdf": 8,
+     "source": 120
+    }
+   ],
+   "words": 1653,
+   "citation": "Tanzania Institute of Education (2025). English Pupil’s Book Standard Five. Second Revision 2025. ISBN 978-9912-765-22-1. Unit Twelve: Writing creatively, pp. 106–113. Athanas Inspires AI Textbook Library, english-std-05-both-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "english-std-05-both-pb-2025-ch-12.md",
+     "bytes": 12018,
+     "sha256": "0ae01a21c5a2e3880842f39cadcd7354077a639e89559b87c35a32afaca7f676"
+    },
+    "pdf": {
+     "name": "english-std-05-both-pb-2025-ch-12.pdf",
+     "bytes": 1059364,
+     "sha256": "cd80769b8b0e91ba68565d16d4377056010029e9b7ea1d11efb251efbb0a1d0d"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "106"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Creating a journal for recording inspiring things (at home, at school, from TV and radio programmes, etc.)",
+     "page": "106"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Best friend",
+     "page": "106"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "107"
+    },
+    {
+     "kind": "task",
+     "title": "Reading practice",
+     "page": "108"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "108"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "109"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Writing a poem from your journal reflections",
+     "page": "110"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Step 5: Write your poem (3–4 line stanza)",
+     "page": "110"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Step 6: Edit your poem",
+     "page": "110"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Using similes, metaphors and personifications to write a four-line stanza",
+     "page": "111"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "112"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example",
+     "page": "113"
+    },
+    {
+     "kind": "task",
+     "title": "Reading practice",
+     "page": "113"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Questions",
+     "page": "113"
+    },
+    {
+     "kind": "task",
+     "title": "Writing practice",
+     "page": "113"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Example of a stanza",
+     "page": "113"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "106",
+     "file": "english-std-05-both-pb-2025-ch-12-pic-106-1.jpg",
+     "printed_words": [],
+     "description": "A small drawing of a person with a hand on the chin, thinking.",
+     "bytes": 9127,
+     "sha256": "ecd205c757f5e7e347602ea27841c50699a8f086b8b02eea758e7e12e747a5a6",
+     "width": 184,
+     "height": 185
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "109",
+     "file": "english-std-05-both-pb-2025-ch-12-pic-109-1.jpg",
+     "printed_words": [
+      "Name",
+      "Date",
+      "MY DAILY JOURNAL",
+      "I felt",
+      "The weather was",
+      "The three things I am grateful for today are",
+      "The best thing about today",
+      "Today I learned",
+      "Today I helped"
+     ],
+     "description": "A blank journal form in a purple frame, with six faces from very happy to very upset, five weather signs from sunny to lightning, and pink boxes for writing.",
+     "bytes": 125606,
+     "sha256": "a379f047da0811006a64ed4e9084e3c7a027d541212a548cfa15c80fd71b138f",
+     "width": 876,
+     "height": 1233
+    }
+   ],
+   "notes": []
+  }
+ ],
+ "quality": {
+  "pages_checked": 120,
+  "figures_checked": 134,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures are listed only where they matter for understanding the figure.",
+   "The source file has no back cover.",
+   "The page pictures carry a “For online use only” watermark. It is not part of the book, and it is not in the text."
+  ],
+  "machine_agreement": {
+   "words": 18137,
+   "read_alike_by_two_programs": 16590,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-29",
+   "pages": [
+    "7",
+    "13",
+    "26",
+    "33",
+    "50",
+    "59",
+    "65",
+    "71",
+    "88",
+    "95",
+    "103",
+    "107"
+   ],
+   "words": 2030,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 106,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "summary": "First public version."
+  }
+ ]
+}

@@ -149,7 +149,7 @@ def check_figures(book, r):
                 r.error(book.id, f"the figure {n} is damaged")
 
 
-def check_book(book, ledger, r, register=None):
+def check_book(book, ledger, r, register=None, tax=None):
     d, where = book.data, book.id
     register = register or Register()
     rec = register.book(book.id, book.version)
@@ -168,6 +168,11 @@ def check_book(book, ledger, r, register=None):
     m = ID_RE.match(book.id)
     if m:
         for key, val in (("subject", m["subject"]), ("medium", m["medium"]), ("level", m["level"]), ("resource_type", m["type"])):
+            if key == "medium" and i["subject"] in (tax or {}).get("common_subjects", []):
+                # one subject for all schools; only the addresses published before this rule keep em or km in their identifier
+                if val != "both" and book.id not in tax.get("legacy_ids", []):
+                    r.error(where, "this subject is common to all schools: the identifier must say “both”")
+                val = "both"
             if i[key] != val:
                 r.error(where, f"identity “{key}” is “{i[key]}” but the identifier says “{val}”")
         if m["year"] != "nd" and str(i["year"]) != m["year"]:
@@ -304,7 +309,7 @@ def check_repository(root, r, going_back=False):
         except (ValueError, KeyError):
             pass
     for b in books:
-        check_book(b, ledger, r, register)
+        check_book(b, ledger, r, register, tax)
         if b.identity["subject"] not in tax["subjects"]:
             r.warn(b.id, f"the subject “{b.identity['subject']}” has no display name in taxonomy.json yet; the name in book.json is used")
         if b.identity["resource_type"] not in tax["resource_types"]:
