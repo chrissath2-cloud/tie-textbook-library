@@ -73,7 +73,7 @@ class Choose(test_growth.base.Base):
             self.assertEqual({b["id"] for b in manifest["resources"]}, want, c)
             self.assertEqual(manifest["pages"], links)
             for b in self.data["books"]:
-                self.assertEqual(b["index"] in r["prompt"], b["id"] in want, (c, b["id"]))
+                self.assertEqual(b["map"] in r["prompt"], b["id"] in want and len(want) <= 8, (c, b["id"]))
             if c["levels"] == every_level and c["subjects"] == every_subject and want:
                 self.assertEqual(len(links), 1)
 

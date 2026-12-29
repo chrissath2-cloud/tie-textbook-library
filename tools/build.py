@@ -21,6 +21,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from library import (ID_RE, LIBRARY_VERSION, NOT_PRINTED, PAGE_MARK, PRINTED_PAGE, PUBLIC_STATUSES, ROOT, TIE, discover, expected_path, kind_key, read_json, sha256, site_address,
                      split_front_matter, state)
+import aiaccess
 from withdrawals import NOTICE, Register, book_of, guard, without_parts
 
 E = html.escape
@@ -199,9 +200,11 @@ class Site:
             self.books.append(b)
         self.urls = []
         self.state = state(self.root, {b.id for b in self.books})
-        self.v = self.state["fingerprint"][:8] + sha256((self.root / "site" / "style.css").read_bytes() + (self.root / "site" / "app.js").read_bytes() + (self.root / "site" / "choose.js").read_bytes())[:4]
+        self.v = self.state["fingerprint"][:8] + sha256((self.root / "site" / "style.css").read_bytes() + (self.root / "site" / "app.js").read_bytes() + (self.root / "site" / "choose.js").read_bytes() + (self.root / "site" / "pick.js").read_bytes())[:4]
 
     # ------------------------------------------------ helpers
+    split = {}
+
     def url(self, p=""):
         return self.base + p
 
@@ -320,26 +323,25 @@ class Site:
             if sw:
                 return (f"Tumia sura hii ya kitabu cha kiada kuwa chanzo chako cha maudhui ya kitabu.\n\nKitabu: {b.identity['title']} (ISBN {self.isbn(b, 'sw')})\n{self.part_label(p)}, kurasa {pages}\n"
                         f"Fungua ukurasa huu: {L['web_page']}\n\nUkishindwa kuufungua, jaribu viungo hivi kwa mpangilio:\n{alt}\n{blocked}"
-                        "\n\nKabla ya kujibu, taja kiungo ulichofungua na unukuu sentensi ya kwanza ya sura. Kama hakuna kiungo kilichofunguka, sema hivyo, usiendelee, na uniombe nikuambatishie faili ya maandishi. Usijibu kwa kumbukumbu.\n\n"
+                        "\n\nKabla ya kujibu, taja kiungo ulichofungua. Rejelea kwa ufupi (uk. N); usinukuu zaidi ya kinachohitajika. Kama hakuna kiungo kilichofunguka, sema hivyo, usiendelee, na uniombe nikuambatishie faili ya maandishi. Usijibu kwa kumbukumbu.\n\n"
                         f"{self.mark_rule(b, p, True)}\nSehemu zenye alama “Imeongezwa na maktaba” si maandishi ya {whose}.\n\nOmbi langu: ")
             return (f"Use this textbook chapter as your source for the textbook content.\n\nBook: {b.identity['title']} (ISBN {self.isbn(b)})\n{self.part_label(p)}, printed pages {pages}\n"
                     f"Open this page: {L['web_page']}\n\nIf you cannot open it, try these links in order:\n{alt}\n{blocked}"
-                    "\n\nBefore you answer, say which link you opened and quote the first sentence of the chapter. If none of the links opens, say so, stop, and ask me to attach the text file. Do not answer from memory.\n\n"
+                    "\n\nBefore you answer, say which link you opened. Cite briefly (p. N); do not quote more than needed. If none of the links opens, say so, stop, and ask me to attach the text file. Do not answer from memory.\n\n"
                     f"{self.mark_rule(b, p)}\nParts marked “Added by the library” are not {whose} text.\n\nMy request: ")
         u = self.url(b.rel + "/")
-        ch = [q for q in b.parts if q["kind"] != "front"]
-        listing = "\n".join(f"{self.part_label(q)}, {'kurasa' if sw else 'printed pages'} {span(q)}: {self.part_url(b, q)}" for q in ch)
-        copies = "\n".join(f"{q['label'] or q['title']}: {self.links(b, q)['markdown_on_github']}" for q in ch) if self.repo else ""
-        rule = self.mark_rule(b, None, sw)
+        tree = f"https://github.com/{self.repo}/tree/{self.ref}/content/{b.rel}" if self.repo else ""
         if sw:
-            return (f"Tumia kitabu hiki cha kiada kuwa chanzo chako cha maudhui ya kitabu.\n\nKitabu: {b.identity['title']} (ISBN {self.isbn(b, 'sw')})\nUkurasa wa kitabu: {u}\nOrodha ya JSON yenye anwani zote za kitabu hiki: {u}index.json\n\nSura:\n{listing}\n\n"
-                    + (f"Kurasa hizi zisipofunguka, tumia nakala za Markdown zilizoko GitHub:\n{copies}\n" if copies else "") + blocked
-                    + "\n\nFungua sura zinazohusu ombi langu. Kabla ya kujibu, taja viungo ulivyofungua. Kama hakuna kilichofunguka, sema hivyo na usiendelee. Usijibu kwa kumbukumbu.\n"
-                    f"Taja sura na namba ya ukurasa iliyochapishwa. {rule}\nTumia PDF kwa ajili ya kuangalia picha tu. Sehemu zenye alama “Imeongezwa na maktaba” si maandishi ya {whose}.\n\nOmbi langu: ")
-        return (f"Use this textbook as your source for the textbook content.\n\nBook: {b.identity['title']} (ISBN {self.isbn(b)})\nBook page: {u}\nJSON index with every address of this book: {u}index.json\n\nChapters:\n{listing}\n\n"
-                + (f"If these pages do not open, use the Markdown copies on GitHub:\n{copies}\n" if copies else "") + blocked
-                + "\n\nOpen the chapters that my request needs. Before you answer, say which links you opened. If none opens, say so and stop. Do not answer from memory.\n"
-                f"Give the chapter and the printed page number. {rule}\nUse a PDF only to look at pictures. Parts marked “Added by the library” are not {whose} text.\n\nMy request: ")
+            return (f"Tumia kitabu hiki cha kiada kuwa chanzo chako cha maudhui ya kitabu.\n\nKitabu: {b.identity['title']} (ISBN {self.isbn(b, 'sw')})\n"
+                    f"Fungua ramani yake kwanza (sura, kurasa, mada, viungo vya maandishi): {u}map.txt\nIkishindikana: {u}index.json\n"
+                    + (f"Tovuti ikizuiwa, faili za sura ziko GitHub: {tree}\n" if tree else "") + blocked
+                    + "\n\nFungua sehemu zinazohusu ombi langu tu. Taja viungo ulivyofungua; kama hakuna, sema hivyo na usiendelee. Usijibu kwa kumbukumbu.\n"
+                    f"Taja ukurasa uliochapishwa (uk. N). {self.mark_rule(b, None, sw)}\nSehemu zenye alama “Imeongezwa na maktaba” si maandishi ya {whose}.\n\nOmbi langu: ")
+        return (f"Use this textbook as your source for the textbook content.\n\nBook: {b.identity['title']} (ISBN {self.isbn(b)})\n"
+                f"Open its map first (chapters, pages, topics, text links): {u}map.txt\nIf that fails: {u}index.json\n"
+                + (f"If the website is blocked, the chapter files are on GitHub: {tree}\n" if tree else "") + blocked
+                + "\n\nOpen only what my request needs. Say which links you opened; if none opens, say so and stop. Do not answer from memory.\n"
+                f"Cite the printed page (p. N). {self.mark_rule(b, None, sw)}\nParts marked “Added by the library” are not {whose} text.\n\nMy request: ")
 
     # ------------------------------------------------ page frame
     def page(self, path, title, body, lang="en", desc="", crumbs=(), head="", cls="", js=True, permission=""):
@@ -401,43 +403,23 @@ class Site:
         return f"<h3>{t['direct']}</h3><ul class=urls>" + "".join(f'<li>{n}: <a href="{v}">{E(v)}</a></li>' for n, v in pairs) + "</ul>"
 
     def level_prompt(self, path, name, books):
-        """A prompt for several books: where the index is, which books and chapters exist, and how to work with them."""
-        count = lambda b: sum(1 for p in b.parts if p["kind"] != "front")
-        chapters = sum(count(b) for b in books)
-        lines = ["Use the textbooks in this library as your source for the textbook content.", "", f"Library: {self.lib['name']}", f"Collection: {name}",
-                 f"Open this page first: {self.url(path)}", f"The same list as JSON, with the ISBN, chapters, printed pages and every address: {self.url(path + 'index.json')}"]
+        """A short prompt for several books: one small list, then the map of the book needed, then only the chapter or part needed."""
+        listing = self.url((path or "select/all/all-standards/") + "index.json")
+        lines = ["Use the textbooks in this list as your only source for textbook content.", "", f"Library: {self.lib['name']}", f"Collection: {name} ({len(books)} books)",
+                 f"List of the books, with the map address of each (JSON): {listing}"]
         if not path:
-            lines.append(f"Short text overview: {self.url('llms.txt')}")
             lines += [f"Other books of the same library, {s['name']} ({s['holds']}): {s['url']}index.json" for s in self.more]
-        lines += ["", "Books and chapters:" if chapters <= 40 else "Books:"]
-        shown = books if len(books) <= 40 else []
-        for b in shown:
-            i = b.identity
-            old = f", superseded by {b.data['superseded_by']}" if b.status == "superseded" else ""
-            lines.append(f"\n{i['title']} (ISBN {self.isbn(b)}, {self.name('mediums', i['medium'], 'en')}, language {i['language']}{old})\nBook: {self.url(b.rel + '/')}")
-            ch = [p for p in b.parts if p["kind"] != "front"]
-            if chapters <= 40:
-                lines.append(f"Text and Markdown addresses of this book: {self.url(b.rel + '/index.json')}")
-                lines += [f"{self.part_label(p)}, pages {span(p)}: {self.part_url(b, p)}" for p in ch]
-                if self.repo and ch:
-                    n = ch[0]["id"][-2:]
-                    lines.append(f"Copy on GitHub, chapter {int(n)}{' (for another chapter, change the number ' + n + ' at the end)' if len(ch) > 1 else ''}: {self.links(b, ch[0])['markdown_on_github']}")
-        if not shown:
-            subs = sorted({self.url(path + b.rel[len(path):].split("/")[0] + "/") for b in books})
-            lines += [f"There are {len(books)} books. Choose the section that fits, and open its page or its index.json:"] + subs
+        if len(books) > 40:
+            lines += ["Or open the section that fits:"] + sorted({self.url(path + b.rel[len(path):].split("/")[0] + "/") for b in books})
+        lines += ["Open the list, then the map of the book that my request needs, then only the chapter or part needed. " + BLOCKED["en"],
+                  "If nothing opens, say so, stop and ask me to paste the text. Do not answer from memory."]
         if self.repo:
-            lines += ["", f"If your tool cannot open this website at all, the same files are in the public GitHub repository https://github.com/{self.repo} in the folder content/."]
+            lines.append(f"The same files are also in https://github.com/{self.repo} in the folder content/.")
         marks = self.examples(books)
-        lines += ["", "How to work:",
-                  "1. Choose the books and chapters that my request needs. Do not open the others.",
-                  "2. Open each chapter page that you need. If a page does not open, open the index.json of that book. For every chapter it gives a text and a Markdown address with the same words. Use a PDF only to look at pictures.",
-                  "3. " + BLOCKED["en"],
-                  "4. Before you answer, list the links that you really opened, and quote the first sentence of each chapter. If none of them opens, say so and stop. Do not answer from memory.",
-                  "5. For every fact, give the book, the chapter and the printed page number. When you use more than one book, keep them apart and say where they differ."]
+        rule = "Cite each fact briefly as (book, p. N), where N is the printed page number"
         if marks:
-            lines.append("6. Page marks have a short and a long form: " + "; ".join(f"{a} or {c}" for a, c, _ in marks)
-                         + ". In both forms, the printed page number is the number straight after “Page” or “Ukurasa”. Cite that number and never the other two.")
-        lines += [f"{7 if marks else 6}. Quote each book in its own language. Parts marked “Added by the library” or “Imeongezwa na maktaba” are not TIE text.",
+            rule += ": the number straight after “Page” or “Ukurasa” in " + "; ".join(f"{a} or {c}" for a, c, _ in marks)
+        lines += [rule + ". Do not quote more than needed. Use the book's language. Parts marked “Added by the library” or “Imeongezwa na maktaba” are not TIE text. If you cannot see a picture, say so.",
                   "", "My request: "]
         return "\n".join(lines)
 
@@ -529,10 +511,15 @@ class Site:
         self.page(rel, f"{title} | {i['title']}", body_html, lang, f"{i['title']}. {title}. {t['pages']} {span(p)}.", self.crumbs(b, lang, True), head, "chapter", permission=b.rights.get("permission", ""))
         # plain text copy: the same words, with the addresses on top
         mk = self.mark(b, p)
+        shown = aiaccess.text_body(body.strip(), self.url(b.rel + "/"), aiaccess.descriptions(self.root, b.id), aiaccess.lang(b))
         lines = [f"{i['title']}", title, f"{t['printed']}: {span(p)}", f"ISBN {self.isbn(b, lang)}. {b.rights['notice']}.", f"{t['web_page']}: {L['web_page']}", f"{t['md']}: {L['markdown']}"]
         lines += [f"{t['github']}: {L['markdown_on_github']}"] if "markdown_on_github" in L else []
-        lines += [f"{t['pdf_look']}: {L['pdf']}", f"{t['cite']}: {p['citation']}"] + ([t["mark_means"].format(long=mk[1], n=mk[2])] if mk else []) + ["", body.strip(), ""]
+        lines += [f"{t['pdf_look']}: {L['pdf']}", f"{t['cite']}: {p['citation']}"] + ([t["mark_means"].format(long=mk[1], n=mk[2])] if mk else []) + ["", shown, ""]
         self.write(f"{b.rel}/{p['id']}.txt", "\n".join(lines))
+        if p["kind"] != "front":
+            pieces = aiaccess.part_files(self, b, p, shown)
+            if pieces:
+                self.split[p["id"]] = pieces
 
     def strip(self, b, t):
         """Chapters drawn in proportion to their printed pages."""
@@ -673,7 +660,7 @@ class Site:
         d = {"id": b.id, "title": i["title"], "subject": i["subject"], "subject_name": self.name("subjects", i["subject"], "en", i["subject_name"]), "medium": i["medium"], "medium_name": self.name("mediums", i["medium"], "en"),
              "language": i["language"], "level": i["level"], "level_name": self.level(i["level"], "en"), "resource_type": i["resource_type"], "resource_type_name": i["resource_type_name"],
              "publisher": i["publisher"], "year": i["year"], "edition": i["edition"], "isbn": i["isbn"], "status": b.status, "version": b.version, "chapters": len(ch), "pages": b.page_count,
-             "url": self.url(b.rel + "/"), "index": self.url(b.rel + "/index.json")}
+             "url": self.url(b.rel + "/"), "map": self.url(b.rel + "/map.txt"), "index": self.url(b.rel + "/index.json")}
         record = self.blob(b, "book.json")
         if record:
             d["record_on_github"] = record
@@ -792,9 +779,10 @@ class Site:
         records = []
         for b in self.books:
             r = self.book_record(b)
-            records.append({k: r[k] for k in ("id", "title", "subject", "subject_name", "medium", "medium_name", "language", "level", "level_name", "isbn", "status", "version", "chapters", "url", "index")})
-        rules = self.level_prompt("", "Selected books", self.books)
-        rules = rules[rules.index("How to work:"):]
+            records.append({k: r[k] for k in ("id", "title", "subject", "subject_name", "medium", "medium_name", "language", "level", "level_name", "isbn", "status", "version", "chapters", "url", "index", "map")})
+        rules = ("How to work: open the map of each book that my request needs, then only the chapter or part needed. " + BLOCKED["en"] + " If nothing opens, say so, stop and ask me to paste the text. "
+                 "Do not answer from memory. Cite each fact briefly as (book, p. N) with the printed page number; do not quote more than needed. Use the book's language. "
+                 "Parts marked “Added by the library” are not TIE text. If you cannot see a picture, say so.\n\nMy request: ")
         how = self.how_to_use(self.books)
         for view, medium in views.items():
             for with_common in (True, False):
@@ -825,19 +813,31 @@ class Site:
                         if any(v == "all" or r["medium"] == views[v] or r["subject"] in common for r in records))
         names = ", ".join(x["name"] for x in subjects if x["id"] in common)
         body = f"""<h1>Choose books for AI</h1>
-<p>Pick the books you need, then copy a link, a prompt or a list for your AI tool. The <a href="{self.url()}">whole library</a> is still available.</p>
-<form id="choose" hidden>
+<p>First choose the medium, standards and subjects. The <a href="{self.url()}">whole library</a> is still available.</p>
+<form id="choose" data-root="{self.url()}" hidden>
 <fieldset><legend>Medium</legend>{"".join(box("radio", "medium", v, n, v == "all") for v, n in view_names.items())}</fieldset>
 <fieldset><legend>Common subjects</legend>{box("checkbox", "common", "yes", f"Include common subjects ({names})")}</fieldset>
 <fieldset><legend>Standards</legend>{"".join(box("checkbox", "level", x["id"], x["name"]) for x in levels)}</fieldset>
 <fieldset><legend>Subjects</legend>{"".join(box("checkbox", "subject", x["id"], x["name"]) for x in subjects)}</fieldset>
+<section id="pick" hidden><h2>Copy the textbook text (works in any AI tool)</h2>
+<p>Tick books, then chapters, topics or pages. The text itself is copied, so your AI tool does not need to open any website.</p>
+<fieldset><legend>Books</legend><div id="pick-books"></div></fieldset>
+<fieldset><legend>Task / Kazi</legend><select id="pick-task" aria-label="Task"></select>
+<label>Details (number of questions, marks, time) <textarea id="pick-details" rows="3"></textarea></label>
+<label>Output format you want (optional) <input type="text" id="pick-format" placeholder="e.g. Word table, Google Form, HTML page"></label></fieldset>
+<p id="pick-size" role="status"></p>
+<div class="copy"><button type="button" class="main" id="pick-copy" data-copy="" data-done="Copied. Paste it in your AI tool." disabled>Copy text for AI</button><button type="button" id="pick-save" disabled>Download .txt</button><span class="said" role="status"></span></div>
+</section>
+<h2>Links (only for AI tools that can open web pages)</h2>
+<p>Ordinary chat often cannot open links. Use these with an AI that browses, or a browser assistant.</p>
 <p id="count" role="status"></p>
 <div class="copy">{buttons}<span class="said" role="status"></span></div>
 <details class="prompt"><summary>See the links and the books</summary><textarea id="links" readonly rows="5" aria-label="Links to the selected books"></textarea><ul id="chosen"></ul></details>
 </form>
 <noscript><p>Without JavaScript, open one of these ready lists:</p><ul>{ready}</ul></noscript>
 <script type="application/json" id="choose-data">{data}</script>
-<script src="{self.url("assets/choose.js")}?v={self.v}" defer></script>"""
+<script src="{self.url("assets/choose.js")}?v={self.v}" defer></script>
+<script src="{self.url("assets/pick.js")}?v={self.v}" defer></script>"""
         self.page("choose/", f"Choose books for AI | {self.lib['name']}", body, crumbs=[("Home", self.url())])
 
     def latest(self):
@@ -969,9 +969,14 @@ class Site:
                                        "sections": [self.url(s + "/index.json") for s in sorted({b.identity["subject"] for b in self.books})], "catalog": self.url("catalog.json"), "resources": [self.book_record(b) for b in self.books]})
         self.write_json("catalog.json", {"schema": "ai-textbook-library/catalog/1", "name": self.lib["name"], "url": self.url(), "published": self.date, "resources": [self.book_record(b) for b in self.books]})
         for b in self.books:
-            self.write_json(b.rel + "/index.json", {"schema": "ai-textbook-library/resource/1", "how_to_use": self.how_to_use([b]), **self.book_record(b, True)})
+            record = self.book_record(b, True)
+            for part in record["parts"]:
+                if part["id"] in self.split:
+                    part["text_parts"] = self.split[part["id"]]
+            self.write(b.rel + "/map.txt", aiaccess.book_map(self, b))
+            self.write_json(b.rel + "/index.json", {"schema": "ai-textbook-library/resource/1", "how_to_use": self.how_to_use([b]), **record})
             self.write_json(b.rel + "/topics.json", {"schema": "ai-textbook-library/topics/1", "id": b.id, "title": b.identity["title"], "parts": [
-                {"id": p["id"], "title": self.part_label(p), "url": self.part_url(b, p), "items": [{"kind": k, "title": x, "page": g, "url": f"{self.part_url(b, p)}#p{g}"} for k, x, g in self.topic_rows(b, p)]} for p in b.parts if p["kind"] != "front"]})
+                {"id": p["id"], "title": self.part_label(p), "url": self.part_url(b, p), "items": [{"kind": k, "title": x, "page": g, "url": f"{self.part_url(b, p)}#p{g}", **({"level": levels[(x, g)]} if k == "topic" else {})} for levels in [{(t["title"], t["page"]): t.get("level") or 1 for t in p["topics"] if t["kind"] == "topic"}] for k, x, g in self.topic_rows(b, p)]} for p in b.parts if p["kind"] != "front"]})
         shown = self.examples(self.books)
         L = [f"# {self.lib['name']}", "", f"> {self.lib['description']}", "", self.lib["permission_statement"], "",
              "Each chapter has a web page, a text file and a Markdown file with the same words. Read one of them. Use the PDF only to look at pictures, because text taken out of a PDF may lack the ISBN and the printed page numbers.",
@@ -979,6 +984,10 @@ class Site:
              "Parts marked “Added by the library, not TIE text” or “Imeongezwa na maktaba, si maandishi ya TET” were not written by the publisher.",
              "Cite the textbook, ISBN, chapter and printed page. A ready citation is at the end of every chapter page.", "",
              f"- [Complete index, JSON: every subject, medium, standard, book and chapter]({self.url('index.json')})", f"- [Catalogue, JSON]({self.url('catalog.json')})", ""]
+        if self.books:
+            L += [f"To use few tokens: open [the short list of all books]({self.url('select/all/all-standards/index.json')}) or the list for one standard, then the map of one book (“map” in the list), then only the chapter or part that you need. The complete index and the catalogue below are very long.",
+             "Lists by standard: " + ", ".join(f"[{self.level(lv, 'en')}]({self.url(f'select/all/{lv}/index.json')})" for lv in sorted({b.identity['level'] for b in self.books})) + ".",
+             "Some AI tools cannot open web pages. For those, the teacher copies the text itself at " + self.url("choose/") + ".", ""]
         if self.more:
             L += ["This website is one shelf of the library. The other shelves:"] + [f"- [{s['name']}]({s['url']}): {s['holds']}. [Complete index, JSON]({s['url']}index.json)" for s in self.more] + [""]
         brief = len(self.books) > 20                    # keep this file short in a large library: one line for each book
@@ -1002,6 +1011,7 @@ class Site:
         if self.out.exists():
             shutil.rmtree(self.out)
         self.out.mkdir(parents=True)
+        self.split = {}
         shutil.copytree(self.root / "site", self.out / "assets")
         for b in self.books:
             self.book_files(b)
@@ -1099,8 +1109,8 @@ def main():
     if total > 950 * 1048576:
         bad.append("size")
         print("The site is larger than GitHub Pages accepts (1 GB).")
-    elif total > 700 * 1048576:
-        print("Note: the site is over 700 MB. GitHub Pages accepts 1 GB. Start the next shelf now: see “When the website is almost full” in docs/ONBOARDING-PROTOCOL.md.")
+    elif total > 800 * 1048576:
+        print("Warning: the site is over 800 MB. GitHub Pages accepts 1 GB. Start the next shelf now: see “When the website is almost full” in docs/ONBOARDING-PROTOCOL.md.")
     return 1 if bad else 0
 
 

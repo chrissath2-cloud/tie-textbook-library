@@ -37,6 +37,7 @@ from withdrawals import Register, book_of, earlier
 
 OUTSIDE = ("https://github.com/robots.txt", "https://raw.githubusercontent.com/github/gitignore/main/README.md")
 AGENT = "Mozilla/5.0 (compatible; library-live-check/1.0)"
+FILES = {"map": "Book map", "part": "Chapter part"}
 KINDS = {"web_page": "Web page", "text": "Text", "markdown": "Markdown", "markdown_on_github": "Copy on GitHub", "pdf": "PDF"}
 
 
@@ -322,14 +323,18 @@ def run(address, books=60, full=False, tries=3, workers=6, wait=3.0, say=print, 
         for rel, f in files.items():
             if rel.startswith(tuple(rest)):
                 continue
-            k, want, part = parts.get(rel, ("other", {}, ""))
+            extra = "map" if rel.endswith("/map.txt") else "part" if re.search(r"-part-\d+\.txt$", rel) else "other"
+            k, want, part = parts.get(rel, (extra, {}, ""))
             jobs.append((k, base + (rel[:-len("index.html")] if rel.endswith("index.html") else rel), rel, {**want, "file": f}, part))
 
         def test(job):
             kind, url, rel, want, part = job
             a = get(url, not full and (kind == "pdf" or rel.endswith((".jpg", ".pdf"))))
-            return kind, part, a, judge(kind, a, want, rel)
-        tested = {k: [] for k in KINDS}
+            bad = judge(kind, a, want, rel)
+            if kind in FILES and not a.fault and not a.kind.startswith("text/plain"):
+                bad.append(f"arrives as “{a.kind}”, not as text/plain")
+            return kind, part, a, bad
+        tested = {k: [] for k in [*KINDS, *FILES]}
         with concurrent.futures.ThreadPoolExecutor(workers) as pool:
             for kind, part, a, bad in pool.map(test, jobs):
                 seen.append(a)
@@ -355,7 +360,7 @@ def run(address, books=60, full=False, tries=3, workers=6, wait=3.0, say=print, 
     chapters = len({a.url for part, a, _ in tested["web_page"] if part != "front"})
     lines += [f"{datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC. {len(ids)} of {number(total, 'book')}, {number(chapters, 'chapter')}, {len(seen) + 3} addresses opened.", "",
               "| Form | Opened and correct | Needed a second try | Problem |", "| --- | --- | --- | --- |"]
-    for k, name in KINDS.items():
+    for k, name in [*KINDS.items(), *FILES.items()]:
         if tested[k]:
             lines.append(f"| {name} | {sum(not b for _, _, b in tested[k])} of {len(tested[k])} | {sum(a.tries > 1 and not a.fault for _, a, _ in tested[k])} | {sum(bool(b) for _, _, b in tested[k])} |")
     again = [a for a in seen if a.tries > 1 and not a.fault]

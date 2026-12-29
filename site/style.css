@@ -209,3 +209,15 @@ input::placeholder { color: #66728d; }
 #choose label { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.5rem; }
 #choose input { width: 1.15rem; height: 1.15rem; accent-color: var(--pen); }
 #choose button:disabled { opacity: .5; cursor: default; }
+
+/* Copy the textbook text */
+#pick label{display:block;margin:.35rem 0}
+#pick .chapters-of{margin:0 0 .5rem 1.6rem}
+#pick .chapters-of details{margin-left:1.6rem}
+#choose #pick fieldset{display:block;min-width:0}
+#pick textarea,#pick input[type=text],#pick select{font:inherit;box-sizing:border-box;width:100%;max-width:28rem;padding:.35rem}
+#pick label input[type=checkbox]{width:auto}
+#pick [hidden]{display:none}
+/* The book list is one column; the rule for chapter rows must not apply here. */
+#pick-books,#pick-books div{display:block;min-width:0}
+#pick-books input[type=text]{display:block}

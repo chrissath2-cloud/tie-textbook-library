@@ -900,11 +900,18 @@ class AccessLevels(Base):
             index = json.loads((out / path / "index.json").read_text(encoding="utf-8"))
             self.assertEqual(len(index["resources"]), books)
             p = prompts[0]
+            # a short prompt: one list address, which leads to every book, its map and every chapter
+            listing = SITE + (path or "select/all/all-standards/") + "index.json"
+            self.assertIn(listing, p)
+            self.assertLess(len(p), 1800)
+            listed = {r["id"]: r for r in json.loads((out / listing[len(SITE):]).read_text(encoding="utf-8"))["resources"]}
             for r in index["resources"]:
-                self.assertIn(r["url"], p)
+                the_map = (out / listed[r["id"]]["map"][len(SITE):]).read_text(encoding="utf-8")
                 full = json.loads((out / r["index"][len(SITE):]).read_text(encoding="utf-8"))
                 for part in full["parts"]:
-                    self.assertIn(part["web_page"], p)
+                    if part["kind"] != "front":
+                        for u in [x["url"] for x in part.get("text_parts", [])] or [part["text"]]:
+                            self.assertIn(u + "\n", the_map)
                     self.assertTrue(all((out / part[k][len(SITE):].rstrip("/")).exists() for k in ("web_page", "text", "pdf", "markdown")))
             self.assertIn("Do not answer from memory", p)
             self.assertIn("printed page number", p)

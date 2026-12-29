@@ -241,9 +241,14 @@ class Formats(AccessBase):
     def test_book_without_isbn(self):
         edit(self.root / "content" / PA, lambda d: d["identity"].update(isbn=None))
         out = self.build()
-        for path in (PA, PA + "/ch-01", ""):
+        for path in (PA, PA + "/ch-01"):
             self.assertIn("ISBN not stated", self.prompt(out, path))
+        for path in (PA, PA + "/ch-01", ""):
             self.assertNotIn("None", self.prompt(out, path))
+        # the library prompt no longer lists the books itself: the list and the map that it points to carry the ISBN
+        listed = {r["id"]: r for r in self.json(out, "select/all/all-standards/index.json")["resources"]}
+        self.assertIsNone(listed[A]["isbn"])
+        self.assertIn("ISBN not stated", (out / PA / "map.txt").read_text(encoding="utf-8"))
 
 
 class GitHubCopies(AccessBase):
@@ -252,11 +257,13 @@ class GitHubCopies(AccessBase):
     def test_every_prompt_offers_them(self):
         out = self.build()
         self.assertIn(RAW + f"{PA}/{A}-ch-01.md", self.prompt(out, PA + "/ch-01"))
-        for n in (1, 2):
-            self.assertIn(RAW + f"{PB}/{B}-ch-0{n}.md", self.prompt(out, PB))
+        # a whole-book prompt names one GitHub folder holding every chapter file, and the map
+        self.assertIn(f"https://github.com/{REPO}/tree/{REF}/content/{PB}", self.prompt(out, PB))
+        self.assertIn(SITE + PB + "/map.txt", self.prompt(out, PB))
         home = self.prompt(out, "")
-        for x in (RAW + f"{PA}/{A}-ch-01.md", RAW + f"{PB}/{B}-ch-01.md", f"https://github.com/{REPO}"):
-            self.assertIn(x, home)
+        self.assertIn(f"https://github.com/{REPO}", home)     # one address for the copies; the chapter addresses are in llms.txt
+        for x in (RAW + f"{PA}/{A}-ch-01.md", RAW + f"{PB}/{B}-ch-01.md"):
+            self.assertIn(x, (out / "llms.txt").read_text(encoding="utf-8"))
         self.assertEqual(self.json(out, "index.json")["resources"][0]["record_on_github"], RAW + PA + "/book.json")
         self.assertIn(RAW, (out / "llms.txt").read_text(encoding="utf-8"))
 
@@ -396,6 +403,17 @@ class LiveCheck(Server):
             self.assertEqual(code, 1, f)
             self.assertIn(words, report)
         self.assertEqual(self.live()[0], 0)
+
+    def test_missing_or_altered_map_is_found(self):
+        f = self.out / PA / "map.txt"
+        keep = f.read_bytes()
+        self.assertIn("| Book map |", self.live()[1])
+        for change in (None, keep + b"x"):
+            f.unlink() if change is None else f.write_bytes(change)
+            code, report = self.live()
+            f.write_bytes(keep)
+            self.assertEqual(code, 1, report)
+            self.assertIn("/map.txt", report)
 
     def test_missing_github_copy(self):
         (self.hub / PA / f"{A}-ch-01.md").unlink()

@@ -49,8 +49,10 @@
     var lines = ["Use only the textbooks in this selection as your source for the textbook content. Do not use other books of the library.", "",
       "Library: " + data.name, describe(data, c), "", "Lists of the selected books (web page, then the same list as JSON):"];
     scopes(data, c).forEach(function (u) { lines.push(u, u + "index.json"); });
-    lines.push("", "Books (" + books.length + "), each with its index of chapters:");
-    books.forEach(function (b) { lines.push(b.title + (b.isbn ? " (ISBN " + b.isbn + ")" : "") + ": " + b.index); });
+    if (books.length <= 8) {
+      lines.push("", "Books (" + books.length + "), each with its map of chapters and pages:");
+      books.forEach(function (b) { lines.push(b.title + (b.isbn ? " (ISBN " + b.isbn + ")" : "") + ": " + b.map); });
+    } else lines.push("", books.length + " books are in these lists; each book there has a map address.");
     return lines.join("\n") + "\n\n" + data.rules;
   }
 
