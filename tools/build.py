@@ -199,7 +199,7 @@ class Site:
             self.books.append(b)
         self.urls = []
         self.state = state(self.root, {b.id for b in self.books})
-        self.v = self.state["fingerprint"][:8] + sha256((self.root / "site" / "style.css").read_bytes() + (self.root / "site" / "app.js").read_bytes())[:4]
+        self.v = self.state["fingerprint"][:8] + sha256((self.root / "site" / "style.css").read_bytes() + (self.root / "site" / "app.js").read_bytes() + (self.root / "site" / "choose.js").read_bytes())[:4]
 
     # ------------------------------------------------ helpers
     def url(self, p=""):
@@ -365,7 +365,7 @@ class Site:
 <a class="skip" href="#main">{'Skip to the content' if lang == 'en' else 'Nenda kwenye maudhui'}</a>
 <header class="top"><div class="in">
 <a class="brand" href="{s()}">{E(self.lib['owner'])} <span>AI Textbook Library</span></a>
-<nav aria-label="Main"><a href="{s('search/')}">{t['search']}</a><a href="{s('ai/')}">{t['for_ai']}</a><a href="{s('about/')}">{t['about']}</a></nav>
+<nav aria-label="Main"><a href="{s('search/')}">{t['search']}</a><a href="{s('ai/')}">{t['for_ai']}</a><a href="{s('choose/')}">{'Choose books' if lang == 'en' else 'Chagua vitabu'}</a><a href="{s('about/')}">{t['about']}</a></nav>
 </div></header>
 <main id="main" class="in">
 {cr}
@@ -732,7 +732,8 @@ class Site:
 <form action="{self.url('search/')}" method="get" role="search"><label for="q">Find a topic, figure or word</label><div><input id="q" name="q" type="search" required placeholder="for example: malaria"><button type="submit" class="main">Search</button></div></form></div>
 </div>
 <section class="whole"><h2>Give an AI tool the whole library</h2>
-{self.level_block("", "All books in the library", self.books)}</section>
+{self.level_block("", "All books in the library", self.books)}
+<p><a href="{self.url('choose/')}">Or choose only the medium, standards and subjects you need</a></p></section>
 {self.shelf(self.books)}{self.shelves()}
 <section class="steps"><h2>Use a chapter with an AI tool</h2><ol><li>Open the book and find the chapter.</li><li>Press <b>Copy AI prompt</b>.</li><li>Paste it into ChatGPT, Claude, Gemini or another AI tool and add your request at the end.</li></ol>
 <p><a href="{self.url('ai/')}">More about using the library with AI, and what to do when a link does not open</a></p></section>"""
@@ -776,6 +777,68 @@ class Site:
             body = f'<h1>{E(name)}</h1>\n<p>This address is kept for old links. {E(name)} is one subject for all schools: <a href="{self.url(new)}">open the current list</a>.</p>\n{self.shelf(books)}'
             self.page(path, f"{name} | {self.lib['name']}", body, crumbs=[("Home", self.url())], head=f'<link rel="canonical" href="{self.url(new)}">\n')
             self.write_json(path + "index.json", {"schema": "ai-textbook-library/index/1", "path": path, "names": [name], "url": self.url(path), "moved_to": self.url(new + "index.json"), "resources": [self.book_record(b) for b in books]})
+
+    def choose_pages(self):
+        """A filtered part of the library for AI tools: fixed pages that any tool can open, and one page to choose from them.
+        select/<medium>[-without-common]/<all-standards|std-NN>/[<subject>/]"""
+        common = [s for s in self.tax.get("common_subjects", []) if any(b.identity["subject"] == s for b in self.books)]
+        views = {"all": None, "english": "em", "kiswahili": "km"}
+        view_names = {"all": "All books", "english": "English Medium", "kiswahili": "Kiswahili Medium"}
+        order = list(self.tax["subjects"])
+        keys = sorted({b.identity["subject"] for b in self.books}, key=lambda s: (order.index(s) if s in order else 99, s))
+        first = {s: next(b for b in self.books if b.identity["subject"] == s) for s in keys}
+        subjects = [{"id": s, "name": self.name("subjects", s, "en", first[s].identity["subject_name"])} for s in keys]
+        levels = [{"id": lv, "name": self.level(lv, "en")} for lv in sorted({b.identity["level"] for b in self.books})]
+        records = []
+        for b in self.books:
+            r = self.book_record(b)
+            records.append({k: r[k] for k in ("id", "title", "subject", "subject_name", "medium", "medium_name", "language", "level", "level_name", "isbn", "status", "version", "chapters", "url", "index")})
+        rules = self.level_prompt("", "Selected books", self.books)
+        rules = rules[rules.index("How to work:"):]
+        how = self.how_to_use(self.books)
+        for view, medium in views.items():
+            for with_common in (True, False):
+                pool = [r for r in records if (with_common if r["subject"] in common else medium in (None, r["medium"]))]
+                for lv in [None] + [x["id"] for x in levels]:
+                    for s in [None] + keys:
+                        found = [r for r in pool if lv in (None, r["level"]) and s in (None, r["subject"])]
+                        if not found:
+                            continue
+                        path = f"select/{view}{'' if with_common else '-without-common'}/{lv or 'all-standards'}/" + (f"{s}/" if s else "")
+                        said = f"{view_names[view]}; common subjects {'included' if with_common else 'not included'}; {self.level(lv, 'en') if lv else 'all standards'}; " + (next(x['name'] for x in subjects if x['id'] == s) if s else "all subjects")
+                        self.write_json(path + "index.json", {"schema": "ai-textbook-library/selection/1", "name": self.lib["name"], "selection": said, "url": self.url(path), "count": len(found), "how_to_use": how, "resources": found})
+                        rows = "".join(f'<li>{E(r["title"])} ({E(r["level_name"])}, {E(r["medium_name"])}{", ISBN " + E(r["isbn"]) if r["isbn"] else ""}): <a href="{r["url"]}">book</a>, <a href="{r["index"]}">chapters and text addresses (JSON)</a></li>' for r in found)
+                        body = (f'<h1>Selected textbooks</h1>\n<p>{E(said)}. {len(found)} book{"s" if len(found) != 1 else ""}. Use only these books for this selection.</p>\n'
+                                f'<p><a href="{self.url(path + "index.json")}">This list as JSON</a>. <a href="{self.url("choose/")}">Choose other books</a></p>\n<ul class=all>{rows}</ul>\n'
+                                f'<section><h2>For AI tools</h2><p>{E(" ".join(rules.replace("My request:", "").split()))}</p></section>')
+                        self.page(path, f"Selected textbooks: {said} | {self.lib['name']}", body, crumbs=[("Home", self.url()), ("Choose books for AI", self.url("choose/"))],
+                                  head=f'<link rel="alternate" type="application/json" href="{self.url(path + "index.json")}">\n')
+
+        data = json.dumps({"name": self.lib["name"], "base": self.base, "views": views, "viewNames": view_names, "common": common, "levels": levels, "subjects": subjects, "books": records, "rules": rules},
+                          ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+
+        def box(kind, name, value, label, on=True):
+            return f'<label><input type="{kind}" name="{name}" value="{value}"{" checked" if on else ""}> {E(label)}</label>'
+        buttons = "".join(f'<button type="button"{cls} data-choose="{k}" data-copy="" data-done="{done}">{label}</button>' for k, label, done, cls in (
+            ("link", "Copy AI Link", "AI link copied", ' class="main"'), ("prompt", "Copy AI Prompt", "AI prompt copied", ""), ("json", "Copy JSON Index", "JSON index copied", "")))
+        ready = "".join(f'<li><a href="{self.url(f"select/{v}/all-standards/")}">{n}</a></li>' for v, n in view_names.items()
+                        if any(v == "all" or r["medium"] == views[v] or r["subject"] in common for r in records))
+        names = ", ".join(x["name"] for x in subjects if x["id"] in common)
+        body = f"""<h1>Choose books for AI</h1>
+<p>Pick the books you need, then copy a link, a prompt or a list for your AI tool. The <a href="{self.url()}">whole library</a> is still available.</p>
+<form id="choose" hidden>
+<fieldset><legend>Medium</legend>{"".join(box("radio", "medium", v, n, v == "all") for v, n in view_names.items())}</fieldset>
+<fieldset><legend>Common subjects</legend>{box("checkbox", "common", "yes", f"Include common subjects ({names})")}</fieldset>
+<fieldset><legend>Standards</legend>{"".join(box("checkbox", "level", x["id"], x["name"]) for x in levels)}</fieldset>
+<fieldset><legend>Subjects</legend>{"".join(box("checkbox", "subject", x["id"], x["name"]) for x in subjects)}</fieldset>
+<p id="count" role="status"></p>
+<div class="copy">{buttons}<span class="said" role="status"></span></div>
+<details class="prompt"><summary>See the links and the books</summary><textarea id="links" readonly rows="5" aria-label="Links to the selected books"></textarea><ul id="chosen"></ul></details>
+</form>
+<noscript><p>Without JavaScript, open one of these ready lists:</p><ul>{ready}</ul></noscript>
+<script type="application/json" id="choose-data">{data}</script>
+<script src="{self.url("assets/choose.js")}?v={self.v}" defer></script>"""
+        self.page("choose/", f"Choose books for AI | {self.lib['name']}", body, crumbs=[("Home", self.url())])
 
     def latest(self):
         """An address that always leads to the current edition of a resource."""
@@ -947,6 +1010,7 @@ class Site:
             self.book_page(b)
         self.level_pages()
         self.moved_pages()
+        self.choose_pages()
         self.latest()
         self.notices()
         self.home()

@@ -202,3 +202,10 @@ input::placeholder { color: #66728d; }
   .top, footer, .crumbs, .copy, .prompt, .toc, .near, .files { display: none; }
   .fig img { max-height: 12cm; }
 }
+
+/* Choose books for AI */
+#choose fieldset { border: 1px solid var(--rule); border-radius: 4px; margin: 0 0 1rem; padding: .5rem 1rem .75rem; display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; background: var(--paper); }
+#choose legend { font-weight: 700; padding: 0 .25rem; }
+#choose label { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.5rem; }
+#choose input { width: 1.15rem; height: 1.15rem; accent-color: var(--pen); }
+#choose button:disabled { opacity: .5; cursor: default; }
