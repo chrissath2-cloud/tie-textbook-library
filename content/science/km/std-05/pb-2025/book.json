@@ -1,0 +1,2763 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "science-std-05-km-pb-2025",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-29",
+ "identity": {
+  "title": "Sayansi Kitabu cha Mwanafunzi Darasa la Tano",
+  "subject": "science",
+  "subject_name": "Sayansi",
+  "medium": "km",
+  "language": "sw",
+  "level": "std-05",
+  "level_name": "Darasa la Tano",
+  "resource_type": "pb",
+  "resource_type_name": "Kitabu cha Mwanafunzi",
+  "publisher": "Taasisi ya Elimu Tanzania",
+  "year": 2025,
+  "publication": "Toleo la Kwanza 2025",
+  "edition": "Toleo la Kwanza 2025",
+  "isbn": "978-9912-765-08-5",
+  "syllabus": "2023",
+  "approval": {
+   "number": "2056",
+   "date": "31 Mei 2025",
+   "designation": "Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tano"
+  }
+ },
+ "rights": {
+  "notice": "© Taasisi ya Elimu Tanzania 2025",
+  "holder": "Taasisi ya Elimu Tanzania",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Taasisi ya Elimu Tanzania (2025). Sayansi Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-08-5. Athanas Inspires AI Textbook Library, science-std-05-km-pb-2025, toleo 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Std 5 Sayansi - WazaElimu.com.pdf",
+    "sha256": "13168fd8bb15543b8cc5e2921789cd89b196363db4cfc951bc888a48b14ec9a2",
+    "bytes": 13157439,
+    "pages": 89
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 89,
+ "complete": true,
+ "figures_pack": {
+  "name": "science-std-05-km-pb-2025-figures.zip",
+  "files": 47,
+  "cover": {
+   "file": "science-std-05-km-pb-2025-cover.jpg",
+   "bytes": 67233,
+   "sha256": "93ca77f43e53c0a7c43e2e7d8ae592dd5a5c53ed05c25b18ec30fe3111dc3d00",
+   "width": 520,
+   "height": 729
+  },
+  "bytes": 2516619,
+  "sha256": "55ddb3b4fdf49f11d41670ee131c0e516dbe0b23f60a6cc72115e6ec4d5312b1"
+ },
+ "parts": [
+  {
+   "id": "science-std-05-km-pb-2025-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Kurasa za mwanzo",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "vi"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    }
+   ],
+   "words": 823,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sayansi Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-08-5. Athanas Inspires AI Textbook Library, science-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "science-std-05-km-pb-2025-front.md",
+     "bytes": 7997,
+     "sha256": "1135ac391722c2f291689f3b0435ee359f0ed0adb1a7c9416d92628969c0f11a"
+    },
+    "pdf": {
+     "name": "science-std-05-km-pb-2025-front.pdf",
+     "bytes": 838757,
+     "sha256": "590ea409abeb5fdd348afe5e9f9923ee9780245bcf323c9596b3b0afc806f8ea"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sayansi",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kitabu cha Mwanafunzi",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Darasa la Tano",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sayansi",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kitabu cha Mwanafunzi",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Darasa la Tano",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Cheti cha Ithibati",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shukurani",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "science-std-05-km-pb-2025-front-pic-cover-1.jpg",
+     "printed_words": [
+      "wakati inapobonyezwa",
+      "ficha",
+      "futa yote",
+      "kalamu juu",
+      "weka rangi kuwa 5",
+      "enda kwa x: 0 y: 0",
+      "zunguka digrii 90",
+      "kalamu chini",
+      "rudia 24",
+      "rudia 4",
+      "songa hatua 100",
+      "zunguka digrii 90",
+      "zunguka digrii 15"
+     ],
+     "description": "Picha ya jalada: upande wa kushoto kuna mpangilio wa bloku za programu ya Scratch, na upande wa kulia kuna mchoro wa sehemu ya juu ya mwili wa binadamu unaoonesha viungo vya mfumo wa mmeng’enyo wa chakula.",
+     "bytes": 122033,
+     "sha256": "db517c1a1c4d009871a7f6016133193926c6f90c8589b0752d13104fde9e2d41",
+     "width": 945,
+     "height": 995
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "vi",
+     "file": "science-std-05-km-pb-2025-front-pic-vi-1.jpg",
+     "printed_words": [
+      "(msimbo wa QR)"
+     ],
+     "description": "Msimbo wa QR wenye nembo ndogo katikati.",
+     "bytes": 16604,
+     "sha256": "38ee0a734547df1810231782062575d1ea86018cf07a0d25de902d5103f7bb8c",
+     "width": 461,
+     "height": 318
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "science-std-05-km-pb-2025-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Sura ya Kwanza",
+   "title": "Mfumo wa mmeng’enyo wa chakula",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "10"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    }
+   ],
+   "words": 2451,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sayansi Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-08-5. Sura ya Kwanza: Mfumo wa mmeng’enyo wa chakula, uk. 1–10. Athanas Inspires AI Textbook Library, science-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "science-std-05-km-pb-2025-ch-01.md",
+     "bytes": 19241,
+     "sha256": "e73d6a500d28ee679e3511b22a919c831e95dd3b793db1899604d7595fe4240e"
+    },
+    "pdf": {
+     "name": "science-std-05-km-pb-2025-ch-01.pdf",
+     "bytes": 1766823,
+     "sha256": "4bee1b6be34051a33491dc6e95ad8c8903e436d9fdc797d24ff80033d7371731"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya mfumo wa mmeng’enyo wa chakula",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 1",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sehemu za mfumo wa mmeng’enyo wa chakula",
+     "page": "2"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kinywa",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Koromeo",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Umio",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfuko wa tumbo",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Utumbo mwembamba",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Utumbo mpana",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 2",
+     "page": "5"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kasoro katika mfumo wa mmeng’enyo wa chakula",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kupata choo kigumu",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuvimbiwa",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kiungulia",
+     "page": "7"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vidonda vya tumbo",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Tabia sahihi za ulaji wa chakula",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "9"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "10"
+    },
+    {
+     "kind": "term",
+     "title": "Chime",
+     "page": "10"
+    },
+    {
+     "kind": "term",
+     "title": "Tezi",
+     "page": "10"
+    },
+    {
+     "kind": "term",
+     "title": "Ufyonzaji",
+     "page": "10"
+    },
+    {
+     "kind": "term",
+     "title": "Vimeng’enya",
+     "page": "10"
+    },
+    {
+     "kind": "term",
+     "title": "Virutubisho",
+     "page": "10"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "3",
+     "file": "science-std-05-km-pb-2025-ch-01-pic-003-1.jpg",
+     "printed_words": [
+      "Kinywa",
+      "Koromeo",
+      "Umio",
+      "Ini",
+      "Mfuko wa tumbo",
+      "Kibofu nyongo",
+      "Kongosho",
+      "Utumbo mpana",
+      "Utumbo mwembamba",
+      "Puru",
+      "Njia ya kutolea haja kubwa"
+     ],
+     "description": "Mchoro wa sehemu ya juu ya mwili wa binadamu unaoonesha viungo vya mfumo wa mmeng’enyo wa chakula, kuanzia kinywani hadi njia ya kutolea haja kubwa, kila kimoja kikiwa na jina lake.",
+     "bytes": 72278,
+     "sha256": "7f2e3dd69a09a18cfc875180959170f477f7288c5d5348ec1b09599a2c88903a",
+     "width": 978,
+     "height": 636
+    }
+   ],
+   "notes": [
+    {
+     "page": "4",
+     "note": "“chakula vyenye”: Imeachwa kama ilivyochapishwa; “vyakula vyenye” huenda ndiyo yaliyokusudiwa."
+    },
+    {
+     "page": "10",
+     "note": "“mmeng`enyo”: Alama ya “`” imechapishwa hivyo kwenye kitabu badala ya “’”."
+    }
+   ]
+  },
+  {
+   "id": "science-std-05-km-pb-2025-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Sura ya Pili",
+   "title": "Ukuaji katika mimea na wanyama",
+   "status": "verified",
+   "printed_pages": [
+    "11",
+    "32"
+   ],
+   "pages": [
+    {
+     "printed": "11",
+     "pdf": 1,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 2,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 3,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 4,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 5,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 6,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 7,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 8,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 9,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 10,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 11,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 12,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 13,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 14,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 15,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 16,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 17,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 18,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 19,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 20,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 21,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 22,
+     "source": 39
+    }
+   ],
+   "words": 4977,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sayansi Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-08-5. Sura ya Pili: Ukuaji katika mimea na wanyama, uk. 11–32. Athanas Inspires AI Textbook Library, science-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "science-std-05-km-pb-2025-ch-02.md",
+     "bytes": 39306,
+     "sha256": "94e191afff49567e35f43857bca1e223454c66f946e96b98861ae556f93aa856"
+    },
+    "pdf": {
+     "name": "science-std-05-km-pb-2025-ch-02.pdf",
+     "bytes": 3689626,
+     "sha256": "529558710485dbcc6be419194edfa78c857478f7dd7a877e54717e6c05d36bec"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya ukuaji katika mimea na wanyama",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ukuaji katika mimea",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(a) Hatua ya kuota kwa mbegu",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(b) Hatua ya mche",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(c) Hatua ya ukuaji wa majani",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(d) Hatua ya uzazi",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(e) Hatua ya uzee",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 1: Kuchunguza hatua za ukuaji wa mmea",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mahitaji muhimu katika ukuaji wa mimea",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mwanga wa jua",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hewa",
+     "page": "15"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 2: Kuchunguza umuhimu wa hewa katika ukuaji wa mmea",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maji",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Virutubisho",
+     "page": "17"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Jotoridi",
+     "page": "17"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 3: Kuchunguza umuhimu wa maji na mwanga wa jua katika ukuaji wa mimea",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 1",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ukuaji katika wanyama",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Lishe bora",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hali ya hewa na mazingira",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maji",
+     "page": "19"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 4: Kuchunguza hatua za ukuaji wa chura",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Hatua za ukuaji katika mwili wa binadamu",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(a) Utoto wa awali",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(b) Utoto",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(c) Ukuaji wakati wa ujana",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mzunguko wa hedhi",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kasoro katika mzunguko wa hedhi",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "26"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 2",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mabadiliko ya kijamii wakati wa balehe",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mabadiliko ya kiakili wakati wa balehe",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mabadiliko ya kimahusiano wakati wa balehe",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mabadiliko ya kihisia",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Njia za kuhimili mabadiliko yanayotokea wakati wa balehe",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(d) Utu uzima",
+     "page": "30"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(e) Uzee",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "31"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "32"
+    },
+    {
+     "kind": "term",
+     "title": "Homoni",
+     "page": "32"
+    },
+    {
+     "kind": "term",
+     "title": "Osimosisi",
+     "page": "32"
+    },
+    {
+     "kind": "term",
+     "title": "Stomata",
+     "page": "32"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Hatua za ukuaji wa mmea",
+     "page": "12",
+     "file": "science-std-05-km-pb-2025-ch-02-fig-01.jpg",
+     "printed_words": [],
+     "description": "Mchoro unaoonesha mfululizo wa ukuaji wa mmea wa nyanya kwenye udongo: mbegu inayochipua, miche midogo, mmea wenye maua, mmea wenye matunda mekundu, na mmea wenye majani ya njano.",
+     "bytes": 96457,
+     "sha256": "8dd03d9373ef91ecb44023938766fcf647b5337ebafadd7261b68c92ea85e157",
+     "width": 1078,
+     "height": 681
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Mahitaji muhimu katika ukuaji wa mmea",
+     "page": "15",
+     "file": "science-std-05-km-pb-2025-ch-02-fig-02.jpg",
+     "printed_words": [
+      "Jua (Mwanga na joto)",
+      "Hewa (Kabonidayoksaidi na oksijeni)",
+      "Maji na virutubisho"
+     ],
+     "description": "Mchoro wa mmea wenye mizizi kwenye udongo na jua angani. Mishale inaonesha hewa ikiingia kwenye majani, na maji na virutubisho vikifyonzwa na mizizi.",
+     "bytes": 66302,
+     "sha256": "4105600ffd120466a337bb63327732ca1bcabfb41c4d24e3d91c5fa8accd8f03",
+     "width": 1051,
+     "height": 678
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Uchunguzi kuhusu umuhimu wa hewa katika ukuaji wa mmea",
+     "page": "16",
+     "file": "science-std-05-km-pb-2025-ch-02-fig-03.jpg",
+     "printed_words": [
+      "A",
+      "B"
+     ],
+     "description": "Chupa mbili za kioo zenye udongo na mbegu ya maharagwe: chupa A iko wazi na mbegu yake imechipua, na chupa B imefunikwa kwa kifuniko.",
+     "bytes": 41127,
+     "sha256": "5242000792056794c00c9d99abb0d2ae7b8a1bf501971f8f3228e9bf03193047",
+     "width": 1129,
+     "height": 313
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Uchunguzi kuhusu umuhimu wa maji na mwanga katika ukuaji wa mmea",
+     "page": "18",
+     "file": "science-std-05-km-pb-2025-ch-02-fig-04.jpg",
+     "printed_words": [
+      "A",
+      "B",
+      "C"
+     ],
+     "description": "Picha tatu za mche kwenye kopo: A uko karibu na dirisha lenye jua, na B na C ziko gizani.",
+     "bytes": 48834,
+     "sha256": "0db3649b70cb46981139bc9c7546882b1be5bfa4c48dacd255eaeef3f9b92394",
+     "width": 1129,
+     "height": 353
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "20",
+     "file": "science-std-05-km-pb-2025-ch-02-pic-020-1.jpg",
+     "printed_words": [
+      "Yai",
+      "Lava",
+      "Buu",
+      "Kipepeo"
+     ],
+     "description": "Mchoro wa hatua za ukuaji wa kipepeo: mayai kwenye jani, lava, buu linaloning’inia kwenye kijiti, na kipepeo.",
+     "bytes": 32521,
+     "sha256": "310d2d02010c2b3c7b0c60ca0137e70b91531cc0a2398974952dfd11e831dc76",
+     "width": 1018,
+     "height": 270
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "20",
+     "file": "science-std-05-km-pb-2025-ch-02-pic-020-2.jpg",
+     "printed_words": [
+      "Mayai",
+      "Kiluwiluwi",
+      "Kiluwiluwi chenye miguu",
+      "Chura"
+     ],
+     "description": "Mchoro wa hatua za ukuaji wa chura: mayai mengi, kiluwiluwi, kiluwiluwi chenye miguu, na chura.",
+     "bytes": 38308,
+     "sha256": "f175ba8491a913434a1252ef237f4e2341f7aacbca83a5ac9d2a0a0702d5b9d2",
+     "width": 901,
+     "height": 255
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "20",
+     "file": "science-std-05-km-pb-2025-ch-02-pic-020-3.jpg",
+     "printed_words": [
+      "Utoto wa awali",
+      "Utoto",
+      "Ujana",
+      "Utu uzima",
+      "Uzee"
+     ],
+     "description": "Mchoro wa hatua tano za ukuaji wa binadamu: mtoto anayetambaa, mtoto aliyesimama, kijana, mtu mzima, na mzee anayetembea kwa fimbo.",
+     "bytes": 62339,
+     "sha256": "eb070a63870632d893a5bbe0d42cc3ec74d2eb7dee063ffc3057b999369c708a",
+     "width": 950,
+     "height": 409
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Mabadiliko ya kimaumbile ya msichana wakati wa balehe",
+     "page": "23",
+     "file": "science-std-05-km-pb-2025-ch-02-fig-05.jpg",
+     "printed_words": [],
+     "description": "Mchoro wa wasichana wawili waliovaa magauni ya rangi ya zambarau wamesimama: mmoja ni mdogo na mwingine ni mrefu zaidi na amekua.",
+     "bytes": 64177,
+     "sha256": "4de4ca92217ea012737feb3590fa8eb6e02a91d19df155b74959ee75ec4ff8d6",
+     "width": 1122,
+     "height": 612
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Mzunguko wa hedhi wa siku 28",
+     "page": "24",
+     "file": "science-std-05-km-pb-2025-ch-02-fig-06.jpg",
+     "printed_words": [
+      "Siku za hedhi",
+      "Yai kupevuka",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28"
+     ],
+     "description": "Duara lililogawanywa katika siku 28: siku 1 hadi 5 ni za njano (siku za hedhi), siku 6 hadi 10 ni za kijani, siku 11 hadi 20 ni nyekundu, na siku 21 hadi 28 ni za kijani. Yai kupevuka limeoneshwa kwenye siku ya 14.",
+     "bytes": 45237,
+     "sha256": "36b522d9642eff0e368c53e5dfce49311e94bbbe4470dfcdc4437af17100fde3",
+     "width": 869,
+     "height": 533
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Mabadiliko ya kimaumbile ya mvulana wakati wa balehe",
+     "page": "26",
+     "file": "science-std-05-km-pb-2025-ch-02-fig-07.jpg",
+     "printed_words": [],
+     "description": "Mchoro wa mvulana mdogo na kijana mrefu zaidi mwenye misuli, wote wakiwa wamesimama na kuinua mkono mmoja.",
+     "bytes": 48227,
+     "sha256": "478a003ce2f53bfacdee0e28b7951db88606a3fdc1d74ae21f60554e6920edcc",
+     "width": 507,
+     "height": 621
+    }
+   ],
+   "notes": [
+    {
+     "page": "18",
+     "note": "“A, B and C”: Kitabu kimechapisha neno la Kiingereza “and” badala ya “na”."
+    },
+    {
+     "page": "20",
+     "note": "“mwili.mambo”: Imechapishwa bila nafasi na kwa herufi ndogo mwanzoni mwa sentensi."
+    },
+    {
+     "page": "22",
+     "note": "“huanzia kuanzia”: Maneno haya mawili yamechapishwa hivyo kwenye kitabu."
+    }
+   ]
+  },
+  {
+   "id": "science-std-05-km-pb-2025-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Sura ya Tatu",
+   "title": "Mfumo wa uzazi",
+   "status": "verified",
+   "printed_pages": [
+    "33",
+    "44"
+   ],
+   "pages": [
+    {
+     "printed": "33",
+     "pdf": 1,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 2,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 3,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 4,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 5,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 6,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 7,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 8,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 9,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 10,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 11,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 12,
+     "source": 51
+    }
+   ],
+   "words": 2481,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sayansi Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-08-5. Sura ya Tatu: Mfumo wa uzazi, uk. 33–44. Athanas Inspires AI Textbook Library, science-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "science-std-05-km-pb-2025-ch-03.md",
+     "bytes": 19305,
+     "sha256": "0a33851188a52de7e6da8a1ad2b8f1499cf4ef63dbbba81a760935a88d982930"
+    },
+    "pdf": {
+     "name": "science-std-05-km-pb-2025-ch-03.pdf",
+     "bytes": 1792232,
+     "sha256": "cc3e40385ee8737d1bf6beac28d671b43c04831f8ebb266165f5b87e59f2b881"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya mfumo wa uzazi wa binadamu",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 1",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mfumo wa uzazi wa binadamu",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfumo wa uzazi wa mwanaume",
+     "page": "34"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali namba 1: Sehemu za mfumo wa uzazi wa mwanaume na kazi zake",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mfumo wa uzazi wa mwanamke",
+     "page": "36"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali namba 2: Sehemu za mfumo wa uzazi wa mwanamke na kazi zake",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi namba 2",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kasoro katika mfumo wa uzazi",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kasoro katika mfumo wa uzazi wa mwanaume",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kasoro katika mfumo wa uzazi wa mwanamke",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utunzaji wa mfumo wa uzazi",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuzingatia usafi",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuzingatia lishe bora na mazoezi",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuepuka tabia hatarishi",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Kijusi",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Tabia hatarishi",
+     "page": "44"
+    },
+    {
+     "kind": "term",
+     "title": "Vichocheo au homoni",
+     "page": "44"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Mfumo wa uzazi wa mwanaume",
+     "page": "35",
+     "file": "science-std-05-km-pb-2025-ch-03-fig-01.jpg",
+     "printed_words": [
+      "Kifuko cha manii",
+      "Tezi dume",
+      "Tezi kopa",
+      "Urethira",
+      "Mrija wa manii",
+      "Korodani",
+      "Uume"
+     ],
+     "description": "Mchoro wa mfumo wa uzazi wa mwanaume unaoonesha ogani zake za ndani na za nje, kila moja ikiwa na jina lake.",
+     "bytes": 72562,
+     "sha256": "b2d4e98122ec1b493f3c2768aae765c5d17f4c67ca2b93d77e689e2efa17d007",
+     "width": 841,
+     "height": 654
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Mfumo wa uzazi wa mwanamke",
+     "page": "37",
+     "file": "science-std-05-km-pb-2025-ch-03-fig-02.jpg",
+     "printed_words": [
+      "Mrija wa falopio",
+      "Ovari",
+      "Uterasi",
+      "Misuli ya uterasi",
+      "Shingo ya kizazi",
+      "Uke",
+      "Vulva"
+     ],
+     "description": "Mchoro wa mfumo wa uzazi wa mwanamke unaoonesha sehemu zake, kila moja ikiwa na jina lake.",
+     "bytes": 66763,
+     "sha256": "04a7ae468b1a25cbc4b3d7f7e872fd83bd7eb55fc478f5b490b78269ab766f5d",
+     "width": 949,
+     "height": 590
+    }
+   ],
+   "notes": [
+    {
+     "page": "35",
+     "note": "“unaonganisha”: Tahajia ya kitabu; “unaounganisha” ndiyo tahajia ya kawaida."
+    },
+    {
+     "page": "37",
+     "note": "“estrogeni and projesteroni”: Kitabu kimechapisha neno la Kiingereza “and” badala ya “na”."
+    },
+    {
+     "page": "39",
+     "note": "“mwanawake”: Imechapishwa hivyo kwenye kitabu; “mwanamke” huenda ndiyo yaliyokusudiwa."
+    },
+    {
+     "page": "43",
+     "note": "“utengezaji”: Tahajia ya kitabu; “utengenezaji” ndiyo tahajia ya kawaida."
+    }
+   ]
+  },
+  {
+   "id": "science-std-05-km-pb-2025-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Sura ya Nne",
+   "title": "Usumaku",
+   "status": "verified",
+   "printed_pages": [
+    "45",
+    "59"
+   ],
+   "pages": [
+    {
+     "printed": "45",
+     "pdf": 1,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 2,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 3,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 4,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 5,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 6,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 7,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 8,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 9,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 10,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 11,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 12,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 13,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 14,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 15,
+     "source": 66
+    }
+   ],
+   "words": 2347,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sayansi Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-08-5. Sura ya Nne: Usumaku, uk. 45–59. Athanas Inspires AI Textbook Library, science-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "science-std-05-km-pb-2025-ch-04.md",
+     "bytes": 22963,
+     "sha256": "b9afb8ff06fbc7e09acae0ffe128120a04f176d1a509e0be38eb01575c3b2eb5"
+    },
+    "pdf": {
+     "name": "science-std-05-km-pb-2025-ch-04.pdf",
+     "bytes": 2024514,
+     "sha256": "0c4263ee049f17e7549945d3e0d64a8a66afb7f96fcc9a2a5b9fc678f13e67ae"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya usumaku",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1: Kuchunguza vitu vinavyovutwa na sumaku",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maumbo ya sumaku",
+     "page": "46"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2: Kubaini maumbo ya sumaku",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sifa za sumaku",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3: Kuchunguza uwezo wa sumaku kunasa vitu kutokana na umbo lake",
+     "page": "47"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kanuni ya usumaku",
+     "page": "48"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "48"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 1: Kuchunguza uwepo wa mistari ya kani ya sumaku",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 2: Kuchunguza mistari ya kani ya sumaku mbili zenye ncha zinazofanana",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 3: Kuchunguza mistari ya kani ya sumaku mbili zenye ncha zisizofanana",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 5: Kuchunguza jinsi kani ya sumaku inavyopenya kwenye maada",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Matumizi ya sumaku",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kunyanyua vitu vizito",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Matengenezo ya vifaa vya kielektoniki",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kutengeneza kengele ya umeme",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuonesha uelekeo",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 4: Kuchunguza namna ya kupata uelekeo kwa kutumia sumaku",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuzalisha umeme",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kutenganisha vitu",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Jaribio namba 5: Kuchunguza namna ya kutenganisha vitu vyenye asili ya chuma kwa kutumia sumaku",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utunzaji wa sumaku",
+     "page": "57"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya 7",
+     "page": "57"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "59"
+    },
+    {
+     "kind": "term",
+     "title": "Dainamo",
+     "page": "59"
+    },
+    {
+     "kind": "term",
+     "title": "Dira",
+     "page": "59"
+    },
+    {
+     "kind": "term",
+     "title": "Uga",
+     "page": "59"
+    },
+    {
+     "kind": "term",
+     "title": "Kani",
+     "page": "59"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Sumaku ikivuta vitu",
+     "page": "46",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-01.jpg",
+     "printed_words": [],
+     "description": "Mchoro wa mtoto aliyevaa kofia akiwa mezani ameshika sumaku yenye vitu vya chuma vilivyonasa, na vitu vingine vidogo vikiwa juu ya meza.",
+     "bytes": 44096,
+     "sha256": "0a460cf2e39e8bf0b05f97e94a1c8392a4586e28200498a2639b9c116a0732dd",
+     "width": 1075,
+     "height": 485
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Maumbo ya sumaku",
+     "page": "47",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-02.jpg",
+     "printed_words": [
+      "KAS",
+      "KUS",
+      "Sumaku kwatofarasi",
+      "Sumaku mche duara",
+      "Sumaku U",
+      "Sumaku mche mstatili",
+      "Sumaku duara"
+     ],
+     "description": "Michoro ya sumaku tano za maumbo tofauti: kwatofarasi, mche duara, U, mche mstatili na duara, kila moja ikiwa na ncha za KAS na KUS.",
+     "bytes": 46258,
+     "sha256": "cdc1a54a8e31ebae705ffd5f69162731fedbe5c861f35a0e7631419b9035834f",
+     "width": 677,
+     "height": 506
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3(a)",
+     "caption": "Kukwepana kwa ncha za sumaku za mche mstatili",
+     "page": "48",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-03a.jpg",
+     "printed_words": [
+      "KUS",
+      "KAS",
+      "KAS",
+      "KUS"
+     ],
+     "description": "Mikono miwili imeshika sumaku mbili ambazo ncha zake za KAS zimeelekeana, na mishale inaonesha zikisukumana kuelekea pande tofauti.",
+     "bytes": 18939,
+     "sha256": "62d2e4d2a2ad370c0975b54ea823c4748c80921e092eede236545765781d12a8",
+     "width": 757,
+     "height": 144
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3(b)",
+     "caption": "Kuvutana kwa ncha za sumaku za mche mstatili",
+     "page": "48",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-03b.jpg",
+     "printed_words": [
+      "KAS",
+      "KUS",
+      "KAS",
+      "KUS"
+     ],
+     "description": "Mikono miwili imeshika sumaku mbili ambazo ncha tofauti zimeelekeana, na mishale inaonesha zikivutana.",
+     "bytes": 17464,
+     "sha256": "4af75e301186100f05d9887839c1040ea6279d73afbce6693d8afa993d62d972",
+     "width": 813,
+     "height": 162
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Mistari ya kani ya sumaku",
+     "page": "49",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-04.jpg",
+     "printed_words": [
+      "KAS",
+      "KUS"
+     ],
+     "description": "Picha ya sumaku ya mche mstatili yenye rangi nyekundu na bluu juu ya karatasi, na unga wa chuma umejipanga katika mistari kuizunguka, hasa kwenye ncha.",
+     "bytes": 64498,
+     "sha256": "06dcd2a205effb31dfd09a9a0bda70ecfa9d276255c373602160e977bfd80d92",
+     "width": 1126,
+     "height": 276
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Mistari ya kani ya sumaku mbili za mche mstatili zenye ncha zinazofanana",
+     "page": "50",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-05.jpg",
+     "printed_words": [
+      "KUS",
+      "KAS",
+      "KAS",
+      "KUS"
+     ],
+     "description": "Mchoro wa sumaku mbili ambazo ncha za KAS zinatazamana, na mistari ya kani inayopinda kutoka kwenye ncha bila kuunganisha sumaku hizo.",
+     "bytes": 41575,
+     "sha256": "5c3af7f3ac8372110e2db159ab02f2a16fc6f172dd3d613cd5e638068edd29d9",
+     "width": 1129,
+     "height": 279
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Mistari ya kani ya sumaku mbili za mche mstatili zenye ncha zisizofanana",
+     "page": "51",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-06.jpg",
+     "printed_words": [
+      "KUS",
+      "KAS",
+      "KUS",
+      "KAS"
+     ],
+     "description": "Mchoro wa sumaku mbili ambazo ncha tofauti zinatazamana, na mistari ya kani inayotoka sumaku moja na kuingia nyingine.",
+     "bytes": 46277,
+     "sha256": "5d9d7e163a45be59ef5d773bd13663f6d418fd0e1a833a87758fde20934e0f67",
+     "width": 1129,
+     "height": 297
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Kupenya kwa kani ya sumaku kwenye maada na gilasi",
+     "page": "52",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-07.jpg",
+     "printed_words": [
+      "(a)",
+      "(b)"
+     ],
+     "description": "(a) Mkono umeshika sumaku nje ya gilasi tupu ikivuta msumari ulio ndani. (b) Mkono umetumbukiza sumaku ndani ya gilasi yenye maji ikivuta msumari.",
+     "bytes": 44716,
+     "sha256": "2907e56d714a29ae4f79256a2daaa5a587c42d30f5f0dd4014406411583cf239",
+     "width": 1075,
+     "height": 462
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Sumaku ikiwa imenasa na kunyanyua mzigo",
+     "page": "53",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-08.jpg",
+     "printed_words": [],
+     "description": "Picha ya mashine kubwa ya kupakulia mizigo yenye sumaku ikiwa imenyanyua bamba refu la chuma.",
+     "bytes": 95926,
+     "sha256": "7686892509dce9db8fd7b234daf8bf076eb218232c349a1e6afb273b5fb95e00",
+     "width": 1054,
+     "height": 648
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Bisibisi yenye sumaku ikiwa imenasa skrubu",
+     "page": "54",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-09.jpg",
+     "printed_words": [],
+     "description": "Picha ya mkono ulioshika bisibisi ambayo ncha yake imenasa skrubu.",
+     "bytes": 27907,
+     "sha256": "0857fc83e8f083ad23c36720172d042a3153672b62ef8156ddba0c451a4522f5",
+     "width": 910,
+     "height": 521
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Dira",
+     "page": "54",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-10.jpg",
+     "printed_words": [
+      "KAS"
+     ],
+     "description": "Mchoro wa dira ya duara yenye sindano inayoonesha upande wa KAS.",
+     "bytes": 35378,
+     "sha256": "8a2847e2bd7855ad3e74f03c03ca94c11d8a08b10b5f36b12551760fc57bda5b",
+     "width": 792,
+     "height": 314
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Sumaku inayoning’inia hewani ikionesha uelekeo",
+     "page": "55",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-11.jpg",
+     "printed_words": [
+      "Uzi",
+      "Sumaku",
+      "KAS",
+      "KUS"
+     ],
+     "description": "Mchoro wa mkono ulioshika uzi unaoning’iniza sumaku ya mche mstatili yenye ncha nyekundu na bluu.",
+     "bytes": 29041,
+     "sha256": "67d33f0c49b2cfc3e120a4613e1a92b54c2686b30938eb44afbd89ec8f322261",
+     "width": 1126,
+     "height": 369
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Sumaku kwenye dainamo ya baiskeli",
+     "page": "56",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-12.jpg",
+     "printed_words": [
+      "Taa",
+      "Waya",
+      "Gurudumu la baiskeli",
+      "Shafti",
+      "Sumaku",
+      "Koili",
+      "Waya wa taa",
+      "N",
+      "S"
+     ],
+     "description": "Mchoro wa dainamo iliyofungwa kwenye gurudumu la baiskeli inayowasha taa, pamoja na mchoro wa ndani ya dainamo unaoonesha sumaku inayozungukwa na koili.",
+     "bytes": 60125,
+     "sha256": "a84147d1aa9861cf74785c464a4b136fa4f2ceb4c1fc6b10be32af6d5e50c445",
+     "width": 927,
+     "height": 397
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Sumaku ikitenganisha chembechembe za chuma kutoka kwenye unga",
+     "page": "57",
+     "file": "science-std-05-km-pb-2025-ch-04-fig-13.jpg",
+     "printed_words": [
+      "Unga wa chuma",
+      "Unga"
+     ],
+     "description": "Mfululizo wa michoro unaoonesha sumaku ikisogezwa juu ya mchanganyiko wa unga na unga wa chuma hadi unga wa chuma unanasa kwenye sumaku na unga unabaki.",
+     "bytes": 42509,
+     "sha256": "e4381d9b9a3351c8bbed58186fe49cf0938a9f8ab7658337950adaeeb0839cba",
+     "width": 1077,
+     "height": 297
+    }
+   ],
+   "notes": [
+    {
+     "page": "53",
+     "note": "“kielektoniki”: Tahajia ya kitabu; “kielektroniki” ndiyo tahajia ya kawaida."
+    }
+   ]
+  },
+  {
+   "id": "science-std-05-km-pb-2025-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Sura ya Tano",
+   "title": "Usimbaji katika kompyuta",
+   "status": "verified",
+   "printed_pages": [
+    "60",
+    "82"
+   ],
+   "pages": [
+    {
+     "printed": "60",
+     "pdf": 1,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 2,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 3,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 4,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 5,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 6,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 7,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 8,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 9,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 10,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 11,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 12,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 13,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 14,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 15,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 16,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 17,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 18,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 19,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 20,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 21,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 22,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 23,
+     "source": 89
+    }
+   ],
+   "words": 4287,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sayansi Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-08-5. Sura ya Tano: Usimbaji katika kompyuta, uk. 60–82. Athanas Inspires AI Textbook Library, science-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "science-std-05-km-pb-2025-ch-05.md",
+     "bytes": 38012,
+     "sha256": "703cd8f6c268ce86d1dfb8bf8d89281fd7810acf5243a6cb666f93baede09cd2"
+    },
+    "pdf": {
+     "name": "science-std-05-km-pb-2025-ch-05.pdf",
+     "bytes": 3188032,
+     "sha256": "2cb48f0da98690ecf95a758f0a3367dab4054e69bdde46bacc73746872a07e22"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "60"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "60"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Muundo wa kudhibiti mlolongo",
+     "page": "60"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 1",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vibadilika na opereta",
+     "page": "62"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali: Orodha ya manunuzi",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "63"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "65"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "66"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 2",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Muundo wa kudhibiti marudio",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "69"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "70"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 3",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Muundo wa kudhibiti maamuzi",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la 4",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Kazimradi",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuchora maumbo kwenye Scratch",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 10",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "82"
+    },
+    {
+     "kind": "term",
+     "title": "Sharti",
+     "page": "82"
+    },
+    {
+     "kind": "term",
+     "title": "Mzunguko",
+     "page": "82"
+    },
+    {
+     "kind": "term",
+     "title": "Opereta",
+     "page": "82"
+    },
+    {
+     "kind": "term",
+     "title": "Kibadilika",
+     "page": "82"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Mlolongo wa maelekezo ya kuchora mstatili",
+     "page": "61",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-01.jpg",
+     "printed_words": [
+      "songa hatua 100",
+      "zunguka digrii 90",
+      "songa hatua 50",
+      "zunguka digrii 90",
+      "songa hatua 100",
+      "zunguka digrii 90",
+      "songa hatua 50",
+      "zunguka digrii 90"
+     ],
+     "description": "Mpangilio wa bloku nane za Scratch za rangi ya bluu, zinazofuatana kutoka juu kwenda chini.",
+     "bytes": 23446,
+     "sha256": "5500e577d5e7182637ca2313e5790c0ac7940f959f9e9c4c3304ecd87b86c9b0",
+     "width": 222,
+     "height": 383
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Kuunda vibadilika",
+     "page": "63",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-02.jpg",
+     "printed_words": [
+      "Vibadilika",
+      "Unda Kibadilika",
+      "Kibadilika Kipya",
+      "Jina jipya la kibadilika:",
+      "BeiKalamu",
+      "Kibadilika hiki kitapatikana kwa vihusika vyote.",
+      "Katisha",
+      "Sawa",
+      "(a)",
+      "(b)",
+      "(c)"
+     ],
+     "description": "Picha tatu za Scratch: (a) kitufe cha Unda Kibadilika, (b) sanduku la kuandika jina la kibadilika kipya, na (c) kibadilika BeiKalamu kilichoundwa.",
+     "bytes": 28266,
+     "sha256": "08ea8e554a878cae71cad824f30f03ca7ac3474aed29aa108bf6651c64b4e0d8",
+     "width": 925,
+     "height": 234
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Kufuta na kubadili jina la vibadilika",
+     "page": "64",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-03.jpg",
+     "printed_words": [
+      "Vibadilika",
+      "Unda Kibadilika",
+      "BeiKalamu",
+      "BeiRula",
+      "IdadiYaKalamu",
+      "IdadiYaRula",
+      "Badilisha jina la kibadilika",
+      "Futa kibadilika \"BeiKalamu\""
+     ],
+     "description": "Picha mbili za orodha ya vibadilika vya Scratch. Katika picha ya pili kuna menyu ya kubadilisha jina au kufuta kibadilika BeiKalamu.",
+     "bytes": 44972,
+     "sha256": "6eea6f001bfc525a93579ba1e6ad28f3d446a541741f13f0ad23230e0c9858d7",
+     "width": 916,
+     "height": 349
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Kutumia vibadilika na opereta",
+     "page": "65",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-04.jpg",
+     "printed_words": [
+      "wakati inapobonyezwa",
+      "uliza Ingiza idadi ya kalamu na subiri",
+      "weka IdadiYaKalamu iwe jibu",
+      "uliza Ingiza bei ya kalamu na subiri",
+      "weka BeiKalamu iwe jibu",
+      "weka Zao iwe BeiKalamu * IdadiYaKalamu",
+      "sema unganisha Jumla ndogo ni Zao kwa sekunde 2"
+     ],
+     "description": "Mpangilio wa bloku za Scratch unaopokea idadi na bei ya kalamu, unazizidisha, kisha unaonesha jumla ndogo.",
+     "bytes": 80965,
+     "sha256": "19bc98c84e3e5b3fa438a8c1fdc6b947f87d01412c232d2e85f96ac5ebb8fda7",
+     "width": 1114,
+     "height": 574
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Kutumia vibadilika na opereta katika namba",
+     "page": "66",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-05.jpg",
+     "printed_words": [
+      "wakati inapobonyezwa",
+      "uliza Ingiza namba ya kwanza na subiri",
+      "weka namba1 iwe jibu",
+      "uliza Ingiza namba ya pili na subiri",
+      "weka namba2 iwe jibu",
+      "weka jumla iwe namba1 + namba2",
+      "sema unganisha Jumla ni jumla"
+     ],
+     "description": "Mpangilio wa bloku za Scratch unaopokea namba mbili, unazijumlisha, kisha unaonesha jumla.",
+     "bytes": 79449,
+     "sha256": "1346b3ada459770cd292eb6fb3bc11df91b6d3f420b4728db7e89dbd116d97e5",
+     "width": 1126,
+     "height": 640
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Aina za vitanzi katika Scratch",
+     "page": "68",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-06.jpg",
+     "printed_words": [
+      "rudia 10",
+      "rudia hadi",
+      "milele"
+     ],
+     "description": "Bloku tatu za Scratch za rangi ya njano: rudia 10, rudia hadi, na milele.",
+     "bytes": 21592,
+     "sha256": "bbe130722344730d32bcfa404f9cd36959fd316b514f57eaebaf13fa5a0868ab",
+     "width": 958,
+     "height": 218
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Kitanzi cha rudia ( ) katika programu",
+     "page": "69",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-07.jpg",
+     "printed_words": [
+      "(a) wakati inapobonyezwa",
+      "rudia 5",
+      "songa hatua 10",
+      "(b) wakati inapobonyezwa",
+      "rudia 5",
+      "songa hatua 10",
+      "subiri sekunde 1"
+     ],
+     "description": "Programu mbili za Scratch: (a) inarudia mara tano kusonga hatua 10; (b) inafanya vivyo hivyo na kusubiri sekunde 1 kila mara.",
+     "bytes": 37744,
+     "sha256": "0d59927f145179f03c8f86a41fe78116bec37e279aba6fb413f2e8d3268f055e",
+     "width": 809,
+     "height": 432
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Kitanzi cha rudia hadi ( ) katika programu",
+     "page": "70",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-08.jpg",
+     "printed_words": [
+      "(a) wakati inapobonyezwa",
+      "rudia hadi inashika ukingo ?",
+      "badilisha x kwa 10",
+      "(b) wakati inapobonyezwa",
+      "rudia hadi inashika ukingo ?",
+      "badilisha x kwa 10",
+      "subiri sekunde 1"
+     ],
+     "description": "Programu mbili za Scratch: (a) inabadilisha x kwa 10 mpaka kihusika kishike ukingo; (b) inafanya vivyo hivyo na kusubiri sekunde 1.",
+     "bytes": 52577,
+     "sha256": "60a5f6ba24889e9a9e7a5ecc9d0d648a9f609b416368d34ac87410e4b91e1701",
+     "width": 1126,
+     "height": 429
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Kitanzi cha milele katika programu",
+     "page": "71",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-09.jpg",
+     "printed_words": [
+      "(a) wakati inapobonyezwa",
+      "milele",
+      "zunguka digrii 15",
+      "cheza sauti Meow hadi ikamilike",
+      "(b) wakati inapobonyezwa",
+      "milele",
+      "zunguka digrii 15",
+      "cheza sauti Meow hadi ikamilike",
+      "subiri sekunde 1"
+     ],
+     "description": "Programu mbili za Scratch zenye kitanzi cha milele: (a) inazunguka digrii 15 na kucheza sauti; (b) inaongeza kusubiri sekunde 1.",
+     "bytes": 55137,
+     "sha256": "6df04c586003a91e6bcf9349365a52dde3df7731747fda6dd6c37e375fa812c1",
+     "width": 1129,
+     "height": 429
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Bloku za ikiwa ( ) basi na ikiwa ( )basi ( ) isivyo",
+     "page": "72",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-10.jpg",
+     "printed_words": [
+      "(a) ikiwa basi",
+      "(b) ikiwa basi isivyo"
+     ],
+     "description": "Bloku mbili za Scratch za rangi ya njano: (a) ikiwa basi; (b) ikiwa basi isivyo.",
+     "bytes": 25883,
+     "sha256": "153233395b9844665c1020d9390eda05554d4e9fd656fbd514b31b77f1ec4f1e",
+     "width": 745,
+     "height": 299
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Kutumia muundo wa kudhibiti maamuzi",
+     "page": "73",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-11.jpg",
+     "printed_words": [
+      "wakati inapobonyezwa",
+      "weka mtindo wa mzunguko kushoto-kulia",
+      "milele",
+      "songa hatua 10",
+      "ikiwa inashika ukingo? basi",
+      "badilisha athari ya rangi kwa 19",
+      "zunguka digrii 180"
+     ],
+     "description": "Programu ya Scratch yenye kitanzi cha milele na bloku ya ikiwa basi inayobadilisha rangi na kugeuza kihusika kinaposhika ukingo.",
+     "bytes": 59658,
+     "sha256": "2639f2fcfcde4fc3fd2914e80db3d5f4329617c09533302bf6bbd30e48595aca",
+     "width": 1114,
+     "height": 597
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Mchezo wa namba",
+     "page": "74",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-12.jpg",
+     "printed_words": [
+      "wakati inapobonyezwa",
+      "sema Habari mwanafunzi wa Darasa la V kwa sekunde 2",
+      "uliza 7*7 ni ngapi? na subiri",
+      "ikiwa jibu = 49 basi",
+      "sema Umefanya vizuri kwa sekunde 2",
+      "isivyo",
+      "sema Jaribu tena kwa sekunde 2"
+     ],
+     "description": "Programu ya Scratch ya mchezo wa namba inayouliza swali la kuzidisha na kutoa ujumbe kulingana na jibu.",
+     "bytes": 49270,
+     "sha256": "be09ba35b6bbafcf25af6d49e7c96779337f27037ddfbcebdf3c402f58b7f77c",
+     "width": 1126,
+     "height": 471
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Kuongeza kiendelezi cha kalamu",
+     "page": "75",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-13.jpg",
+     "printed_words": [
+      "(a) Msi",
+      "Mwendo",
+      "Muonekano",
+      "Sauti",
+      "Matukio",
+      "Kidhibiti",
+      "Hisi",
+      "Opereta",
+      "Vibadilika",
+      "Bloku Zangu",
+      "(b) Kalamu",
+      "Mwendo",
+      "Muonekano",
+      "Sauti",
+      "Matukio",
+      "Kidhibiti",
+      "Hisi",
+      "Opereta",
+      "Vibadilika",
+      "Bloku Zangu",
+      "Kalamu",
+      "futa yote",
+      "muhuri",
+      "kalamu chini",
+      "kalamu juu",
+      "weka rangi ya kalamu kuwa",
+      "badilisha rangi kwa 10",
+      "weka rangi kuwa 50",
+      "badilisha ukubwa wa kalamu kwa 1",
+      "weka ukubwa wa kalamu kuwa 1"
+     ],
+     "description": "(a) Orodha ya makundi ya bloku na mshale mwekundu unaoelekeza ikoni ya kuongeza kiendelezi; (b) kiendelezi cha Kalamu na bloku zake.",
+     "bytes": 80470,
+     "sha256": "258724e1014ca4e7ef67836da7b25127b4c14e80e4fda5bc4520eb432ad765d5",
+     "width": 1129,
+     "height": 810
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "14",
+     "caption": "Kuchora duara",
+     "page": "77",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-14.jpg",
+     "printed_words": [
+      "wakati inapobonyezwa",
+      "kalamu chini",
+      "rudia 360",
+      "songa hatua 1",
+      "zunguka digrii 1"
+     ],
+     "description": "Programu ya Scratch inayochora duara kwa kurudia mara 360.",
+     "bytes": 52908,
+     "sha256": "8dcb7c01c71a5225fcfe3a0ad04dab3b681f8a8fef9b02564f86220d26fdd713",
+     "width": 1129,
+     "height": 632
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "15",
+     "caption": "Kuchora duara lenye rangi",
+     "page": "78",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-15.jpg",
+     "printed_words": [
+      "(a) wakati inapobonyezwa",
+      "futa yote",
+      "kalamu chini",
+      "rudia 360",
+      "songa hatua 1",
+      "zunguka digrii 1",
+      "(b) wakati inapobonyezwa",
+      "futa yote",
+      "kalamu chini",
+      "rudia 360",
+      "badilisha rangi kwa 10",
+      "songa hatua 1",
+      "zunguka digrii 1"
+     ],
+     "description": "Programu mbili za Scratch za kuchora duara: (a) bila kubadilisha rangi; (b) inabadilisha rangi ya kalamu.",
+     "bytes": 63425,
+     "sha256": "a2ac263cdc6bb841508aea9e1c0e4d8ca49184f30a5a69d9336700fad4dd74b6",
+     "width": 1075,
+     "height": 532
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "16",
+     "caption": "Programu ya kuchora maumbo mbalimbali",
+     "page": "79",
+     "file": "science-std-05-km-pb-2025-ch-05-fig-16.jpg",
+     "printed_words": [
+      "(a) wakati inapobonyezwa",
+      "enda kwa x: 0 y: 0",
+      "futa yote",
+      "kalamu chini",
+      "uliza Ingiza idadi ya pande za umbo na subiri",
+      "weka Pande iwe jibu",
+      "weka Urefu iwe 100",
+      "rudia Pande",
+      "songa hatua Urefu",
+      "zunguka digrii 360 / Pande",
+      "(b) wakati inapobonyezwa",
+      "enda kwa x: 0 y: 0",
+      "futa yote",
+      "kalamu chini",
+      "uliza Ingiza idadi ya pande za umbo na subiri",
+      "weka Pande iwe jibu",
+      "weka Urefu iwe 100",
+      "rudia Pande",
+      "songa hatua Urefu",
+      "zunguka digrii 360 / Pande",
+      "subiri sekunde 1"
+     ],
+     "description": "Programu mbili za Scratch za kuchora umbo lenye pande zinazoingizwa na mtumiaji; (b) inaongeza kusubiri sekunde 1 ndani ya kitanzi.",
+     "bytes": 100061,
+     "sha256": "1936d5df5b24f013cccec767985d447589a34f20bb614ec3f1df407daa77ca69",
+     "width": 1116,
+     "height": 671
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "81",
+     "file": "science-std-05-km-pb-2025-ch-05-pic-081-1.jpg",
+     "printed_words": [
+      "(a) wakati inapobonyezwa",
+      "ficha",
+      "futa yote",
+      "kalamu juu",
+      "weka rangi kuwa 5",
+      "enda kwa x: 0 y: 0",
+      "zunguka digrii 90",
+      "kalamu chini",
+      "rudia 24",
+      "rudia 4",
+      "songa hatua 100",
+      "zunguka digrii 90",
+      "zunguka digrii 15",
+      "(b) wakati inapobonyezwa",
+      "futa yote",
+      "kalamu chini",
+      "zunguka digrii 30",
+      "enda kwa mahali popote",
+      "milele",
+      "songa hatua 10",
+      "ikiwa kwenye ukingo wa jukwaa, rejesha",
+      "badilisha rangi kwa 1"
+     ],
+     "description": "(a) na (b) Programu mbili za Scratch za kuchora maumbo.",
+     "bytes": 77509,
+     "sha256": "dba759d19afb755ad29aa914670c4c2c2e9aca58298b3346aff33ecf7998df81",
+     "width": 1067,
+     "height": 598
+    }
+   ],
+   "notes": [
+    {
+     "page": "64",
+     "note": "“operata”: Kitabu kinaandika “operata”, “opareta” na “opereta” kwa neno moja."
+    },
+    {
+     "page": "65",
+     "note": "“changua”: Imechapishwa hivyo kwenye kitabu; “chagua” ndiyo iliyokusudiwa."
+    },
+    {
+     "page": "65",
+     "note": "Katika Kielelezo namba 4 vibadilika vinaitwa “BeiKalamu” na “Zao”, wakati maelezo ya hatua yanatumia “BeiYakalamu” na “JumlaNdogo”."
+    },
+    {
+     "page": "69",
+     "note": "“kweye”: Imechapishwa hivyo kwenye kitabu; “kwenye” ndiyo iliyokusudiwa."
+    },
+    {
+     "page": "74",
+     "note": "“ilioingizwa”: Printed as shown (ilioingizwa)."
+    },
+    {
+     "page": "78",
+     "note": "“chagua Bofya bloku la”: Printed as shown, with an extra Bofya."
+    },
+    {
+     "page": "79",
+     "note": "Step 10 and Figure 16(b) do not agree: the printed figure (b) shows no ficha block."
+    },
+    {
+     "page": "80",
+     "note": "“proramu”: Printed as shown (proramu)."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 89,
+  "figures_checked": 46,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Maelezo ya picha yameandikwa kwa msaada wa AI kwa kuangalia kila kielelezo. Si maandishi ya TET na yamewekewa alama kwenye faili.",
+   "Maneno madogo yaliyo ndani ya picha yameorodheshwa pale tu yanapohitajika ili kuelewa kielelezo."
+  ],
+  "machine_agreement": {
+   "words": 17366,
+   "read_alike_by_two_programs": 16455,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-29",
+   "pages": [
+    "1",
+    "16",
+    "24",
+    "30",
+    "36",
+    "41",
+    "47",
+    "52",
+    "61",
+    "64",
+    "70",
+    "79"
+   ],
+   "words": 2561,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 185,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "summary": "Toleo la kwanza la umma."
+  }
+ ]
+}

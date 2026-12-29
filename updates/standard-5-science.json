@@ -1,0 +1,170 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "standard-5-science",
+ "date": "2026-12-29",
+ "summary": "Adds Science Standard Five (English Medium) and Sayansi Darasa la Tano (Kiswahili Medium), Improved Curriculum",
+ "made_for": {},
+ "adds": [
+  "science-std-05-em-pb-2025",
+  "science-std-05-km-pb-2025"
+ ],
+ "changes": {},
+ "files": [
+  {
+   "path": "content/science/em/std-05/pb-2025/book.json",
+   "sha256": "02498113b966840b9abbf416d9b69d1dc72439f60837599f5c30a8f5db45999c",
+   "bytes": 69146
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-ch-01.md",
+   "sha256": "7b9dbf24b99e767d2f28711fc22aeae9867b20364d543d6052e381df0cc90b51",
+   "bytes": 17259
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-ch-01.pdf",
+   "sha256": "688cfe5cd2b4209dfbc57d3882501611c4f0c7f969ce242fbf2803e192f60a83",
+   "bytes": 2116040
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-ch-02.md",
+   "sha256": "1412419fdfa098371e65f1ae718fbcb0f7fd7d539eac505c8dd5bfad069929be",
+   "bytes": 36492
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-ch-02.pdf",
+   "sha256": "a21ede05b949c6bcd3ba294230933f986cb2057ba0cc6e574137b5f401f18efc",
+   "bytes": 4522709
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-ch-03.md",
+   "sha256": "77c1ad17bd2029fdbd56ef5dcbd3738ceadac5f175794d11d54526deb48527cb",
+   "bytes": 20044
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-ch-03.pdf",
+   "sha256": "b195c17bd4c299ee2dfc892eb05186bdb2ca4cbe01c85628606cb1ae324a534d",
+   "bytes": 2494596
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-ch-04.md",
+   "sha256": "e5d8f147825d921988328ed2a17aa4af121ca695a6f0dc7554e9bec6ddc2cf71",
+   "bytes": 22325
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-ch-04.pdf",
+   "sha256": "4bf3a2cb81fd489b5033c3a077a56830aeb84a3cfa4867324ff6e4c96a8b3729",
+   "bytes": 2557396
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-ch-05.md",
+   "sha256": "812285381502213d2263d1a0c2a65ccdc6483e9e4b1afe35b48352de20c17688",
+   "bytes": 36994
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-ch-05.pdf",
+   "sha256": "0e57b5d553cbd1da03a51bf35299ab5836002070fd92fbc3ca73eb77ade2911a",
+   "bytes": 4070080
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-figures.zip",
+   "sha256": "e1bc2e4976aa5f28feddb6439787c3537cf614cc8297cfde1ec570be7f6c0175",
+   "bytes": 2580151
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-front.md",
+   "sha256": "b632145a33e46f1c0ab4e6a801c8d0da31970246091a016c682c9818fb8eec28",
+   "bytes": 7913
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-front.pdf",
+   "sha256": "872698168a656b07d4f3860acbc8b6563b74617f02cb4c012ae4a17242a33b31",
+   "bytes": 1083257
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-sec-06.md",
+   "sha256": "feb338512b293c8e5bcc6ff4962d867e9784c15921a722785e3534d5020a1071",
+   "bytes": 1861
+  },
+  {
+   "path": "content/science/em/std-05/pb-2025/science-std-05-em-pb-2025-sec-06.pdf",
+   "sha256": "b5558d580cdba82656038b65182602b0c95dfa9b95624de5d56f867420818d12",
+   "bytes": 82790
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/book.json",
+   "sha256": "de49a0cabd0907452fd3eb6d2023822a084b3cb58b7aa78126ecb30519712a15",
+   "bytes": 65927
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-ch-01.md",
+   "sha256": "e73d6a500d28ee679e3511b22a919c831e95dd3b793db1899604d7595fe4240e",
+   "bytes": 19241
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-ch-01.pdf",
+   "sha256": "4bee1b6be34051a33491dc6e95ad8c8903e436d9fdc797d24ff80033d7371731",
+   "bytes": 1766823
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-ch-02.md",
+   "sha256": "94e191afff49567e35f43857bca1e223454c66f946e96b98861ae556f93aa856",
+   "bytes": 39306
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-ch-02.pdf",
+   "sha256": "529558710485dbcc6be419194edfa78c857478f7dd7a877e54717e6c05d36bec",
+   "bytes": 3689626
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-ch-03.md",
+   "sha256": "0a33851188a52de7e6da8a1ad2b8f1499cf4ef63dbbba81a760935a88d982930",
+   "bytes": 19305
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-ch-03.pdf",
+   "sha256": "cc3e40385ee8737d1bf6beac28d671b43c04831f8ebb266165f5b87e59f2b881",
+   "bytes": 1792232
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-ch-04.md",
+   "sha256": "b9afb8ff06fbc7e09acae0ffe128120a04f176d1a509e0be38eb01575c3b2eb5",
+   "bytes": 22963
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-ch-04.pdf",
+   "sha256": "0c4263ee049f17e7549945d3e0d64a8a66afb7f96fcc9a2a5b9fc678f13e67ae",
+   "bytes": 2024514
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-ch-05.md",
+   "sha256": "703cd8f6c268ce86d1dfb8bf8d89281fd7810acf5243a6cb666f93baede09cd2",
+   "bytes": 38012
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-ch-05.pdf",
+   "sha256": "2cb48f0da98690ecf95a758f0a3367dab4054e69bdde46bacc73746872a07e22",
+   "bytes": 3188032
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-figures.zip",
+   "sha256": "55ddb3b4fdf49f11d41670ee131c0e516dbe0b23f60a6cc72115e6ec4d5312b1",
+   "bytes": 2516619
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-front.md",
+   "sha256": "1135ac391722c2f291689f3b0435ee359f0ed0adb1a7c9416d92628969c0f11a",
+   "bytes": 7997
+  },
+  {
+   "path": "content/science/km/std-05/pb-2025/science-std-05-km-pb-2025-front.pdf",
+   "sha256": "590ea409abeb5fdd348afe5e9f9923ee9780245bcf323c9596b3b0afc806f8ea",
+   "bytes": 838757
+  },
+  {
+   "path": "ledger/identifiers.json",
+   "sha256": "b0e66f77f7c6ab80013b400abd6a1e301531030246175a9052fc75afc3e17f58",
+   "bytes": 3450
+  }
+ ],
+ "delete_by_hand": []
+}
