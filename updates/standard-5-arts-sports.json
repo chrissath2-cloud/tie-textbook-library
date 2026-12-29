@@ -1,0 +1,220 @@
+{
+ "schema": "ai-textbook-library/update/1",
+ "name": "standard-5-arts-sports",
+ "date": "2026-12-29",
+ "summary": "Add Standard V Arts and Sports and Sanaa na Michezo - Improved Curriculum 2025",
+ "made_for": {},
+ "adds": [
+  "arts-sports-std-05-em-pb-2025",
+  "arts-sports-std-05-km-pb-2025"
+ ],
+ "changes": {},
+ "files": [
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-01.md",
+   "sha256": "bc8e3c6e6a130dc39abfaa3b4cd7cb93b170b710b03542480a103af338b2064b",
+   "bytes": 20529
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-01.pdf",
+   "sha256": "676e800637dd47813c28d57d19e9a43a9f1ebf2159590ecd61b36e06895a64a6",
+   "bytes": 2569265
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-02.md",
+   "sha256": "de10fbf76068919cf82104f817b39552cecc2457adce1b4438390919f1828935",
+   "bytes": 16663
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-02.pdf",
+   "sha256": "0d335e106594e8e6ff033cf419ffac150e4dc34ad3b8e67665df5bc66ec73a40",
+   "bytes": 1774308
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-03.md",
+   "sha256": "12246da2e0e0c9777df520be924ee2ca55362ab052d6c0f8e5390409303d28c8",
+   "bytes": 30470
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-03.pdf",
+   "sha256": "19ef8c8536578cd7aa63e46a9d61451a699187153c50bf08240689b8d2a1fb8c",
+   "bytes": 3702977
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-04.md",
+   "sha256": "2cfda8cd8be5d07bb110d71d7ea71061a64aa08ad2bfc102de65ae90f009ec86",
+   "bytes": 19833
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-04.pdf",
+   "sha256": "580a20e1feb0ec24ec134883ca037f86091e4fa16f182e6a56b7e24eb5755639",
+   "bytes": 2520434
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-05.md",
+   "sha256": "a6537f3ce4f186725d87dfb1753de497d03e4b0deccce13d0c40179f6c2a48ad",
+   "bytes": 17820
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-05.pdf",
+   "sha256": "06de693ef626dcf430d05a661e563aaebefa6b2181aa39d52e8c637c424a8a0d",
+   "bytes": 2052032
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-06.md",
+   "sha256": "96a50157f5de6601530a2056a65e9be3cf98f7150fc770a54c9936f7052711db",
+   "bytes": 14862
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-06.pdf",
+   "sha256": "b492099f4972a0231ac0ccffadb900ed165cf7c71b9403531fbc02b50f0fe92a",
+   "bytes": 2026401
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-07.md",
+   "sha256": "14cfc0a94c4c616267f776d5d7900054c499a0eb118bcd5d612381427f3314f8",
+   "bytes": 28880
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-ch-07.pdf",
+   "sha256": "1828e989c48b6529847919657e583a16d2dbd6fdae2ac752a030cc6680340292",
+   "bytes": 3846030
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-figures.zip",
+   "sha256": "b12a8504201ad5f183f9edbe95d8705b5386eebd162ca45f375821b67ad8ba65",
+   "bytes": 5162167
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-front.md",
+   "sha256": "e0f23d8889f0f2706299130db6cf1e1d264b2d7097da34a32fec5ea4b8622f55",
+   "bytes": 8861
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-front.pdf",
+   "sha256": "fe55252e87d5f2844b9d7eb2b4a3d518114aad27cd39a2808de275b7121bf9c6",
+   "bytes": 1225986
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-sec-08.md",
+   "sha256": "c382cccdb9d954b0ec1443d4e62a897341b582981a2e447485899619eba021f0",
+   "bytes": 5534
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/arts-sports-std-05-em-pb-2025-sec-08.pdf",
+   "sha256": "de74f5537881d121bbdef9753dfcd50046824d648302ad78c57acb11485164b5",
+   "bytes": 588595
+  },
+  {
+   "path": "content/arts-sports/em/std-05/pb-2025/book.json",
+   "sha256": "90b6592c443a35ce7856c8c6bf8d262acbacbbffb8cb838f1c7d52f26f7cc54a",
+   "bytes": 97276
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-01.md",
+   "sha256": "d79ee720e942b0abb6cdf448532836191819c36cd48195c990b94fdf54e93fdd",
+   "bytes": 20601
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-01.pdf",
+   "sha256": "dc9dcfec6b47c6d517a47102c588cec3972936f2f9ec87dc7cea04a4258a7273",
+   "bytes": 2343602
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-02.md",
+   "sha256": "ee8b95f999c8f27775710d1115420e8f6d34c3d48f5dc56cea1672368af33ada",
+   "bytes": 16782
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-02.pdf",
+   "sha256": "9df286464eb922aa4a0920ffbd701dcaac2b8d19e051914fdedd68a2103be6d8",
+   "bytes": 1675143
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-03.md",
+   "sha256": "019ea85d638d51a941f6f0ced1d5f669057a6fe469cc70c581dd702da64bf70f",
+   "bytes": 31573
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-03.pdf",
+   "sha256": "75ebfb801aa2b5e245a92b8888772a1caba81178330c87d57ab708313aaca9d4",
+   "bytes": 3564100
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-04.md",
+   "sha256": "6372e7587d053899c5859e818d472c3829c9bbc0c77fff641780ecb1554f565d",
+   "bytes": 21277
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-04.pdf",
+   "sha256": "830d70e77eb895c37a0488b40cce79b8e907519bb4037b7f9ad5ad345b2119f1",
+   "bytes": 2559444
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-05.md",
+   "sha256": "20196cb2db8603fa5f1bd00c220596138d7ca0490ba39682d6f6bf2619979f56",
+   "bytes": 19199
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-05.pdf",
+   "sha256": "d85ff0108bc31078793f391117ded49f4fd5e8addc733eea247527078ec5e281",
+   "bytes": 1884400
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-06.md",
+   "sha256": "51fa217e87c8a7e9242c5413e35437896b8b7c42231cd1ce8664cf483ad6b523",
+   "bytes": 16766
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-06.pdf",
+   "sha256": "3908a06444184be8a5ab3136b712402ea8c685e66e2ca23c0d772f0ddee7247e",
+   "bytes": 1955556
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-07.md",
+   "sha256": "323b6be23e5eaac8c47639853d3acbab492c69e956974eb97d372bcaa3fc346d",
+   "bytes": 30453
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-ch-07.pdf",
+   "sha256": "c72d8b6411d4406d94b849cb92858a250f5b953d7c80306f09ae62aee78e98b8",
+   "bytes": 3702327
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-figures.zip",
+   "sha256": "bbf0a200220f49aa167f02c9e11869d7d6dfdf2c2d6d27c6de9b03eeff1751f9",
+   "bytes": 5009582
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-front.md",
+   "sha256": "a9a97bb9e670f9242d24e7ce59b4ec64f1b54fa5eda6be048f3f78c6d68a783e",
+   "bytes": 8443
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-front.pdf",
+   "sha256": "9f6d58e2bd4196837514edfc55c8851dc60b6f4fd1b0367f89f3126cfdfbb745",
+   "bytes": 1134592
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-sec-08.md",
+   "sha256": "f5e63bcf09b853db9943207ef9eb577b9fd2de6932e24ab95fd8ce89e21bc6ad",
+   "bytes": 5305
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/arts-sports-std-05-km-pb-2025-sec-08.pdf",
+   "sha256": "89aee680b510085d4b83e4c141dca82ceef3a0a520635cefa8ff0c391bd8a883",
+   "bytes": 477069
+  },
+  {
+   "path": "content/arts-sports/km/std-05/pb-2025/book.json",
+   "sha256": "eb33388d062ed05e7ee50db44cc2e329a7f0892a9a6a135ada98a8ab13f6647b",
+   "bytes": 95499
+  },
+  {
+   "path": "ledger/identifiers.json",
+   "sha256": "f84097e3c25ae16456b9afaa33f5815e7ab6470aaedcb72cae1d64adef63c015",
+   "bytes": 4280
+  }
+ ],
+ "delete_by_hand": []
+}

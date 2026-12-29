@@ -1,0 +1,3791 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "arts-sports-std-05-em-pb-2025",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-29",
+ "identity": {
+  "title": "Arts and Sports Pupil’s Book Standard Five",
+  "subject": "arts-sports",
+  "subject_name": "Arts and Sports",
+  "medium": "em",
+  "language": "en",
+  "level": "std-05",
+  "level_name": "Standard Five",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2025,
+  "publication": "First Edition 2025",
+  "edition": "First Edition 2025",
+  "isbn": "978-9912-765-26-9",
+  "syllabus": "2023",
+  "approval": {
+   "number": "2069",
+   "date": "31 May 2025",
+   "designation": "Textbook for Standard Five in Primary Schools in Tanzania as per 2023 Syllabus"
+  }
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2025",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2025). Arts and Sports Pupil’s Book Standard Five. First Edition 2025. ISBN 978-9912-765-26-9. Athanas Inspires AI Textbook Library, arts-sports-std-05-em-pb-2025, version 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Std 5 Arts and Sports.pdf",
+    "sha256": "48e990780fa355f2f69afa431df4eee6d97a59729ef766da0f9f81305d9c3e1d",
+    "bytes": 30481049,
+    "pages": 113
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 113,
+ "complete": true,
+ "figures_pack": {
+  "name": "arts-sports-std-05-em-pb-2025-figures.zip",
+  "files": 104,
+  "cover": {
+   "file": "arts-sports-std-05-em-pb-2025-cover.jpg",
+   "bytes": 74463,
+   "sha256": "d6c38bf6725394cbf434bd91b7abf762d248a52f683e5076f0febe19ac8ae30d",
+   "width": 520,
+   "height": 736
+  },
+  "bytes": 5162167,
+  "sha256": "b12a8504201ad5f183f9edbe95d8705b5386eebd162ca45f375821b67ad8ba65"
+ },
+ "parts": [
+  {
+   "id": "arts-sports-std-05-em-pb-2025-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "vi"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    }
+   ],
+   "words": 812,
+   "citation": "Tanzania Institute of Education (2025). Arts and Sports Pupil’s Book Standard Five. First Edition 2025. ISBN 978-9912-765-26-9. Athanas Inspires AI Textbook Library, arts-sports-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-em-pb-2025-front.md",
+     "bytes": 8861,
+     "sha256": "e0f23d8889f0f2706299130db6cf1e1d264b2d7097da34a32fec5ea4b8622f55"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-em-pb-2025-front.pdf",
+     "bytes": 1225986,
+     "sha256": "fe55252e87d5f2844b9d7eb2b4a3d518114aad27cd39a2808de275b7121bf9c6"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Arts and Sports",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pupil’s Book",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Arts and Sports",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Pupil’s Book",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Standard Five",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of Contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of Contents",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgements",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "arts-sports-std-05-em-pb-2025-front-pic-cover-1.jpg",
+     "printed_words": [
+      "GS",
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "so",
+      "la",
+      "ti",
+      "do",
+      "ti",
+      "la",
+      "so",
+      "fa",
+      "mi",
+      "re",
+      "do"
+     ],
+     "description": "Four pictures: a boy kicking a football towards a goalkeeper at the goal; a large clay pot standing under a thatched shade on wooden poles; a netball player in a tracksuit marked GS throwing a ball; and pupils singing while a man plays a keyboard instrument beside a blackboard that shows the solfa syllables rising from do to a higher do and falling back to do like steps.",
+     "bytes": 242652,
+     "sha256": "24df233e68d8bb6866df4a3b1ef0c19e5b190f1d29cdf3ec06bb22ab28d4485f",
+     "width": 1120,
+     "height": 1312
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "arts-sports-std-05-em-pb-2025-front-pic-cover-2.jpg",
+     "printed_words": [
+      "TAASISI YA ELIMU TANZANIA",
+      "ELIMU NI KAZI"
+     ],
+     "description": "The emblem of the Tanzania Institute of Education.",
+     "bytes": 12535,
+     "sha256": "fe8eb87c0b8a39acf52c079cc5507b7649a7f45dd140c01ccde902c8e4535081",
+     "width": 203,
+     "height": 195
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "arts-sports-std-05-em-pb-2025-front-pic-i-1.jpg",
+     "printed_words": [],
+     "description": "The signature above the name of the Commissioner for Education on the green certificate.",
+     "bytes": 11542,
+     "sha256": "808709499af51c3d38247f6dfbf78e400676405c17e45b17fdb2fca9e17418e8",
+     "width": 305,
+     "height": 108
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "v",
+     "file": "arts-sports-std-05-em-pb-2025-front-pic-v-1.jpg",
+     "printed_words": [],
+     "description": "The signature of the Director General.",
+     "bytes": 8689,
+     "sha256": "db6754a92b52445c5523edbfaea48dcfa3f52558a3abcc790f74027595cce801",
+     "width": 1120,
+     "height": 113
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "vi",
+     "file": "arts-sports-std-05-em-pb-2025-front-pic-vi-1.jpg",
+     "printed_words": [],
+     "description": "A QR code with the emblem of the Institute in its centre.",
+     "bytes": 12636,
+     "sha256": "f949df20a1ad86ed11ff1c87181deccff292defabd6782f756883651a70ac6e7",
+     "width": 176,
+     "height": 183
+    }
+   ],
+   "notes": [
+    {
+     "page": "v",
+     "note": "“Ritered-Butimba TC”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-05-em-pb-2025-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Chapter One",
+   "title": "Acting",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "11"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    }
+   ],
+   "words": 2849,
+   "citation": "Tanzania Institute of Education (2025). Arts and Sports Pupil’s Book Standard Five. First Edition 2025. ISBN 978-9912-765-26-9. Chapter 1: Acting, pp. 1–11. Athanas Inspires AI Textbook Library, arts-sports-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-01.md",
+     "bytes": 20529,
+     "sha256": "bc8e3c6e6a130dc39abfaa3b4cd7cb93b170b710b03542480a103af338b2064b"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-01.pdf",
+     "bytes": 2569265,
+     "sha256": "676e800637dd47813c28d57d19e9a43a9f1ebf2159590ecd61b36e06895a64a6"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acting",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Concept of drama and acting",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "2"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Types of acting",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Acting with actions and voice",
+     "page": "3"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mime",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Importance of mime",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Challenges of mime",
+     "page": "10"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "10"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "10"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Dance acting",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Facial expression",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Image theatre",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Movement",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Pantomime",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Play",
+     "page": "11"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Pupils performing on a stage",
+     "page": "3",
+     "file": "arts-sports-std-05-em-pb-2025-ch-01-fig-01.jpg",
+     "printed_words": [],
+     "description": "Three pupils act on a stage in front of a pink curtain: a boy bends forward holding his back, a girl pours from a red bucket into a clay pot, and another boy raises an axe over a log.",
+     "bytes": 79070,
+     "sha256": "c5c80d556460d13a9fd85103e188ec7136290c02285d69218723e3d079348c45",
+     "width": 1082,
+     "height": 628
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "The pupils performing a mime on stage",
+     "page": "7",
+     "file": "arts-sports-std-05-em-pb-2025-ch-01-fig-02.jpg",
+     "printed_words": [],
+     "description": "Four performers kneel or crouch around a small radio on a mat; their faces and hand positions show worry and close listening, without any words.",
+     "bytes": 76438,
+     "sha256": "5bca2ff920a6e0ad08d020db876db98d229d4ed5784ccdd128661adb056214a8",
+     "width": 1120,
+     "height": 617
+    }
+   ],
+   "notes": [
+    {
+     "page": "8",
+     "note": "“communication”: Question 1 of Exercise 2 is printed without a question mark."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-05-em-pb-2025-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Chapter Two",
+   "title": "Singing and musical instruments",
+   "status": "verified",
+   "printed_pages": [
+    "12",
+    "21"
+   ],
+   "pages": [
+    {
+     "printed": "12",
+     "pdf": 1,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 2,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 3,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 4,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 5,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 6,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 7,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 8,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 9,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 10,
+     "source": 28
+    }
+   ],
+   "words": 1772,
+   "citation": "Tanzania Institute of Education (2025). Arts and Sports Pupil’s Book Standard Five. First Edition 2025. ISBN 978-9912-765-26-9. Chapter 2: Singing and musical instruments, pp. 12–21. Athanas Inspires AI Textbook Library, arts-sports-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-02.md",
+     "bytes": 16663,
+     "sha256": "de10fbf76068919cf82104f817b39552cecc2457adce1b4438390919f1828935"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-02.pdf",
+     "bytes": 1774308,
+     "sha256": "0d335e106594e8e6ff033cf419ffac150e4dc34ad3b8e67665df5bc66ec73a40"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Singing and musical instruments",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Musical dynamics",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Voice balancing",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Solfa singing",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Musical notes",
+     "page": "15"
+    },
+    {
+     "kind": "table",
+     "title": "Table 1: Musical note",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Major scale",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Musical instruments in solfa singing",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hints to consider in solfa singing accompanied by musical instruments",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "21"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "21"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Pupils singing solfa",
+     "page": "15",
+     "file": "arts-sports-std-05-em-pb-2025-ch-02-fig-01.jpg",
+     "printed_words": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "so",
+      "la",
+      "ti",
+      "do’",
+      "ti",
+      "la",
+      "so",
+      "fa",
+      "mi",
+      "re",
+      "do"
+     ],
+     "description": "Pupils in school uniform stand in two rows and sing while a man plays a keyboard instrument. A blackboard beside them shows the solfa syllables as steps going up from do to a high do and down again to do.",
+     "bytes": 109505,
+     "sha256": "7cdc30e2c6c8b97e1e97e226a315e269cfd091c1830af7d05dfbd59fb4946b00",
+     "width": 1089,
+     "height": 504
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Major scale in ascending order",
+     "page": "16",
+     "file": "arts-sports-std-05-em-pb-2025-ch-02-fig-02.jpg",
+     "printed_words": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "so",
+      "la",
+      "ti",
+      "do’",
+      "The first note",
+      "The eighth note (repeated)"
+     ],
+     "description": "A staircase rising from left to right with one syllable on each step, in order: do, re, mi, fa, so, la, ti, do’. The lowest step, do, is labelled “The first note” and the top step, do’, is labelled “The eighth note (repeated)”.",
+     "bytes": 37969,
+     "sha256": "869b288240ea8cab24283364da6e6352907655dd4c32f95f8f31530668c2a35b",
+     "width": 1120,
+     "height": 655
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Major scale in descending order",
+     "page": "17",
+     "file": "arts-sports-std-05-em-pb-2025-ch-02-fig-03.jpg",
+     "printed_words": [
+      "do’",
+      "ti",
+      "la",
+      "so",
+      "fa",
+      "mi",
+      "re",
+      "do"
+     ],
+     "description": "A staircase going down from left to right with one syllable on each step, in order: do’, ti, la, so, fa, mi, re, do.",
+     "bytes": 26266,
+     "sha256": "e654d696f5b70bbb72e56decc86671aa7b5029c44a73c474d7b13837d1f83dea",
+     "width": 822,
+     "height": 579
+    },
+    {
+     "label": "Figure.",
+     "number": "4",
+     "caption": "Major scale in ascending and descending order",
+     "page": "17",
+     "file": "arts-sports-std-05-em-pb-2025-ch-02-fig-04.jpg",
+     "printed_words": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "so",
+      "la",
+      "ti",
+      "do’",
+      "ti",
+      "la",
+      "so",
+      "fa",
+      "mi",
+      "re",
+      "do"
+     ],
+     "description": "A stepped diagram that rises on the left through do, re, mi, fa, so, la, ti to do’ at the top and falls on the right through ti, la, so, fa, mi, re to do.",
+     "bytes": 35742,
+     "sha256": "7bb28e87c5d1ab3294aa01e2489e23700570c35027f396b6b30946ea64537130",
+     "width": 1120,
+     "height": 573
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "18",
+     "file": "arts-sports-std-05-em-pb-2025-ch-02-pic-018-1.jpg",
+     "printed_words": [
+      "do re mi fa so so fa mi re re mi fa so la la so fa mi mi fa so la ti ti la so fa fa so la ti do’ do’ ti la so"
+     ],
+     "description": "A long stepped diagram of the singing pattern. Reading from left to right the syllables are: up do, re, mi, fa, so; so, fa, mi, re; up re, mi, fa, so, la; la, so, fa, mi; up mi, fa, so, la, ti; ti, la, so, fa; up fa, so, la, ti, do’; do’, ti, la, so.",
+     "bytes": 30293,
+     "sha256": "27f20354349ac83671ced32187a9aeb061a8783c5b05e641e8e4892327892c5c",
+     "width": 1120,
+     "height": 297
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "18",
+     "file": "arts-sports-std-05-em-pb-2025-ch-02-pic-018-2.jpg",
+     "printed_words": [
+      "do",
+      "mi",
+      "so",
+      "mi",
+      "do"
+     ],
+     "description": "A stepped diagram that goes up to a top step and down again. Only some steps are labelled: do on the first step, mi on the third, so on the fifth (top) step, mi and do on the way down; the second and fourth steps on each side have no syllable.",
+     "bytes": 30773,
+     "sha256": "03c5b3aabe66f730976c8b04dafaead87a3093c0989ea8928d41e51259ffccf5",
+     "width": 1120,
+     "height": 545
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "19",
+     "file": "arts-sports-std-05-em-pb-2025-ch-02-pic-019-1.jpg",
+     "printed_words": [
+      "do",
+      "mi",
+      "so",
+      "do’",
+      "so",
+      "mi",
+      "do"
+     ],
+     "description": "A stepped diagram of eight levels going up to a top step and down again. The labelled steps are do, mi, so and do’ going up, then so, mi and do going down; the other steps have no syllable.",
+     "bytes": 34563,
+     "sha256": "4705bebbc6c55c342a6626117b8c2f9b62c5cccbe9cb0bb607a094faf93b1032",
+     "width": 1120,
+     "height": 573
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "19",
+     "file": "arts-sports-std-05-em-pb-2025-ch-02-pic-019-2.jpg",
+     "printed_words": [
+      "do re mi re do"
+     ],
+     "description": "Five notes in a row, each a quarter note: do, re, mi, re, do.",
+     "bytes": 12647,
+     "sha256": "ded24259f6af8a55f3fcd2eb8f8f294965d0757c4d3faf59b205a5b4e37a7083",
+     "width": 1120,
+     "height": 144
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "19",
+     "file": "arts-sports-std-05-em-pb-2025-ch-02-pic-019-3.jpg",
+     "printed_words": [
+      "do re mi re mi re do"
+     ],
+     "description": "Seven notes in a row: do, re and mi as quarter notes, re and mi as half notes (open heads), then re and do as quarter notes.",
+     "bytes": 14260,
+     "sha256": "bbd2346092127f589634ca1cddc3d4950b4c4a8bf98d94353eaad7836ec5c167",
+     "width": 1120,
+     "height": 162
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "19",
+     "file": "arts-sports-std-05-em-pb-2025-ch-02-pic-019-4.jpg",
+     "printed_words": [
+      "do re mi re do"
+     ],
+     "description": "Five notes in a row: do, re, mi and re as quarter notes, then do as a whole note.",
+     "bytes": 11088,
+     "sha256": "d250d61a3021e1af9787c3a7ca1e259825d3a568818bb76d9fdee134d7dffcab",
+     "width": 1120,
+     "height": 144
+    }
+   ],
+   "notes": [
+    {
+     "page": "17",
+     "note": "“Figure 3. Shows”: Printed like this in the book."
+    },
+    {
+     "page": "17",
+     "note": "“Figure. 4”: Printed with a full stop after “Figure”."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-05-em-pb-2025-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Chapter Three",
+   "title": "Drawing",
+   "status": "verified",
+   "printed_pages": [
+    "22",
+    "42"
+   ],
+   "pages": [
+    {
+     "printed": "22",
+     "pdf": 1,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 2,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 3,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 4,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 5,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 6,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 7,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 8,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 9,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 10,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 11,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 12,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 13,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 14,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 15,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 16,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 17,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 18,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 19,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 20,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 21,
+     "source": 49
+    }
+   ],
+   "words": 3217,
+   "citation": "Tanzania Institute of Education (2025). Arts and Sports Pupil’s Book Standard Five. First Edition 2025. ISBN 978-9912-765-26-9. Chapter 3: Drawing, pp. 22–42. Athanas Inspires AI Textbook Library, arts-sports-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-03.md",
+     "bytes": 30470,
+     "sha256": "12246da2e0e0c9777df520be924ee2ca55362ab052d6c0f8e5390409303d28c8"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-03.pdf",
+     "bytes": 3702977,
+     "sha256": "19ef8c8536578cd7aa63e46a9d61451a699187153c50bf08240689b8d2a1fb8c"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Drawing",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Drawing images that express emotions and situations",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Drawing materials",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shapes",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Principles of using shapes in drawing various objects",
+     "page": "23"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Using shapes in drawing various objects",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Drawing a human being",
+     "page": "27"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "31"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Drawing animals",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 10",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Lines",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Images appearing in vertical directions",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Images appearing in horizontal direction",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Images appearing in different directions",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Images with wind direction",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 11",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Images that demonstrate distance",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 12",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shadows",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Balance",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 13",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Colour",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Texture",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 14",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 15",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Images with unity",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 16",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 17",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "42"
+    },
+    {
+     "kind": "term",
+     "title": "Shadow",
+     "page": "42"
+    },
+    {
+     "kind": "term",
+     "title": "Balance",
+     "page": "42"
+    },
+    {
+     "kind": "term",
+     "title": "Unity",
+     "page": "42"
+    },
+    {
+     "kind": "term",
+     "title": "Texture",
+     "page": "42"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Steps to draw the shape of a circle",
+     "page": "24",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-01.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Step 1 shows a square made of four crossing lines. Step 2 adds a dot at the middle of each side. Step 3 draws a circle that touches the four dots. Step 4 shows the circle alone after the square is erased.",
+     "bytes": 22770,
+     "sha256": "f31be353e0a4b44019f47af4552af7aa0b2bc5bbeb79843e8ca79c28ae3a1bf2",
+     "width": 1093,
+     "height": 326
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "A square and rectangle",
+     "page": "24",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-02.jpg",
+     "printed_words": [],
+     "description": "Two outline shapes side by side: a smaller one, close to a square, on the left and a long rectangle on the right.",
+     "bytes": 9033,
+     "sha256": "9e27f7b9f46bb7d5d3e32a36a4a293425d734277f94e27577fbe8dbea3328b7a",
+     "width": 915,
+     "height": 214
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Steps to draw a cylinder",
+     "page": "26",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-03.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Step 1 shows an oval drawn inside a flat rectangle, touching a dot on each side. Step 2 adds vertical lines going down from the left and right of the oval. Step 3 draws a second oval at the bottom. Step 4 shows the finished cylinder.",
+     "bytes": 35328,
+     "sha256": "6ae50009c615393ec0233b61d492b82494d75a2947cecb0ca74175d3c761312f",
+     "width": 1109,
+     "height": 438
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Steps to draw a cube",
+     "page": "27",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-04.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3"
+     ],
+     "description": "Step 1 shows two overlapping squares, one higher than the other. Step 2 joins their corners with four dashed lines. Step 3 shows the completed cube with solid lines.",
+     "bytes": 30433,
+     "sha256": "a021c0d4e70166b0636cf6de5d0551e2c3dcd08b6c8465459d7d80d458bacfb6",
+     "width": 1066,
+     "height": 419
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "Steps to draw a rectangular cuboid",
+     "page": "27",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-05.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3"
+     ],
+     "description": "Step 1 shows two overlapping rectangles, one higher than the other. Step 2 joins their corners with dashed lines. Step 3 shows the completed rectangular cuboid.",
+     "bytes": 30360,
+     "sha256": "9a2de507fb3cb768192ef63234f2aa4378801ca0b67c33c777b2beb83e72c60e",
+     "width": 1070,
+     "height": 387
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "How to use circular shapes in drawing a head",
+     "page": "28",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-06.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Step 1 overlaps a round shape and an egg shape. Step 2 adds three horizontal lines across it. Step 3 places the eyes, nose and mouth on the lines. Step 4 shows the finished face with ears and hair line.",
+     "bytes": 70267,
+     "sha256": "a3baad682befd8bb50d6893c9fd327ecc9cfa51a1c93b3a5884a9b40ba71d0fe",
+     "width": 1037,
+     "height": 497
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "The use of cylinder shapes in drawing the human being's hands",
+     "page": "29",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-07.jpg",
+     "printed_words": [],
+     "description": "Two sketched arms with hands, each built from a circle at the shoulder, a cylinder, a small circle at the elbow, a second cylinder and a hand shape.",
+     "bytes": 29135,
+     "sha256": "cb5976b1d66a35ed08536e9a187199555b431c622891c6c0d482daee894f468d",
+     "width": 894,
+     "height": 475
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "The use of cube and cylinder shapes in drawing the human being's chest",
+     "page": "29",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-08.jpg",
+     "printed_words": [],
+     "description": "Two sketches: on the left a turned upper body with a round head and a chest made of blocks; on the right a front view of the head, chest, arms and hips built from circles and cylinders around a red centre line.",
+     "bytes": 48558,
+     "sha256": "8497f2d9f9e1820007f5909426dd9e19f2421008f4b7fdc9123a75350a7773ba",
+     "width": 1120,
+     "height": 385
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "Use of cylinder shape in drawing the human being's legs",
+     "page": "30",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-09.jpg",
+     "printed_words": [],
+     "description": "Two sketched legs, each made of two cylinders joined by a circle at the knee, with a circle at the ankle and a foot, and a red line running down the middle.",
+     "bytes": 68902,
+     "sha256": "7aee46820fd7ec3645b0372d2ae329128dd23d1dacd4533eb9694232548aea19",
+     "width": 965,
+     "height": 715
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "Using shapes to draw a full human figure",
+     "page": "31",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-10.jpg",
+     "printed_words": [],
+     "description": "A standing human figure seen from the front, built from a round head, a chest, cylinders for the arms and legs, circles at the joints, and hands and feet, with red guide lines.",
+     "bytes": 65467,
+     "sha256": "6d8ef1be017396a43465c15d789222aa8d3b41292b006b997f1c8e7294c56729",
+     "width": 779,
+     "height": 769
+    },
+    {
+     "label": "Figure",
+     "number": "11",
+     "caption": "Use of shapes in drawing a human being appearing in different postures",
+     "page": "32",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-11.jpg",
+     "printed_words": [],
+     "description": "Jointed figures made of boxes and cylinders in different postures: one stepping with an arm raised, two bent low on the ground, and one walking with an arm stretched out.",
+     "bytes": 56161,
+     "sha256": "6c033f853c977124deaa91b541f4632623cb9cc40c87ffc1e23596c524518d96",
+     "width": 1000,
+     "height": 501
+    },
+    {
+     "label": "Figure",
+     "number": "12",
+     "caption": "Use of shapes in drawing a dog",
+     "page": "32",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-12.jpg",
+     "printed_words": [],
+     "description": "Several sketches of dogs standing and walking, with circles marking the head, chest and hips.",
+     "bytes": 74935,
+     "sha256": "7f0bed05622db8b05a6502e89ba5fe91e1afff8d2d34ce1921f6e83399603e9c",
+     "width": 1120,
+     "height": 553
+    },
+    {
+     "label": "Figure",
+     "number": "13",
+     "caption": "An example of using lines to draw geometric shapes",
+     "page": "33",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-13.jpg",
+     "printed_words": [],
+     "description": "Solid shapes drawn with shaded lines on a horizontal line: a tall rectangular block, a cylinder, a small cone, a ball and a pyramid.",
+     "bytes": 46180,
+     "sha256": "8ff0bd8e18f2fc77945fbcc73df363e66a298a12a42b0f151ea3ce8ac002cb16",
+     "width": 895,
+     "height": 459
+    },
+    {
+     "label": "Figure",
+     "number": "14",
+     "caption": "An example of an image appearing in vertical direction",
+     "page": "34",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-14.jpg",
+     "printed_words": [],
+     "description": "A row of upright tree trunks getting smaller into the distance, with stones and leaves at their roots.",
+     "bytes": 51409,
+     "sha256": "dfb4090d037af76a0df37ba99b4514bc04b84f54fcca2b4be2df62af371d9145",
+     "width": 765,
+     "height": 498
+    },
+    {
+     "label": "Figure",
+     "number": "15",
+     "caption": "An example of an image appearing in the horizontal direction",
+     "page": "34",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-15.jpg",
+     "printed_words": [],
+     "description": "A long log lying on the ground, with lines along its length and a cut end.",
+     "bytes": 27141,
+     "sha256": "493aaaca3c7bdc78af977e6ea7246459cf4188b73b62764d4dfa7ad6b2b52116",
+     "width": 558,
+     "height": 319
+    },
+    {
+     "label": "Figure",
+     "number": "16",
+     "caption": "An example of an image appearing in different directions",
+     "page": "35",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-16.jpg",
+     "printed_words": [],
+     "description": "Two tree stumps with rings on their cut tops, roots spreading over the ground and tufts of grass.",
+     "bytes": 38270,
+     "sha256": "fb954f076d3414f1c3421c4056133e81dc7a6ea6621b8a6daeb4a2c14122d9fb",
+     "width": 880,
+     "height": 374
+    },
+    {
+     "label": "Figure",
+     "number": "17",
+     "caption": "An example of an image demonstrating the direction of the wind",
+     "page": "35",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-17.jpg",
+     "printed_words": [],
+     "description": "Palm trees and small trees all bent to the same side by the wind.",
+     "bytes": 57794,
+     "sha256": "011097a491e75669a7f317f53a29303ef550947c371c7cfceaa47c43ad12105c",
+     "width": 895,
+     "height": 494
+    },
+    {
+     "label": "Figure",
+     "number": "18",
+     "caption": "Use of lines to demonstrate a distance",
+     "page": "36",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-18.jpg",
+     "printed_words": [],
+     "description": "A drawing of a bedroom with a cupboard, a small table, a bed and a window with a curtain, where all the guide lines meet at one point on the far wall.",
+     "bytes": 42440,
+     "sha256": "f643f8860b6db69ecb7edd5ccb0049f286594bdfc2903b723b01ad089a5566f0",
+     "width": 856,
+     "height": 423
+    },
+    {
+     "label": "Figure",
+     "number": "19",
+     "caption": "Use of lines to demonstrate a distance by using proportions",
+     "page": "36",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-19.jpg",
+     "printed_words": [],
+     "description": "Two rows of posts that become shorter and closer together as they run towards a point in the distance.",
+     "bytes": 21679,
+     "sha256": "eb579648dbdaeedaf8704f6a3d32299b5b090aff2a2deb51ee21ac17036ee120",
+     "width": 539,
+     "height": 404
+    },
+    {
+     "label": "Figure",
+     "number": "20",
+     "caption": "An example of an image showing the direction of the light source",
+     "page": "37",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-20.jpg",
+     "printed_words": [],
+     "description": "A ball, a cylinder and a cone, each shaded on the left side and casting a shadow to the left.",
+     "bytes": 41014,
+     "sha256": "5e55a6e957ea6a17ec3c2edb83d4df0e1a8a574c7108b85f66a5fa4d16d50036",
+     "width": 1040,
+     "height": 347
+    },
+    {
+     "label": "Figure",
+     "number": "21",
+     "caption": "An example of an image demonstrating an imbalance scenario",
+     "page": "37",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-21.jpg",
+     "printed_words": [],
+     "description": "A large tree, a smaller tree and a rock all drawn close together on one side of the picture.",
+     "bytes": 46718,
+     "sha256": "06e2866c2bef0498d2604932ef993c525344b39f478da2dfb1c1cd0ebee3acbc",
+     "width": 1120,
+     "height": 526
+    },
+    {
+     "label": "Figure",
+     "number": "22",
+     "caption": "An example of an image showing a balanced scenario",
+     "page": "38",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-22.jpg",
+     "printed_words": [],
+     "description": "A road running into the distance with trees and grass on both the left and the right side.",
+     "bytes": 79293,
+     "sha256": "a3556f820f2d434fed667c52fed324a33770eb298d11b14b63da2e1707c8d5d8",
+     "width": 932,
+     "height": 543
+    },
+    {
+     "label": "Figure",
+     "number": "23",
+     "caption": "An example of a painting with an accurate use of colour",
+     "page": "39",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-23.jpg",
+     "printed_words": [],
+     "description": "A coloured painting of a brown house and a smaller white house with a yellow roof on reddish earth, with green grass, trees and a cloudy blue sky.",
+     "bytes": 82145,
+     "sha256": "40fb7b9ba6627edaf3f5dd0723fc8d534b9bbf6091e9bb48cc1e29dd6fb9b485",
+     "width": 995,
+     "height": 655
+    },
+    {
+     "label": "Figure",
+     "number": "24",
+     "caption": "Different appearances of the texture",
+     "page": "39",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-24.jpg",
+     "printed_words": [],
+     "description": "Four squares with different textures: dots, close vertical lines, a fine dense mesh and slanting lines.",
+     "bytes": 67215,
+     "sha256": "777f20548508f72808a04e394d09c67a10be549c49dfa4ad63eb3721160a45a8",
+     "width": 1120,
+     "height": 392
+    },
+    {
+     "label": "Figure",
+     "number": "25",
+     "caption": "The texture formed by heavy shadows and how it affects the balance of the image",
+     "page": "40",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-25.jpg",
+     "printed_words": [],
+     "description": "Two circles: the lower half of the left circle is solid black and the right circle is empty.",
+     "bytes": 10314,
+     "sha256": "7f61fe0d750322a1a6d8cb12d35fdc0e875abc5fbe0fc5b56b53d66f5525fe20",
+     "width": 633,
+     "height": 239
+    },
+    {
+     "label": "Figure",
+     "number": "26",
+     "caption": "The texture formed by light shadows and how it affects the balance of the image",
+     "page": "40",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-26.jpg",
+     "printed_words": [],
+     "description": "Two circles: the left circle is empty and the right circle is filled with small grey and black specks.",
+     "bytes": 24992,
+     "sha256": "d435bd28fb09b5cc0645845dba866ad6aaba55c3e4f2018133ecc7f47906b1d9",
+     "width": 551,
+     "height": 270
+    },
+    {
+     "label": "Figure",
+     "number": "27",
+     "caption": "An image that shows unity",
+     "page": "41",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-27.jpg",
+     "printed_words": [],
+     "description": "A flask, a cup of tea and a plate with three eggs on a wooden table.",
+     "bytes": 45859,
+     "sha256": "7f4e873cde1fcc673b951ee1a2a3fa362c8c0a3ea5f68f4079615aae577c4725",
+     "width": 375,
+     "height": 521
+    },
+    {
+     "label": "Figure",
+     "number": "28",
+     "caption": "An image that lacks unity",
+     "page": "41",
+     "file": "arts-sports-std-05-em-pb-2025-ch-03-fig-28.jpg",
+     "printed_words": [],
+     "description": "A flask, a cup of tea and a syringe with a needle on a wooden table.",
+     "bytes": 41670,
+     "sha256": "a1f337a8474a1f6f89ac0952095450952936204c7d7b0b28e6236f27471db7f7",
+     "width": 369,
+     "height": 513
+    }
+   ],
+   "notes": [
+    {
+     "page": "33",
+     "note": "“cycle and cylinder shapes”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-05-em-pb-2025-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Chapter Four",
+   "title": "Clay modelling",
+   "status": "verified",
+   "printed_pages": [
+    "43",
+    "56"
+   ],
+   "pages": [
+    {
+     "printed": "43",
+     "pdf": 1,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 2,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 3,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 4,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 5,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 6,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 7,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 8,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 9,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 10,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 11,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 12,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 13,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 14,
+     "source": 63
+    }
+   ],
+   "words": 2385,
+   "citation": "Tanzania Institute of Education (2025). Arts and Sports Pupil’s Book Standard Five. First Edition 2025. ISBN 978-9912-765-26-9. Chapter 4: Clay modelling, pp. 43–56. Athanas Inspires AI Textbook Library, arts-sports-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-04.md",
+     "bytes": 19833,
+     "sha256": "2cfda8cd8be5d07bb110d71d7ea71061a64aa08ad2bfc102de65ae90f009ec86"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-04.pdf",
+     "bytes": 2520434,
+     "sha256": "580a20e1feb0ec24ec134883ca037f86091e4fa16f182e6a56b7e24eb5755639"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Clay modelling",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Making flowerpots",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Moulding",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Decorating the clay pots",
+     "page": "47"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Ways to decorate pots",
+     "page": "47"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Firing the clay pots",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Steps to be followed in clay pot firing in the open kiln",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Glazing clay objects",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Means of applying glaze",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Storage of fired pots",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Cleanliness of the working area",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "55"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise",
+     "page": "55"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "56"
+    },
+    {
+     "kind": "term",
+     "title": "Glaze",
+     "page": "56"
+    },
+    {
+     "kind": "term",
+     "title": "Apron",
+     "page": "56"
+    },
+    {
+     "kind": "term",
+     "title": "Kiln",
+     "page": "56"
+    },
+    {
+     "kind": "term",
+     "title": "Mould",
+     "page": "56"
+    },
+    {
+     "kind": "term",
+     "title": "Plaster",
+     "page": "56"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Sample of a mould",
+     "page": "44",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-01.jpg",
+     "printed_words": [],
+     "description": "The two halves of a pot mould standing on the ground, each dark and smooth inside with a thick rough outer wall.",
+     "bytes": 59783,
+     "sha256": "e9ba7903248581af0bc32704ee7d04ae288e24bb3710635145f83bef9ac9d05c",
+     "width": 995,
+     "height": 453
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "A pot glued with newspapers and divided into halves by a rope",
+     "page": "45",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-02.jpg",
+     "printed_words": [
+      "LEO",
+      "KILIM"
+     ],
+     "description": "A pot covered all over with pieces of newspaper, with a rope running from its mouth down its side, standing beside loose newspaper sheets.",
+     "bytes": 87883,
+     "sha256": "11834fc36652df89cd6773f5d2347981f743e2e15fdc899149edae161749f6a9",
+     "width": 944,
+     "height": 580
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "A pot divided with a rope in the middle, and placed in the shade to dry",
+     "page": "46",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-03.jpg",
+     "printed_words": [],
+     "description": "A grey plastered pot with a rope around it stands under a thatched shade supported by four wooden poles.",
+     "bytes": 121231,
+     "sha256": "175dcdd500c29e44304c53ae797a07df56114800c1ac5750200f6bf67057095c",
+     "width": 1055,
+     "height": 712
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "A pot decorated using the incising and carving method",
+     "page": "48",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-04.jpg",
+     "printed_words": [],
+     "description": "A brown clay pot with a row of dark diamond shapes and a row of small six-sided marks below them.",
+     "bytes": 31973,
+     "sha256": "f26849fd779e7a6eda6c04ca84060e5f294f928cb1456b1f3f4d460609344ceb",
+     "width": 765,
+     "height": 463
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "A pot decorated using the scratching method",
+     "page": "48",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-05.jpg",
+     "printed_words": [],
+     "description": "A brown clay pot with bands of short slanting and upright scratched lines around it.",
+     "bytes": 39395,
+     "sha256": "a6418ed06491e3136d01ddcc5ed35de5dba667e290b9641468c291eb733ad972",
+     "width": 891,
+     "height": 548
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "A pot with painted decorations",
+     "page": "49",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-06.jpg",
+     "printed_words": [],
+     "description": "A tall yellow-orange vase painted with black flowers and leaves and a patterned black neck.",
+     "bytes": 38550,
+     "sha256": "efd4738887ec3b1ff0e244309ce54d7190bc7325b5a5b233d40ffe52de7f770b",
+     "width": 713,
+     "height": 518
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "A pot decorated by using stencils",
+     "page": "49",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-07.jpg",
+     "printed_words": [],
+     "description": "A round yellow pot with a black rim, decorated with black flowers and leaves.",
+     "bytes": 45060,
+     "sha256": "387b200b86d015f9b6ae785e798b211eaae0888d787ed53566dc425ce1dca025",
+     "width": 1120,
+     "height": 470
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "A pot with added decorations of beads",
+     "page": "50",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-08.jpg",
+     "printed_words": [],
+     "description": "A brown pot with strings of beads around the neck and hanging down its sides.",
+     "bytes": 24855,
+     "sha256": "78741e2fe23f515b690c58da802cc0e5b52c512317bbdd670c9594326acf01f1",
+     "width": 681,
+     "height": 321
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "A pot decorated with paint",
+     "page": "50",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-09.jpg",
+     "printed_words": [],
+     "description": "A dark brown and yellow pot with a narrow neck, painted with fine lines.",
+     "bytes": 31741,
+     "sha256": "1ee63897c4aaf58566dcd3456f2ac92abb2c89810ee393154646770aa65826d4",
+     "width": 1120,
+     "height": 369
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "Arrangement of pots, wood, and leaves in an open oven",
+     "page": "52",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-10.jpg",
+     "printed_words": [],
+     "description": "Clay pots lie in a row between a lower and an upper layer of dry grass and wood.",
+     "bytes": 63595,
+     "sha256": "547044433a6d972a5786620c49356807dbdd7c7cb7e8b3997a15ec788f03a589",
+     "width": 899,
+     "height": 371
+    },
+    {
+     "label": "Figure",
+     "number": "11",
+     "caption": "A clay pot decorated with oil colour",
+     "page": "52",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-11.jpg",
+     "printed_words": [],
+     "description": "A brown clay pot with a band of diamond shapes painted around it.",
+     "bytes": 34162,
+     "sha256": "1b9d57546f42a8bb2b76f9cce60789277cebde201662cb68523691170f754fc2",
+     "width": 676,
+     "height": 467
+    },
+    {
+     "label": "Figure",
+     "number": "12",
+     "caption": "A clay pot set on a round pad",
+     "page": "54",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-12.jpg",
+     "printed_words": [],
+     "description": "A round clay pot resting on a ring of plaited grass in the corner of a room with brick walls.",
+     "bytes": 60739,
+     "sha256": "94b4f28b8965f7d73b592b832f1ae6fea8ed9236ce94c2c86cc585f33688fd0c",
+     "width": 912,
+     "height": 430
+    },
+    {
+     "label": "Figure",
+     "number": "13",
+     "caption": "A wooden frame for a clay pot for holding and transportation",
+     "page": "54",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-13.jpg",
+     "printed_words": [],
+     "description": "A long frame of poles tied with rope holding clay pots in a row, with dry grass between them.",
+     "bytes": 48391,
+     "sha256": "45986c34fb29ec5efd68a836a71713f055246e3537d281b1e405aec662f36bd1",
+     "width": 568,
+     "height": 392
+    },
+    {
+     "label": "Figure",
+     "number": "14",
+     "caption": "Pots arranged in a pyramid format",
+     "page": "55",
+     "file": "arts-sports-std-05-em-pb-2025-ch-04-fig-14.jpg",
+     "printed_words": [],
+     "description": "Clay pots stacked in a pyramid, with the largest at the bottom and the smallest at the top.",
+     "bytes": 36919,
+     "sha256": "119db31de1bb831ff35ee208730da2648c847ac16f1870f3b4e609d33c5c04f3",
+     "width": 766,
+     "height": 439
+    }
+   ],
+   "notes": [
+    {
+     "page": "43",
+     "note": "“learn how to flowerpots”: Printed like this in the book."
+    },
+    {
+     "page": "45",
+     "note": "“d)”: The opening bracket is missing before d in the book."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-05-em-pb-2025-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Chapter Five",
+   "title": "Creating objects with simple shapes",
+   "status": "verified",
+   "printed_pages": [
+    "57",
+    "69"
+   ],
+   "pages": [
+    {
+     "printed": "57",
+     "pdf": 1,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 2,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 3,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 4,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 5,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 6,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 7,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 8,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 9,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 10,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 11,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 12,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 13,
+     "source": 76
+    }
+   ],
+   "words": 1853,
+   "citation": "Tanzania Institute of Education (2025). Arts and Sports Pupil’s Book Standard Five. First Edition 2025. ISBN 978-9912-765-26-9. Chapter 5: Creating objects with simple shapes, pp. 57–69. Athanas Inspires AI Textbook Library, arts-sports-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-05.md",
+     "bytes": 17820,
+     "sha256": "a6537f3ce4f186725d87dfb1753de497d03e4b0deccce13d0c40179f6c2a48ad"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-05.pdf",
+     "bytes": 2052032,
+     "sha256": "06de693ef626dcf430d05a661e563aaebefa6b2181aa39d52e8c637c424a8a0d"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Creating objects with simple shapes",
+     "page": "57"
+    },
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "57"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Making envelopes, bags and boxes using paper materials",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "How to prepare papers for making envelopes, bags and boxes",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Making envelopes and bags",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Steps for making envelopes",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Steps for making paper bag envelopes",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Steps for making boxes",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Making baskets using scraps of various materials",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Scraps of paper materials",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Steps for making baskets using paper materials",
+     "page": "66"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Nylon string or sisal rope scraps materials",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Steps for making baskets using sisal or nylon ropes",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Benefits of creating simple shapes",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "69"
+    },
+    {
+     "kind": "term",
+     "title": "Simple",
+     "page": "69"
+    },
+    {
+     "kind": "term",
+     "title": "Template",
+     "page": "69"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Envelopes of different shapes",
+     "page": "58",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-01.jpg",
+     "printed_words": [],
+     "description": "Three envelope drawings: a wide one with its pointed flap open, a tall narrow one and another wide one with its flap open.",
+     "bytes": 29798,
+     "sha256": "425a27ca52838be6321219626bd6f329e52dc3bfd9369feb0922864bcbd340d2",
+     "width": 923,
+     "height": 351
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Bags of different shapes",
+     "page": "58",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-02.jpg",
+     "printed_words": [],
+     "description": "Three paper bag drawings: one with cut-out handle holes, one open bag with cord handles and one flat folded bag.",
+     "bytes": 40963,
+     "sha256": "ab01526d893c8f91b876283249782753c3d660aff0056e828ba60f775fc4a33c",
+     "width": 832,
+     "height": 376
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "An example of a template for making an envelope",
+     "page": "59",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-03.jpg",
+     "printed_words": [],
+     "description": "Two outlines: an opened-out envelope template with four pointed flaps, and the same template with one side flap folded inwards.",
+     "bytes": 27974,
+     "sha256": "f33c8f557e04f26db28ddeb4c66fd1e1dee599c08d8b23f00d553736c6654a77",
+     "width": 1055,
+     "height": 366
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "A rectangular envelope template",
+     "page": "59",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-04.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "An opened-out envelope template with its four flaps numbered: 1 at the top, 2 at the bottom, 3 on the left and 4 on the right.",
+     "bytes": 22228,
+     "sha256": "5fef9c13cb049d4fa84e2841b83b328b246e800016b7c8dfa49d2b52249ba26d",
+     "width": 1107,
+     "height": 360
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "Sides 3 and 4 of the folded envelope",
+     "page": "60",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-05.jpg",
+     "printed_words": [
+      "3",
+      "4"
+     ],
+     "description": "The envelope template with side 3 and side 4 folded inwards; the top and bottom flaps are still open.",
+     "bytes": 17796,
+     "sha256": "ebcef13cdf3049378510f861a65367ef883d6e3ca8b26fa527d4d90c1faecaa0",
+     "width": 750,
+     "height": 370
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "Side number 2 of the folded envelope",
+     "page": "60",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-06.jpg",
+     "printed_words": [
+      "1",
+      "3",
+      "4",
+      "2"
+     ],
+     "description": "The envelope with sides 3, 4 and 2 folded in; flap 1 at the top is still open.",
+     "bytes": 24020,
+     "sha256": "348eb56adc90f8209d67792636027bf35171e7e2febb213f6e66b5e8649b5b34",
+     "width": 785,
+     "height": 391
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "Sides 2, 3, and 4 of the envelopes are joined together",
+     "page": "60",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-07.jpg",
+     "printed_words": [
+      "1",
+      "3",
+      "4",
+      "2"
+     ],
+     "description": "The finished envelope body with side 2 glued over sides 3 and 4, and flap 1 open at the top.",
+     "bytes": 23187,
+     "sha256": "77009be74b333714cac3ad45e97dae804f8de4f156c2e751533b7974584566e4",
+     "width": 1120,
+     "height": 375
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "A piece of paper in a rectangular shape",
+     "page": "61",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-08.jpg",
+     "printed_words": [],
+     "description": "A plain brown rectangle of paper.",
+     "bytes": 17594,
+     "sha256": "b5771518af6cdf8e2ce7bc789ef544ac794ff7bc5fc4c9d8c3424a4bbde9bc18",
+     "width": 984,
+     "height": 356
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "How to fold two sides",
+     "page": "62",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-09.jpg",
+     "printed_words": [],
+     "description": "A brown paper with a line down the middle and two curved arrows showing the left and right sides being folded towards the centre.",
+     "bytes": 21644,
+     "sha256": "e58aa2fab9b4b773517e214cbb54b36a8f9034af074971f29060738e1f78d4bd",
+     "width": 843,
+     "height": 487
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "Two sides of paper joined with glue",
+     "page": "62",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-10.jpg",
+     "printed_words": [],
+     "description": "The folded brown paper with its two sides meeting in the middle, where darker strips show the glued overlap.",
+     "bytes": 24676,
+     "sha256": "c712b58f6376e004d9cf3f0321545101e80ebcdf4b6dd0e9e1b91572133397db",
+     "width": 964,
+     "height": 549
+    },
+    {
+     "label": "Figure",
+     "number": "11",
+     "caption": "How to fold the bottom part of the paper bag",
+     "page": "63",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-11.jpg",
+     "printed_words": [],
+     "description": "Two drawings of the brown paper bag: arrows show the bottom edge being folded up and then unfolded, leaving a fold line.",
+     "bytes": 38556,
+     "sha256": "a6b335b8a23aed472a983f83c3b681ba972dea6ab9c0493bef7c9241cb82ef53",
+     "width": 1024,
+     "height": 549
+    },
+    {
+     "label": "Figure",
+     "number": "12",
+     "caption": "How to fold a paper bag in a triangular style",
+     "page": "63",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-12.jpg",
+     "printed_words": [],
+     "description": "The paper bag with its bottom opened and flattened, forming a triangle at each corner.",
+     "bytes": 35150,
+     "sha256": "9c3f1d2182ef1ebcce2eaa8c9a42d6ac120efd7f295482875e69904cb7511663",
+     "width": 1112,
+     "height": 565
+    },
+    {
+     "label": "Figure",
+     "number": "13",
+     "caption": "How to secure the bottom parts of a paper bag",
+     "page": "64",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-13.jpg",
+     "printed_words": [],
+     "description": "Two drawings of the bag bottom: arrows show the two sides of the bottom folded towards the middle, then taped where they overlap.",
+     "bytes": 39049,
+     "sha256": "2cc29f4bb26c5e7b1141eb011e5bf2541d67d698a2b3e49866fe24a84c62e213",
+     "width": 979,
+     "height": 496
+    },
+    {
+     "label": "Figure",
+     "number": "14",
+     "caption": "Boxes of different sizes",
+     "page": "64",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-14.jpg",
+     "printed_words": [],
+     "description": "Two box drawings: a large box with its lid nearly closed and a small tall box with its lid open.",
+     "bytes": 34249,
+     "sha256": "9045ee86a84b8785dee5512b9c00d56c1479009f649308db6d0818709446befd",
+     "width": 1120,
+     "height": 472
+    },
+    {
+     "label": "Figure",
+     "number": "15",
+     "caption": "The shape of the ready-made paper box",
+     "page": "65",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-15.jpg",
+     "printed_words": [],
+     "description": "A box with its four top flaps open.",
+     "bytes": 42985,
+     "sha256": "55a9df343ec381e3f86e5a8473554ace64eb8ef9584df7e7ad80f07670594615",
+     "width": 902,
+     "height": 588
+    },
+    {
+     "label": "Figure",
+     "number": "16",
+     "caption": "A basket made from scraps of paper material",
+     "page": "66",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-16.jpg",
+     "printed_words": [],
+     "description": "A round basket woven from green and yellow paper strips, with a green handle decorated with yellow paper flowers.",
+     "bytes": 37290,
+     "sha256": "3bb08953c6acb80a36ec39275909bdf5ba1c53f6985d951317d1eceeaacbbf26",
+     "width": 776,
+     "height": 480
+    },
+    {
+     "label": "Figure",
+     "number": "17",
+     "caption": "Basket made from bundles of sisal ropes",
+     "page": "67",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-17.jpg",
+     "printed_words": [],
+     "description": "A round brown basket woven from thick sisal rope.",
+     "bytes": 28614,
+     "sha256": "c8ff7063f2c8dd0722b5ed75a718303467fbb25668679c709396c9a3ca666c79",
+     "width": 316,
+     "height": 295
+    },
+    {
+     "label": "Figure",
+     "number": "18",
+     "caption": "Basket made from bundles of nylon ropes",
+     "page": "67",
+     "file": "arts-sports-std-05-em-pb-2025-ch-05-fig-18.jpg",
+     "printed_words": [],
+     "description": "A red bag with green and white checks and two pink handles, woven from nylon strips.",
+     "bytes": 31331,
+     "sha256": "fce4be7b2d2dae79e0007d1bf565fa78cb4923a8130889bb70fd3a667795defc",
+     "width": 382,
+     "height": 351
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "arts-sports-std-05-em-pb-2025-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Chapter Six",
+   "title": "Physical exercises and traditional games",
+   "status": "verified",
+   "printed_pages": [
+    "70",
+    "81"
+   ],
+   "pages": [
+    {
+     "printed": "70",
+     "pdf": 1,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 2,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 3,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 4,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 5,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 6,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 7,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 8,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 9,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 10,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 11,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 12,
+     "source": 88
+    }
+   ],
+   "words": 1688,
+   "citation": "Tanzania Institute of Education (2025). Arts and Sports Pupil’s Book Standard Five. First Edition 2025. ISBN 978-9912-765-26-9. Chapter 6: Physical exercises and traditional games, pp. 70–81. Athanas Inspires AI Textbook Library, arts-sports-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-06.md",
+     "bytes": 14862,
+     "sha256": "96a50157f5de6601530a2056a65e9be3cf98f7150fc770a54c9936f7052711db"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-06.pdf",
+     "bytes": 2026401,
+     "sha256": "b492099f4972a0231ac0ccffadb900ed165cf7c71b9403531fbc02b50f0fe92a"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Physical exercises and traditional games",
+     "page": "70"
+    },
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "70"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Physical exercises",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Strength and speed exercises",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Strength exercises",
+     "page": "71"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(a) Squats",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(b) High Knees",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(c) Push-ups",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(d) Planks",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Speed exercises",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(a) Sprint drills",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(b) Shuttle runs",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(c) Broad jumps",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(d) Rope skipping",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Traditional games",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Tug-of-war",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Game equipment",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Rules and regulations of the game",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Strategies for winning the game",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Benefits of tug-of-war",
+     "page": "81"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "81"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Doing the squat exercise",
+     "page": "71",
+     "file": "arts-sports-std-05-em-pb-2025-ch-06-fig-01.jpg",
+     "printed_words": [],
+     "description": "A boy in a blue tracksuit shown standing upright and then squatting with his hands clasped in front of him.",
+     "bytes": 67971,
+     "sha256": "a36e583bbc690650c07e17424856539c51bf87a9787e7d94aa33d9301acb0fcb",
+     "width": 1120,
+     "height": 812
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Doing the high knees exercise",
+     "page": "72",
+     "file": "arts-sports-std-05-em-pb-2025-ch-06-fig-02.jpg",
+     "printed_words": [],
+     "description": "A boy in a red shirt and orange trousers shown twice, raising first one knee and then the other towards his chest.",
+     "bytes": 73909,
+     "sha256": "31bc9c4d8d30a327b871c8f7bbf0a107c7c4affb613faefb7771ee50775f1302",
+     "width": 989,
+     "height": 864
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Doing a push-up exercise",
+     "page": "73",
+     "file": "arts-sports-std-05-em-pb-2025-ch-06-fig-03.jpg",
+     "printed_words": [],
+     "description": "A boy doing push-ups, shown with his arms straight and then with his body lowered close to the floor.",
+     "bytes": 64893,
+     "sha256": "b018581b88c59f87326762e44f59f88e9209a464e14a2fb6e5c7401304acee60",
+     "width": 1120,
+     "height": 630
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Carrying out the plank exercise",
+     "page": "74",
+     "file": "arts-sports-std-05-em-pb-2025-ch-06-fig-04.jpg",
+     "printed_words": [],
+     "description": "A boy holding a straight body off the floor, resting on his forearms and toes.",
+     "bytes": 33202,
+     "sha256": "492c30fc6b9704e322bbb0cdeaea7eb9c62dc24570848a47c282323f2f860206",
+     "width": 790,
+     "height": 297
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "Conducting short-speed running exercises",
+     "page": "75",
+     "file": "arts-sports-std-05-em-pb-2025-ch-06-fig-05.jpg",
+     "printed_words": [],
+     "description": "A girl and a boy sprinting on a running track.",
+     "bytes": 84162,
+     "sha256": "407af6de3ba821b6b32dfca795b614adf47c61e1e8399f762768830d81d6ccee",
+     "width": 1060,
+     "height": 716
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "Doing shuttle runs",
+     "page": "76",
+     "file": "arts-sports-std-05-em-pb-2025-ch-06-fig-06.jpg",
+     "printed_words": [],
+     "description": "A boy runs between two pairs of red cones; one dashed arrow points forward to the far cones and another points back to the start.",
+     "bytes": 37355,
+     "sha256": "da471090ba0c93257a2a47809dec6f6a2300076f58c1b7e276788ce28e353624",
+     "width": 1087,
+     "height": 439
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "Doing the broad jump exercise",
+     "page": "77",
+     "file": "arts-sports-std-05-em-pb-2025-ch-06-fig-07.jpg",
+     "printed_words": [],
+     "description": "A boy shown in three stages of a broad jump: crouching, in the air with arms stretched up, and landing with knees bent and arms forward.",
+     "bytes": 65083,
+     "sha256": "00a04a7e279040d1109fedf5bb8bb047b9beeace5931b786ff477866dd28ede9",
+     "width": 1022,
+     "height": 821
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "Doing the rope skipping exercise",
+     "page": "78",
+     "file": "arts-sports-std-05-em-pb-2025-ch-06-fig-08.jpg",
+     "printed_words": [],
+     "description": "A boy skipping with a rope, shown once with the rope above his head and once with it under his feet.",
+     "bytes": 48386,
+     "sha256": "246aa552bbe010d310e082648c3b8c958cc321da92e217f3cfd371eeb7ed1cdf",
+     "width": 945,
+     "height": 582
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "Teams ready for tug-of-war",
+     "page": "80",
+     "file": "arts-sports-std-05-em-pb-2025-ch-06-fig-09.jpg",
+     "printed_words": [],
+     "description": "Two teams of three boys, one in yellow shirts and one in blue shirts, hold opposite ends of a rope with a red centre mark above a line on the ground.",
+     "bytes": 64517,
+     "sha256": "3e73d5fc42e7ab05ed69ccf732da7d81d28e1f0adf65b5ecfafdc7ab122f9f9e",
+     "width": 1097,
+     "height": 326
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "The feet positioning",
+     "page": "81",
+     "file": "arts-sports-std-05-em-pb-2025-ch-06-fig-10.jpg",
+     "printed_words": [],
+     "description": "A line of boys in pink shirts pull a rope, leaning back with one foot placed firmly ahead of the other.",
+     "bytes": 111944,
+     "sha256": "5406a2f182468f9cacccb43b7cd319db194d4593400fffe7d0de6877ccca8dfc",
+     "width": 1081,
+     "height": 592
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "arts-sports-std-05-em-pb-2025-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Chapter Seven",
+   "title": "Modern sports",
+   "status": "verified",
+   "printed_pages": [
+    "82",
+    "102"
+   ],
+   "pages": [
+    {
+     "printed": "82",
+     "pdf": 1,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 2,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 3,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 4,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 5,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 6,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 7,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 8,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 9,
+     "source": 97
+    },
+    {
+     "printed": "91",
+     "pdf": 10,
+     "source": 98
+    },
+    {
+     "printed": "92",
+     "pdf": 11,
+     "source": 99
+    },
+    {
+     "printed": "93",
+     "pdf": 12,
+     "source": 100
+    },
+    {
+     "printed": "94",
+     "pdf": 13,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 14,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 15,
+     "source": 103
+    },
+    {
+     "printed": "97",
+     "pdf": 16,
+     "source": 104
+    },
+    {
+     "printed": "98",
+     "pdf": 17,
+     "source": 105
+    },
+    {
+     "printed": "99",
+     "pdf": 18,
+     "source": 106
+    },
+    {
+     "printed": "100",
+     "pdf": 19,
+     "source": 107
+    },
+    {
+     "printed": "101",
+     "pdf": 20,
+     "source": 108
+    },
+    {
+     "printed": "102",
+     "pdf": 21,
+     "source": 109
+    }
+   ],
+   "words": 3529,
+   "citation": "Tanzania Institute of Education (2025). Arts and Sports Pupil’s Book Standard Five. First Edition 2025. ISBN 978-9912-765-26-9. Chapter 7: Modern sports, pp. 82–102. Athanas Inspires AI Textbook Library, arts-sports-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-07.md",
+     "bytes": 28880,
+     "sha256": "14cfc0a94c4c616267f776d5d7900054c499a0eb118bcd5d612381427f3314f8"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-em-pb-2025-ch-07.pdf",
+     "bytes": 3846030,
+     "sha256": "1828e989c48b6529847919657e583a16d2dbd6fdae2ac752a030cc6680340292"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Modern sports",
+     "page": "82"
+    },
+    {
+     "kind": "task",
+     "title": "Introduction",
+     "page": "82"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Football",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Equipment",
+     "page": "83"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Basic skills in football",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(a) Passing",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "85"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(b) Receiving the ball",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(c) Dribbling",
+     "page": "86"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "87"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(d) Shooting",
+     "page": "87"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "88"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(e) Defending",
+     "page": "88"
+    },
+    {
+     "kind": "task",
+     "title": "Activities 6",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "89"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Basic laws of football",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "90"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Strategies for improving football skills",
+     "page": "90"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Importance of playing football",
+     "page": "90"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "91"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Netball",
+     "page": "91"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Equipment",
+     "page": "92"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "92"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Basic skills in the game of netball",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(a) Passing",
+     "page": "93"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "93"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 10",
+     "page": "95"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(a) Catching and controlling the ball",
+     "page": "95"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 11",
+     "page": "96"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(b) Movements",
+     "page": "96"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 12",
+     "page": "97"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(d) Shooting",
+     "page": "97"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 13",
+     "page": "98"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "(e) Defending",
+     "page": "98"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 14",
+     "page": "99"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 6",
+     "page": "99"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Basic netball rules",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 7",
+     "page": "100"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Netball skill-building strategies",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 15",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Importance of playing netball",
+     "page": "101"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 8",
+     "page": "102"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Football equipment",
+     "page": "83",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-01.jpg",
+     "printed_words": [
+      "Football",
+      "Football shoes",
+      "Shin guards",
+      "Socks",
+      "Goalkeeper gloves",
+      "Jersey",
+      "5"
+     ],
+     "description": "Six labelled pieces of equipment: a black and white ball, a pair of blue football boots with studs, two blue shin guards, a pair of blue socks, black and green goalkeeper gloves, and a jersey with shorts numbered 5.",
+     "bytes": 135499,
+     "sha256": "e755d8891accbd0de7cf6acfdfc94ed8eee3b283a6bb75f898b1b14b722b6a6e",
+     "width": 1096,
+     "height": 976
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Kicking a short pass",
+     "page": "84",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-02.jpg",
+     "printed_words": [],
+     "description": "A boy shown twice kicking a ball with the inside of his foot; an arrow shows the ball moving forward.",
+     "bytes": 53437,
+     "sha256": "86028769c335d5197a761722764747c34b374dc204b8e0ab1b1677ad065e726a",
+     "width": 1060,
+     "height": 459
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Kicking a long pass",
+     "page": "85",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-03.jpg",
+     "printed_words": [],
+     "description": "A foot in a black boot touches a ball; a white dotted line marks the top part of the boot used for the kick.",
+     "bytes": 63932,
+     "sha256": "a8074b295c3ba37568f24ec5d9b19127c1bae18de35bd9d96b79085505cbb893",
+     "width": 1027,
+     "height": 720
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Receiving the ball with foot, thigh and chest",
+     "page": "86",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-04.jpg",
+     "printed_words": [],
+     "description": "A boy shown three times receiving a ball: with his foot, with his raised thigh and with his chest.",
+     "bytes": 68311,
+     "sha256": "d2fde16dce10e48b0b55d36c0ebd08e04071b49c1f5551aafb0566032a944579",
+     "width": 1005,
+     "height": 518
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "Dribbling the ball",
+     "page": "86",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-05.jpg",
+     "printed_words": [],
+     "description": "A boy moving a ball forward with his foot on green ground.",
+     "bytes": 32011,
+     "sha256": "e91323613fea417d44ca98c297a05e7bbcf794f0384c52faf5c2b3efa76ae0c0",
+     "width": 1120,
+     "height": 405
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "Shooting",
+     "page": "87",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-06.jpg",
+     "printed_words": [],
+     "description": "A player kicks the ball towards a goal with a net, where a goalkeeper in a red shirt and gloves waits to stop it.",
+     "bytes": 107874,
+     "sha256": "1ca3859af2233b486e6e9fd55d7e56a9ae330e340312420e098f00753631aa1a",
+     "width": 1120,
+     "height": 718
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "A player blocking the opponent’s path",
+     "page": "88",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-07.jpg",
+     "printed_words": [],
+     "description": "Two boys face each other over a ball, one dribbling and the other moving in to block him.",
+     "bytes": 91798,
+     "sha256": "7c5cc3fb737fbe3de8d319e0a1105eb64676549fbaf576f01be19a1114adfb8a",
+     "width": 1120,
+     "height": 727
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "Playing positions in netball",
+     "page": "91",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-08.jpg",
+     "printed_words": [
+      "WD",
+      "GA",
+      "GK",
+      "C",
+      "GS",
+      "GD",
+      "WA"
+     ],
+     "description": "A netball court divided into three equal thirds, with a semicircle goal area and a small ring at each end and a circle in the middle. The left third has GK inside the semicircle, with WD at the top right and GD at the bottom right; C is in the centre circle; the right third has GS inside the semicircle, with GA at the top left and WA at the bottom left.",
+     "bytes": 46222,
+     "sha256": "b3f7f0222fd28769a003804fa98a5a2edd83ce2b4facb5d1d2cd7291861a4b72",
+     "width": 1120,
+     "height": 542
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "Netball equipment",
+     "page": "92",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-09.jpg",
+     "printed_words": [
+      "Netball",
+      "Sports shoes",
+      "Bibs",
+      "ALL PURPOSE",
+      "NETBALL",
+      "C",
+      "GS",
+      "GD",
+      "WD",
+      "WA",
+      "GK",
+      "GA"
+     ],
+     "description": "Three labelled pieces of equipment: a white netball with blue and pink patterns, a pair of white and light blue sports shoes, and seven blue bibs marked C, GS, GD, WD, WA, GK and GA.",
+     "bytes": 56161,
+     "sha256": "71aca6d993f476ca061ab150e36d7ae7884262a5cdcc20c0c50f5afdd3132c5e",
+     "width": 1087,
+     "height": 428
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "Practising a chest pass",
+     "page": "93",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-10.jpg",
+     "printed_words": [],
+     "description": "Two children facing each other; arrows show a ball travelling from the hands of one to the hands of the other at chest height.",
+     "bytes": 70005,
+     "sha256": "d5c79df08c9747a670d2ca3ee11dcf2a72d2fc694c77c56eca5210cdb0699d45",
+     "width": 1120,
+     "height": 576
+    },
+    {
+     "label": "Figure",
+     "number": "11",
+     "caption": "Making a bounce pass",
+     "page": "94",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-11.jpg",
+     "printed_words": [],
+     "description": "A boy throws a ball down towards the ground; arrows show it bouncing once and rising again.",
+     "bytes": 52273,
+     "sha256": "5aa733622a506084c24ae7a80169e028959b8dd3e0ba6b519c7a8ba4095702f9",
+     "width": 1036,
+     "height": 587
+    },
+    {
+     "label": "Figure",
+     "number": "12",
+     "caption": "Practising a high pass",
+     "page": "95",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-12.jpg",
+     "printed_words": [],
+     "description": "Three players in a row: one throws the ball from above the head, a red arrow shows its high path over a player in the middle, and a third jumps with raised hands to catch it.",
+     "bytes": 59579,
+     "sha256": "32aab5e99d95956023a6aeaa3983459df381d0e0843a28c558a9ceafd548ab36",
+     "width": 1019,
+     "height": 610
+    },
+    {
+     "label": "Figure",
+     "number": "13",
+     "caption": "Receiving the ball with both hands or one hand",
+     "page": "96",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-13.jpg",
+     "printed_words": [
+      "GS"
+     ],
+     "description": "Two players in tracksuits: one catches the ball with both hands, and another, marked GS, holds it in one hand.",
+     "bytes": 79488,
+     "sha256": "a7819120e226bdbc8fa1727601d553ea8d011456b7ff776e1880c15b54a9f921",
+     "width": 1120,
+     "height": 623
+    },
+    {
+     "label": "Figure",
+     "number": "14",
+     "caption": "Movement",
+     "page": "97",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-14.jpg",
+     "printed_words": [],
+     "description": "A player holding a ball is shown in three positions, turning to one side, the front and the other side; dashed curved arrows show the path of the feet.",
+     "bytes": 68293,
+     "sha256": "4cd237a54fe8b6f6f9f64e1ae1c87539312a9f485da645a8a94b58e7372108e2",
+     "width": 882,
+     "height": 644
+    },
+    {
+     "label": "Figure",
+     "number": "15",
+     "caption": "Shooting the ball into the net",
+     "page": "98",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-15.jpg",
+     "printed_words": [],
+     "description": "A player holds the ball ready and then jumps to shoot; red arrows show the upward jump and the ball moving into the net on a tall post.",
+     "bytes": 56950,
+     "sha256": "30dcaadc50e2d163d34d0862451152c491d17b640ccb0f3916f8edae203ed344",
+     "width": 864,
+     "height": 825
+    },
+    {
+     "label": "Figure",
+     "number": "16",
+     "caption": "Defending in netball",
+     "page": "99",
+     "file": "arts-sports-std-05-em-pb-2025-ch-07-fig-16.jpg",
+     "printed_words": [],
+     "description": "Near a netball post, one child crouches with arms spread to block another child who is holding the ball.",
+     "bytes": 63374,
+     "sha256": "0c99a1f1b5daee88db1c484bd6082a3bbefdfef1fb38f4ef8cb38099ae474df6",
+     "width": 949,
+     "height": 715
+    }
+   ],
+   "notes": [
+    {
+     "page": "89",
+     "note": "“half paced”: Printed like this in the book."
+    },
+    {
+     "page": "89",
+     "note": "“Activities 6”: The box is headed this way in the book."
+    },
+    {
+     "page": "92",
+     "note": "“and In the attacking third”: Printed with a capital I in the book."
+    },
+    {
+     "page": "95",
+     "note": "“(a) Catching and controlling the ball”: This heading is lettered (a) again in the book."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-05-em-pb-2025-sec-08",
+   "kind": "section",
+   "number": 8,
+   "label": null,
+   "title": "Test",
+   "status": "verified",
+   "printed_pages": [
+    "103",
+    "106"
+   ],
+   "pages": [
+    {
+     "printed": "103",
+     "pdf": 1,
+     "source": 110
+    },
+    {
+     "printed": "104",
+     "pdf": 2,
+     "source": 111
+    },
+    {
+     "printed": "105",
+     "pdf": 3,
+     "source": 112
+    },
+    {
+     "printed": "106",
+     "pdf": 4,
+     "source": 113
+    }
+   ],
+   "words": 594,
+   "citation": "Tanzania Institute of Education (2025). Arts and Sports Pupil’s Book Standard Five. First Edition 2025. ISBN 978-9912-765-26-9. Test, pp. 103–106. Athanas Inspires AI Textbook Library, arts-sports-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-em-pb-2025-sec-08.md",
+     "bytes": 5534,
+     "sha256": "c382cccdb9d954b0ec1443d4e62a897341b582981a2e447485899619eba021f0"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-em-pb-2025-sec-08.pdf",
+     "bytes": 588595,
+     "sha256": "de74f5537881d121bbdef9753dfcd50046824d648302ad78c57acb11485164b5"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Answer all the questions",
+     "page": "103"
+    }
+   ],
+   "figures": [],
+   "notes": [
+    {
+     "page": "103",
+     "note": "“What does mime rely mostly?”: Printed this way in the book."
+    },
+    {
+     "page": "103",
+     "note": "“(iii)”: No answer bracket is printed beside question (iii)."
+    },
+    {
+     "page": "104",
+     "note": "“Eracer”: Printed this way in option B of (viii)."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 113,
+  "figures_checked": 103,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures are listed only where they matter for understanding the figure.",
+   "The source file has no back cover.",
+   "A few very small details inside pictures are not readable (marks on sports clothing and netball, and newspaper print on a pot).",
+   "The page pictures in the PDFs are smaller copies of the originals, made for reading on a screen."
+  ],
+  "machine_agreement": {
+   "words": 18699,
+   "read_alike_by_two_programs": 16884,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-29",
+   "pages": [
+    "8",
+    "17",
+    "23",
+    "24",
+    "26",
+    "48",
+    "56",
+    "65",
+    "73",
+    "90",
+    "97",
+    "105"
+   ],
+   "words": 2176,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 54,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "summary": "First public version."
+  }
+ ]
+}

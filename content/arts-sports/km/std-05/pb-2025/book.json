@@ -1,0 +1,3720 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "arts-sports-std-05-km-pb-2025",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-29",
+ "identity": {
+  "title": "Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano",
+  "subject": "arts-sports",
+  "subject_name": "Sanaa na Michezo",
+  "medium": "km",
+  "language": "sw",
+  "level": "std-05",
+  "level_name": "Darasa la Tano",
+  "resource_type": "pb",
+  "resource_type_name": "Kitabu cha Mwanafunzi",
+  "publisher": "Taasisi ya Elimu Tanzania",
+  "year": 2025,
+  "publication": "Toleo la Kwanza 2025",
+  "edition": "Toleo la Kwanza 2025",
+  "isbn": "978-9912-765-24-5",
+  "syllabus": "2023",
+  "approval": {
+   "number": "2058",
+   "date": "31 Mei 2025",
+   "designation": "Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tano"
+  }
+ },
+ "rights": {
+  "notice": "© Taasisi ya Elimu Tanzania 2025",
+  "holder": "Taasisi ya Elimu Tanzania",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Taasisi ya Elimu Tanzania (2025). Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-24-5. Athanas Inspires AI Textbook Library, arts-sports-std-05-km-pb-2025, toleo 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Std 5 Sanaa na Michezo.pdf",
+    "sha256": "700d3f20634d81031ebc3745e15ef995dd614d43b4806054b66da7b0d0060bc2",
+    "bytes": 19132835,
+    "pages": 113
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 113,
+ "complete": true,
+ "figures_pack": {
+  "name": "arts-sports-std-05-km-pb-2025-figures.zip",
+  "files": 102,
+  "cover": {
+   "file": "arts-sports-std-05-km-pb-2025-cover.jpg",
+   "bytes": 77565,
+   "sha256": "6fb314348d01339911355d66b9567e053b05042b0183806ee3dd036698aa0b3e",
+   "width": 516,
+   "height": 760
+  },
+  "bytes": 5009582,
+  "sha256": "bbf0a200220f49aa167f02c9e11869d7d6dfdf2c2d6d27c6de9b03eeff1751f9"
+ },
+ "parts": [
+  {
+   "id": "arts-sports-std-05-km-pb-2025-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Kurasa za mwanzo",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "vi"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    }
+   ],
+   "words": 853,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-24-5. Athanas Inspires AI Textbook Library, arts-sports-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-km-pb-2025-front.md",
+     "bytes": 8443,
+     "sha256": "a9a97bb9e670f9242d24e7ce59b4ec64f1b54fa5eda6be048f3f78c6d68a783e"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-km-pb-2025-front.pdf",
+     "bytes": 1134592,
+     "sha256": "9f6d58e2bd4196837514edfc55c8851dc60b6f4fd1b0367f89f3126cfdfbb745"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shukurani",
+     "page": "v"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "vi"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "arts-sports-std-05-km-pb-2025-front-pic-cover-1.jpg",
+     "printed_words": [
+      "Sanaa na Michezo",
+      "Kitabu cha Mwanafunzi",
+      "Darasa la 5",
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "so",
+      "la",
+      "ti",
+      "do",
+      "ti",
+      "la",
+      "so",
+      "fa",
+      "mi",
+      "re",
+      "do",
+      "GS",
+      "Taasisi ya Elimu Tanzania",
+      "TAASISI YA ELIMU TANZANIA",
+      "ELIMU NI KAZI"
+     ],
+     "description": "Jalada la kitabu. Kuna picha za mchezaji anayepiga mpira wa miguu kuelekea golini, mtungi chini ya kibanda cha nyasi, mchezaji wa netiboli aliyeandikwa GS, na wanafunzi wakiimba huku mwalimu akipiga kinanda kando ya ubao wenye solfa zilizopangwa kama ngazi.",
+     "bytes": 224917,
+     "sha256": "2e7b9d70948eaaf0d6857803b3d010cf661836e9e14c3e2d94936ded612bc3d6",
+     "width": 1222,
+     "height": 1800
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "arts-sports-std-05-km-pb-2025-front-pic-i-1.jpg",
+     "printed_words": [
+      "JAMHURI YA MUUNGANO WA TANZANIA",
+      "WIZARA YA ELIMU, SAYANSI NA TEKNOLOJIA",
+      "Cheti cha Ithibati",
+      "Na. 2058",
+      "Jina la Chapisho: Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano",
+      "Mchapishaji: Taasisi ya Elimu Tanzania",
+      "Mwandishi: Taasisi ya Elimu Tanzania",
+      "ISBN: 978-9912-765-24-5",
+      "Kitabu hiki kimeidhinishwa na Wizara ya Elimu, Sayansi na Teknolojia tarehe 31 Mei 2025 kuwa Kitabu cha Kiada kwa ajili ya Mwanafunzi wa Darasa la Tano katika ngazi ya Elimu ya Msingi nchini Tanzania kulingana na Muhtasari wa Mwaka 2023.",
+      "Dkt. Lyabwene M. Mtahabwa",
+      "Kamishna wa Elimu"
+     ],
+     "description": "Cheti cha ithibati cha kitabu hiki, kilichosainiwa na Kamishna wa Elimu.",
+     "bytes": 272179,
+     "sha256": "685e5567da1b19ae780f930c7743ddf9fdfff9afa57ffdb4efeb7f66d183a574",
+     "width": 801,
+     "height": 1188
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "vi",
+     "file": "arts-sports-std-05-km-pb-2025-front-pic-vi-1.jpg",
+     "printed_words": [],
+     "description": "Msimbo wa QR wenye nembo ya Taasisi ya Elimu Tanzania katikati.",
+     "bytes": 13249,
+     "sha256": "257549d5788e7e4bbe92d935316a2e16603246f99099f19dc86d3dd7abc49dcc",
+     "width": 208,
+     "height": 192
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "arts-sports-std-05-km-pb-2025-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Sura ya Kwanza",
+   "title": "Uigizaji",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "11"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    }
+   ],
+   "words": 2622,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-24-5. Sura ya Kwanza: Uigizaji, uk. 1–11. Athanas Inspires AI Textbook Library, arts-sports-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-01.md",
+     "bytes": 20601,
+     "sha256": "d79ee720e942b0abb6cdf448532836191819c36cd48195c990b94fdf54e93fdd"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-01.pdf",
+     "bytes": 2343602,
+     "sha256": "dc9dcfec6b47c6d517a47102c588cec3972936f2f9ec87dc7cea04a4258a7273"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Utangulizi",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Dhana ya maigizo na uigizaji",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "2"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Aina za uigizaji",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uigizaji wa vitendo na sauti",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mambo ya kuzingatia katika uigizaji wa vitendo na sauti",
+     "page": "3"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "4"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uigizaji bubu",
+     "page": "7"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vipengele muhimu vya uigizaji bubu",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mambo muhimu ya kuzingatia katika uigizaji bubu",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Umuhimu wa uigizaji bubu",
+     "page": "9"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "10"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Changamoto za uigizaji bubu",
+     "page": "10"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "10"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "11"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nne",
+     "page": "11"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Ishara-uso",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Kigoli",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Matini",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Mbogo",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Mwondoko",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Tamthilia",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Uigizaji mgando",
+     "page": "11"
+    },
+    {
+     "kind": "term",
+     "title": "Uigizaji ngoma",
+     "page": "11"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Wanafunzi wakiigiza jukwaani",
+     "page": "3",
+     "file": "arts-sports-std-05-km-pb-2025-ch-01-fig-01.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi watatu jukwaani mbele ya pazia: mmoja ameinama na kukunja ngumi, msichana anamimina kutoka ndoo ndani ya mtungi, na mwingine ameinua shoka juu ya gogo.",
+     "bytes": 59198,
+     "sha256": "de895e810f4b695ed532149954f3cf5f58fd72173b24d7782dad3db8cf930532",
+     "width": 971,
+     "height": 490
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Wanafunzi wakionyesha igizo bubu jukwaani",
+     "page": "7",
+     "file": "arts-sports-std-05-km-pb-2025-ch-01-fig-02.jpg",
+     "printed_words": [],
+     "description": "Wanafunzi wanne wamepiga magoti au kuinama wakizunguka redio iliyo sakafuni; wanaonyesha hisia za mshangao na tafakuri kwa uso na mikono.",
+     "bytes": 68147,
+     "sha256": "3150eccad943edbed31e314f6291b720eb04defc3ee06731d2fdbb204974a9d0",
+     "width": 1016,
+     "height": 574
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "arts-sports-std-05-km-pb-2025-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Sura ya Pili",
+   "title": "Uimbaji na ala za muziki",
+   "status": "verified",
+   "printed_pages": [
+    "12",
+    "21"
+   ],
+   "pages": [
+    {
+     "printed": "12",
+     "pdf": 1,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 2,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 3,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 4,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 5,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 6,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 7,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 8,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 9,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 10,
+     "source": 28
+    }
+   ],
+   "words": 1777,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-24-5. Sura ya Pili: Uimbaji na ala za muziki, uk. 12–21. Athanas Inspires AI Textbook Library, arts-sports-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-02.md",
+     "bytes": 16782,
+     "sha256": "ee8b95f999c8f27775710d1115420e8f6d34c3d48f5dc56cea1672368af33ada"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-02.pdf",
+     "bytes": 1675143,
+     "sha256": "9df286464eb922aa4a0920ffbd701dcaac2b8d19e051914fdedd68a2103be6d8"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Utangulizi",
+     "page": "12"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mienendo ya muziki",
+     "page": "12"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Umuhimu wa mienendo katika muziki",
+     "page": "13"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "13"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uwiano wa sauti",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "14"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "14"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uimbaji wa solfa",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Noti za muziki",
+     "page": "15"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali 1: Noti za muziki",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Ngazi kuu",
+     "page": "16"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "18"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "19"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ala za muziki katika uimbaji wa solfa",
+     "page": "20"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mambo ya kuzingatia katika uimbaji wa solfa kwa kusindikizwa na ala za muziki",
+     "page": "20"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "21"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "21"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "21"
+    },
+    {
+     "kind": "term",
+     "title": "Mienendo",
+     "page": "21"
+    },
+    {
+     "kind": "term",
+     "title": "Mwendo",
+     "page": "21"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Wanafunzi wakiimba solfa",
+     "page": "15",
+     "file": "arts-sports-std-05-km-pb-2025-ch-02-fig-01.jpg",
+     "printed_words": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "so",
+      "la",
+      "ti",
+      "do",
+      "ti",
+      "la",
+      "so",
+      "fa",
+      "mi",
+      "re",
+      "do"
+     ],
+     "description": "Wanafunzi waliosimama wakiimba huku mwalimu akipiga kinanda. Kwenye ubao solfa zimeandikwa kama ngazi inayopanda kutoka do hadi do na kushuka tena hadi do.",
+     "bytes": 117891,
+     "sha256": "4bede07d30ffcffb93e8101d5e19105b738953288792c83bcd45a9a44c5d7b53",
+     "width": 1075,
+     "height": 594
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Ngazi kuu kwa kupanda",
+     "page": "16",
+     "file": "arts-sports-std-05-km-pb-2025-ch-02-fig-02.jpg",
+     "printed_words": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "so",
+      "la",
+      "ti",
+      "do'",
+      "Noti ya kwanza",
+      "Noti ya nane inayojirudia"
+     ],
+     "description": "Ngazi ya hatua nane inayopanda kutoka kushoto kwenda kulia: do (Noti ya kwanza), re, mi, fa, so, la, ti, do' (Noti ya nane inayojirudia).",
+     "bytes": 32134,
+     "sha256": "24cd6d9cd4f8863e44a51ec888bf6745181a2a64e40790192c9a76f7c79f7235",
+     "width": 908,
+     "height": 619
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Ngazi kuu kwa kushuka",
+     "page": "17",
+     "file": "arts-sports-std-05-km-pb-2025-ch-02-fig-03.jpg",
+     "printed_words": [
+      "do'",
+      "ti",
+      "la",
+      "so",
+      "fa",
+      "mi",
+      "re",
+      "do"
+     ],
+     "description": "Ngazi inayoshuka kutoka kushoto kwenda kulia: do', ti, la, so, fa, mi, re, do.",
+     "bytes": 24215,
+     "sha256": "e2977e338ad51881123b233e01467845d346d90499d32b9336f615dadb635ff6",
+     "width": 780,
+     "height": 630
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Ngazi kuu kwa kupanda na kushuka",
+     "page": "17",
+     "file": "arts-sports-std-05-km-pb-2025-ch-02-fig-04.jpg",
+     "printed_words": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "so",
+      "la",
+      "ti",
+      "do'",
+      "ti",
+      "la",
+      "so",
+      "fa",
+      "mi",
+      "re",
+      "do"
+     ],
+     "description": "Ngazi inayopanda do, re, mi, fa, so, la, ti hadi do' kileleni, kisha inashuka ti, la, so, fa, mi, re, do.",
+     "bytes": 30530,
+     "sha256": "ecdcd07f16d919bb9f86d2255356f48aa440f84435b916c5f6f22569eee5ed97",
+     "width": 1012,
+     "height": 540
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "18",
+     "file": "arts-sports-std-05-km-pb-2025-ch-02-pic-018-1.jpg",
+     "printed_words": [
+      "do",
+      "re",
+      "mi",
+      "fa",
+      "so so",
+      "fa",
+      "mi",
+      "re re",
+      "mi",
+      "fa",
+      "so",
+      "la la",
+      "so",
+      "fa",
+      "mi mi",
+      "fa",
+      "so",
+      "la",
+      "ti ti",
+      "la",
+      "so",
+      "fa fa",
+      "so",
+      "la",
+      "ti",
+      "do' do'",
+      "ti",
+      "la",
+      "so"
+     ],
+     "description": "Mchoro wa ngazi zinazopanda na kushuka, kutoka kushoto: do, re, mi, fa, so so; fa, mi, re re; mi, fa, so, la la; so, fa, mi mi; fa, so, la, ti ti; la, so, fa fa; so, la, ti, do' do'; ti, la, so.",
+     "bytes": 25629,
+     "sha256": "59e920e9c36cf8eb4fb35fa47f01872e6aa3a93f390a78f89caa208bef05fd72",
+     "width": 1027,
+     "height": 266
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "18",
+     "file": "arts-sports-std-05-km-pb-2025-ch-02-pic-018-2.jpg",
+     "printed_words": [
+      "do",
+      "mi",
+      "so",
+      "mi",
+      "do"
+     ],
+     "description": "Ngazi inayopanda kisha kushuka. Upande wa kupanda zimeandikwa do, mi na so kileleni; upande wa kushuka mi na do. Ngazi zinazobaki hazina majina.",
+     "bytes": 35707,
+     "sha256": "0db25542402d81d9c0cc750f14d6b991b422b4a464b4ab5fd708c2fb20b8ccac",
+     "width": 1061,
+     "height": 602
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "19",
+     "file": "arts-sports-std-05-km-pb-2025-ch-02-pic-019-1.jpg",
+     "printed_words": [
+      "do",
+      "mi",
+      "so",
+      "do'",
+      "so",
+      "mi",
+      "do"
+     ],
+     "description": "Ngazi inayopanda hadi do' kisha kushuka. Zilizoandikwa ni do, mi, so na do' wakati wa kupanda, na so, mi na do wakati wa kushuka. Ngazi zinazobaki hazina majina.",
+     "bytes": 28787,
+     "sha256": "1a95e3a1a4457072f5e3340674b7c938d5143bb6bef33334ccc2bedb0a1003dd",
+     "width": 1044,
+     "height": 495
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "19",
+     "file": "arts-sports-std-05-km-pb-2025-ch-02-pic-019-2.jpg",
+     "printed_words": [
+      "do",
+      "re",
+      "mi",
+      "re",
+      "do"
+     ],
+     "description": "Silabi do, re, mi, re, do; kila moja ina robo noti.",
+     "bytes": 10820,
+     "sha256": "777822bc8695a7b7fa8281a8abf1e295b95e6618531115f5bd219fae371bacae",
+     "width": 1039,
+     "height": 122
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "19",
+     "file": "arts-sports-std-05-km-pb-2025-ch-02-pic-019-3.jpg",
+     "printed_words": [
+      "do",
+      "re",
+      "mi",
+      "re",
+      "mi",
+      "re",
+      "do"
+     ],
+     "description": "Silabi do, re, mi, re, mi, re, do. Noti zake kwa mpangilio: robo noti, robo noti, robo noti, nusu noti, nusu noti, robo noti, robo noti.",
+     "bytes": 10730,
+     "sha256": "e5486ab0188289880e440284d60487f644a212e0a9f7fab0c248a7f3036ff305",
+     "width": 1039,
+     "height": 141
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "19",
+     "file": "arts-sports-std-05-km-pb-2025-ch-02-pic-019-4.jpg",
+     "printed_words": [
+      "do",
+      "re",
+      "mi",
+      "re",
+      "do"
+     ],
+     "description": "Silabi do, re, mi, re, do. Silabi nne za kwanza zina robo noti na do ya mwisho ina noti nzima.",
+     "bytes": 8929,
+     "sha256": "6f3690d9ca4e6a45e0f0c6879767b44283be46854284d78369777e6613e607ff",
+     "width": 1039,
+     "height": 153
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "arts-sports-std-05-km-pb-2025-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Sura ya Tatu",
+   "title": "Uchoraji",
+   "status": "verified",
+   "printed_pages": [
+    "22",
+    "43"
+   ],
+   "pages": [
+    {
+     "printed": "22",
+     "pdf": 1,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 2,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 3,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 4,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 5,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 6,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 7,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 8,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 9,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 10,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 11,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 12,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 13,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 14,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 15,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 16,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 17,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 18,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 19,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 20,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 21,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 22,
+     "source": 50
+    }
+   ],
+   "words": 3052,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-24-5. Sura ya Tatu: Uchoraji, uk. 22–43. Athanas Inspires AI Textbook Library, arts-sports-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-03.md",
+     "bytes": 31573,
+     "sha256": "019ea85d638d51a941f6f0ced1d5f669057a6fe469cc70c581dd702da64bf70f"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-03.pdf",
+     "bytes": 3564100,
+     "sha256": "75ebfb801aa2b5e245a92b8888772a1caba81178330c87d57ab708313aaca9d4"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Utangulizi",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuchora picha zinazoonesha hisia na hali",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vifaa vya kuchorea",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maumbo",
+     "page": "22"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kanuni za kutumia maumbo katika uchoraji wa vitu mbalimbali",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Umbo la duara",
+     "page": "23"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maumbo ya mraba na mstatili",
+     "page": "24"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Umbo la mche duara",
+     "page": "25"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maumbo ya mche mraba na mche mstatili",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Matumizi ya maumbo katika uchoraji wa picha mbalimbali",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uchoraji wa picha ya binadamu",
+     "page": "27"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "28"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "30"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uchoraji wa mikao mbalimbali ya binadamu",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uchoraji wa wanyama",
+     "page": "32"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "33"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 10",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mistari",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picha zenye uelekeo wa wima",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picha zenye uelekeo wa mlalo",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picha zenye mielekeo tofautitofauti",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picha zenye uelekeo wa upepo",
+     "page": "36"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Picha zinazoonesha umbali",
+     "page": "37"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 12",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vivuli",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mizania",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 13",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Rangi",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Unamu",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 14",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 15",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Picha zenye mshikamano",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 16",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 17",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "43"
+    },
+    {
+     "kind": "term",
+     "title": "Kivuli",
+     "page": "43"
+    },
+    {
+     "kind": "term",
+     "title": "Mizania",
+     "page": "43"
+    },
+    {
+     "kind": "term",
+     "title": "Mshikamano",
+     "page": "43"
+    },
+    {
+     "kind": "term",
+     "title": "Muonekano wa umbali",
+     "page": "43"
+    },
+    {
+     "kind": "term",
+     "title": "Unamu",
+     "page": "43"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Hatua za uchoraji wa umbo la duara",
+     "page": "24",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-01.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Hatua nne: (1) mraba uliochorwa kwa mistari inayovuka pembe; (2) mraba wenye nukta moja katikati ya kila upande; (3) duara limechorwa ndani ya mraba likipita kwenye nukta; (4) duara peke yake.",
+     "bytes": 19962,
+     "sha256": "d8c6c3dd927894e6970a9c7afc0b7c603df6d21213d63714e30a6e3a8f668285",
+     "width": 1044,
+     "height": 358
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Umbo la mraba na mstatili",
+     "page": "25",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-02.jpg",
+     "printed_words": [],
+     "description": "Mraba upande wa kushoto na mstatili upande wa kulia.",
+     "bytes": 7324,
+     "sha256": "6bdfc6d16a7a11aaf2da0643ee3d6216ed7a343ea2cb0b43313a080248eb0bf9",
+     "width": 890,
+     "height": 277
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Hatua za kuchora umbo la mche duara",
+     "page": "26",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-03.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Hatua nne: (1) duaradufu nyekundu ndani ya mstatili uliolala, yenye nukta nne; (2) mistari miwili ya wima inashuka kushoto na kulia; (3) duaradufu ya pili inachorwa chini; (4) mche duara ukiwa umekamilika.",
+     "bytes": 35698,
+     "sha256": "df0422e3b513b9ee474bafffe00da53eac4a521df20dcb41706b1471f58f3d0e",
+     "width": 1041,
+     "height": 485
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Hatua za kuchora umbo la mche mraba",
+     "page": "27",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-04.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3"
+     ],
+     "description": "Hatua tatu: (1) miraba miwili inayoingiliana; (2) pembe zinazolingana zinaunganishwa kwa mistari ya vistari; (3) mche mraba uliokamilika kwa mistari kamili.",
+     "bytes": 15689,
+     "sha256": "b0aa37b56969a3e7606faad7e59c0f81dbae59419ff8af2342d5e1a4ce6479ee",
+     "width": 988,
+     "height": 284
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Hatua za kuchora umbo la mche mstatili",
+     "page": "27",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-05.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3"
+     ],
+     "description": "Hatua tatu: (1) mistatili miwili inayoingiliana; (2) pembe zinazolingana zinaunganishwa kwa mistari ya vistari; (3) mche mstatili uliokamilika.",
+     "bytes": 20509,
+     "sha256": "a8c997da81922b70fd928a2b73988f04f698130fcf5f297ed14a4d6562b624ce",
+     "width": 970,
+     "height": 281
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Namna ya kutumia maumbo ya duara katika kuchora kichwa",
+     "page": "28",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-06.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Hatua nne: (1) duara jekundu juu ya umbo refu kama yai; (2) mistari mitatu ya mlalo inagawanya umbo; (3) macho, pua na mdomo vinawekwa kwenye mistari; (4) kichwa cha binadamu kilichokamilika.",
+     "bytes": 62759,
+     "sha256": "5b34235636bd5ff2ac3a7cc3d5c093c1a4d634e265a713e34696fbd38a1d114d",
+     "width": 886,
+     "height": 471
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Matumizi ya maumbo ya mche duara katika kuchora mikono",
+     "page": "29",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-07.jpg",
+     "printed_words": [],
+     "description": "Mikono miwili iliyochorwa kwa maumbo: duara begani na kiwikoni, maumbo ya mche duara kwa sehemu za mkono, na viganja vyenye vidole.",
+     "bytes": 38384,
+     "sha256": "4a62c13c4cc92a723b66617f12c5631efc36de44f8b7aef0ae468ab46b7ec635",
+     "width": 961,
+     "height": 607
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Matumizi ya umbo la mraba na mche duara katika kuchora kifua cha binadamu",
+     "page": "30",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-08.jpg",
+     "printed_words": [],
+     "description": "Michoro miwili ya maumbo: kushoto kifua, shingo na kichwa; kulia mwili wa juu wenye mikono na nyonga, ukiwa na mstari mwekundu wa katikati.",
+     "bytes": 37978,
+     "sha256": "30c069151514981a21abce433f08a6d2fe27fefd0e044600b401cff21d455fd3",
+     "width": 796,
+     "height": 452
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Matumizi ya umbo la mche duara katika kuchora miguu",
+     "page": "30",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-09.jpg",
+     "printed_words": [],
+     "description": "Miguu miwili iliyochorwa kwa maumbo ya mche duara, duara kwenye magoti na vifundo, miguu chini, na mistari myekundu katikati.",
+     "bytes": 25867,
+     "sha256": "0c51e1fb56df1b60095cfd027ce7af4f0593d73d262c4b5f585f40c6fa882c71",
+     "width": 688,
+     "height": 438
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Matumizi ya maumbo katika kuchora umbo la mtu mzima",
+     "page": "31",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-10.jpg",
+     "printed_words": [],
+     "description": "Umbo kamili la mtu aliyesimama lililojengwa kwa duara na maumbo ya mche duara, likiwa na mistari myekundu ya mwongozo.",
+     "bytes": 72838,
+     "sha256": "b24b9cb461752db0fed0b916d1b41d85510c1d27f68e6025c2d84b4ce4141fdc",
+     "width": 986,
+     "height": 929
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Matumizi ya maumbo katika kuchora mikao mbalimbali ya binadamu",
+     "page": "32",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-11.jpg",
+     "printed_words": [],
+     "description": "Maumbo matatu ya watu yaliyochorwa kwa visanduku na mche duara: mmoja yuko katika mwendo, mmoja amekaa chini, na mmoja anatembea.",
+     "bytes": 69233,
+     "sha256": "98d7176a68b1f7b12b36c530ae77ac1a263a1bd4794b48bb07e2852f19036308",
+     "width": 1030,
+     "height": 695
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Matumizi ya maumbo katika kuchora picha ya mbwa",
+     "page": "33",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-12.jpg",
+     "printed_words": [],
+     "description": "Michoro sita ya mbwa katika mikao tofauti, miili yao ikijengwa kwa duara na maumbo marefu.",
+     "bytes": 83921,
+     "sha256": "5b471054f8998ad0684b3307d6c145efb563ced5b977459998bed8d3e76eb62b",
+     "width": 999,
+     "height": 640
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Mfano wa matumizi ya mistari katika maumbo ya kijiometri",
+     "page": "34",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-13.jpg",
+     "printed_words": [],
+     "description": "Maumbo ya mche mstatili, mche duara, pia, tufe na piramidi yaliyochorwa kwa mistari na vivuli vya mistari.",
+     "bytes": 55345,
+     "sha256": "785cc5794bbfde0a6b197c3f2afc393905bd98c7be00dfc674bf12f0d1583116",
+     "width": 923,
+     "height": 599
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "14",
+     "caption": "Mfano wa picha yenye uelekeo wa wima",
+     "page": "35",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-14.jpg",
+     "printed_words": [],
+     "description": "Shina za miti mitatu zilizosimama wima.",
+     "bytes": 63048,
+     "sha256": "0345b9778b972e2e1580f573335fc7cb8cb3b7c069c8c4380d21277e183a15a2",
+     "width": 760,
+     "height": 549
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "15",
+     "caption": "Mfano wa picha yenye uelekeo wa mlalo",
+     "page": "35",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-15.jpg",
+     "printed_words": [],
+     "description": "Gogo refu lililolazwa chini, likiwa na sehemu iliyokatwa mwishoni.",
+     "bytes": 36330,
+     "sha256": "c69f28385fb9627a15858158f30aef916b3866246895ebeeef6572898a84f282",
+     "width": 904,
+     "height": 396
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "16",
+     "caption": "Mfano wa picha yenye mielekeo tofautitofauti",
+     "page": "36",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-16.jpg",
+     "printed_words": [],
+     "description": "Visiki viwili vya miti vyenye mizizi.",
+     "bytes": 32874,
+     "sha256": "0a2394c2754380dae83dce3a25b39b193e7f3048f817418bb31f1247d204f45b",
+     "width": 778,
+     "height": 387
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "17",
+     "caption": "Mfano wa picha yenye kuonesha uelekeo wa upepo",
+     "page": "36",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-17.jpg",
+     "printed_words": [],
+     "description": "Miti minne, ikiwemo minazi, iliyoinama upande mmoja kwa nguvu ya upepo.",
+     "bytes": 72795,
+     "sha256": "869347a5f289f9e822d8a63ad576174c1fea7c34d39f92b423f2b5238612e283",
+     "width": 849,
+     "height": 507
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "18",
+     "caption": "Matumizi ya mistari kuonesha umbali",
+     "page": "37",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-18.jpg",
+     "printed_words": [],
+     "description": "Chumba chenye kabati, meza, kitanda na dirisha; mistari yote inakutana katika nukta moja katikati.",
+     "bytes": 35988,
+     "sha256": "d7bd8e5325597095c0130e06215520dc3c90031422d3b1643674259d815ddf9b",
+     "width": 645,
+     "height": 395
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "19",
+     "caption": "Matumizi ya mistari kuonesha umbali kwa kutumia uwiano",
+     "page": "37",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-19.jpg",
+     "printed_words": [],
+     "description": "Safu mbili za nguzo ambazo zinaonekana fupi zaidi kadiri zinavyokuwa mbali.",
+     "bytes": 23451,
+     "sha256": "4645b41d529e9c412513f7108f91c68c02e31ded416f7fcc59d75db491661c29",
+     "width": 777,
+     "height": 429
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "20",
+     "caption": "Mfano wa picha zinazoonesha upande ambao mwanga unatokea",
+     "page": "38",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-20.jpg",
+     "printed_words": [],
+     "description": "Tufe, mche duara na pia, kila moja ikiwa na upande wenye kivuli na kivuli chake chini.",
+     "bytes": 45906,
+     "sha256": "a88b162f36ef18ef5fe9218160c8fcdbe9b2e446c7e0568ff6934949480083e5",
+     "width": 1031,
+     "height": 324
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "21",
+     "caption": "Mfano wa picha isiyo na mizania",
+     "page": "39",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-21.jpg",
+     "printed_words": [],
+     "description": "Miti miwili, jiwe na kilima vyote vikiwa upande wa kushoto wa picha.",
+     "bytes": 37874,
+     "sha256": "79c800c77be643705ed12a785bc4e0e7a424b2f11889c80ece59cbf894c3fec3",
+     "width": 967,
+     "height": 468
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "22",
+     "caption": "Mfano wa picha yenye mizania",
+     "page": "39",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-22.jpg",
+     "printed_words": [],
+     "description": "Barabara yenye miti pande zote mbili, kushoto na kulia.",
+     "bytes": 45771,
+     "sha256": "42f1c51749b8ec7c4f78d30259805ecd0187b9cf75512afbc39541ed87646377",
+     "width": 618,
+     "height": 409
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "23",
+     "caption": "Mfano wa picha inayoonesha matumizi sahihi ya rangi",
+     "page": "40",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-23.jpg",
+     "printed_words": [],
+     "description": "Picha ya rangi yenye nyumba mbili, ardhi ya rangi ya kahawia, majani na miti ya kijani, na anga la bluu lenye mawingu.",
+     "bytes": 76292,
+     "sha256": "cf3d2ddc383585c84fd93642f3f614cf2500bddc06ce6f06ca42b4fef0cb24dc",
+     "width": 959,
+     "height": 637
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "24",
+     "caption": "Mwonekano tofautitofauti wa unamu",
+     "page": "41",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-24.jpg",
+     "printed_words": [],
+     "description": "Miraba minne yenye unamu tofauti: nukta, mistari ya wima, mistari inayokingamana na mistari ya mshazari.",
+     "bytes": 64803,
+     "sha256": "9ba0cbaeaf83396f70b8839c11128b5b8194643529ce80cd4164751006687794",
+     "width": 804,
+     "height": 379
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "25",
+     "caption": "Unamu uliosababishwa na kivuli kizito ulivyoathiri mizania ya picha",
+     "page": "41",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-25.jpg",
+     "printed_words": [],
+     "description": "Duara mbili: la kushoto nusu yake ya chini ni nyeusi, la kulia ni tupu.",
+     "bytes": 15292,
+     "sha256": "fb7abedff8495d5cc2cde98f714caefca2d18596857d52f61d05cbfefbf45739",
+     "width": 477,
+     "height": 313
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "26",
+     "caption": "Unamu uliosababishwa na kivuli chepesi ulivyoathiri mizania ya picha",
+     "page": "41",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-26.jpg",
+     "printed_words": [],
+     "description": "Duara mbili: la kushoto ni tupu, la kulia limejaa nukta.",
+     "bytes": 25717,
+     "sha256": "c3acc25effda32dc36b02148faccf42e7e9b32739658f8926fc7a1f14972ab65",
+     "width": 772,
+     "height": 257
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "27",
+     "caption": "Mfano wa picha yenye mshikamano",
+     "page": "42",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-27.jpg",
+     "printed_words": [],
+     "description": "Chupa ya chai, kikombe chenye chai na sahani yenye mayai matatu juu ya meza.",
+     "bytes": 42601,
+     "sha256": "68abe149b013354a8ac6be4e74cb0ad174ebef9566ff9dec1e977841f51620f3",
+     "width": 391,
+     "height": 488
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "28",
+     "caption": "Mfano wa picha isiyo na mshikamano",
+     "page": "42",
+     "file": "arts-sports-std-05-km-pb-2025-ch-03-fig-28.jpg",
+     "printed_words": [],
+     "description": "Chupa ya chai, kikombe chenye chai na sindano ya hospitali juu ya meza.",
+     "bytes": 32693,
+     "sha256": "0d3db36ab8ecbb991ede6ed4de3d10c90cef1b9ea351774474d9bcb5dd813694",
+     "width": 332,
+     "height": 470
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "arts-sports-std-05-km-pb-2025-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Sura ya Nne",
+   "title": "Ufinyanzi",
+   "status": "verified",
+   "printed_pages": [
+    "44",
+    "57"
+   ],
+   "pages": [
+    {
+     "printed": "44",
+     "pdf": 1,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 2,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 3,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 4,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 5,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 6,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 7,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 8,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 9,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 10,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 11,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 12,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 13,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 14,
+     "source": 64
+    }
+   ],
+   "words": 2224,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-24-5. Sura ya Nne: Ufinyanzi, uk. 44–57. Athanas Inspires AI Textbook Library, arts-sports-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-04.md",
+     "bytes": 21277,
+     "sha256": "6372e7587d053899c5859e818d472c3829c9bbc0c77fff641780ecb1554f565d"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-04.pdf",
+     "bytes": 2559444,
+     "sha256": "830d70e77eb895c37a0488b40cce79b8e907519bb4037b7f9ad5ad345b2119f1"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Utangulizi",
+     "page": "44"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kufinyanga vyungu vya kuoteshea maua",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kufinyanga kwa njia ya kalibu",
+     "page": "44"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utiaji nakshi vyungu vya udongo",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Njia za kutia nakshi vyungu",
+     "page": "48"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "51"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uchomaji wa vyungu vya udongo",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hatua za uchomaji wa vyungu vya udongo katika tanuri la wazi",
+     "page": "52"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kung’arisha vifani",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Namna ya kutia glezi",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kuhifadhi vyungu vilivyochomwa",
+     "page": "54"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Usafi wa eneo la kazi",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi",
+     "page": "57"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "57"
+    },
+    {
+     "kind": "term",
+     "title": "Anuwai",
+     "page": "57"
+    },
+    {
+     "kind": "term",
+     "title": "Glezi",
+     "page": "57"
+    },
+    {
+     "kind": "term",
+     "title": "Kalibu",
+     "page": "57"
+    },
+    {
+     "kind": "term",
+     "title": "Kimori",
+     "page": "57"
+    },
+    {
+     "kind": "term",
+     "title": "Mbata",
+     "page": "57"
+    },
+    {
+     "kind": "term",
+     "title": "Patasi",
+     "page": "57"
+    },
+    {
+     "kind": "term",
+     "title": "Plasta",
+     "page": "57"
+    },
+    {
+     "kind": "term",
+     "title": "Shazia",
+     "page": "57"
+    },
+    {
+     "kind": "term",
+     "title": "Tanuri",
+     "page": "57"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Mfano wa kalibu la kutengenezea vyungu",
+     "page": "45",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-01.jpg",
+     "printed_words": [],
+     "description": "Nusu mbili za kalibu lenye umbo la chungu, zikiwa zimewekwa juu ya mchanga.",
+     "bytes": 78394,
+     "sha256": "6ef753c734a0ff416f0b75bd3d72e4819a7a67ff9ca0414d488d94c0c1c7ca0a",
+     "width": 1065,
+     "height": 608
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Chungu kilichobandikwa magazeti na kugawanywa katikati kwa kamba",
+     "page": "46",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-02.jpg",
+     "printed_words": [
+      "LEO"
+     ],
+     "description": "Chungu kilichofunikwa vipande vya magazeti, chenye kamba inayokigawanya katikati; magazeti mengine yako chini. Maneno mengine madogo kwenye magazeti hayasomeki.",
+     "bytes": 99513,
+     "sha256": "220c6cdf81ede6370fa6290e85e2dd0904d68724796ee9d793e063fa0a56345f",
+     "width": 966,
+     "height": 587
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Chungu kilichogawanywa kwa kamba katikati na kuanikwa kivulini",
+     "page": "47",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-03.jpg",
+     "printed_words": [],
+     "description": "Chungu chenye kamba katikati kikiwa chini ya kibanda cha nyasi chenye nguzo nne.",
+     "bytes": 109945,
+     "sha256": "a261f0e664dbed830987b5d098481882fc1f5dd37056b5678e6be71ea433d260",
+     "width": 1042,
+     "height": 741
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Chungu kilichotiwa nakshi kwa kuchomachoma na kuchimba",
+     "page": "48",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-04.jpg",
+     "printed_words": [],
+     "description": "Chungu chenye nakshi za maumbo ya almasi na heksagoni ndogo.",
+     "bytes": 22071,
+     "sha256": "062ca9e303956b62740c385b5d8b66ca2959a2b5e092e4397a44decb9202df6c",
+     "width": 677,
+     "height": 336
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Chungu kilichotiwa nakshi ya mikwaruzo",
+     "page": "49",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-05.jpg",
+     "printed_words": [],
+     "description": "Chungu chenye mistari ya mikwaruzo iliyozunguka kwa safu.",
+     "bytes": 29228,
+     "sha256": "510f76aadad4c1fd15e58b129af0d69451af9321a46846067cb9c04b92cb3060",
+     "width": 736,
+     "height": 412
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Chungu kilichotiwa nakshi ya michoro kwa rangi",
+     "page": "49",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-06.jpg",
+     "printed_words": [],
+     "description": "Chombo chenye shingo nyembamba, kilichopambwa kwa michoro myeusi ya maua.",
+     "bytes": 42717,
+     "sha256": "13c9f8c3050e25969540f4055b47d2435fb51623d910603b78bce20b27add694",
+     "width": 679,
+     "height": 554
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Chungu kilichotiwa nakshi kwa kutumia stensili",
+     "page": "50",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-07.jpg",
+     "printed_words": [],
+     "description": "Chungu chenye michoro myeusi ya maua.",
+     "bytes": 41149,
+     "sha256": "e9969eaee8903db06f61c0e92acedb10b1258c84d75c945d427d67644bdc42b9",
+     "width": 721,
+     "height": 461
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Chungu kilichotiwa nakshi kwa mapambo ya shanga",
+     "page": "50",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-08.jpg",
+     "printed_words": [],
+     "description": "Chungu chekundu chenye nyuzi za shanga zinazoning’inia kutoka shingoni.",
+     "bytes": 36347,
+     "sha256": "d45c50be20663fa22427cb75e1d61bd1a336da4f160a57e7de8bfbd3f8986a40",
+     "width": 726,
+     "height": 453
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Chungu kilichotiwa nakshi kwa rangi",
+     "page": "51",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-09.jpg",
+     "printed_words": [],
+     "description": "Chombo chenye mdomo mpana, kilichopakwa rangi ya njano, kahawia na nyeusi.",
+     "bytes": 48882,
+     "sha256": "89315c9772a10ae117365884fc12ed43a56c08719d1c96f520f8ad7cda5ddc95",
+     "width": 708,
+     "height": 544
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Mpangilio wa vyungu, kuni na majani katika tanuri la wazi",
+     "page": "52",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-10.jpg",
+     "printed_words": [],
+     "description": "Vyungu vimepangwa kati ya matabaka ya kuni na majani, juu ya ardhi.",
+     "bytes": 94854,
+     "sha256": "70e0c89c0138632a448d9836bfd009b0f99dc2324e5ac2366f10a4c8af34e3be",
+     "width": 866,
+     "height": 484
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Chungu kilichorembwa kwa michoro ya rangi za mafuta",
+     "page": "53",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-11.jpg",
+     "printed_words": [],
+     "description": "Chungu chenye nakshi za maumbo ya almasi yaliyopakwa rangi.",
+     "bytes": 31542,
+     "sha256": "3965ceb92ddaf2a0a25196b8a81b0270254b48a6ba91cd36ce193a015d4ffc49",
+     "width": 717,
+     "height": 375
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Chungu kilichokalishwa kwenye kata",
+     "page": "54",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-12.jpg",
+     "printed_words": [],
+     "description": "Chungu kikubwa kimewekwa juu ya kata kwenye pembe ya ukuta wa matofali.",
+     "bytes": 96220,
+     "sha256": "d57827eda10b0d47a67495aad7c686f27d64261dac16e0e7348573eb92574fde",
+     "width": 989,
+     "height": 588
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Kibebeo cha fito cha kuhifadhia na kusafirishia vyungu",
+     "page": "55",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-13.jpg",
+     "printed_words": [],
+     "description": "Vyungu vilivyotenganishwa kwa majani makavu ndani ya kibebeo cha fito kilichofungwa kwa kamba.",
+     "bytes": 123379,
+     "sha256": "e097efa8f6a5f3d829035f19b6f53c8844820e3b33d5027222baff533dba9e53",
+     "width": 1018,
+     "height": 710
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "14",
+     "caption": "Vyungu vilivyopangwa katika mtindo wa msonge",
+     "page": "56",
+     "file": "arts-sports-std-05-km-pb-2025-ch-04-fig-14.jpg",
+     "printed_words": [],
+     "description": "Vyungu vilivyopangwa juu kwa juu kwa umbo la piramidi, vikubwa chini na vidogo juu.",
+     "bytes": 46066,
+     "sha256": "47596de4164bbe729e685cba4642234e7696f49f6bb952372f2586f8c78fee72",
+     "width": 792,
+     "height": 511
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "arts-sports-std-05-km-pb-2025-ch-05",
+   "kind": "chapter",
+   "number": 5,
+   "label": "Sura ya Tano",
+   "title": "Utengenezaji wa maumbo sahili",
+   "status": "verified",
+   "printed_pages": [
+    "58",
+    "69"
+   ],
+   "pages": [
+    {
+     "printed": "58",
+     "pdf": 1,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 2,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 3,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 4,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 5,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 6,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 7,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 8,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 9,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 10,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 11,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 12,
+     "source": 76
+    }
+   ],
+   "words": 1771,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-24-5. Sura ya Tano: Utengenezaji wa maumbo sahili, uk. 58–69. Athanas Inspires AI Textbook Library, arts-sports-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-05.md",
+     "bytes": 19199,
+     "sha256": "20196cb2db8603fa5f1bd00c220596138d7ca0490ba39682d6f6bf2619979f56"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-05.pdf",
+     "bytes": 1884400,
+     "sha256": "d85ff0108bc31078793f391117ded49f4fd5e8addc733eea247527078ec5e281"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Utangulizi",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kutengeneza bahasha, mifuko na makasha kwa kutumia makunzi ya karatasi",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Jinsi ya kuandaa karatasi kwa ajili ya kutengeneza bahasha, mifuko na makasha",
+     "page": "58"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utengenezaji wa bahasha na mifuko",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hatua za kutengeneza bahasha",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hatua za kutengeneza mifuko ya karatasi",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "64"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hatua za kutengeneza makasha",
+     "page": "65"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "65"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utengenezaji wa vikapu kwa kutumia makunzi mbalimbali",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Makunzi ya karatasi",
+     "page": "66"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hatua za kutengeneza vikapu kwa kutumia makunzi ya karatasi",
+     "page": "66"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Makunzi ya kamba za nailoni au kamba za katani",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Hatua za kutengeneza vikapu kwa kutumia kamba za katani au nailoni",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Faida za kutengeneza maumbo sahili",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "69"
+    },
+    {
+     "kind": "term",
+     "title": "Kigezo",
+     "page": "69"
+    },
+    {
+     "kind": "term",
+     "title": "Makunzi",
+     "page": "69"
+    },
+    {
+     "kind": "term",
+     "title": "Sahili",
+     "page": "69"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Bahasha katika maumbo mbalimbali",
+     "page": "59",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-01.jpg",
+     "printed_words": [],
+     "description": "Michoro ya bahasha tatu za maumbo tofauti.",
+     "bytes": 24530,
+     "sha256": "a2b8cdd69c668ff4d8aabf83f8a27227109b79c414bf9c82e656b0ff85b539cf",
+     "width": 622,
+     "height": 274
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Mifuko katika maumbo mbalimbali",
+     "page": "59",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-02.jpg",
+     "printed_words": [],
+     "description": "Michoro ya mifuko mitatu ya karatasi ya maumbo tofauti, mmoja wenye tundu za kushikia na mwingine wenye kamba.",
+     "bytes": 22962,
+     "sha256": "06c17b291518fdb7090b83eaae0e647964f116f6f01a1c25dcaed07d52990361",
+     "width": 705,
+     "height": 236
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Mfano wa kigezo cha kutengeneza bahasha",
+     "page": "60",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-03.jpg",
+     "printed_words": [],
+     "description": "Vigezo viwili vya bahasha: kimoja kimenyooshwa na kingine upande wa kushoto umekunjwa.",
+     "bytes": 16971,
+     "sha256": "bf3d3aff684195bb18a94944992bcc67593927548e44fa14095b1276124ec66c",
+     "width": 837,
+     "height": 252
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Kigezo cha bahasha chenye pande nne",
+     "page": "60",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-04.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Kigezo cha bahasha chenye pande zilizopewa namba: 1 juu, 2 chini, 3 kushoto na 4 kulia.",
+     "bytes": 15271,
+     "sha256": "335c2c9279126db7ee1e4a887c2b9732ef4e73d93d9d3308d3ee413d8560a173",
+     "width": 619,
+     "height": 328
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Pande namba 3 na 4 za bahasha zikiwa zimekunjwa",
+     "page": "61",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-05.jpg",
+     "printed_words": [
+      "3",
+      "4"
+     ],
+     "description": "Bahasha ambayo pande namba 3 na 4 zimekunjwa kuelekea ndani.",
+     "bytes": 16315,
+     "sha256": "22f7fd64015695b1bc09e3ad52c9ea23bbc985832ced82286ff72c98bbfc87e0",
+     "width": 713,
+     "height": 336
+    },
+    {
+     "label": "Kielelezo Na.",
+     "number": "6",
+     "caption": "Upande namba 2 wa bahasha ukiwa umekunjwa",
+     "page": "61",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-06.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Bahasha yenye upande namba 2 umekunjwa juu ya namba 3 na 4; upande namba 1 uko juu.",
+     "bytes": 16678,
+     "sha256": "b0a9fd94551fd71dca1f4569b57696e0c92ea02464fcd18d2f976dc8140e40eb",
+     "width": 525,
+     "height": 304
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Pande namba 2, 3 na 4 za bahasha zikiwa zimeunganishwa",
+     "page": "61",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-07.jpg",
+     "printed_words": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "description": "Bahasha yenye pande 2, 3 na 4 zilizounganishwa; mfuniko namba 1 uko wazi juu.",
+     "bytes": 18022,
+     "sha256": "875f2a652646ddda4ec7034e323bb8cbb14bd0b25c8db89f43632f6846934c59",
+     "width": 701,
+     "height": 360
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Kipande cha karatasi chenye umbo la mstatili",
+     "page": "62",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-08.jpg",
+     "printed_words": [],
+     "description": "Kipande cha karatasi ya kahawia chenye umbo la mstatili.",
+     "bytes": 9339,
+     "sha256": "42078e448bc26c2d75cd4ae053f00ea43f6ade12a451d7207ceb55778c4df9bb",
+     "width": 394,
+     "height": 244
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Namna ya kukunja karatasi pande mbili",
+     "page": "62",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-09.jpg",
+     "printed_words": [],
+     "description": "Karatasi yenye mstari katikati na mishale miwili inayoonesha pande za kushoto na kulia zikikunjwa kuelekea ndani.",
+     "bytes": 13852,
+     "sha256": "960b3dac175b2b792b6ae2ce2c549117bafe4feedd080fed074ceb6df6ec8543",
+     "width": 714,
+     "height": 319
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Pande mbili za karatasi zilizounganishwa kwa gundi",
+     "page": "63",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-10.jpg",
+     "printed_words": [],
+     "description": "Karatasi ambayo pande zake mbili zimekutana katikati na kuunganishwa.",
+     "bytes": 18463,
+     "sha256": "c5a37e0e0725bf00cf01c470ee8cbb9b3594d93e8f788ee05e5414595e10fccc",
+     "width": 721,
+     "height": 456
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Namna ya kukunja upande wa chini wa mfuko",
+     "page": "63",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-11.jpg",
+     "printed_words": [],
+     "description": "Michoro miwili: upande wa chini unakunjwa juu, kisha unafunguliwa na kubaki alama ya mkunjo.",
+     "bytes": 26033,
+     "sha256": "c485cb4880074fbd7dbf292a294a82dde87e69fb13616de3e923e43ea930f13d",
+     "width": 662,
+     "height": 425
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Namna ya kukunja mfuko wa karatasi mtindo wa pembetatu",
+     "page": "64",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-12.jpg",
+     "printed_words": [],
+     "description": "Mfuko ambao upande wa chini umekunjwa kwa mtindo wa pembetatu.",
+     "bytes": 21991,
+     "sha256": "e1a6f844010836451f184c41fe02a6b6e1d44e36caddb04b88ddf417d4e444d5",
+     "width": 703,
+     "height": 500
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Namna ya kudhibiti upande wa chini wa mfuko wa karatasi",
+     "page": "64",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-13.jpg",
+     "printed_words": [],
+     "description": "Michoro miwili: pande za chini zinakunjwa kuelekea katikati kufuata mishale, kisha zikiwa zimeunganishwa.",
+     "bytes": 34194,
+     "sha256": "68cf0520a2edd974651bd1764547d4ab318a3f8726413384eea0d0786311d3a9",
+     "width": 687,
+     "height": 443
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "14",
+     "caption": "Makasha ya karatasi yenye ukubwa tofauti",
+     "page": "65",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-14.jpg",
+     "printed_words": [],
+     "description": "Makasha mawili ya karatasi ya ukubwa tofauti, moja likiwa na mfuniko ulio wazi.",
+     "bytes": 20753,
+     "sha256": "d77f0632a98dbd42d2a00875e26ffc583741a695c676fa39a5061afeb8b625d7",
+     "width": 860,
+     "height": 305
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "15",
+     "caption": "Umbo la kasha la karatasi lililo tayari",
+     "page": "65",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-15.jpg",
+     "printed_words": [],
+     "description": "Kasha lenye vifuniko vinne vilivyofunguliwa.",
+     "bytes": 26607,
+     "sha256": "21475d65ffdaed9a75d9c94c72ca5d1b2edd95e89686829a7ce0498403ec5601",
+     "width": 760,
+     "height": 432
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "16",
+     "caption": "Kikapu kilichotengenezwa kwa makunzi ya karatasi",
+     "page": "66",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-16.jpg",
+     "printed_words": [],
+     "description": "Kikapu cha karatasi za kijani na njano chenye mkono na maua ya njano.",
+     "bytes": 30552,
+     "sha256": "f1539ff973c5dc59f90d5744522ddd65ce1aae41a308ac6419150c92a5e5bc24",
+     "width": 671,
+     "height": 463
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "17",
+     "caption": "Kikapu kilichotengenezwa kwa makunzi ya kamba za katani",
+     "page": "67",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-17.jpg",
+     "printed_words": [],
+     "description": "Kikapu cha mviringo kilichofumwa kwa kamba za katani.",
+     "bytes": 20966,
+     "sha256": "ccdfccb0e281a9aee2d3000c1a9ffa0b8eee752de3050d2d0f0005dfaf4c5b87",
+     "width": 300,
+     "height": 262
+    },
+    {
+     "label": "Kielelezo namba.",
+     "number": "18",
+     "caption": "Kikapu kilichotengenezwa kwa makunzi ya kamba za nailoni",
+     "page": "67",
+     "file": "arts-sports-std-05-km-pb-2025-ch-05-fig-18.jpg",
+     "printed_words": [],
+     "description": "Kikapu chenye mikono miwili, cha rangi nyekundu, nyeupe na kijani.",
+     "bytes": 22197,
+     "sha256": "1306a1dafabe73cd539d12b38c58fc3e9f29e1d4378ae289d32b9dc92f1c3db1",
+     "width": 324,
+     "height": 253
+    }
+   ],
+   "notes": [
+    {
+     "page": "66",
+     "note": "“kilichotengezwa”: Imechapishwa hivyo katika kitabu."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-05-km-pb-2025-ch-06",
+   "kind": "chapter",
+   "number": 6,
+   "label": "Sura ya Sita",
+   "title": "Mazoezi ya viungo na michezo ya asili",
+   "status": "verified",
+   "printed_pages": [
+    "70",
+    "81"
+   ],
+   "pages": [
+    {
+     "printed": "70",
+     "pdf": 1,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 2,
+     "source": 78
+    },
+    {
+     "printed": "72",
+     "pdf": 3,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 4,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 5,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 6,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 7,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 8,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 9,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 10,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 11,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 12,
+     "source": 88
+    }
+   ],
+   "words": 1815,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-24-5. Sura ya Sita: Mazoezi ya viungo na michezo ya asili, uk. 70–81. Athanas Inspires AI Textbook Library, arts-sports-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-06.md",
+     "bytes": 16766,
+     "sha256": "51fa217e87c8a7e9242c5413e35437896b8b7c42231cd1ce8664cf483ad6b523"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-06.pdf",
+     "bytes": 1955556,
+     "sha256": "3908a06444184be8a5ab3136b712402ea8c685e66e2ca23c0d772f0ddee7247e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Utangulizi",
+     "page": "70"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mazoezi ya viungo",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mazoezi ya kuboresha nguvu na kasi",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mazoezi ya kuboresha nguvu",
+     "page": "70"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "71"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mazoezi ya kujenga kasi",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Michezo ya asili",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mchezo wa kuvuta kamba",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vifaa vya mchezo",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sheria na kanuni za mchezo",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mbinu za kushinda mchezo",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Faida za mchezo wa kuvuta kamba",
+     "page": "80"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "81"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Kufanya zoezi la kuchuchumaa",
+     "page": "71",
+     "file": "arts-sports-std-05-km-pb-2025-ch-06-fig-01.jpg",
+     "printed_words": [],
+     "description": "Mvulana akiwa amesimama wima, kisha akiwa amechuchumaa huku amekunja mikono mbele ya kifua.",
+     "bytes": 41023,
+     "sha256": "32ea19a540bc15de7e5d7e05fac903a5258fa8053feb37b90d7f9dcbc6eab658",
+     "width": 740,
+     "height": 542
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Kufanya zoezi la kunyanyua magoti juu",
+     "page": "72",
+     "file": "arts-sports-std-05-km-pb-2025-ch-06-fig-02.jpg",
+     "printed_words": [],
+     "description": "Mvulana akiinua goti moja juu kisha goti lingine huku akikimbia mahali pamoja.",
+     "bytes": 50392,
+     "sha256": "e24df6853d9597ae5b5902a09a0f7e2a63dd76c525ac05185ff2d2d855c76f6d",
+     "width": 933,
+     "height": 501
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Kufanya zoezi la kujiinua kwa mikono",
+     "page": "73",
+     "file": "arts-sports-std-05-km-pb-2025-ch-06-fig-03.jpg",
+     "printed_words": [],
+     "description": "Mvulana akifanya zoezi la kujiinua: mikono ikiwa imenyooka, kisha mwili ukiwa karibu na sakafu.",
+     "bytes": 29885,
+     "sha256": "83d14f025c534120913a5c5973654c67a1d7fdab84cd1f270002683486f4aa41",
+     "width": 811,
+     "height": 348
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Kufanya zoezi la kujiegemeza kwa mikono",
+     "page": "73",
+     "file": "arts-sports-std-05-km-pb-2025-ch-06-fig-04.jpg",
+     "printed_words": [],
+     "description": "Mvulana amelala kifudifudi akiegemea viwiko na vidole vya miguu huku mwili umenyooka.",
+     "bytes": 27280,
+     "sha256": "43704ab321fc239921e71253ced8b1a9b08db257698a8d5dc012884a842da2a9",
+     "width": 859,
+     "height": 284
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Kufanya zoezi la mikimbio mifupi ya kasi",
+     "page": "74",
+     "file": "arts-sports-std-05-km-pb-2025-ch-06-fig-05.jpg",
+     "printed_words": [],
+     "description": "Msichana na mvulana wakikimbia kwa kasi kwenye njia ya kukimbilia.",
+     "bytes": 46469,
+     "sha256": "6a20397a379081d51e68e7849f64b0d5c92dc91261dbbae62147d0f08eb30036",
+     "width": 817,
+     "height": 490
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Kufanya zoezi la mbio za kwenda na kurudi",
+     "page": "75",
+     "file": "arts-sports-std-05-km-pb-2025-ch-06-fig-06.jpg",
+     "printed_words": [],
+     "description": "Mvulana akikimbia kati ya koni nne nyekundu. Mishale miwili yenye nukta inaonesha njia ya kwenda upande wa kulia na ya kurudi upande wa kushoto.",
+     "bytes": 27332,
+     "sha256": "44e28ecc82f50d7f817d4901e122cf80a74c2d589546de489943bebecdf7b0eb",
+     "width": 910,
+     "height": 342
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Kufanya zoezi la kuruka kwa miguu miwili",
+     "page": "76",
+     "file": "arts-sports-std-05-km-pb-2025-ch-06-fig-07.jpg",
+     "printed_words": [],
+     "description": "Hatua tatu za mvulana: amekunja magoti kidogo, ameruka juu huku mikono ikiwa mbele, kisha ametua akiwa amechuchumaa.",
+     "bytes": 30693,
+     "sha256": "50c494d1a3e8258abea4692dab36d8edf715b127f5e6ebb256b51a688128cc91",
+     "width": 849,
+     "height": 446
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Kufanya zoezi la kuruka kamba",
+     "page": "77",
+     "file": "arts-sports-std-05-km-pb-2025-ch-06-fig-08.jpg",
+     "printed_words": [],
+     "description": "Mvulana akiruka kamba: kwanza kamba ikiwa juu ya kichwa, kisha ikiwa chini ya miguu.",
+     "bytes": 46070,
+     "sha256": "b622c7e5dc1ab00140f6d4dad46ad58cfaf80710b35ed439a634b234f6cc6b29",
+     "width": 925,
+     "height": 519
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Timu zikiwa tayari kuvuta kamba",
+     "page": "79",
+     "file": "arts-sports-std-05-km-pb-2025-ch-06-fig-09.jpg",
+     "printed_words": [],
+     "description": "Timu mbili za wavulana watatu watatu wakishika kamba moja yenye alama nyekundu katikati, juu ya mstari mweupe uliochorwa ardhini. Timu moja imevaa fulana za njano na nyingine za bluu.",
+     "bytes": 74431,
+     "sha256": "8437b7529a516634ad25d9d22724fb2e0522a3ee903b33d8fb66d9c291f0870f",
+     "width": 1063,
+     "height": 362
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Mkao wa miguu katika kuvuta kamba",
+     "page": "80",
+     "file": "arts-sports-std-05-km-pb-2025-ch-06-fig-10.jpg",
+     "printed_words": [],
+     "description": "Wavulana sita waliovaa fulana za waridi na suruali nyekundu wakivuta kamba kwa mstari mmoja, kila mmoja ameweka mguu mmoja mbele na mwingine nyuma.",
+     "bytes": 101845,
+     "sha256": "55f49f841093055a3c4b41694d3be5e2eb875fb7d88767c50807f9208db6ea51",
+     "width": 1066,
+     "height": 575
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "arts-sports-std-05-km-pb-2025-ch-07",
+   "kind": "chapter",
+   "number": 7,
+   "label": "Sura ya Saba",
+   "title": "Michezo ya kisasa",
+   "status": "verified",
+   "printed_pages": [
+    "82",
+    "103"
+   ],
+   "pages": [
+    {
+     "printed": "82",
+     "pdf": 1,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 2,
+     "source": 90
+    },
+    {
+     "printed": "84",
+     "pdf": 3,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 4,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 5,
+     "source": 93
+    },
+    {
+     "printed": "87",
+     "pdf": 6,
+     "source": 94
+    },
+    {
+     "printed": "88",
+     "pdf": 7,
+     "source": 95
+    },
+    {
+     "printed": "89",
+     "pdf": 8,
+     "source": 96
+    },
+    {
+     "printed": "90",
+     "pdf": 9,
+     "source": 97
+    },
+    {
+     "printed": "91",
+     "pdf": 10,
+     "source": 98
+    },
+    {
+     "printed": "92",
+     "pdf": 11,
+     "source": 99
+    },
+    {
+     "printed": "93",
+     "pdf": 12,
+     "source": 100
+    },
+    {
+     "printed": "94",
+     "pdf": 13,
+     "source": 101
+    },
+    {
+     "printed": "95",
+     "pdf": 14,
+     "source": 102
+    },
+    {
+     "printed": "96",
+     "pdf": 15,
+     "source": 103
+    },
+    {
+     "printed": "97",
+     "pdf": 16,
+     "source": 104
+    },
+    {
+     "printed": "98",
+     "pdf": 17,
+     "source": 105
+    },
+    {
+     "printed": "99",
+     "pdf": 18,
+     "source": 106
+    },
+    {
+     "printed": "100",
+     "pdf": 19,
+     "source": 107
+    },
+    {
+     "printed": "101",
+     "pdf": 20,
+     "source": 108
+    },
+    {
+     "printed": "102",
+     "pdf": 21,
+     "source": 109
+    },
+    {
+     "printed": "103",
+     "pdf": 22,
+     "source": 110
+    }
+   ],
+   "words": 3510,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-24-5. Sura ya Saba: Michezo ya kisasa, uk. 82–103. Athanas Inspires AI Textbook Library, arts-sports-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-07.md",
+     "bytes": 30453,
+     "sha256": "323b6be23e5eaac8c47639853d3acbab492c69e956974eb97d372bcaa3fc346d"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-km-pb-2025-ch-07.pdf",
+     "bytes": 3702327,
+     "sha256": "c72d8b6411d4406d94b849cb92858a250f5b953d7c80306f09ae62aee78e98b8"
+    }
+   },
+   "topics": [
+    {
+     "kind": "task",
+     "title": "Utangulizi",
+     "page": "82"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mpira wa miguu",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vifaa",
+     "page": "83"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Stadi za msingi katika mpira wa miguu",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Pasi fupi",
+     "page": "84"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Pasi ndefu",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "85"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "86"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "87"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "88"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "89"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sheria za msingi za mpira wa miguu",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "89"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "90"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mikakati ya kuimarisha stadi za uchezaji wa mpira wa miguu",
+     "page": "90"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa kucheza mpira wa miguu",
+     "page": "90"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nne",
+     "page": "91"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Netiboli",
+     "page": "91"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Vifaa",
+     "page": "93"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tano",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Stadi za msingi katika mchezo wa netiboli",
+     "page": "93"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Pasi ya kifua",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "94"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Pasi ya mdundo",
+     "page": "94"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "95"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Pasi ya juu",
+     "page": "95"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 10",
+     "page": "96"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 11",
+     "page": "97"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 12",
+     "page": "98"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 13",
+     "page": "99"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 14",
+     "page": "100"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la sita",
+     "page": "100"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sheria za msingi za netiboli",
+     "page": "101"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la saba",
+     "page": "101"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mikakati ya kuimarisha stadi za netiboli",
+     "page": "101"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 15",
+     "page": "102"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Umuhimu wa kucheza netiboli",
+     "page": "102"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nane",
+     "page": "103"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Vifaa vya mchezo wa mpira wa miguu",
+     "page": "83",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-01.jpg",
+     "printed_words": [
+      "Mpira wa miguu",
+      "Viatu vya mpira",
+      "Gadi za miguu",
+      "Soksi",
+      "Glovu za golikipa",
+      "Jezi"
+     ],
+     "description": "Picha sita zenye majina chini yake: mpira wa miguu, viatu vya mpira (vinaonekana upande na chini), gadi za miguu mbili, soksi mbili, glovu za golikipa na jezi pamoja na kaptura yenye namba 5.",
+     "bytes": 130746,
+     "sha256": "55239462169e242322128ebd39d72cded7d9c2d565da4e8cc4247df785f9fe3c",
+     "width": 1058,
+     "height": 894
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Kutoa pasi fupi",
+     "page": "84",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-02.jpg",
+     "printed_words": [],
+     "description": "Mvulana akipiga mpira kwa sehemu ya ndani ya mguu. Katika picha ya pili mshale unaonesha mpira ukienda mbele.",
+     "bytes": 53638,
+     "sha256": "48af7d08058d869298bf178f99820bfea8cb765df20436dbf6e4bd7212e2e8ff",
+     "width": 1011,
+     "height": 581
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Kupiga pasi ndefu",
+     "page": "85",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-03.jpg",
+     "printed_words": [],
+     "description": "Mguu uliovaa kiatu cha mpira karibu na mpira. Mstari wenye nukta nyeupe unaonesha sehemu ya juu ya mguu inayogusa mpira.",
+     "bytes": 45795,
+     "sha256": "0f5d8c67e036f2a5eeecae4b26cfa8acaeed42e78e346e669c77ec25e1bb0317",
+     "width": 936,
+     "height": 555
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Kupokea mpira kwa mguu, paja na kifua",
+     "page": "86",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-04.jpg",
+     "printed_words": [],
+     "description": "Mvulana akipokea mpira kwa njia tatu: kwa mguu, kwa paja na kwa kifua.",
+     "bytes": 48809,
+     "sha256": "4dec1145c886110869b1df2531245ac74ee7df2451c12e64e5d50cbc72e72808",
+     "width": 899,
+     "height": 432
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Kukokota mpira",
+     "page": "86",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-05.jpg",
+     "printed_words": [],
+     "description": "Mvulana akiutembeza mpira kwa miguu uwanjani.",
+     "bytes": 28725,
+     "sha256": "7e7a6719941eb7dcfde71a7d85fb00bb4cc2629e2d92014d501e62bad5399eaa",
+     "width": 717,
+     "height": 434
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Kupiga shuti",
+     "page": "87",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-06.jpg",
+     "printed_words": [],
+     "description": "Mchezaji akipiga mpira kuelekea golini huku golikipa akijiandaa kuudaka.",
+     "bytes": 84637,
+     "sha256": "4405fe30ac6ac25f4cac433c5ceaef58ce9d65f3f8ea42d9fdc311783da2be38",
+     "width": 981,
+     "height": 597
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Mchezaji akimkaba mpinzani",
+     "page": "88",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-07.jpg",
+     "printed_words": [],
+     "description": "Wavulana wawili: mmoja anakokota mpira na mwingine anamkaba.",
+     "bytes": 85680,
+     "sha256": "ed300b719c0c7c1b6a1c318337be8b91af9e1defb44b2533d7be07b77d9eded1",
+     "width": 979,
+     "height": 704
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Nafasi za uchezaji katika netiboli",
+     "page": "92",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-08.jpg",
+     "printed_words": [
+      "WD",
+      "GA",
+      "GK",
+      "C",
+      "GS",
+      "GD",
+      "WA"
+     ],
+     "description": "Mchoro wa uwanja wa netiboli uliogawanywa katika sehemu tatu. Sehemu ya kushoto ina nusu duara la goli lenye GK, WD juu na GD chini. Sehemu ya katikati ina duara dogo lenye C. Sehemu ya kulia ina GA juu, WA chini na GS ndani ya nusu duara la goli.",
+     "bytes": 36012,
+     "sha256": "bbd3bf3ec189db2f315e743c075b044707893382780630444922ab989f9c6484",
+     "width": 1052,
+     "height": 552
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Vifaa vya mchezo wa netiboli",
+     "page": "93",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-09.jpg",
+     "printed_words": [
+      "Mpira wa netiboli",
+      "ALL PURPOSE NETBALL",
+      "Viatu vya michezo",
+      "Vizibao",
+      "C",
+      "GS",
+      "GD",
+      "WD",
+      "WA",
+      "GK",
+      "GA"
+     ],
+     "description": "Picha tatu: mpira wa netiboli wenye maandishi NETBALL, jozi ya viatu vya michezo, na vizibao saba vya bluu vyenye herufi za nafasi (mstari wa juu C, GS, GD; mstari wa chini WD, WA, GK, GA).",
+     "bytes": 70636,
+     "sha256": "4188e7b32ff4df225770c01297ce2682df3b870cf21d3d416e61414d1d1c5e4e",
+     "width": 1050,
+     "height": 439
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Kufanya zoezi la pasi ya kifua",
+     "page": "94",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-10.jpg",
+     "printed_words": [],
+     "description": "Wachezaji wawili wanaotazamana. Mshale unaonesha mpira ukitoka mikononi mwa mmoja kwenda kwa mwingine katika usawa wa kifua.",
+     "bytes": 54995,
+     "sha256": "5ef1ddada4f7ab0fdc09b6eb09965e0b8f7b3682bbc138458a45cdf33b149f11",
+     "width": 950,
+     "height": 520
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Kufanya zoezi la pasi ya mdundo",
+     "page": "95",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-11.jpg",
+     "printed_words": [],
+     "description": "Mchezaji akiudundisha mpira chini. Mishale inaonesha mpira ukishuka hadi sakafuni kisha ukipanda.",
+     "bytes": 51978,
+     "sha256": "1e810673c4a308ec1fdd4a93523fe23b9198c7fcf060757a1ecf89c59f59763b",
+     "width": 1035,
+     "height": 561
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Kufanya zoezi la pasi ya juu",
+     "page": "96",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-12.jpg",
+     "printed_words": [],
+     "description": "Wachezaji watatu: wa kwanza anarusha mpira kutoka juu ya kichwa, wa kati ameinua mikono, na wa tatu anaruka kuudaka. Mshale mwekundu unaonesha mpira ukipita juu.",
+     "bytes": 66339,
+     "sha256": "681546fbcbcb5933546537cc38731f47231c2aaa6c539226a0c8c14c5aad6a83",
+     "width": 1067,
+     "height": 638
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Kupokea mpira kwa mikono miwili au mmoja",
+     "page": "97",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-13.jpg",
+     "printed_words": [
+      "GS"
+     ],
+     "description": "Picha mbili: mchezaji akipokea mpira kwa mikono miwili, na mchezaji mwenye herufi GS kifuani akipokea mpira kwa mkono mmoja.",
+     "bytes": 80870,
+     "sha256": "067ffb830da2911e57f02812166a37b089c328abd4902bba03a826a3c83b4ec1",
+     "width": 1075,
+     "height": 635
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "14",
+     "caption": "Kubadili mwelekeo",
+     "page": "98",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-14.jpg",
+     "printed_words": [],
+     "description": "Mchezaji aliyeshika mpira akionekana katika mikao mitatu ya kugeukia kushoto, mbele na kulia. Mistari ya duara yenye nukta na mishale inaonesha mwendo wa miguu.",
+     "bytes": 49451,
+     "sha256": "8569e8d66af63a83f0bf6d8ddc969b302a279a259b47c04ba68d1baad9974881",
+     "width": 808,
+     "height": 488
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "15",
+     "caption": "Kurusha mpira kwenye wavu",
+     "page": "99",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-15.jpg",
+     "printed_words": [],
+     "description": "Mchezaji akiwa ameshika mpira juu ya kichwa, kisha akiruka na kuurusha kuelekea wavu uliopo juu ya mlingoti. Mishale myekundu inaonesha kuruka juu na njia ya mpira.",
+     "bytes": 64878,
+     "sha256": "2910a881d400145d592252ed91a9eebab0a131d359a48bc8c3344f5d87c740b5",
+     "width": 942,
+     "height": 912
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "16",
+     "caption": "Kukaba katika netiboli",
+     "page": "100",
+     "file": "arts-sports-std-05-km-pb-2025-ch-07-fig-16.jpg",
+     "printed_words": [],
+     "description": "Mchezaji mmoja ameshika mpira na mwingine anamkaba kwa mikono iliyonyooshwa, karibu na mlingoti wa wavu.",
+     "bytes": 50205,
+     "sha256": "9ee12e1e9d5825dadd0bf38fb127bcf89ec5feed3e33c749df8b00200871217d",
+     "width": 892,
+     "height": 544
+    }
+   ],
+   "notes": [
+    {
+     "page": "100",
+     "note": "“netboli”: Imechapishwa hivyo katika kitabu."
+    }
+   ]
+  },
+  {
+   "id": "arts-sports-std-05-km-pb-2025-sec-08",
+   "kind": "section",
+   "number": 8,
+   "label": null,
+   "title": "Jaribio",
+   "status": "verified",
+   "printed_pages": [
+    "104",
+    "106"
+   ],
+   "pages": [
+    {
+     "printed": "104",
+     "pdf": 1,
+     "source": 111
+    },
+    {
+     "printed": "105",
+     "pdf": 2,
+     "source": 112
+    },
+    {
+     "printed": "106",
+     "pdf": 3,
+     "source": 113
+    }
+   ],
+   "words": 597,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Sanaa na Michezo Kitabu cha Mwanafunzi Darasa la Tano. Toleo la Kwanza 2025. ISBN 978-9912-765-24-5. Jaribio, uk. 104–106. Athanas Inspires AI Textbook Library, arts-sports-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "arts-sports-std-05-km-pb-2025-sec-08.md",
+     "bytes": 5305,
+     "sha256": "f5e63bcf09b853db9943207ef9eb577b9fd2de6932e24ab95fd8ce89e21bc6ad"
+    },
+    "pdf": {
+     "name": "arts-sports-std-05-km-pb-2025-sec-08.pdf",
+     "bytes": 477069,
+     "sha256": "89aee680b510085d4b83e4c141dca82ceef3a0a520635cefa8ff0c391bd8a883"
+    }
+   },
+   "topics": [],
+   "figures": [],
+   "notes": []
+  }
+ ],
+ "quality": {
+  "pages_checked": 113,
+  "figures_checked": 101,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Maelezo ya picha yameandikwa kwa msaada wa AI kwa kuangalia kila kielelezo. Si maandishi ya TET na yamewekewa alama kwenye faili.",
+   "Maneno madogo yaliyo ndani ya picha yameorodheshwa pale tu yanapohitajika ili kuelewa kielelezo.",
+   "Nakala ya chanzo haina jalada la nyuma.",
+   "Maelezo machache madogo sana ndani ya picha hayasomeki (alama kwenye jezi, maandishi pembeni ya mpira wa netiboli, na maandishi ya gazeti kwenye chungu)."
+  ],
+  "machine_agreement": {
+   "words": 18221,
+   "read_alike_by_two_programs": 16485,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-29",
+   "pages": [
+    "3",
+    "14",
+    "26",
+    "36",
+    "38",
+    "54",
+    "65",
+    "75",
+    "91",
+    "92",
+    "96",
+    "105"
+   ],
+   "words": 2084,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 98,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "summary": "Toleo la kwanza la umma."
+  }
+ ]
+}
