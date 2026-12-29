@@ -1,0 +1,2344 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "geography-environment-std-05-km-pb-2025",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-29",
+ "identity": {
+  "title": "Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tano",
+  "subject": "geography-environment",
+  "subject_name": "Jiografia na Mazingira",
+  "medium": "km",
+  "language": "sw",
+  "level": "std-05",
+  "level_name": "Darasa la Tano",
+  "resource_type": "pb",
+  "resource_type_name": "Kitabu cha Mwanafunzi",
+  "publisher": "Taasisi ya Elimu Tanzania",
+  "year": 2025,
+  "publication": "Toleo la kwanza 2025",
+  "edition": "Toleo la kwanza 2025",
+  "isbn": "978-9912-765-12-2",
+  "syllabus": "2023",
+  "approval": {
+   "number": "2057",
+   "date": "31 Mei 2025",
+   "designation": "Kitabu cha Kiada cha Darasa la Tano"
+  }
+ },
+ "rights": {
+  "notice": "© Taasisi ya Elimu Tanzania 2025",
+  "holder": "Taasisi ya Elimu Tanzania",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Taasisi ya Elimu Tanzania (2025). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tano. Toleo la kwanza 2025. ISBN 978-9912-765-12-2. Athanas Inspires AI Textbook Library, geography-environment-std-05-km-pb-2025, toleo 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "JIOGRAFIA NA MAZINGIRA DRS 5.pdf",
+    "sha256": "1f4b271da6548c86b1412d6a444fe7cd957f069fb2a0408e587eb266b24871a6",
+    "bytes": 21517092,
+    "pages": 93
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 93,
+ "complete": true,
+ "figures_pack": {
+  "name": "geography-environment-std-05-km-pb-2025-figures.zip",
+  "files": 33,
+  "cover": {
+   "file": "geography-environment-std-05-km-pb-2025-cover.jpg",
+   "bytes": 63480,
+   "sha256": "d73cfdc3efbd5b60f936f8627336c6c1b0533cfc3899bdb158ce4a0868ba7e7e",
+   "width": 520,
+   "height": 736
+  },
+  "bytes": 5855868,
+  "sha256": "13f71d437e1f0e431225e4690fcaec26d764ebcdebaf47c83de146fc93f0f5ec"
+ },
+ "parts": [
+  {
+   "id": "geography-environment-std-05-km-pb-2025-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Kurasa za mwanzo",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "vi"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    }
+   ],
+   "words": 650,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tano. Toleo la kwanza 2025. ISBN 978-9912-765-12-2. Athanas Inspires AI Textbook Library, geography-environment-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-km-pb-2025-front.md",
+     "bytes": 7375,
+     "sha256": "2250d73b457fae8a5c65be4b0942d6197a36b1c01c54125be83ae2cc07865ee5"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-km-pb-2025-front.pdf",
+     "bytes": 1144227,
+     "sha256": "173581a1ff9964b6bb43004bdc843b2cb9557100c668334a2a56b3a4d613c15d"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Jiografia na Mazingira",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kitabu cha Mwanafunzi",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Cheti cha Ithibati",
+     "page": "i"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Yaliyomo",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Shukurani",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "v"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "geography-environment-std-05-km-pb-2025-front-pic-cover-1.jpg",
+     "printed_words": [
+      "Jiografia na Mazingira",
+      "Kitabu cha Mwanafunzi",
+      "Darasa la 5",
+      "Taasisi ya Elimu Tanzania"
+     ],
+     "description": "Jalada lenye picha za wanyama watano (tembo, chui, simba, nyati na kifaru) zilizopangwa ndani ya duara, jiwe la madini la rangi ya bluu-zambarau upande wa kushoto, na kifaa cha kupima hali ya hewa upande wa kulia.",
+     "bytes": 90838,
+     "sha256": "9c7cf74787e5859dde5702cd520adc439be08a09c7c34fb7742adf00c6cdc5b5",
+     "width": 1600,
+     "height": 494
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "i",
+     "file": "geography-environment-std-05-km-pb-2025-front-pic-i-1.jpg",
+     "printed_words": [
+      "JAMHURI YA MUUNGANO WA TANZANIA",
+      "WIZARA YA ELIMU, SAYANSI NA TEKNOLOJIA",
+      "Cheti cha Ithibati",
+      "Jina la Chapisho: Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tano",
+      "Mchapishaji: Taasisi ya Elimu Tanzania",
+      "Mwandishi: Taasisi ya Elimu Tanzania",
+      "ISBN: 978-9912-765-12-2",
+      "31 Mei 2025",
+      "Dkt. Lyabwene M. Mtahabwa",
+      "Kamishna wa Elimu"
+     ],
+     "description": "Cheti cha Ithibati cha rangi ya kijani kinachoeleza kuwa kitabu hiki kimeidhinishwa na Wizara ya Elimu, Sayansi na Teknolojia tarehe 31 Mei 2025 kwa ajili ya mwanafunzi wa Darasa la Tano. Namba ya cheti na baadhi ya maandishi madogo hayasomeki vizuri.",
+     "bytes": 62799,
+     "sha256": "be37aa75344af825c691db605b62f2515b2561e9f86a88c8484a38f8ceb353fa",
+     "width": 1600,
+     "height": 519
+    },
+    {
+     "number": "",
+     "caption": "",
+     "page": "v",
+     "file": "geography-environment-std-05-km-pb-2025-front-pic-v-1.jpg",
+     "printed_words": [],
+     "description": "Msimbo wa QR wenye nembo ndogo katikati.",
+     "bytes": 50985,
+     "sha256": "63f5c4239f6a433c1907f2903e00752295aff0cd03a7c1c3201a8f4d0a0bc07f",
+     "width": 1600,
+     "height": 597
+    }
+   ],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-05-km-pb-2025-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Sura ya Kwanza",
+   "title": "Rasilimali asilia za Tanzania",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "33"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 16,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 17,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 18,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 19,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 20,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 21,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 22,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 23,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 24,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 25,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 26,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 27,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 28,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 29,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 30,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 31,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 32,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 33,
+     "source": 40
+    }
+   ],
+   "words": 8037,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tano. Toleo la kwanza 2025. ISBN 978-9912-765-12-2. Sura ya Kwanza: Rasilimali asilia za Tanzania, uk. 1–33. Athanas Inspires AI Textbook Library, geography-environment-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-km-pb-2025-ch-01.md",
+     "bytes": 61448,
+     "sha256": "7129384f98f81bc4b7a177308912048b82b36804aa213a304470e7cfce214ee4"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-km-pb-2025-ch-01.pdf",
+     "bytes": 8185856,
+     "sha256": "0d6b0ff6d0888b5d5112ec5f138e14d86167fc721e280e6f002251cac86c0018"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya rasilimali",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Aina za rasilimali",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Rasilimali asilia",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Rasilimali asilia zinazopatikana Tanzania",
+     "page": "2"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Madini",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Ardhi",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maji",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Misitu",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Wanyamapori",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Nishati",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Mtawanyiko wa rasilimali asilia za Tanzania",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mtawanyiko wa rasilimali madini",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mtawanyiko wa rasilimali maji",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "16"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mtawanyiko wa rasilimali wanyamapori Tanzania",
+     "page": "17"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali namba 1: Baadhi ya hifadhi za taifa na eneo la uhifadhi nchini Tanzania",
+     "page": "17"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali namba 2: Baadhi ya mapori tengefu Tanzania",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "24"
+    },
+    {
+     "kind": "table",
+     "title": "Jedwali namba 3: Baadhi ya hifadhi za bahari za Tanzania",
+     "page": "24"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mtawanyiko wa rasilimali za nishati",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uhusiano kati ya rasilimali asilia za Tanzania na shughuli za maendeleo",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maendeleo katika sekta ya uvuvi",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maendeleo katika sekta ya kilimo",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maendeleo katika sekta ya uchimbaji madini",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maendeleo katika sekta ya nishati",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maendeleo katika sekta ya viwanda",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maendeleo katika sekta ya utalii na usimamizi wa wanyamapori",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maendeleo ya sekta ya ujenzi na miundombinu",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maendeleo katika sekta ya biashara",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maendeleo katika sekta ya usafirishaji",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "31"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Bayoanuai",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Biomasi",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Bonde la Ufa",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Delta",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Ikolojia",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Nyumba ya Mungu",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Uchumi wa Buluu",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "UNESCO",
+     "page": "33"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Baadhi ya madini yanayopatikana Tanzania",
+     "page": "3",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-01.jpg",
+     "printed_words": [
+      "Tanzanite",
+      "Dhahabu",
+      "Almasi"
+     ],
+     "description": "Picha tatu za madini: jiwe la tanzanite la rangi ya bluu na zambarau, kipande cha dhahabu cha rangi ya njano, na jiwe la almasi lisilo na rangi.",
+     "bytes": 141048,
+     "sha256": "017cec08d5b6fa2fe1f5d65640dfca3f25c8ff5e56fd11a3d232fbfd642be7a5",
+     "width": 1600,
+     "height": 576
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Wanyama wajulikanao kama “The big five”",
+     "page": "5",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-02.jpg",
+     "printed_words": [],
+     "description": "Picha tano za wanyama porini: chui, simba, tembo, nyati na kifaru.",
+     "bytes": 198381,
+     "sha256": "da514281c6f91984a9715139217f59215cac1e4f90a5a2fb5845d4c3e645cf02",
+     "width": 1600,
+     "height": 744
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Uchimbaji wa makaa ya mawe",
+     "page": "7",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-03.jpg",
+     "printed_words": [],
+     "description": "Mashine kubwa ya njano ya kuchimbia ikipakia makaa ya mawe kwenye lori kubwa la njano katika mgodi wa wazi.",
+     "bytes": 268888,
+     "sha256": "90efb836602b2e08abbe1d8807809c70a36f3734a0d6b684544da9731705ba72",
+     "width": 1600,
+     "height": 908
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Kituo cha kuzalisha umeme cha Julius Nyerere",
+     "page": "9",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-04.jpg",
+     "printed_words": [],
+     "description": "Bwawa kubwa lenye ukuta wa zege na maji yanayotoka kwa kasi chini ya ukuta, likizungukwa na mimea ya kijani.",
+     "bytes": 179460,
+     "sha256": "3879d58bc135e21b4a398244486107cf66d94e87a651ddfada9a1cf889c4e467",
+     "width": 1600,
+     "height": 734
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Sehemu ya Bwawa la Mtera",
+     "page": "9",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-05.jpg",
+     "printed_words": [],
+     "description": "Ukuta wa bwawa wenye milango myekundu na hifadhi kubwa ya maji iliyozungukwa na vichaka vikavu.",
+     "bytes": 212277,
+     "sha256": "3d061ef5dc0bb74f6dcc653d481e7603f56210fe180eea6e5acd5e63e7c6914a",
+     "width": 1600,
+     "height": 800
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Sehemu ya Bwawa la Nyumba ya Mungu",
+     "page": "10",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-06.jpg",
+     "printed_words": [],
+     "description": "Bwawa lenye ukuta wa mawe, daraja jeupe la chuma linaloelekea kwenye jengo dogo ndani ya maji, barabara juu ya tuta, na milima kwa mbali.",
+     "bytes": 345058,
+     "sha256": "fe03aba70a1af44abd514dc79bda97ac3e193472d1c186aae533d642dd6af88a",
+     "width": 1600,
+     "height": 1104
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Sehemu ya bwawa la Kidatu",
+     "page": "11",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-07.jpg",
+     "printed_words": [],
+     "description": "Picha kutoka angani ya ukuta wa bwawa kati ya vilima vyenye misitu, maji ya bwawa na barabara ya vumbi.",
+     "bytes": 186116,
+     "sha256": "1dd23acefb952dc9e8e7e8b3698d3167010ed2fb018d1322065fc2742012156f",
+     "width": 1600,
+     "height": 798
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Sehemu ya Bwawa la Hombolo",
+     "page": "11",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-08.jpg",
+     "printed_words": [],
+     "description": "Maji ya bwawa yenye vichaka vya kijani na njia ya mchanga ufukweni chini ya anga la bluu.",
+     "bytes": 269221,
+     "sha256": "7dc7b23b03ae946c8739fbc8a0dd7a588c41bf2309d5ae74e1160757ac0ac724",
+     "width": 1600,
+     "height": 1038
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Mtawanyiko wa Mito na Maziwa yanayopatikana nchini Tanzania",
+     "page": "16",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-09.jpg",
+     "printed_words": [
+      "Kas (mshale wa kaskazini)",
+      "Ufunguo: Mto, Ziwa/Bahari",
+      "Skeli: 0, 50, 100, 200 km",
+      "UGANDA",
+      "KENYA",
+      "RWANDA",
+      "BURUNDI",
+      "JAMHURI YA KIDEMOKRASIA YA KONGO",
+      "ZAMBIA",
+      "MALAWI",
+      "MSUMBIJI",
+      "BAHARI YA HINDI",
+      "Ziwa Viktoria",
+      "Ziwa Natroni",
+      "Ziwa Eyasi",
+      "Ziwa Manyara",
+      "Ziwa Tanganyika",
+      "Ziwa Rukwa",
+      "Ziwa Nyasa",
+      "Mito: Kagera, Mara, Malagarasi, Pangani, Wami, Ruvu, Rufiji, Ruaha Mkuu, Kilombero, Luwegu, Ruvuma",
+      "Mikoa: Kagera, Mara, Mwanza, Geita, Simiyu, Shinyanga, Arusha, Kilimanjaro, Manyara, Tanga, Kigoma, Tabora, Singida, Dodoma, Katavi, Rukwa, Songwe, Mbeya, Iringa, Morogoro, Pwani, Dar-es-Salaam, Njombe, Lindi, Ruvuma, Mtwara",
+      "Visiwa: Pemba, Unguja, Mafia"
+     ],
+     "description": "Ramani ya Tanzania yenye mipaka ya nchi jirani na mikoa, inayoonesha mito kwa mistari ya bluu na maziwa na Bahari ya Hindi kwa rangi ya bluu; Dodoma imewekwa alama nyekundu. Majina mawili madogo ya matawi ya mito hayasomeki katika nakala ya chanzo.",
+     "bytes": 239632,
+     "sha256": "3fdecf3ce5e2a772329ccf08598ec7efc08d98b794c21f5496a874f0918b814a",
+     "width": 1600,
+     "height": 1405
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Hifadhi za taifa, mapori tengefu na eneo la uhifadhi Tanzania",
+     "page": "23",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-10.jpg",
+     "printed_words": [
+      "Hifadhi za Taifa, Mapori Tengefu na Eneo la Uhifadhi Tanzania",
+      "Kas",
+      "Ufunguo: Mpaka wa Kimataifa, Eneo la Uhifadhi, Pori Tengefu, Hifadhi ya Taifa",
+      "Skeli: 200, 0, 200 km",
+      "UGANDA",
+      "KENYA",
+      "RWANDA",
+      "BURUNDI",
+      "JAMHURI YA KIDEMOKRASIA YA KONGO",
+      "ZAMBIA",
+      "MALAWI",
+      "MSUMBIJI",
+      "BAHARI YA HINDI",
+      "Ziwa Viktoria",
+      "Ziwa Tanganyika",
+      "Ziwa Rukwa",
+      "Ziwa Nyasa",
+      "Ziwa Eyesi",
+      "Ziwa Natroni",
+      "Ziwa Manyara",
+      "Ibanda-Kyerwa",
+      "Rumanyika-Karagwe",
+      "Burigi-Chato",
+      "Rubondo Island",
+      "Kijereshi",
+      "Grumeti",
+      "Ikorongo",
+      "Serengeti",
+      "Maswa",
+      "Ngorongoro",
+      "Longido",
+      "Kilimanjaro",
+      "Arusha",
+      "Tarangire",
+      "Mkomazi",
+      "Mkungunero",
+      "Swagaswaga",
+      "Moyowosi",
+      "Igombe",
+      "Gombe",
+      "Luganzo Tongwe",
+      "Ugalla",
+      "Wembere",
+      "Muhesi",
+      "Kizigo",
+      "Rungwa",
+      "Inyonga",
+      "Mahale",
+      "Katavi",
+      "Piti",
+      "Ruaha",
+      "Kitulo",
+      "Mpanga kipengere",
+      "Udzungwa",
+      "Mikumi",
+      "Kilombero",
+      "Selous",
+      "Nyerere",
+      "Wami-Mbiki",
+      "Saadani",
+      "Pande",
+      "Msanjesi",
+      "Lukwika-Lumesule",
+      "Liparamba",
+      "Chanzo: https://ofesa.geoportal.rcmrd.org/datasets/tanzania-game-reserves",
+      "TANAPA",
+      "Mmiliki: Taasisi ya Elimu Tanzania (TET)"
+     ],
+     "description": "Ramani ya Tanzania inayoonesha hifadhi za taifa (kijani hafifu), mapori tengefu (kijani kilichokolea) na eneo la uhifadhi la Ngorongoro, pamoja na maziwa, Bahari ya Hindi na nchi jirani. Baadhi ya majina madogo, hasa magharibi mwa Ziwa Rukwa, hayasomeki vizuri.",
+     "bytes": 413957,
+     "sha256": "2d15e30926d1a689d07ff40407a4952324bb461c08930e1015919082ea11b44f",
+     "width": 1600,
+     "height": 2105
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Daraja la Mfugale, Dar es Salaam",
+     "page": "30",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-11.jpg",
+     "printed_words": [],
+     "description": "Barabara za juu zenye magari, na barabara ya chini; wafanyakazi wenye fulana za rangi ya machungwa wamesimama chini ya daraja.",
+     "bytes": 259884,
+     "sha256": "4d81164cb4648d8aa7e3111fffbba2bc34bafae85c55b5e77e2a68e67e12ea64",
+     "width": 1600,
+     "height": 985
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Uwanja wa ndege wa kimataifa wa Mwalimu Julius Nyerere, Dar es Salaam",
+     "page": "30",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-12.jpg",
+     "printed_words": [
+      "JULIUS NYERERE INTERNATIONAL AIRPORT TERMINAL 3",
+      "Departures"
+     ],
+     "description": "Jengo la uwanja wa ndege lenye vioo, barabara, mitende na bustani mbele yake.",
+     "bytes": 263365,
+     "sha256": "dca371df0f351282555b88df016ae2ac4833101dd3817a4e8e985d375a162dd6",
+     "width": 1600,
+     "height": 1022
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "13",
+     "caption": "Reli ya kisasa -Tanzania",
+     "page": "31",
+     "file": "geography-environment-std-05-km-pb-2025-ch-01-fig-13.jpg",
+     "printed_words": [],
+     "description": "Treni ya umeme ya rangi nyeupe na machungwa ikiwa kwenye reli kando ya kituo, na majengo marefu nyuma.",
+     "bytes": 234470,
+     "sha256": "0c5e8edb58783482076ca3ed0468cd45a60c146ea3e8be44b3f5885945401588",
+     "width": 1600,
+     "height": 927
+    }
+   ],
+   "notes": [
+    {
+     "page": "4",
+     "note": "“asimilia”: Imechapishwa hivi kitabuni."
+    },
+    {
+     "page": "6",
+     "note": "“rasimali”: Imechapishwa hivi kitabuni."
+    },
+    {
+     "page": "15",
+     "note": "“muhumu”, “meneo”: Imechapishwa hivi kitabuni."
+    },
+    {
+     "page": "21",
+     "note": "“Wanyapori”: Imechapishwa hivi kitabuni."
+    },
+    {
+     "page": "23",
+     "note": "“Ziwa Eyesi”: Imechapishwa hivi kwenye ramani."
+    },
+    {
+     "page": "29",
+     "note": "“kurahisha”: Imechapishwa hivi kitabuni."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-05-km-pb-2025-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Sura ya Pili",
+   "title": "Mtawanyiko wa watu na matumizi ya rasilimali asilia",
+   "status": "verified",
+   "printed_pages": [
+    "34",
+    "47"
+   ],
+   "pages": [
+    {
+     "printed": "34",
+     "pdf": 1,
+     "source": 41
+    },
+    {
+     "printed": "35",
+     "pdf": 2,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 3,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 4,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 5,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 6,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 7,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 8,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 9,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 10,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 11,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 12,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 13,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 14,
+     "source": 54
+    }
+   ],
+   "words": 3761,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tano. Toleo la kwanza 2025. ISBN 978-9912-765-12-2. Sura ya Pili: Mtawanyiko wa watu na matumizi ya rasilimali asilia, uk. 34–47. Athanas Inspires AI Textbook Library, geography-environment-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-km-pb-2025-ch-02.md",
+     "bytes": 28748,
+     "sha256": "adf41b56374f51ee7d0e07a7c8c47463c9eb512acc292ed07c7507822a0f2c3b"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-km-pb-2025-ch-02.pdf",
+     "bytes": 3609308,
+     "sha256": "affb9ed5849907fc427b3fc8e40f445f7f83b476cf9508fad804d11c7f7b4371"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya mtawanyiko wa watu",
+     "page": "34"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Aina za mtawanyiko wa watu",
+     "page": "34"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Sababu za mtawanyiko wa watu",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sababu za kijiografia",
+     "page": "36"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sababu za kibinadamu",
+     "page": "38"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "39"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uhusiano kati ya mtawanyiko wa watu na matumizi ya rasilimali asilia",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kiwango cha uhitaji wa rasilimali",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Upatikanaji na usambazaji wa rasilimali",
+     "page": "40"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Usimamizi na uhifadhi wa rasilimali",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uhusiano kati ya mtawanyiko wa watu na utunzaji wa mazingira",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Maana ya utunzaji wa mazingira",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Athari za mtawanyiko wa watu katika mazingira",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Njia za utunzaji wa mazingira",
+     "page": "43"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "45"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "45"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Miundombinu",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Uchimbaji wa madini",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Uendelevu",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Utalii",
+     "page": "47"
+    },
+    {
+     "kind": "term",
+     "title": "Visababishi vya kijiografia",
+     "page": "47"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Mtawanyiko wa watu wengi",
+     "page": "35",
+     "file": "geography-environment-std-05-km-pb-2025-ch-02-fig-01.jpg",
+     "printed_words": [],
+     "description": "Picha kutoka angani ya mji ambao upande mmoja una nyumba nyingi zilizosongamana sana na upande mwingine nyumba chache kati ya miti mingi.",
+     "bytes": 255332,
+     "sha256": "7b7a7d1572135a88a5d070ab97303d9700f97b94abd51358166aff36494866c6",
+     "width": 1600,
+     "height": 677
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Mtawanyiko wa watu kwa ulinganifu",
+     "page": "35",
+     "file": "geography-environment-std-05-km-pb-2025-ch-02-fig-02.jpg",
+     "printed_words": [],
+     "description": "Picha kutoka angani ya makazi yenye nyumba nyingi za mabati zilizopangwa kwa nafasi zinazokaribiana.",
+     "bytes": 222341,
+     "sha256": "ee136aee15d623864095a7dbbbf6fe818be93fbfc4c616575c38d5932b2561bf",
+     "width": 1600,
+     "height": 605
+    },
+    {
+     "label": "Kilelezo namba",
+     "number": "3",
+     "caption": "Mtawanyiko wa watu wachache",
+     "page": "36",
+     "file": "geography-environment-std-05-km-pb-2025-ch-02-fig-03.jpg",
+     "printed_words": [],
+     "description": "Vilima vya kijani vyenye nyumba chache zilizotawanyika na njia za udongo mwekundu.",
+     "bytes": 169872,
+     "sha256": "f3e13f96c0aa4d917bb6d48fc5713b2a0e606b94953e108e47f568edbf199299",
+     "width": 1600,
+     "height": 641
+    }
+   ],
+   "notes": [
+    {
+     "page": "36",
+     "note": "“Kilelezo”: Imechapishwa hivi kitabuni."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-05-km-pb-2025-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Sura ya Tatu",
+   "title": "Hali ya hewa",
+   "status": "verified",
+   "printed_pages": [
+    "48",
+    "71"
+   ],
+   "pages": [
+    {
+     "printed": "48",
+     "pdf": 1,
+     "source": 55
+    },
+    {
+     "printed": "49",
+     "pdf": 2,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 3,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 4,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 5,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 6,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 7,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 8,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 9,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 10,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 11,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 12,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 13,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 14,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 15,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 16,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 17,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 18,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 19,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 20,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 21,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 22,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 23,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 24,
+     "source": 78
+    }
+   ],
+   "words": 5109,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tano. Toleo la kwanza 2025. ISBN 978-9912-765-12-2. Sura ya Tatu: Hali ya hewa, uk. 48–71. Athanas Inspires AI Textbook Library, geography-environment-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-km-pb-2025-ch-03.md",
+     "bytes": 41831,
+     "sha256": "d2ba1859773ec885b8d5c1aac44f6148d549b0cce277efe4f3ddbd60f3ece439"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-km-pb-2025-ch-03.pdf",
+     "bytes": 5255041,
+     "sha256": "b44d0149c6df695964e848aa808eafae395f2685af4f3148c870cd22d0d7347c"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "48"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya hali ya hewa",
+     "page": "48"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vipengele vya hali ya hewa",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mabadiliko ya hali ya hewa",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Kupima na kurekodi vipengele vya hali ya hewa",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Jotoridi",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Upepo",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Unyevuanga",
+     "page": "57"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mgandamizo wa angahewa",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mvua",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 9",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nne",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mwanga wa Jua",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mawingu",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 10",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tano",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kifaa cha kiotomatiki cha kurekodi taarifa za hali ya hewa",
+     "page": "68"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "70"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "71"
+    },
+    {
+     "kind": "term",
+     "title": "Kifaa cha kiotomatiki",
+     "page": "71"
+    },
+    {
+     "kind": "term",
+     "title": "Kituo cha hali ya hewa",
+     "page": "71"
+    },
+    {
+     "kind": "term",
+     "title": "Milibaa",
+     "page": "71"
+    },
+    {
+     "kind": "term",
+     "title": "Muslin",
+     "page": "71"
+    },
+    {
+     "kind": "term",
+     "title": "Rada",
+     "page": "71"
+    },
+    {
+     "kind": "term",
+     "title": "Satelaiti",
+     "page": "71"
+    },
+    {
+     "kind": "term",
+     "title": "Usanisinuru",
+     "page": "71"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Kielelezo namba",
+     "number": "1",
+     "caption": "Kipima joto cha kiwango cha juu na cha chini",
+     "page": "51",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-01.jpg",
+     "printed_words": [
+      "Ombwe",
+      "Onesho",
+      "Kileo",
+      "Zebaki",
+      "Balbu",
+      "40",
+      "35",
+      "30",
+      "25",
+      "20",
+      "15",
+      "10",
+      "5",
+      "0",
+      "-5",
+      "-10",
+      "-15",
+      "-20",
+      "(a) Kipimajoto cha kiwango cha juu",
+      "(b) Kipimajoto cha kiwango cha chini"
+     ],
+     "description": "Vipimajoto viwili vyenye skeli kutoka -20 hadi 40: (a) chenye zebaki iliyochorwa kwa rangi ya bluu na (b) chenye kileo chekundu. Lebo zinaonesha ombwe juu, onesho karibu na 10 hadi 15 na balbu chini.",
+     "bytes": 109035,
+     "sha256": "85a4c4cd646be0f510ef4743ffa6f0e023f6d404a1aaf1d1dd2e067a8eccf8ff",
+     "width": 1600,
+     "height": 941
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "2",
+     "caption": "Skrini ya Stevenson",
+     "page": "52",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-02.jpg",
+     "printed_words": [],
+     "description": "Sanduku jeupe la mbao lenye kuta za mbao zilizopishana, lililo juu ya nguzo nyeusi, mlango wake ukiwa wazi na kuonesha vipimajoto viwili vilivyolazwa ndani.",
+     "bytes": 139829,
+     "sha256": "f21e32a20f72c4dfd14e42f5c2f0c2b9504a2ab35feb61ec47d0afc4d72f2da0",
+     "width": 1600,
+     "height": 945
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "3",
+     "caption": "Anemometa",
+     "page": "54",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-03.jpg",
+     "printed_words": [],
+     "description": "Kifaa cha chuma chenye vikombe vitatu vya umbo la bakuli vilivyounganishwa kwa mikono kwenye mhimili juu ya silinda.",
+     "bytes": 66087,
+     "sha256": "ca7a948112792971c612fb62db7b082e762b54825fa1fe38c793a7dd66310743",
+     "width": 1600,
+     "height": 690
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "4",
+     "caption": "Kipima upepo",
+     "page": "55",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-04.jpg",
+     "printed_words": [
+      "KAS",
+      "MAS",
+      "KUS",
+      "MAGH"
+     ],
+     "description": "Mchoro wa kipima upepo cha rangi ya njano: mshale uliowekwa juu ya nguzo, na chini yake vijiti vinavyoonesha pande kuu nne za dunia.",
+     "bytes": 97160,
+     "sha256": "81e811e4cba654a602f2cb5af33880a0864460116761a2622318e6e7b715a7a7",
+     "width": 1600,
+     "height": 831
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "5",
+     "caption": "Aina za haigrometa",
+     "page": "57",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-05.jpg",
+     "printed_words": [
+      "(a) Haigrometa ya mshale",
+      "0",
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60",
+      "70",
+      "80",
+      "90",
+      "100",
+      "(b) Haigrometa ya kidijitali",
+      "18.5°C",
+      "32%",
+      "(c) Haigrometa kavu na nyevu",
+      "KAVU",
+      "NYEVU",
+      "Pimajoto kavu",
+      "Pimajoto nyevu",
+      "Kikasha chenye maji",
+      "Kitambaa cha wavu/muslin"
+     ],
+     "description": "(a) Haigrometa ya duara yenye mshale karibu na 40. (b) Kifaa cha kidijitali kinachoonesha 18.5°C na 32%. (c) Vipimajoto viwili, kavu na nyevu, ambapo kile nyevu kina kitambaa kinachoingia kwenye kikasha chenye maji.",
+     "bytes": 143527,
+     "sha256": "9ed3544fe79976614a38eb27081b042c8318a81bfcd0face8b9df9f06d5c030e",
+     "width": 1600,
+     "height": 1138
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "6",
+     "caption": "Aina za barometa",
+     "page": "60",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-06.jpg",
+     "printed_words": [
+      "(a) Barometa ya zebaki",
+      "Ombwe",
+      "Bomba la glasi",
+      "760 mm",
+      "Mgandamizo wa hewa",
+      "Zebaki",
+      "(b) Barometa ya aneroidi",
+      "(c) Barometa ya kidijitali",
+      "988.3",
+      "Barometa",
+      "washa/zima",
+      "hali",
+      "sifuri"
+     ],
+     "description": "(a) Mrija wenye zebaki uliosimama ndani ya chombo cha zebaki, mishale ya bluu ikionesha mgandamizo wa hewa na urefu wa 760 mm. (b) Barometa ya duara yenye mishale. (c) Barometa ya kidijitali inayoonesha 988.3. Namba ndogo za kwenye uso wa barometa ya aneroidi hazisomeki vizuri.",
+     "bytes": 199769,
+     "sha256": "46a9f74653fad6b57f46759f7a40100fe0560465278ed3daae40c674d978d94c",
+     "width": 1600,
+     "height": 1444
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "7",
+     "caption": "Kipimamvua",
+     "page": "62",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-07.jpg",
+     "printed_words": [
+      "Faneli",
+      "Kasha",
+      "Silinda ya kupimia",
+      "Maji ya mvua",
+      "25",
+      "20",
+      "15",
+      "10",
+      "20 mm"
+     ],
+     "description": "Kasha lenye faneli juu inayoelekeza maji kwenye silinda ya kupimia yenye alama za vipimo; maji ya mvua yamefikia 20 mm.",
+     "bytes": 104037,
+     "sha256": "c6e7155d8bd95cbc3bf902a491ce629fdd7218ef67dd3fdb6632216e9c03c878",
+     "width": 1600,
+     "height": 924
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "8",
+     "caption": "Kipimamwanga wa jua",
+     "page": "63",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-08.jpg",
+     "printed_words": [],
+     "description": "Tufe la kioo lililoshikiliwa na chuma, lililowekwa juu ya jiwe nje.",
+     "bytes": 74796,
+     "sha256": "2a5ed4c1055488176959cacd303e9cea61aa36bb567f99f5f929205c0e4e141b",
+     "width": 1600,
+     "height": 654
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "9",
+     "caption": "Kadi ya kurekodi mwanga wa jua",
+     "page": "64",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-09.jpg",
+     "printed_words": [
+      "KIZIO CHA KASKAZINI",
+      "6",
+      "8",
+      "10",
+      "12",
+      "14"
+     ],
+     "description": "Kadi tatu za kijani zilizopinda zenye alama za saa na mistari iliyochomwa na mwanga wa jua. Baadhi ya namba ndogo za kadi hazisomeki vizuri.",
+     "bytes": 97249,
+     "sha256": "5187eb80b191ef92f1ffc89a12cf22f1fe726eea2f68e3df9d57946e1d4fb76f",
+     "width": 1600,
+     "height": 720
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "10",
+     "caption": "Chati ya Oktas",
+     "page": "66",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-10.jpg",
+     "printed_words": [
+      "Oktas",
+      "Alama",
+      "Maana"
+     ],
+     "description": "Chati inayoonesha kwa kila kiwango cha Oktas duara la alama, lililotiwa rangi ya bluu kadiri mawingu yanavyoongezeka, na maana yake.",
+     "bytes": 291261,
+     "sha256": "6e6cfb651e2bf837958fc28c4275878ac5b7e30af67161190fb133add1fd3fa5",
+     "width": 1600,
+     "height": 1797
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "11",
+     "caption": "Vifaa vinavyotumika kupima urefu wa mawingu",
+     "page": "67",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-11.jpg",
+     "printed_words": [
+      "(a) Seilometa",
+      "(b) Rada"
+     ],
+     "description": "(a) Kifaa cheupe cha seilometa kwenye nguzo katika uwanja wenye nyasi. (b) Rada yenye bamba kubwa la mstatili juu ya nguzo.",
+     "bytes": 122622,
+     "sha256": "5767b273d8b0950a8c7d6d4bea02e65c9728bb8f893e6a73eb3bb9dd37b4c359",
+     "width": 1600,
+     "height": 821
+    },
+    {
+     "label": "Kielelezo namba",
+     "number": "12",
+     "caption": "Kiyombo cha mawingu",
+     "page": "67",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-12.jpg",
+     "printed_words": [],
+     "description": "Kifaa cheusi chenye sahani ya duara yenye alama za vipimo, juu ya miguu yenye vishikizo vya rangi ya dhahabu.",
+     "bytes": 91887,
+     "sha256": "db9f95d2c395b35fad141a7998faf925cb9d7373ef7afb1dd5b2539427638851",
+     "width": 1600,
+     "height": 864
+    },
+    {
+     "label": "Kilelezo namba",
+     "number": "13",
+     "caption": "Kifaa cha kiotomatiki cha kurekodi taarifa za hali ya hewa",
+     "page": "69",
+     "file": "geography-environment-std-05-km-pb-2025-ch-03-fig-13.jpg",
+     "printed_words": [
+      "Mvua",
+      "Uelekeo wa upepo",
+      "Kasi ya upepo",
+      "Skrini",
+      "Povu la maji",
+      "Kihisi cha mwanga wa jua",
+      "Jotoridi/ unyevuanga"
+     ],
+     "description": "Kifaa cheupe kwenye nguzo chenye faneli ya kupokea mvua, mshale wa uelekeo wa upepo, vikombe vya kupima kasi ya upepo na sehemu nyingine zilizowekewa lebo.",
+     "bytes": 184979,
+     "sha256": "b58cd59ec0bf040ccf5b464071083c51bff53bff8373f31db4d26466a5e2370b",
+     "width": 1600,
+     "height": 1443
+    }
+   ],
+   "notes": [
+    {
+     "page": "49",
+     "note": "“themomita”: Imechapishwa hivi kitabuni."
+    },
+    {
+     "page": "58",
+     "note": "“kitamba”, “seheme”: Imechapishwa hivi kitabuni."
+    },
+    {
+     "page": "67",
+     "note": "“kielelzo”: Imechapishwa hivi kitabuni."
+    },
+    {
+     "page": "69",
+     "note": "“Kilelezo”: Imechapishwa hivi kitabuni."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-05-km-pb-2025-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Sura ya Nne",
+   "title": "Uhusiano kati ya hali ya hewa na shughuli za uzalishaji",
+   "status": "verified",
+   "printed_pages": [
+    "72",
+    "83"
+   ],
+   "pages": [
+    {
+     "printed": "72",
+     "pdf": 1,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 2,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 3,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 4,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 5,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 6,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 7,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 8,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 9,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 10,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 11,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 12,
+     "source": 90
+    }
+   ],
+   "words": 3368,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tano. Toleo la kwanza 2025. ISBN 978-9912-765-12-2. Sura ya Nne: Uhusiano kati ya hali ya hewa na shughuli za uzalishaji, uk. 72–83. Athanas Inspires AI Textbook Library, geography-environment-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-km-pb-2025-ch-04.md",
+     "bytes": 24924,
+     "sha256": "b0acc8a71246bcefee528406c2fbea4a15dd70c5be28a73d7e496c717833bc35"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-km-pb-2025-ch-04.pdf",
+     "bytes": 2890562,
+     "sha256": "09163d3ab8586b22ae676f23906b2b7f6c47dcb2dff88ba37a64f65e364ee56f"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Utangulizi",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Fikiri",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Maana ya shughuli za uzalishaji",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Aina za shughuli za uzalishaji",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 1",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Uhusiano kati ya hali ya hewa na shughuli za uzalishaji",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kilimo",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 2",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la kwanza",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Ufugaji",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 3",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uvuvi",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 4",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la pili",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Viwanda",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 5",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Uchimbaji madini",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 6",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la tatu",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Nishati",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 7",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Biashara",
+     "page": "79"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la nne",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Njia za kukabiliana na athari zitokanazo na mabadiliko ya hali ya hewa",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kilimo endelevu",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kupanda miti",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kutunza rasilimali maji",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kuimarisha miundombinu",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Kujenga majengo ya kudumu",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Elimu na uhamasishaji",
+     "page": "81"
+    },
+    {
+     "kind": "task",
+     "title": "Kazi ya kufanya namba 8",
+     "page": "81"
+    },
+    {
+     "kind": "task",
+     "title": "Zoezi la marudio",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Msamiati",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Dhoruba",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Malighafi",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Ranchi",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Uchavushaji",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Utabiri wa hali ya hewa",
+     "page": "83"
+    }
+   ],
+   "figures": [],
+   "notes": [
+    {
+     "page": "77",
+     "note": "“mtandoni”: Imechapishwa hivi kitabuni."
+    },
+    {
+     "page": "81",
+     "note": "“kukusanyaa”: Imechapishwa hivi kitabuni."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-05-km-pb-2025-sec-05",
+   "kind": "section",
+   "number": 5,
+   "label": null,
+   "title": "Jaribio",
+   "status": "verified",
+   "printed_pages": [
+    "84",
+    "86"
+   ],
+   "pages": [
+    {
+     "printed": "84",
+     "pdf": 1,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 2,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 3,
+     "source": 93
+    }
+   ],
+   "words": 511,
+   "citation": "Taasisi ya Elimu Tanzania (2025). Jiografia na Mazingira Kitabu cha Mwanafunzi Darasa la Tano. Toleo la kwanza 2025. ISBN 978-9912-765-12-2. Jaribio, uk. 84–86. Athanas Inspires AI Textbook Library, geography-environment-std-05-km-pb-2025, toleo 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-km-pb-2025-sec-05.md",
+     "bytes": 5051,
+     "sha256": "7fe90cb6c897429a7c0c0b209659667d8fd9a04dbaf179cfa97d8da3a0727f54"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-km-pb-2025-sec-05.pdf",
+     "bytes": 646113,
+     "sha256": "301fcad4c89aa9baa1eb8a9a30543f378e44a5603c3aaa4f7b21e073f2b296b6"
+    }
+   },
+   "topics": [],
+   "figures": [],
+   "notes": [
+    {
+     "page": "84",
+     "note": "“rasilimani”: Imechapishwa hivi kitabuni."
+    },
+    {
+     "page": "86",
+     "note": "“mvua mvua”: Imechapishwa hivi kitabuni."
+    }
+   ]
+  }
+ ],
+ "quality": {
+  "pages_checked": 93,
+  "figures_checked": 32,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Maelezo ya picha yameandikwa kwa msaada wa AI kwa kuangalia kila kielelezo. Si maandishi ya TET na yamewekewa alama kwenye faili.",
+   "Maneno madogo yaliyo ndani ya picha yameorodheshwa pale tu yanapohitajika ili kuelewa kielelezo.",
+   "Kurasa za chanzo ni picha zenye ubora mdogo; baadhi ya maandishi madogo (hasa kwenye ramani na cheti) huenda hayasomeki vizuri.",
+   "Nakala ya chanzo haina jalada la nyuma.",
+   "Maneno yaliyofunikwa na alama za maji kwenye kurasa za 70 na 82 yamesomwa na kuthibitishwa katika msomaji rasmi wa TET mtandaoni."
+  ],
+  "machine_agreement": {
+   "words": 21436,
+   "read_alike_by_two_programs": 18443,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-29",
+   "pages": [
+    "13",
+    "19",
+    "23",
+    "26",
+    "29",
+    "41",
+    "43",
+    "50",
+    "70",
+    "71",
+    "82",
+    "86"
+   ],
+   "words": 2923,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 75,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "summary": "Toleo la kwanza la umma."
+  }
+ ]
+}

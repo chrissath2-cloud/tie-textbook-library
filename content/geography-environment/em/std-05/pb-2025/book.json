@@ -1,0 +1,2534 @@
+{
+ "schema": "ai-textbook-library/book/1",
+ "id": "geography-environment-std-05-em-pb-2025",
+ "status": "verified",
+ "version": "1.0.0",
+ "processed": "2026-12-29",
+ "identity": {
+  "title": "Geography and the Environment Pupil’s Book Standard Five",
+  "subject": "geography-environment",
+  "subject_name": "Geography and the Environment",
+  "medium": "em",
+  "language": "en",
+  "level": "std-05",
+  "level_name": "Standard Five",
+  "resource_type": "pb",
+  "resource_type_name": "Pupil’s Book",
+  "publisher": "Tanzania Institute of Education",
+  "year": 2025,
+  "publication": "Published 2025",
+  "edition": null,
+  "isbn": "978-9912-765-14-6",
+  "syllabus": "2023",
+  "approval": {
+   "number": "2067",
+   "date": "31st May 2025",
+   "designation": "Textbook for Standard Five"
+  }
+ },
+ "rights": {
+  "notice": "© Tanzania Institute of Education 2025",
+  "holder": "Tanzania Institute of Education",
+  "public_hosting": true,
+  "ai_readable": true
+ },
+ "citation": "Tanzania Institute of Education (2025). Geography and the Environment Pupil’s Book Standard Five. ISBN 978-9912-765-14-6. Athanas Inspires AI Textbook Library, geography-environment-std-05-em-pb-2025, version 1.0.0.",
+ "source": {
+  "files": [
+   {
+    "name": "Std 5 Geography and the Environment.pdf",
+    "sha256": "0d6937777bac5c697c1b5ba960ffb46a28e1b711737e80ac0037e4f9abd6c4c4",
+    "bytes": 28439711,
+    "pages": 93
+   }
+  ],
+  "recovered": []
+ },
+ "page_count": 93,
+ "complete": true,
+ "figures_pack": {
+  "name": "geography-environment-std-05-em-pb-2025-figures.zip",
+  "files": 31,
+  "cover": {
+   "file": "geography-environment-std-05-em-pb-2025-cover.jpg",
+   "bytes": 45705,
+   "sha256": "438fbdfb54b871bc1250b5f66bc35247a8b8a2474e28278ecd4806ca76347a95",
+   "width": 520,
+   "height": 746
+  },
+  "bytes": 4255613,
+  "sha256": "1ef860b14b170968b40a21e9087b28011fc0093d8ceed18e08715d6cdf80f4da"
+ },
+ "parts": [
+  {
+   "id": "geography-environment-std-05-em-pb-2025-front",
+   "kind": "front",
+   "number": null,
+   "label": null,
+   "title": "Front pages",
+   "status": "verified",
+   "printed_pages": [
+    "cover",
+    "vi"
+   ],
+   "pages": [
+    {
+     "printed": "cover",
+     "pdf": 1,
+     "source": 1
+    },
+    {
+     "printed": "i",
+     "pdf": 2,
+     "source": 2
+    },
+    {
+     "printed": "ii",
+     "pdf": 3,
+     "source": 3
+    },
+    {
+     "printed": "iii",
+     "pdf": 4,
+     "source": 4
+    },
+    {
+     "printed": "iv",
+     "pdf": 5,
+     "source": 5
+    },
+    {
+     "printed": "v",
+     "pdf": 6,
+     "source": 6
+    },
+    {
+     "printed": "vi",
+     "pdf": 7,
+     "source": 7
+    }
+   ],
+   "words": 677,
+   "citation": "Tanzania Institute of Education (2025). Geography and the Environment Pupil’s Book Standard Five. ISBN 978-9912-765-14-6. Athanas Inspires AI Textbook Library, geography-environment-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-em-pb-2025-front.md",
+     "bytes": 7182,
+     "sha256": "c5f917424e875a1731bc7a5d893d0d2970565d046635a5f6a0a1d59560f38aa6"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-em-pb-2025-front.pdf",
+     "bytes": 861197,
+     "sha256": "fb02621d50ece8fc4effbd9ab0ad22926dd3f7667b401717eb5be9b139dc625f"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Geography and the Environment",
+     "page": "cover"
+    },
+    {
+     "kind": "task",
+     "title": "Pupil’s Book",
+     "page": "cover"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Table of Contents",
+     "page": "iii"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Acknowledgements",
+     "page": "iv"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "v"
+    }
+   ],
+   "figures": [
+    {
+     "number": "",
+     "caption": "",
+     "page": "cover",
+     "file": "geography-environment-std-05-em-pb-2025-front-pic-cover-1.jpg",
+     "printed_words": [
+      "5",
+      "Tanzania Institute of Education"
+     ],
+     "description": "The cover design has photographs of an elephant, a leopard, a lion, a buffalo and a rhino in a circle. Large grey and dark blocks in the source file hide parts of the pictures.",
+     "bytes": 169971,
+     "sha256": "1714f3f1d105911c9e848652e093b8201cba3db29b81ed44e9af18183cc781a5",
+     "width": 1256,
+     "height": 1708
+    }
+   ],
+   "notes": [
+    {
+     "page": "v",
+     "note": "“resouces”: Printed like this in the book."
+    },
+    {
+     "page": "v",
+     "note": "“the contents of this textbook is presented”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-05-em-pb-2025-ch-01",
+   "kind": "chapter",
+   "number": 1,
+   "label": "Chapter One",
+   "title": "The natural resources of Tanzania",
+   "status": "verified",
+   "printed_pages": [
+    "1",
+    "34"
+   ],
+   "pages": [
+    {
+     "printed": "1",
+     "pdf": 1,
+     "source": 8
+    },
+    {
+     "printed": "2",
+     "pdf": 2,
+     "source": 9
+    },
+    {
+     "printed": "3",
+     "pdf": 3,
+     "source": 10
+    },
+    {
+     "printed": "4",
+     "pdf": 4,
+     "source": 11
+    },
+    {
+     "printed": "5",
+     "pdf": 5,
+     "source": 12
+    },
+    {
+     "printed": "6",
+     "pdf": 6,
+     "source": 13
+    },
+    {
+     "printed": "7",
+     "pdf": 7,
+     "source": 14
+    },
+    {
+     "printed": "8",
+     "pdf": 8,
+     "source": 15
+    },
+    {
+     "printed": "9",
+     "pdf": 9,
+     "source": 16
+    },
+    {
+     "printed": "10",
+     "pdf": 10,
+     "source": 17
+    },
+    {
+     "printed": "11",
+     "pdf": 11,
+     "source": 18
+    },
+    {
+     "printed": "12",
+     "pdf": 12,
+     "source": 19
+    },
+    {
+     "printed": "13",
+     "pdf": 13,
+     "source": 20
+    },
+    {
+     "printed": "14",
+     "pdf": 14,
+     "source": 21
+    },
+    {
+     "printed": "15",
+     "pdf": 15,
+     "source": 22
+    },
+    {
+     "printed": "16",
+     "pdf": 16,
+     "source": 23
+    },
+    {
+     "printed": "17",
+     "pdf": 17,
+     "source": 24
+    },
+    {
+     "printed": "18",
+     "pdf": 18,
+     "source": 25
+    },
+    {
+     "printed": "19",
+     "pdf": 19,
+     "source": 26
+    },
+    {
+     "printed": "20",
+     "pdf": 20,
+     "source": 27
+    },
+    {
+     "printed": "21",
+     "pdf": 21,
+     "source": 28
+    },
+    {
+     "printed": "22",
+     "pdf": 22,
+     "source": 29
+    },
+    {
+     "printed": "23",
+     "pdf": 23,
+     "source": 30
+    },
+    {
+     "printed": "24",
+     "pdf": 24,
+     "source": 31
+    },
+    {
+     "printed": "25",
+     "pdf": 25,
+     "source": 32
+    },
+    {
+     "printed": "26",
+     "pdf": 26,
+     "source": 33
+    },
+    {
+     "printed": "27",
+     "pdf": 27,
+     "source": 34
+    },
+    {
+     "printed": "28",
+     "pdf": 28,
+     "source": 35
+    },
+    {
+     "printed": "29",
+     "pdf": 29,
+     "source": 36
+    },
+    {
+     "printed": "30",
+     "pdf": 30,
+     "source": 37
+    },
+    {
+     "printed": "31",
+     "pdf": 31,
+     "source": 38
+    },
+    {
+     "printed": "32",
+     "pdf": 32,
+     "source": 39
+    },
+    {
+     "printed": "33",
+     "pdf": 33,
+     "source": 40
+    },
+    {
+     "printed": "34",
+     "pdf": 34,
+     "source": 41
+    }
+   ],
+   "words": 7538,
+   "citation": "Tanzania Institute of Education (2025). Geography and the Environment Pupil’s Book Standard Five. ISBN 978-9912-765-14-6. Chapter 1: The natural resources of Tanzania, pp. 1–34. Athanas Inspires AI Textbook Library, geography-environment-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-em-pb-2025-ch-01.md",
+     "bytes": 60826,
+     "sha256": "c250c19430182bab763b03e4885a8291330b8d853f9499e69678738170789253"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-em-pb-2025-ch-01.pdf",
+     "bytes": 7698363,
+     "sha256": "d65c5b61eae4809a215715571255a870ccc68c75eff1cae443664ce4cb2080e0"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of resources",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Types of resources",
+     "page": "1"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "1"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Natural resources",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Renewable resources",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Non-renewable resources",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Natural resources found in Tanzania",
+     "page": "2"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "2"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Minerals",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Land",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Water",
+     "page": "3"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Forests",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Wildlife",
+     "page": "4"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Energy",
+     "page": "5"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Distribution of natural resources in Tanzania",
+     "page": "6"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Distribution of mineral resources",
+     "page": "6"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "8"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Distribution of water resources",
+     "page": "8"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "15"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Distribution of wildlife resource in Tanzania",
+     "page": "16"
+    },
+    {
+     "kind": "table",
+     "title": "Table 1: Some National Parks and Conservation Area in Tanzania",
+     "page": "16"
+    },
+    {
+     "kind": "table",
+     "title": "Table 2: Some game reserves in Tanzania",
+     "page": "22"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "24"
+    },
+    {
+     "kind": "table",
+     "title": "Table 3: Some of the marine parks in Tanzania",
+     "page": "24"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "24"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Energy resource distribution",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The relationship between Tanzania’s natural resources and development activities",
+     "page": "25"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Developments in the fishing sector",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Developments in the agricultural sector",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Developments in the mining sector",
+     "page": "26"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Developments in the energy sector",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Developments in the industrial sector",
+     "page": "27"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Developments in the tourism and wildlife management sector",
+     "page": "28"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Developments in the construction and infrastructure sector",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Developments in the business sector",
+     "page": "29"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Developments in the transportation sector",
+     "page": "29"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "31"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision exercise",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section A: Choose the latter of the correct answer",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section B: Matching items questions",
+     "page": "32"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section C: Short answers question",
+     "page": "33"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Blue economy",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Biodiversity",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Capital resources",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Delta",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Export",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Game reserve",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Gemstones",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Hydropower",
+     "page": "33"
+    },
+    {
+     "kind": "term",
+     "title": "Human resources",
+     "page": "34"
+    },
+    {
+     "kind": "term",
+     "title": "Infrastructure",
+     "page": "34"
+    },
+    {
+     "kind": "term",
+     "title": "Irrigation",
+     "page": "34"
+    },
+    {
+     "kind": "term",
+     "title": "National park",
+     "page": "34"
+    },
+    {
+     "kind": "term",
+     "title": "Rift Valley Lake",
+     "page": "34"
+    },
+    {
+     "kind": "term",
+     "title": "Saline lake",
+     "page": "34"
+    },
+    {
+     "kind": "term",
+     "title": "Sustainable use",
+     "page": "34"
+    },
+    {
+     "kind": "term",
+     "title": "Tributary",
+     "page": "34"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Some of the minerals found in Tanzania",
+     "page": "3",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-01.jpg",
+     "printed_words": [
+      "Tanzanite",
+      "Gold",
+      "Diamond"
+     ],
+     "description": "Three photographs of rough minerals: a blue-violet tanzanite crystal, a gold nugget and a clear, grey-white rough diamond.",
+     "bytes": 87298,
+     "sha256": "272214b7d5e1e6b195851ccba64eb88619febba8df3612f14ce9e98471e169e0",
+     "width": 1067,
+     "height": 378
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "The big five animals",
+     "page": "5",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-02.jpg",
+     "printed_words": [],
+     "description": "Five photographs: a leopard, a lion and an elephant in the top row, and a buffalo and a rhino below.",
+     "bytes": 144481,
+     "sha256": "20f3bbeae9d7f5334ad9583e194d8debedc2998a49878d0cfaa867a561071d3a",
+     "width": 992,
+     "height": 595
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Coal mining",
+     "page": "7",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-03.jpg",
+     "printed_words": [
+      "107",
+      "CK12601",
+      "17"
+     ],
+     "description": "At an open-pit mine, a large yellow excavator loads coal into a yellow dump truck.",
+     "bytes": 343881,
+     "sha256": "4097448e6272556f1ff672d763fcfa53aed10ee8b910fe044aedbe7c1ac668d3",
+     "width": 1058,
+     "height": 710
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Julius Nyerere Hydroelectric Power Project",
+     "page": "9",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-04.jpg",
+     "printed_words": [],
+     "description": "An aerial view of a large concrete dam with water rushing through one spillway opening, a wide reservoir behind it and green hills beside it.",
+     "bytes": 186545,
+     "sha256": "44a88d7f2929e171c8bbef91c3760d049911dd57928effb2f0f884b4e8a20e33",
+     "width": 1076,
+     "height": 552
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "The Mtera dam",
+     "page": "9",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-05.jpg",
+     "printed_words": [],
+     "description": "An aerial view of a dam with red gate structures holding back a broad brown reservoir in dry country.",
+     "bytes": 203471,
+     "sha256": "eac6e480471e12ea7bf3da9fc25cef14d6f5351c0e942db16df928bafae79019",
+     "width": 1092,
+     "height": 561
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "The Nyumba ya Mungu dam",
+     "page": "10",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-06.jpg",
+     "printed_words": [],
+     "description": "A stone-walled dam with a footbridge leading to an intake tower in the reservoir, a road on the embankment, mountains behind and a signboard whose small writing cannot be read.",
+     "bytes": 169305,
+     "sha256": "22238b689ea825599e38335216413e525a6df36471ceb5295dca02dff1acb03a",
+     "width": 1078,
+     "height": 540
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "The Kidatu dam",
+     "page": "10",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-07.jpg",
+     "printed_words": [],
+     "description": "An aerial view of a concrete dam between forested hills, with a blue reservoir behind it and an earth road beside it.",
+     "bytes": 114120,
+     "sha256": "f15bc90ce9d72bc0f18aa097e67b9ec59f690ad643dd036bc802861f637df622",
+     "width": 1089,
+     "height": 410
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "The Hombolo dam",
+     "page": "11",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-08.jpg",
+     "printed_words": [],
+     "description": "A wide, shallow body of water with green bushes and a sandy shore in front and rocks in the distance.",
+     "bytes": 196106,
+     "sha256": "62e6ee34bb4eef20c5393ee230548e071d4c738009e3867f0cec0d1543966493",
+     "width": 1080,
+     "height": 533
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "Distribution of rivers and lakes in Tanzania",
+     "page": "15",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-09.jpg",
+     "printed_words": [
+      "N (north arrow)",
+      "UGANDA",
+      "RWANDA",
+      "BURUNDI",
+      "DEMOCRATIC REPUBLIC OF CONGO",
+      "ZAMBIA",
+      "MALAWI",
+      "MOZAMBIQUE",
+      "KENYA",
+      "INDIAN OCEAN",
+      "Regions: Kagera",
+      "Mara",
+      "Mwanza",
+      "Geita",
+      "Simiyu",
+      "Shinyanga",
+      "Arusha",
+      "Kilimanjaro",
+      "Manyara",
+      "Kigoma",
+      "Tabora",
+      "Singida",
+      "Dodoma",
+      "Tanga",
+      "Katavi",
+      "Rukwa",
+      "Songwe",
+      "Mbeya",
+      "Iringa",
+      "Morogoro",
+      "Pwani",
+      "Dar-es-Salaam",
+      "Njombe",
+      "Ruvuma",
+      "Lindi",
+      "Mtwara",
+      "Islands: Pemba",
+      "Unguja",
+      "Mafia",
+      "Lakes: Lake Victoria",
+      "Lake Natroni",
+      "Lake Eyasi",
+      "Lake Manyara",
+      "Lake Tanganyika",
+      "Lake Rukwa",
+      "Lake Nyasa",
+      "Rivers: R.kagera",
+      "R.Mara",
+      "R.Malagarasi (written three times)",
+      "R.Pangani",
+      "R.Wami (twice)",
+      "R.Ruvu (twice)",
+      "R.Mgeta",
+      "R.Ruaha Mkuu (twice)",
+      "R.Rufiji (twice)",
+      "R.Kilombero",
+      "R.Luwegu",
+      "R.Mbarang’andu",
+      "R.Ruvuma (twice)",
+      "KEY: River",
+      "Lake/Ocean. Scale: 0, 50, 100, 200 Km"
+     ],
+     "description": "A map of Tanzania with region boundaries, neighbouring countries and the Indian Ocean in the east. Rivers are drawn as dark blue lines and lakes and the ocean in light blue; a red square marks a place in Dodoma, and there is a north arrow and a scale bar.",
+     "bytes": 158653,
+     "sha256": "8c4f2e80edc3cfe7796aac77e6bcee6105ec5db0a5f260598f17f38d3089db3f",
+     "width": 1069,
+     "height": 944
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "National parks, game reserves and conservation area in Tanzania",
+     "page": "23",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-10.jpg",
+     "printed_words": [
+      "Tanzania National Parks, Game Reserves and Conservation Area",
+      "N (north arrow)",
+      "Countries and water: UGANDA",
+      "KENYA",
+      "RWANDA",
+      "BURUNDI",
+      "DEMOCRATIC REPUBLIC OF CONGO",
+      "ZAMBIA",
+      "MALAWI",
+      "MOZAMBIQUE",
+      "INDIAN OCEAN",
+      "Lake Victoria",
+      "Lake Tanganyika",
+      "Lake Rukwa",
+      "Lake Nyasa",
+      "Lake Eyasi",
+      "Lake Natron",
+      "Lake Manyara",
+      "Protected areas: Ibanda-Kyerwa",
+      "Rumanyika-Karagwe",
+      "Burigi-Chato",
+      "Rubondo Island",
+      "Grumeti",
+      "Ikorongo",
+      "Kijereshi",
+      "Serengeti",
+      "Maswa",
+      "Ngorongoro",
+      "Longido",
+      "Kilimanjaro",
+      "Arusha",
+      "Tarangire",
+      "Mkomazi",
+      "Mkungunero",
+      "Swagaswaga",
+      "Moyowosi (twice)",
+      "Igombe",
+      "Gombe",
+      "Luganzo-Tongwe",
+      "Ugalla (twice)",
+      "Wembere",
+      "Muhesi",
+      "Mahale",
+      "Inyonga",
+      "Kizigo",
+      "Rungwa",
+      "Saadani",
+      "Wami-Mbiki",
+      "Pande",
+      "Katavi",
+      "Rukwa",
+      "Lwafi",
+      "Piti",
+      "Ruaha",
+      "Udzungwa",
+      "Mikumi",
+      "Kilombero (twice)",
+      "Kitulo",
+      "Mpanga kipengere",
+      "Selous",
+      "Nyerere",
+      "Msanjesi",
+      "Liparamba",
+      "Lukwika Lumesule",
+      "Key: International Boundary",
+      "Game Reserves",
+      "Conservation Area",
+      "National Parks",
+      "Scale: 200, 0, 200 km",
+      "Source: http//ofesa-geoportal.rcmrd.org/datasets/tanzania-game-reserves",
+      "TANAPA. Author: Tanzania Institute of Education (TIE)"
+     ],
+     "description": "A map of Tanzania showing where protected areas are: game reserves in dark green, national parks in light green and the Ngorongoro conservation area in grey-green. Neighbouring countries, the large lakes and the Indian Ocean are named around them.",
+     "bytes": 272694,
+     "sha256": "531e6927aa1c7d897982040f39169b1da7ead94ec2a3f6300f7bbd73c285cb2a",
+     "width": 1068,
+     "height": 1418
+    },
+    {
+     "label": "Figure",
+     "number": "11",
+     "caption": "Mfugale bridge in Dar es Salaam",
+     "page": "30",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-11.jpg",
+     "printed_words": [],
+     "description": "A flyover road bridge with cars on it, traffic on the road below and workers in orange vests near scaffolding.",
+     "bytes": 208420,
+     "sha256": "cc9898f3d4e9fc54ab0044584c273cfa57e2445155c53951d22344c910559c42",
+     "width": 1079,
+     "height": 710
+    },
+    {
+     "label": "Figure",
+     "number": "12",
+     "caption": "Julius Nyerere International Airport in Dar es Salaam",
+     "page": "30",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-12.jpg",
+     "printed_words": [
+      "JULIUS NYERERÉ INTERNATIONAL AIRPORT TERMINAL 3",
+      "Departures"
+     ],
+     "description": "The front of an airport terminal building with a sign along the roof, palm trees, road signs and flower gardens.",
+     "bytes": 230165,
+     "sha256": "089b0b2d9ded982822a5017ab0c75624b5b2d88922eb05522817fc3547a12db8",
+     "width": 1092,
+     "height": 599
+    },
+    {
+     "label": "Figure",
+     "number": "13",
+     "caption": "Tanzania Standard Gauge Railway",
+     "page": "31",
+     "file": "geography-environment-std-05-em-pb-2025-ch-01-fig-13.jpg",
+     "printed_words": [
+      "E6800-01"
+     ],
+     "description": "An electric train with a white and orange locomotive on the railway beside a station platform, with tall buildings behind.",
+     "bytes": 144780,
+     "sha256": "6109444f194e0af28afc0cdae517ce81230af2661478af2394678af03e36aa50",
+     "width": 1075,
+     "height": 590
+    }
+   ],
+   "notes": [
+    {
+     "page": "2",
+     "note": "“Each of these resource”: Printed like this in the book."
+    },
+    {
+     "page": "2",
+     "note": "“used by human being”: Printed like this in the book."
+    },
+    {
+     "page": "3",
+     "note": "“Figure 1 represent”: Printed like this in the book."
+    },
+    {
+     "page": "5",
+     "note": "“wildlife education culture national heritage”: Printed like this in the book, without commas."
+    },
+    {
+     "page": "6",
+     "note": "“Butiama disricts”: Printed like this in the book."
+    },
+    {
+     "page": "6",
+     "note": "“one of the Tanzania’s main export products”: Printed like this in the book."
+    },
+    {
+     "page": "8",
+     "note": "“1, 200 square kilometers”: Printed like this in the book, with a space after the comma."
+    },
+    {
+     "page": "11",
+     "note": "“Motogoro”: Printed like this in the book."
+    },
+    {
+     "page": "14",
+     "note": "“Manyara Arusha regions”: Printed like this in the book."
+    },
+    {
+     "page": "15",
+     "note": "“Lake Natroni” and “R.kagera”: Printed like this on the map."
+    },
+    {
+     "page": "16",
+     "note": "“spefic”, “game reseves”, “wildlife resource” and “Table 1, 2 and 3”: Printed like this in the book."
+    },
+    {
+     "page": "21",
+     "note": "“duikirs” and “topi elands”: Printed like this in the book."
+    },
+    {
+     "page": "22",
+     "note": "“Grumet”: Printed like this in Table 2."
+    },
+    {
+     "page": "24",
+     "note": "“wildbeest”: Printed like this in the book."
+    },
+    {
+     "page": "25",
+     "note": "“there is wind power project”: Printed like this in the book."
+    },
+    {
+     "page": "29",
+     "note": "“help Tanzania, achieve”: Printed like this in the book."
+    },
+    {
+     "page": "32",
+     "note": "“latter”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-05-em-pb-2025-ch-02",
+   "kind": "chapter",
+   "number": 2,
+   "label": "Chapter Two",
+   "title": "Population distribution and the use of natural resources",
+   "status": "verified",
+   "printed_pages": [
+    "35",
+    "48"
+   ],
+   "pages": [
+    {
+     "printed": "35",
+     "pdf": 1,
+     "source": 42
+    },
+    {
+     "printed": "36",
+     "pdf": 2,
+     "source": 43
+    },
+    {
+     "printed": "37",
+     "pdf": 3,
+     "source": 44
+    },
+    {
+     "printed": "38",
+     "pdf": 4,
+     "source": 45
+    },
+    {
+     "printed": "39",
+     "pdf": 5,
+     "source": 46
+    },
+    {
+     "printed": "40",
+     "pdf": 6,
+     "source": 47
+    },
+    {
+     "printed": "41",
+     "pdf": 7,
+     "source": 48
+    },
+    {
+     "printed": "42",
+     "pdf": 8,
+     "source": 49
+    },
+    {
+     "printed": "43",
+     "pdf": 9,
+     "source": 50
+    },
+    {
+     "printed": "44",
+     "pdf": 10,
+     "source": 51
+    },
+    {
+     "printed": "45",
+     "pdf": 11,
+     "source": 52
+    },
+    {
+     "printed": "46",
+     "pdf": 12,
+     "source": 53
+    },
+    {
+     "printed": "47",
+     "pdf": 13,
+     "source": 54
+    },
+    {
+     "printed": "48",
+     "pdf": 14,
+     "source": 55
+    }
+   ],
+   "words": 3603,
+   "citation": "Tanzania Institute of Education (2025). Geography and the Environment Pupil’s Book Standard Five. ISBN 978-9912-765-14-6. Chapter 2: Population distribution and the use of natural resources, pp. 35–48. Athanas Inspires AI Textbook Library, geography-environment-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-em-pb-2025-ch-02.md",
+     "bytes": 28509,
+     "sha256": "124e5a9ef93be5a7d80afc64a60912e363fabfbb204620bdf0a238f4bee13c64"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-em-pb-2025-ch-02.pdf",
+     "bytes": 3495999,
+     "sha256": "8f531d7de3700d4ad02480fc547063585586a0351c18a27f97d20ee292364a9b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Concept of population distribution",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "The meaning of population distribution",
+     "page": "35"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Types of population distribution",
+     "page": "35"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Factors affecting population distribution",
+     "page": "37"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Geographical factors",
+     "page": "38"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Human Factors",
+     "page": "39"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "40"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The Relationship between population distribution and the use of natural resources",
+     "page": "41"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "The level of resource demand",
+     "page": "41"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Access and distribution of resources",
+     "page": "42"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Management and conservation of resources",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "42"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The relationship between population distribution and environmental conservation",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Meaning of environmental conservation",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Effects of population distribution on the environment",
+     "page": "43"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Methods of environmental conservation",
+     "page": "44"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision exercise",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section A: Choose the letter of the correct answer",
+     "page": "46"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section B: Matching items",
+     "page": "47"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section C: Short answers questions",
+     "page": "48"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "48"
+    },
+    {
+     "kind": "term",
+     "title": "Geographical factors",
+     "page": "48"
+    },
+    {
+     "kind": "term",
+     "title": "Mining",
+     "page": "48"
+    },
+    {
+     "kind": "term",
+     "title": "Migration",
+     "page": "48"
+    },
+    {
+     "kind": "term",
+     "title": "Sustainability",
+     "page": "48"
+    },
+    {
+     "kind": "term",
+     "title": "Tourism",
+     "page": "48"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Clustered population distribution",
+     "page": "36",
+     "file": "geography-environment-std-05-em-pb-2025-ch-02-fig-01.jpg",
+     "printed_words": [],
+     "description": "An aerial view of a city: one side has large buildings among many trees and the other has very many small roofs packed closely together.",
+     "bytes": 234676,
+     "sha256": "0a2137953ed93038877a65290709c64fba551a74b736a895c0138afe4b141519",
+     "width": 1061,
+     "height": 468
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Uniform population distribution",
+     "page": "36",
+     "file": "geography-environment-std-05-em-pb-2025-ch-02-fig-02.jpg",
+     "printed_words": [],
+     "description": "An aerial view of a town with many houses of similar size spread fairly evenly along earth roads.",
+     "bytes": 183997,
+     "sha256": "23d48ee1d7d4c004d94d749fe3ba97eb8baea1dab53adc90b7a0b5c50049ac20",
+     "width": 1075,
+     "height": 484
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Sparse population distribution",
+     "page": "37",
+     "file": "geography-environment-std-05-em-pb-2025-ch-02-fig-03.jpg",
+     "printed_words": [],
+     "description": "Green hills with a few small houses far apart, earth paths, crops in front and mountains behind.",
+     "bytes": 283029,
+     "sha256": "18e97d230d05dfc77a1207d75cfe28d539b379015544ee5b5f0287bac72d1d2e",
+     "width": 1080,
+     "height": 649
+    }
+   ],
+   "notes": [
+    {
+     "page": "40",
+     "note": "“mineral procesing”: Printed like this in the book."
+    },
+    {
+     "page": "43",
+     "note": "“shorteage”: Printed like this in the book."
+    },
+    {
+     "page": "44",
+     "note": "“acquatic”: Printed like this in the book."
+    },
+    {
+     "page": "47",
+     "note": "“accesibility”: Printed like this in the book."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-05-em-pb-2025-ch-03",
+   "kind": "chapter",
+   "number": 3,
+   "label": "Chapter Three",
+   "title": "Weather",
+   "status": "verified",
+   "printed_pages": [
+    "49",
+    "71"
+   ],
+   "pages": [
+    {
+     "printed": "49",
+     "pdf": 1,
+     "source": 56
+    },
+    {
+     "printed": "50",
+     "pdf": 2,
+     "source": 57
+    },
+    {
+     "printed": "51",
+     "pdf": 3,
+     "source": 58
+    },
+    {
+     "printed": "52",
+     "pdf": 4,
+     "source": 59
+    },
+    {
+     "printed": "53",
+     "pdf": 5,
+     "source": 60
+    },
+    {
+     "printed": "54",
+     "pdf": 6,
+     "source": 61
+    },
+    {
+     "printed": "55",
+     "pdf": 7,
+     "source": 62
+    },
+    {
+     "printed": "56",
+     "pdf": 8,
+     "source": 63
+    },
+    {
+     "printed": "57",
+     "pdf": 9,
+     "source": 64
+    },
+    {
+     "printed": "58",
+     "pdf": 10,
+     "source": 65
+    },
+    {
+     "printed": "59",
+     "pdf": 11,
+     "source": 66
+    },
+    {
+     "printed": "60",
+     "pdf": 12,
+     "source": 67
+    },
+    {
+     "printed": "61",
+     "pdf": 13,
+     "source": 68
+    },
+    {
+     "printed": "62",
+     "pdf": 14,
+     "source": 69
+    },
+    {
+     "printed": "63",
+     "pdf": 15,
+     "source": 70
+    },
+    {
+     "printed": "64",
+     "pdf": 16,
+     "source": 71
+    },
+    {
+     "printed": "65",
+     "pdf": 17,
+     "source": 72
+    },
+    {
+     "printed": "66",
+     "pdf": 18,
+     "source": 73
+    },
+    {
+     "printed": "67",
+     "pdf": 19,
+     "source": 74
+    },
+    {
+     "printed": "68",
+     "pdf": 20,
+     "source": 75
+    },
+    {
+     "printed": "69",
+     "pdf": 21,
+     "source": 76
+    },
+    {
+     "printed": "70",
+     "pdf": 22,
+     "source": 77
+    },
+    {
+     "printed": "71",
+     "pdf": 23,
+     "source": 78
+    }
+   ],
+   "words": 4973,
+   "citation": "Tanzania Institute of Education (2025). Geography and the Environment Pupil’s Book Standard Five. ISBN 978-9912-765-14-6. Chapter 3: Weather, pp. 49–71. Athanas Inspires AI Textbook Library, geography-environment-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-em-pb-2025-ch-03.md",
+     "bytes": 37615,
+     "sha256": "01a891236abd9aa97dbb5080dfebc03b774911e3601dc435bf0a2121527f9746"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-em-pb-2025-ch-03.pdf",
+     "bytes": 4348721,
+     "sha256": "9841511b2aea66edba83df8f7d4cd58d54d52ab513f01160d13f81231a06c40e"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of weather",
+     "page": "49"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "49"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Elements of weather",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Weather changes",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Measuring and recording weather elements",
+     "page": "50"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Temperature",
+     "page": "50"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "51"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "53"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "53"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Wind",
+     "page": "54"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "56"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Humidity",
+     "page": "56"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "58"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "59"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Atmospheric pressure",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "59"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "61"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Rain",
+     "page": "61"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 9",
+     "page": "62"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "62"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sunlight",
+     "page": "63"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Clouds",
+     "page": "64"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 10",
+     "page": "67"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 5",
+     "page": "67"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Weather data logger",
+     "page": "68"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision exercise",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section A: Multiple choice questions",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section B: Short answers questions",
+     "page": "69"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Analogue",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Droplets",
+     "page": "70"
+    },
+    {
+     "kind": "term",
+     "title": "Experiment",
+     "page": "71"
+    },
+    {
+     "kind": "term",
+     "title": "Instrument",
+     "page": "71"
+    },
+    {
+     "kind": "term",
+     "title": "Mercury",
+     "page": "71"
+    },
+    {
+     "kind": "term",
+     "title": "SD Card",
+     "page": "71"
+    }
+   ],
+   "figures": [
+    {
+     "label": "Figure",
+     "number": "1",
+     "caption": "Maximum and Minimum thermometer",
+     "page": "52",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-01.jpg",
+     "printed_words": [
+      "(a) Maximum thermometer",
+      "(b) Minimum thermometer",
+      "Labels: Vacuum",
+      "Index",
+      "Alcohol",
+      "Mercury",
+      "Bulb",
+      "Scale on each: 40, 35, 30, 25, 20, 15, 10, 5, 0, -5, -10, -15, -20"
+     ],
+     "description": "Two thermometers side by side. The maximum thermometer (a) has a blue column labelled Mercury and the minimum thermometer (b) has a red column labelled Alcohol; each has an index in the tube.",
+     "bytes": 62008,
+     "sha256": "2e1fa2990e3a0abf967fe6cdb74444bde80e37a88abd66d9517328c618e43762",
+     "width": 1020,
+     "height": 623
+    },
+    {
+     "label": "Figure",
+     "number": "2",
+     "caption": "Stevenson screen",
+     "page": "52",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-02.jpg",
+     "printed_words": [],
+     "description": "A white wooden box on a stand, with slatted sides and its front flap open, holding two thermometers lying flat.",
+     "bytes": 54424,
+     "sha256": "2b186062f2a99e58134d837bf915810db1ca7055f2f7dc66de385cbfea9df777",
+     "width": 845,
+     "height": 480
+    },
+    {
+     "label": "Figure",
+     "number": "3",
+     "caption": "Anemometer",
+     "page": "54",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-03.jpg",
+     "printed_words": [],
+     "description": "A grey instrument with three bowl-shaped cups on metal arms fixed to the top of a cylinder.",
+     "bytes": 23787,
+     "sha256": "18a391ac45788c7fc8ab9a6307b5951eea2e70d289ddb3dca27e89d436e7d611",
+     "width": 791,
+     "height": 401
+    },
+    {
+     "label": "Figure",
+     "number": "4",
+     "caption": "Wind vane",
+     "page": "55",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-04.jpg",
+     "printed_words": [
+      "N",
+      "E",
+      "S",
+      "W"
+     ],
+     "description": "A yellow wind vane: an arrow with a tail plate turns on top of an upright rod that carries the letters for the four directions.",
+     "bytes": 54724,
+     "sha256": "14a214df7809b1d8f729bc7f7f93d6b61d60081c9ae972d9227a3b295e160af6",
+     "width": 809,
+     "height": 676
+    },
+    {
+     "label": "Figure",
+     "number": "5",
+     "caption": "Types of hygrometers",
+     "page": "57",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-05.jpg",
+     "printed_words": [
+      "(a) Arrow hygrometer",
+      "(b) Digital hygrometer",
+      "(c) Dry and Wet bulb hygrometer",
+      "(a) 0, 10, 20, 30, 40, 50, 60, 60, 80, 00, 100",
+      "DRY",
+      "FAIR",
+      "WET",
+      "(b) 18.5 °C",
+      "32%",
+      "DRY",
+      "(c) DRY",
+      "WET",
+      "°C",
+      "Dry thermometer",
+      "Wet thermometer",
+      "Muslin cloth",
+      "Water container"
+     ],
+     "description": "Three hygrometers: a round dial with a pointer near 40, a digital display, and two thermometers side by side above a small water container with a muslin cloth.",
+     "bytes": 99656,
+     "sha256": "756d603d5f5894c5d6ab45b4ffac845c42e7568dc32a5e2e91003fc56e7b2992",
+     "width": 938,
+     "height": 885
+    },
+    {
+     "label": "Figure",
+     "number": "6",
+     "caption": "Types of barometer",
+     "page": "60",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-06.jpg",
+     "printed_words": [
+      "(a) Mercury barometer",
+      "(b) Aneroid barometer",
+      "(c) Digital barometer",
+      "(a) Vacuum",
+      "Glass tube",
+      "760 mm",
+      "Atmospheric pressure",
+      "Atmospheric pressure",
+      "Mercury",
+      "(b) dial scale 960, 970, 980, 990, 1000, 1010, 1020, 1030, 1040, 1050, 1060",
+      "outer scale 29, 2, 4, 6, 8, 30, 2, 4, 6, 8, 31",
+      "(c) 988.3",
+      "Barometa",
+      "washa/zima",
+      "hali",
+      "sifuri",
+      "300.0...1100.0 mbar /225,0...825,0 mmHg"
+     ],
+     "description": "A mercury barometer drawn as a tube standing in a dish of mercury with arrows showing atmospheric pressure, a round aneroid barometer with a pointer, and a digital barometer showing a reading.",
+     "bytes": 117207,
+     "sha256": "d9c7d946c3abdf21cab2660ee79f2d9a8991a635f2925ab0aa2caf8f047a6bc1",
+     "width": 1086,
+     "height": 1092
+    },
+    {
+     "label": "Figure",
+     "number": "7",
+     "caption": "Rain gauge",
+     "page": "62",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-07.jpg",
+     "printed_words": [
+      "Funnel",
+      "Container",
+      "Measuring cylinder",
+      "Rain water",
+      "10, 15, 20, 25",
+      "20 mm"
+     ],
+     "description": "A rain gauge drawn with a funnel on top of a measuring cylinder that stands inside a container; the water in the cylinder reaches 20 mm.",
+     "bytes": 52850,
+     "sha256": "dc6614c1d804c1931c37cf1a1984208be36d8ba2166c424b8d5bf9676fd99ef7",
+     "width": 963,
+     "height": 627
+    },
+    {
+     "label": "Figure",
+     "number": "8",
+     "caption": "Sunshine recorder",
+     "page": "63",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-08.jpg",
+     "printed_words": [],
+     "description": "A glass sphere held in a dark metal frame with a curved card holder, on a stand fixed to a stone block.",
+     "bytes": 66688,
+     "sha256": "95eb0a8c5d4e9dfa07f19575bbb8ec3708cd6ce6125ba6e47725820ff76a797f",
+     "width": 819,
+     "height": 732
+    },
+    {
+     "label": "Figure",
+     "number": "9",
+     "caption": "Sunshine recording card",
+     "page": "64",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-09.jpg",
+     "printed_words": [
+      "6, 8, 10, 12, 14, 12, 18",
+      "5, 12",
+      "Northern Hemisphere (on each of the three cards)"
+     ],
+     "description": "Three curved sunshine recording cards with hour marks; each has burnt lines, broken in places on two of them.",
+     "bytes": 53446,
+     "sha256": "0764122992ca3e3a2060c81c492bfdee5bc4d76ae45c3ba63669b11765f82a70",
+     "width": 680,
+     "height": 536
+    },
+    {
+     "label": "Figure",
+     "number": "10",
+     "caption": "Oktas chart",
+     "page": "66",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-10.jpg",
+     "printed_words": [
+      "Oktas | Symbol | Meaning",
+      "0 | empty circle | Sky clear",
+      "1 | circle with a vertical line | Few clouds",
+      "2 | circle with one quarter shaded | Few clouds",
+      "3 | circle with one quarter shaded and a vertical line | Scattered clouds",
+      "4 | circle with half shaded | Scattered clouds",
+      "5 | circle with half shaded and a horizontal line | Broken clouds",
+      "6 | circle with three quarters shaded | Broken clouds",
+      "7 | shaded circle with a white vertical line | Broken clouds",
+      "8 | fully shaded circle | Overcast",
+      "9 | circle with a cross | Sky obscured",
+      "(/) | circle with horizontal lines | Weather measurements were not conducted"
+     ],
+     "description": "A chart that gives for each number of Oktas a circle symbol and its meaning for the state of the sky.",
+     "bytes": 110396,
+     "sha256": "31abb8a1a91deb6e19000062c7b022500cc461f19af84556af87e12c0b4bf53d",
+     "width": 1078,
+     "height": 902
+    },
+    {
+     "label": "Figure",
+     "number": "11",
+     "caption": "Instruments used to measure the height of clouds",
+     "page": "66",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-11.jpg",
+     "printed_words": [
+      "(a) Ceilometer",
+      "(b) Radar"
+     ],
+     "description": "A white upright ceilometer on a post in a field, and a flat radar panel on a stand.",
+     "bytes": 48378,
+     "sha256": "362f879c1a34e31eaab14504d8a0638e217e9a267eccbe6c77cee8acf22fba62",
+     "width": 934,
+     "height": 390
+    },
+    {
+     "label": "Figure",
+     "number": "12",
+     "caption": "Nephoscope",
+     "page": "67",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-12.jpg",
+     "printed_words": [],
+     "description": "A round dark dial marked with fine lines, with two side knobs, on a three-legged stand with brass feet.",
+     "bytes": 38838,
+     "sha256": "d74f27eabe95f1ed0901e6fc840261b43a1d56188045e70d18491cf7ad2a4b46",
+     "width": 876,
+     "height": 589
+    },
+    {
+     "label": "Figure",
+     "number": "13",
+     "caption": "Weather station data logger",
+     "page": "68",
+     "file": "geography-environment-std-05-em-pb-2025-ch-03-fig-13.jpg",
+     "printed_words": [
+      "Rainfall",
+      "Wind direction",
+      "Wind speed",
+      "Screen",
+      "Water bubbles",
+      "Temperature/Humidity",
+      "Sunlight sensor"
+     ],
+     "description": "A white weather station on a pole with a black rain collector, a wind vane, a set of cups and a small panel, each joined by a line to its label.",
+     "bytes": 90068,
+     "sha256": "afe509e974ecdbae7c544f058f58696dc7f6d0a4a272ab1c839f344fe265765b",
+     "width": 1031,
+     "height": 917
+    }
+   ],
+   "notes": [
+    {
+     "page": "50",
+     "note": "“different weather element” and “few weather element”: Printed like this in the book."
+    },
+    {
+     "page": "57",
+     "note": "“00” on the dial of picture (a)”: Printed like this in the picture."
+    }
+   ]
+  },
+  {
+   "id": "geography-environment-std-05-em-pb-2025-ch-04",
+   "kind": "chapter",
+   "number": 4,
+   "label": "Chapter Four",
+   "title": "The relationship between weather and production activities",
+   "status": "verified",
+   "printed_pages": [
+    "72",
+    "83"
+   ],
+   "pages": [
+    {
+     "printed": "72",
+     "pdf": 1,
+     "source": 79
+    },
+    {
+     "printed": "73",
+     "pdf": 2,
+     "source": 80
+    },
+    {
+     "printed": "74",
+     "pdf": 3,
+     "source": 81
+    },
+    {
+     "printed": "75",
+     "pdf": 4,
+     "source": 82
+    },
+    {
+     "printed": "76",
+     "pdf": 5,
+     "source": 83
+    },
+    {
+     "printed": "77",
+     "pdf": 6,
+     "source": 84
+    },
+    {
+     "printed": "78",
+     "pdf": 7,
+     "source": 85
+    },
+    {
+     "printed": "79",
+     "pdf": 8,
+     "source": 86
+    },
+    {
+     "printed": "80",
+     "pdf": 9,
+     "source": 87
+    },
+    {
+     "printed": "81",
+     "pdf": 10,
+     "source": 88
+    },
+    {
+     "printed": "82",
+     "pdf": 11,
+     "source": 89
+    },
+    {
+     "printed": "83",
+     "pdf": 12,
+     "source": 90
+    }
+   ],
+   "words": 3222,
+   "citation": "Tanzania Institute of Education (2025). Geography and the Environment Pupil’s Book Standard Five. ISBN 978-9912-765-14-6. Chapter 4: The relationship between weather and production activities, pp. 72–83. Athanas Inspires AI Textbook Library, geography-environment-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-em-pb-2025-ch-04.md",
+     "bytes": 23704,
+     "sha256": "200fc77ae57fb756754e5fbc3f854da3c815d3f0fee718b0bd21ea9b95941e7d"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-em-pb-2025-ch-04.pdf",
+     "bytes": 2768025,
+     "sha256": "c6cef8783ae7a3ca6653738d280cba95e726584aee336bcff982b5920730dd5b"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Introduction",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Think",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Meaning of production activities",
+     "page": "72"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Types of production activities",
+     "page": "72"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 1",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "The relationship between weather and production activities",
+     "page": "73"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Farming",
+     "page": "73"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 2",
+     "page": "74"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 1",
+     "page": "74"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Livestock keeping",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 3",
+     "page": "75"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Fishing",
+     "page": "75"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 4",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 2",
+     "page": "76"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Industries",
+     "page": "76"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 5",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Mining",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 6",
+     "page": "77"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 3",
+     "page": "77"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Energy",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 7",
+     "page": "78"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Business",
+     "page": "78"
+    },
+    {
+     "kind": "task",
+     "title": "Exercise 4",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Ways to address the effects of weather changes",
+     "page": "79"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Sustainable farming",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Tree planting",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Conserving water resources",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Strengthening infrastructure",
+     "page": "80"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Building resilient structures",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Education and awareness",
+     "page": "81"
+    },
+    {
+     "kind": "task",
+     "title": "Activity 8",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Revision exercise",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section A: Choose the letter of the correct answer",
+     "page": "81"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section B: Matching item questions",
+     "page": "82"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section C: Short answer questions",
+     "page": "83"
+    },
+    {
+     "kind": "topic",
+     "level": 1,
+     "title": "Vocabulary",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Bad weather",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Consumers",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Drought",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Durable materials",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Eco-friendly",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Miners",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Pasture",
+     "page": "83"
+    },
+    {
+     "kind": "term",
+     "title": "Production activities",
+     "page": "83"
+    }
+   ],
+   "figures": [],
+   "notes": []
+  },
+  {
+   "id": "geography-environment-std-05-em-pb-2025-sec-05",
+   "kind": "section",
+   "number": 5,
+   "label": null,
+   "title": "Test",
+   "status": "verified",
+   "printed_pages": [
+    "84",
+    "86"
+   ],
+   "pages": [
+    {
+     "printed": "84",
+     "pdf": 1,
+     "source": 91
+    },
+    {
+     "printed": "85",
+     "pdf": 2,
+     "source": 92
+    },
+    {
+     "printed": "86",
+     "pdf": 3,
+     "source": 93
+    }
+   ],
+   "words": 454,
+   "citation": "Tanzania Institute of Education (2025). Geography and the Environment Pupil’s Book Standard Five. ISBN 978-9912-765-14-6. Test, pp. 84–86. Athanas Inspires AI Textbook Library, geography-environment-std-05-em-pb-2025, version 1.0.0.",
+   "files": {
+    "markdown": {
+     "name": "geography-environment-std-05-em-pb-2025-sec-05.md",
+     "bytes": 4480,
+     "sha256": "f3c6d95db1a616eb3c79b84a6e2beff69e20513434a5982e00e686a800342412"
+    },
+    "pdf": {
+     "name": "geography-environment-std-05-em-pb-2025-sec-05.pdf",
+     "bytes": 433188,
+     "sha256": "763d6a5633669946f1558aba2d6a0d1e6e68579f0f7adf5e53bb885c67b5f5ad"
+    }
+   },
+   "topics": [
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section A: Choose the correct letter for the correct answer",
+     "page": "84"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section B: Short answer questions",
+     "page": "86"
+    },
+    {
+     "kind": "topic",
+     "level": 2,
+     "title": "Section C:",
+     "page": "86"
+    }
+   ],
+   "figures": [],
+   "notes": []
+  }
+ ],
+ "quality": {
+  "pages_checked": 93,
+  "figures_checked": 30,
+  "open_issues": 0,
+  "protocol": "1",
+  "limitations": [
+   "Picture descriptions were written with AI help by looking at each figure. They are not TIE text and are marked in the files.",
+   "Small words inside pictures are listed only where they matter for understanding the figure.",
+   "In the source file, large grey blocks cover parts of the pictures on the front cover. The cover is shown as it is in that file.",
+   "The page pictures in the PDFs are smaller copies of the originals, made for reading on a screen."
+  ],
+  "machine_agreement": {
+   "words": 20467,
+   "read_alike_by_two_programs": 19074,
+   "note": "Agreement between reading programs. It is not a measure of accuracy."
+  },
+  "accuracy_check": {
+   "reviewer": "ai",
+   "date": "2026-12-29",
+   "pages": [
+    "2",
+    "6",
+    "13",
+    "16",
+    "30",
+    "36",
+    "42",
+    "62",
+    "68",
+    "69",
+    "80",
+    "84"
+   ],
+   "words": 2589,
+   "word_differences": 0,
+   "identification_pages": [
+    "i",
+    "ii"
+   ],
+   "identification_differences": 0,
+   "numbers_units_negatives": 80,
+   "numbers_units_negatives_differences": 0,
+   "passed": true,
+   "method": "A separate AI reviewer typed the pages from the page pictures without seeing the library text. The two texts were then compared word by word, and every difference was settled on the page picture.",
+   "pass_mark": "99.5% of words and all numbers, units and negatives"
+  }
+ },
+ "supersedes": null,
+ "superseded_by": null,
+ "history": [
+  {
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "summary": "First public version."
+  }
+ ]
+}
