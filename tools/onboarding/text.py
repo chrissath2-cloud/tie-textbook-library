@@ -204,6 +204,13 @@ def accepted(book):
     return out
 
 
+def printed_marks(book):
+    """Pages where the book itself prints “(?)”, confirmed on the page: a line “page | (?) | reason” in accepted.txt"""
+    p = book.path("accepted.txt")
+    rows = (l.split("|") for l in (p.read_text(encoding="utf-8").splitlines() if p.is_file() else []) if not l.startswith("#"))
+    return {x[0].strip() for x in rows if len(x) >= 3 and x[1].strip() == "(?)" and x[2].strip()}
+
+
 def check(book):
     """-> (problems that stop the work, points to look at, counts)"""
     from .reading import Readings
@@ -247,7 +254,7 @@ def check(book):
                 s = b.get("text", "") + b.get("rest", "")
                 s += " ".join(c for r in b.get("rows", []) for c in r)
                 for bad in ("\ufffd", "[?]", "(?)"):
-                    if bad in s:
+                    if bad in s and not (bad == "(?)" and p in printed_marks(book)):
                         stop.append(f"page {p}: “{bad}” is still in the text: {s[:60]}")
                 m = re.search(r"(\b\w{4,}\b) \1\b", s)
                 if m:

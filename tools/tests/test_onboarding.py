@@ -214,6 +214,11 @@ Mathematics
         stop = text.check(b)[0]
         self.assertTrue(any("page 1: the text was changed after it was compared with the picture" in x for x in stop))
         self.assertTrue(any("“[?]” is still in the text" in x for x in stop))          # a cell that no program could read
+        # a printed “(?)” stops the work until it was confirmed on its page; “[?]” can never be confirmed away
+        b.path("text.txt").write_text(now.replace("| Pen | 500 |", "| Pen | (?) |"), encoding="utf-8")
+        self.assertTrue(any("“(?)” is still in the text" in x for x in text.check(b)[0]))
+        b.path("accepted.txt").write_text("1 | (?) | printed in the price table\n2 | (?) | x\n3 | (?) | x\n", encoding="utf-8")
+        self.assertFalse(any("“(?)” is still in the text" in x for x in text.check(b)[0]))
         b.save("proof.json", {})
         self.assertIn("were not compared with their picture", text.check(b)[0][0])
 
